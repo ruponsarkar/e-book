@@ -7,6 +7,8 @@ const bookSchema = new mongoose.Schema(
     subtitle: { type: String, default: '' },
     edition: { type: String, default: '' },
     published: { type: Boolean, default: true },
+    // Shows the "Listen" (read questions aloud) button in the app. Off for subjects like maths.
+    listen: { type: Boolean, default: false },
   },
   { timestamps: true }
 );

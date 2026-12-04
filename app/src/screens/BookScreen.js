@@ -93,7 +93,7 @@ export default function BookScreen({ route, navigation }) {
   }
 
   const { front, chapters, papers, order } = parts;
-  const open = (s) => navigation.navigate('Reader', { slug, key: s.key, title: s.title, v: s.v, sections: order });
+  const open = (s) => navigation.navigate('Reader', { slug, key: s.key, title: s.title, v: s.v, sections: order, listen: Boolean(data?.book?.listen) });
   const all = [...front, ...chapters, ...papers];
   const last = all.find((s) => s.key === lastKey);
   const startAt = last || chapters[0] || all[0];

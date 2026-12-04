@@ -267,3 +267,4 @@ password: EbookStrongPassword456
 adb reverse tcp:4000 tcp:4000 
 
 http://72.62.75.203:4000
+"apiUrl": "https://exambook.frontwebtech.com"

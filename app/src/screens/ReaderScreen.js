@@ -4,6 +4,7 @@ import Markdown from 'react-native-markdown-display';
 import { StatusBar } from 'expo-status-bar';
 import * as SecureStore from 'expo-secure-store';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { Ionicons } from '@expo/vector-icons';
 import { api } from '../api';
 import { prefetch, useCached } from '../cache/useCached';
 import { vault } from '../cache/vault';
@@ -17,10 +18,13 @@ import { isMostlyBengali } from '../reader/Inline';
 import QuestionCard from '../reader/QuestionCard';
 import ReaderSettings from '../reader/ReaderSettings';
 import { FAMILIES, THEMES, useReaderPrefs } from '../reader/theme';
+import { ListenBar, ListenSheet, chosenVoice, useVoices } from '../reader/Listen';
+import { LANGS } from '../reader/speech';
+import { useListener, useListenPrefs } from '../reader/useListener';
 
 // Book pages are fetched live and kept only in memory: nothing is written to the phone.
 export default function ReaderScreen({ route, navigation }) {
-  const { slug, key, title: routeTitle, v: version = null, sections = [] } = route.params;
+  const { slug, key, title: routeTitle, v: version = null, sections = [], listen: listenParam } = route.params;
   const { user } = useAuth();
   const insets = useSafeAreaInsets();
   const [prefs, updatePrefs] = useReaderPrefs();
@@ -56,6 +60,39 @@ export default function ReaderScreen({ route, navigation }) {
   const questions = useMemo(() => (parsed ? parsed.blocks.filter((b) => b.type === 'question') : []), [parsed]);
   const mode = parsed?.isTest ? 'test' : 'practice';
 
+  // ---- Listen (read questions aloud). Turned on per book in the admin panel. ----
+  const { data: bookInfo } = useCached(`/books/${slug}`, { book: slug, enabled: listenParam === undefined });
+  const canListen = Boolean(listenParam ?? bookInfo?.book?.listen) && questions.length > 0;
+  const [listenPrefs, updateListenPrefs] = useListenPrefs();
+  const [listenOpen, setListenOpen] = useState(false);
+  const [listenStart, setListenStart] = useState(null);
+  const [listenLang, setListenLang] = useState('en');
+  const voices = useVoices(canListen);
+  const player = useListener(questions, {
+    onError: (lang) => {
+      Alert.alert(
+        'Voice not ready',
+        lang === 'as'
+          ? 'The Assamese voice could not play. Download it in the voice settings, or choose another voice.'
+          : 'The voice could not play. Choose another voice, or check your phone’s text-to-speech settings.'
+      );
+      setListenOpen(true);
+    },
+  });
+  const qY = useRef({}); // question number → y position in the page
+  const lastY = useRef(0);
+  const openListen = useCallback((num) => {
+    if (num == null) {
+      const visible = questions.find((q) => (qY.current[q.num] ?? 0) >= lastY.current - 40);
+      num = player.active ? questions[player.index]?.num : visible?.num;
+    }
+    setListenStart(num ?? questions[0]?.num ?? 1);
+    setListenOpen(true);
+  }, [questions, player.active, player.index]);
+
+  const openListenRef = useRef(openListen);
+  openListenRef.current = openListen;
+
   useLayoutEffect(() => {
     navigation.setOptions({
       title: opener?.en.label || routeTitle,
@@ -64,14 +101,21 @@ export default function ReaderScreen({ route, navigation }) {
       headerTitleStyle: { fontFamily: FAMILIES.serif },
       headerShadowVisible: false,
       headerRight: () => (
-        <Pressable onPress={() => setSettingsOpen(true)} hitSlop={12} style={styles.aaBtn}>
-          <Text style={{ color: t.text, fontFamily: FAMILIES.serif, fontSize: 19 }}>
-            A<Text style={{ fontSize: 14 }}>a</Text>
-          </Text>
-        </Pressable>
+        <View style={styles.headerRight}>
+          {canListen ? (
+            <Pressable onPress={() => openListenRef.current()} hitSlop={10} style={styles.aaBtn} accessibilityLabel="Listen to questions">
+              <Ionicons name="headset" size={22} color={t.text} />
+            </Pressable>
+          ) : null}
+          <Pressable onPress={() => setSettingsOpen(true)} hitSlop={12} style={styles.aaBtn}>
+            <Text style={{ color: t.text, fontFamily: FAMILIES.serif, fontSize: 19 }}>
+              A<Text style={{ fontSize: 14 }}>a</Text>
+            </Text>
+          </Pressable>
+        </View>
       ),
     });
-  }, [navigation, t, opener, routeTitle]);
+  }, [navigation, t, opener, routeTitle, canListen]);
 
   // Reading progress bar (runs on the native thread; no re-render while scrolling).
   const scrollY = useRef(new Animated.Value(0)).current;
@@ -187,7 +231,7 @@ export default function ReaderScreen({ route, navigation }) {
   const idx = sections.findIndex((s) => s.key === key);
   const prev = idx > 0 ? sections[idx - 1] : null;
   const next = idx >= 0 && idx < sections.length - 1 ? sections[idx + 1] : null;
-  const go = (s) => navigation.replace('Reader', { slug, key: s.key, title: s.title, v: s.v, sections });
+  const go = (s) => navigation.replace('Reader', { slug, key: s.key, title: s.title, v: s.v, sections, listen: listenParam });
 
   // Quietly save the next section too, so turning the page is instant (and works offline).
   useEffect(() => {
@@ -249,6 +293,36 @@ export default function ReaderScreen({ route, navigation }) {
     scrollRef.current?.scrollTo({ y: 0, animated: true });
   };
 
+  // Keep the question being read in view.
+  const speakingNum = player.active ? questions[player.index]?.num : null;
+  useEffect(() => {
+    if (!player.playing || speakingNum == null) return;
+    const y = qY.current[speakingNum];
+    if (y != null) scrollRef.current?.scrollTo({ y: Math.max(0, y - 12), animated: true });
+  }, [speakingNum, player.playing]);
+
+  const answersLocked = mode === 'test' && !submitted;
+  const startListening = (index, lang) => {
+    setListenOpen(false);
+    setListenLang(lang);
+    player.playFrom(index, {
+      lang,
+      speed: listenPrefs.speed,
+      withAnswer: !answersLocked && listenPrefs.answers,
+      voices: { en: chosenVoice(voices, listenPrefs, 'en'), as: chosenVoice(voices, listenPrefs, 'as') },
+    });
+  };
+  // The headset on a card: jump there while playing, otherwise open the set-up sheet at that question.
+  const listenFrom = useCallback(
+    (num) => {
+      const i = questions.findIndex((q) => q.num === num);
+      if (player.active && i !== -1) player.playFrom(i);
+      else openListen(num);
+    },
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [questions, player.active, player.playFrom, openListen]
+  );
+
   if (error) {
     return (
       <View style={[styles.center, { backgroundColor: t.bg }]}>
@@ -277,9 +351,14 @@ export default function ReaderScreen({ route, navigation }) {
 
       <Animated.ScrollView
         ref={scrollRef}
-        contentContainerStyle={{ paddingHorizontal: 20, paddingBottom: (testBar ? 110 : 48) + insets.bottom }}
+        contentContainerStyle={{ paddingHorizontal: 20, paddingBottom: (testBar ? 110 : 48) + (player.active ? 84 : 0) + insets.bottom }}
         scrollEventThrottle={16}
-        onScroll={Animated.event([{ nativeEvent: { contentOffset: { y: scrollY } } }], { useNativeDriver: true })}
+        onScroll={Animated.event([{ nativeEvent: { contentOffset: { y: scrollY } } }], {
+          useNativeDriver: true,
+          listener: (e) => {
+            lastY.current = e.nativeEvent.contentOffset.y;
+          },
+        })}
         onLayout={(e) => {
           layoutH.current = e.nativeEvent.layout.height;
           updateMax();
@@ -335,8 +414,8 @@ export default function ReaderScreen({ route, navigation }) {
               );
             case 'question':
               return (
+                <View key={i} onLayout={(e) => (qY.current[b.num] = e.nativeEvent.layout.y)}>
                 <QuestionCard
-                  key={i}
                   q={b}
                   t={t}
                   size={size}
@@ -346,7 +425,10 @@ export default function ReaderScreen({ route, navigation }) {
                   submitted={submitted}
                   onPick={onPick}
                   renderTable={renderTable}
+                  speaking={speakingNum === b.num}
+                  onListen={canListen ? listenFrom : undefined}
                 />
+                </View>
               );
             default:
               return (
@@ -426,8 +508,33 @@ export default function ReaderScreen({ route, navigation }) {
         </View>
       ) : null}
 
+      {canListen ? (
+        <ListenBar
+          t={t}
+          player={player}
+          questions={questions}
+          langLabel={LANGS[listenLang]?.label}
+          bottom={(testBar ? 80 : 16) + insets.bottom}
+          onOpen={() => openListen()}
+        />
+      ) : null}
+
       <Watermark label={user.email} color={t.watermark} />
       <ReaderSettings visible={settingsOpen} onClose={() => setSettingsOpen(false)} prefs={prefs} update={updatePrefs} />
+      {canListen ? (
+        <ListenSheet
+          visible={listenOpen}
+          onClose={() => setListenOpen(false)}
+          t={t}
+          prefs={listenPrefs}
+          update={updateListenPrefs}
+          voices={voices}
+          questions={questions}
+          startNum={listenStart}
+          answersLocked={answersLocked}
+          onStart={startListening}
+        />
+      ) : null}
     </View>
   );
 }
@@ -594,6 +701,7 @@ function markdownStyles(t, size, font) {
 const styles = StyleSheet.create({
   center: { flex: 1, alignItems: 'center', justifyContent: 'center', padding: 24 },
   aaBtn: { paddingHorizontal: 4 },
+  headerRight: { flexDirection: 'row', alignItems: 'center', gap: 14 },
   progressTrack: { height: 2 },
   progressFill: { height: 2, width: '100%', transformOrigin: 'left' },
 

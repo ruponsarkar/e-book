@@ -29,6 +29,7 @@ module.exports = (router) => {
         subtitle: b.subtitle,
         edition: b.edition,
         published: b.published,
+        listen: Boolean(b.listen),
         updatedAt: b.updatedAt,
         sections: c[b.slug] || { front: 0, chapter: 0, test: 0 },
         students: rd.get(b.slug) || 0,
@@ -37,11 +38,11 @@ module.exports = (router) => {
   });
 
   router.post('/books', async (req, res) => {
-    const { title, subtitle = '', edition = '', published = false } = req.body || {};
+    const { title, subtitle = '', edition = '', published = false, listen = false } = req.body || {};
     const slug = slugify(req.body?.slug || title);
     if (!title || !slug) return bad(res, 'A title is needed.');
     if (await Book.exists({ slug })) return bad(res, `A book with the id "${slug}" already exists.`, 409);
-    const book = await Book.create({ slug, title: title.trim(), subtitle, edition, published: Boolean(published) });
+    const book = await Book.create({ slug, title: title.trim(), subtitle, edition, published: Boolean(published), listen: Boolean(listen) });
     res.status(201).json({ book });
   });
 
@@ -50,6 +51,7 @@ module.exports = (router) => {
     if (!book) return bad(res, 'Book not found.', 404);
     for (const f of ['title', 'subtitle', 'edition']) if (typeof req.body?.[f] === 'string') book[f] = req.body[f].trim();
     if (typeof req.body?.published === 'boolean') book.published = req.body.published;
+    if (typeof req.body?.listen === 'boolean') book.listen = req.body.listen;
     if (!book.title) return bad(res, 'A title is needed.');
     await book.save();
     res.json({ book });

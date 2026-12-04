@@ -6,14 +6,14 @@
 // - File names are keyed hashes, so the folder reveals nothing about which books or chapters it holds.
 // - The cache belongs to one account: a different login, a logout, or a session taken over by
 //   another phone wipes it (see AuthContext).
-import * as FileSystem from 'expo-file-system';
+import { Directory, File, Paths } from 'expo-file-system';
 import * as SecureStore from 'expo-secure-store';
 import * as Crypto from 'expo-crypto';
 import { xchacha20poly1305 } from '@noble/ciphers/chacha';
 import { b64decode, b64encode, utf8decode, utf8encode } from './bytes';
 
-const DIR = `${FileSystem.documentDirectory}vault/`;
-const INDEX_FILE = `${DIR}index`;
+const DIR = new Directory(Paths.document, 'vault');
+const INDEX_NAME = 'index';
 const KEY_NAME = 'vault.key';
 const OWNER_NAME = 'vault.owner';
 const SS = { keychainAccessible: SecureStore.WHEN_UNLOCKED_THIS_DEVICE_ONLY };
@@ -35,11 +35,10 @@ function encrypt(value) {
   const out = new Uint8Array(24 + sealed.length);
   out.set(nonce, 0);
   out.set(sealed, 24);
-  return b64encode(out);
+  return out;
 }
 
-function decrypt(b64) {
-  const all = b64decode(b64);
+function decrypt(all) {
   const plain = xchacha20poly1305(key, all.subarray(0, 24)).decrypt(all.subarray(24));
   return JSON.parse(utf8decode(plain));
 }
@@ -49,18 +48,37 @@ async function fileNameFor(k) {
   return h.slice(0, 32);
 }
 
-async function writeFile(uri, value) {
-  await FileSystem.writeAsStringAsync(uri, encrypt(value), { encoding: FileSystem.EncodingType.Base64 });
+const fileAt = (name) => new File(DIR, name);
+
+function ensureDir() {
+  if (!DIR.exists) DIR.create({ intermediates: true, idempotent: true });
 }
 
-async function readFile(uri) {
-  const b64 = await FileSystem.readAsStringAsync(uri, { encoding: FileSystem.EncodingType.Base64 });
-  return decrypt(b64);
+function deleteDir() {
+  try {
+    if (DIR.exists) DIR.delete();
+  } catch {}
+}
+
+function deleteFile(name) {
+  try {
+    const file = fileAt(name);
+    if (file.exists) file.delete();
+  } catch {}
+}
+
+async function writeFile(name, value) {
+  ensureDir();
+  fileAt(name).write(encrypt(value));
+}
+
+async function readFile(name) {
+  return decrypt(await fileAt(name).bytes());
 }
 
 function saveIndex() {
   const snapshot = { ...index };
-  chain = chain.then(() => writeFile(INDEX_FILE, snapshot)).catch(() => {});
+  chain = chain.then(() => writeFile(INDEX_NAME, snapshot)).catch(() => {});
   return chain;
 }
 
@@ -85,7 +103,7 @@ export const vault = {
 
     keyB64 = (await SecureStore.getItemAsync(KEY_NAME, SS)) || '';
     if (!keyB64) {
-      await FileSystem.deleteAsync(DIR, { idempotent: true }); // files from a lost key are unreadable anyway
+      deleteDir(); // files from a lost key are unreadable anyway
       keyB64 = b64encode(Crypto.getRandomBytes(32));
       await SecureStore.setItemAsync(KEY_NAME, keyB64, SS);
     }
@@ -93,9 +111,9 @@ export const vault = {
     await SecureStore.setItemAsync(OWNER_NAME, id, SS);
     owner = id;
 
-    await FileSystem.makeDirectoryAsync(DIR, { intermediates: true }).catch(() => {});
+    ensureDir();
     try {
-      index = await readFile(INDEX_FILE);
+      index = await readFile(INDEX_NAME);
     } catch {
       index = {};
     }
@@ -113,7 +131,7 @@ export const vault = {
       return hit;
     }
     try {
-      const value = await readFile(DIR + index[k].f);
+      const value = await readFile(index[k].f);
       const entry = { value, v: index[k].v, t: index[k].t };
       remember(k, entry);
       return entry;
@@ -127,7 +145,7 @@ export const vault = {
   async set(k, value, { book = null, v = null } = {}) {
     if (!ready) return;
     const f = index[k]?.f || (await fileNameFor(k));
-    await writeFile(DIR + f, value);
+    await writeFile(f, value);
     index[k] = { f, book, v, t: Date.now() };
     remember(k, { value, v, t: index[k].t });
     await saveIndex();
@@ -138,7 +156,7 @@ export const vault = {
     const { f } = index[k];
     delete index[k];
     memory.delete(k);
-    await FileSystem.deleteAsync(DIR + f, { idempotent: true });
+    deleteFile(f);
     await saveIndex();
   },
 
@@ -175,7 +193,7 @@ export const vault = {
     keyB64 = '';
     owner = null;
     await chain.catch(() => {});
-    await FileSystem.deleteAsync(DIR, { idempotent: true }).catch(() => {});
+    deleteDir();
     await SecureStore.deleteItemAsync(KEY_NAME, SS).catch(() => {});
     await SecureStore.deleteItemAsync(OWNER_NAME, SS).catch(() => {});
   },

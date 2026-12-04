@@ -34,7 +34,7 @@ export default function Books() {
                     <span>{b.students} student{b.students === 1 ? '' : 's'}</span>
                   </div>
                   <div className="row between">
-                    {b.published ? <Badge kind="green">Published</Badge> : <Badge>Hidden</Badge>}
+                    {b.published ? <Badge kind="green">Published</Badge> : <Badge>Hidden</Badge>}{b.listen ? <> <Badge kind="blue">🎧 Listen</Badge></> : null}
                     <span className="muted small">updated {ago(b.updatedAt)}</span>
                   </div>
                 </div>

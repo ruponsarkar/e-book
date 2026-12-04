@@ -20,7 +20,7 @@ router.get('/', async (req, res) => {
   const filter = { published: true };
   if (req.user.role !== 'admin') filter.slug = { $in: req.user.books };
   const books = await Book.find(filter).sort({ title: 1 }).lean();
-  res.json({ books: books.map(({ slug, title, subtitle, edition }) => ({ slug, title, subtitle, edition })) });
+  res.json({ books: books.map(({ slug, title, subtitle, edition, listen }) => ({ slug, title, subtitle, edition, listen: Boolean(listen) })) });
 });
 
 // Table of contents only: no section text.
@@ -31,7 +31,7 @@ router.get('/:slug', async (req, res) => {
   if (!book) return res.status(404).json({ code: 'NOT_FOUND', message: 'Book not found.' });
   const sections = await Section.find({ bookSlug: slug }).sort({ order: 1 }).select('key title kind order hash updatedAt').lean();
   res.json({
-    book: { slug: book.slug, title: book.title, subtitle: book.subtitle, edition: book.edition },
+    book: { slug: book.slug, title: book.title, subtitle: book.subtitle, edition: book.edition, listen: Boolean(book.listen) },
     sections: sections.map((s) => ({ key: s.key, title: s.title, kind: s.kind, order: s.order, v: version(s) })),
   });
 });
