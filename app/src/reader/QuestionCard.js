@@ -1,12 +1,13 @@
 import React, { memo } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { Ionicons } from '@expo/vector-icons';
 import { Inline, isMostlyBengali } from './Inline';
 import { splitBilingual } from './parse';
 
 // One multiple-choice question.
 // practice: tapping an option marks it right/wrong at once and shows the explanation.
 // test:     options can be changed freely; nothing is marked until the test is submitted.
-function QuestionCard({ q, t, size, font, mode, pick, submitted, onPick, renderTable }) {
+function QuestionCard({ q, t, size, font, mode, pick, submitted, onPick, renderTable, speaking, onListen }) {
   const feedback = mode === 'practice' ? pick != null : submitted;
   const locked = mode === 'practice' ? pick != null : submitted;
   const [id, topic, level, exams] = q.meta || [];
@@ -16,7 +17,13 @@ function QuestionCard({ q, t, size, font, mode, pick, submitted, onPick, renderT
   const refStyle = { fontSize: size - 4, color: t.muted };
 
   return (
-    <View style={[styles.card, { backgroundColor: t.surface, borderColor: t.border }]}>
+    <View
+      style={[
+        styles.card,
+        { backgroundColor: t.surface, borderColor: t.border },
+        speaking && { borderColor: t.accent, borderWidth: 2, backgroundColor: t.accentSoft },
+      ]}
+    >
       <View style={styles.head}>
         <View style={[styles.qnum, { backgroundColor: t.accentSoft }]}>
           <Text style={[styles.qnumText, { color: t.accent }]}>Q{q.num}</Text>
@@ -29,6 +36,11 @@ function QuestionCard({ q, t, size, font, mode, pick, submitted, onPick, renderT
           <View style={{ flex: 1 }} />
         )}
         {level ? <LevelChip level={level} t={t} /> : null}
+        {onListen ? (
+          <Pressable onPress={() => onListen(q.num)} hitSlop={10} style={styles.listen} accessibilityLabel={`Listen from question ${q.num}`}>
+            <Ionicons name={speaking ? 'volume-high' : 'headset-outline'} size={17} color={speaking ? t.accent : t.muted} />
+          </Pressable>
+        ) : null}
       </View>
 
       <Prompt lines={q.prompt} body={body} second={second} refStyle={refStyle} renderTable={renderTable} />
@@ -150,6 +162,7 @@ const styles = StyleSheet.create({
   topic: { flex: 1, fontSize: 12, marginRight: 8 },
   level: { borderWidth: 1, borderRadius: 999, paddingHorizontal: 8, paddingVertical: 2 },
   levelText: { fontSize: 9, fontWeight: '800', letterSpacing: 1 },
+  listen: { marginLeft: 10, padding: 2 },
   option: {
     flexDirection: 'row',
     alignItems: 'center',

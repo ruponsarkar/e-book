@@ -49,7 +49,8 @@ export default function Book({ slug }) {
       sub={
         <>
           {sections.length} sections · {totalQ.toLocaleString('en-IN')} questions · id <code>{book.slug}</code>{' '}
-          {book.published ? <Badge kind="green">Published</Badge> : <Badge>Hidden from students</Badge>}
+          {book.published ? <Badge kind="green">Published</Badge> : <Badge>Hidden from students</Badge>}{' '}
+          {book.listen ? <Badge kind="blue">🎧 Listen on</Badge> : <Badge>Listen off</Badge>}
         </>
       }
       actions={
@@ -64,6 +65,16 @@ export default function Book({ slug }) {
             }
           >
             {book.published ? 'Hide' : 'Publish'}
+          </button>
+          <button
+            className="btn"
+            disabled={busy}
+            title="Lets students hear questions, options and answers read aloud in the app. Turn off for subjects like maths."
+            onClick={() =>
+              run(() => api(`/admin/books/${slug}`, { method: 'PATCH', body: { listen: !book.listen } }), book.listen ? 'Listening turned off' : 'Listening turned on').then(reload)
+            }
+          >
+            {book.listen ? 'Turn off listening' : 'Turn on listening'}
           </button>
         </>
       }

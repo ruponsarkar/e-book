@@ -28,7 +28,7 @@
       "supportsTablet": true
     },
     "extra": {
-      "apiUrl": "https://exambook.frontwebtech.com"
+      "apiUrl": "http://localhost:4000"
     },
     "plugins": [
       "expo-asset",
