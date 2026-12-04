@@ -21,9 +21,8 @@ Competitive Examination Series — India & Assam · Book 3: Current Affairs
 | **Publication date** | **21 November 2026** |
 | Facts checked online | 21 November 2026 (each chapter shows its sources) |
 | Next update | Monthly — the December 2026 chapter will be added in early January 2027 |
-| Publisher | \[Publisher name — to be added\] |
-| ISBN | \[To be assigned before print\] |
-| Copyright | © 2026 \[Rights holder\]. All rights reserved. |
+| Publisher | Exam Books Publisher |
+| Copyright | © 2026 Exam Books. All rights reserved. |
 
 **Disclaimer.** Current affairs change. Ranks, rates and office-holders are correct as of the date shown in each chapter; check the latest position before your exam.\
 **দায়বদ্ধতা।** সাম্প্ৰতিক ঘটনা সলনি হৈ থাকে। স্থান, হাৰ আৰু পদাধিকাৰীৰ তথ্য প্ৰতিটো অধ্যায়ত দিয়া তাৰিখলৈকে শুদ্ধ; পৰীক্ষাৰ আগতে শেহতীয়া অৱস্থা চাই লওক।

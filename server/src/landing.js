@@ -51,6 +51,7 @@ async function values() {
     CHAPTERS: n(totals.chapters),
     TESTS: n(totals.tests),
     BOOKS_COUNT: n(totals.books),
+    BOOK_NAMES: esc(books.map((b) => b.title).join(', ')),
     EXAM_ADRE3: n(exams.adre3),
     EXAM_ADRE4: n(exams.adre4),
     EXAM_APC: n(exams.apc),

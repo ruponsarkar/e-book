@@ -17,9 +17,8 @@ Competitive Examination Series — India & Assam · Syllabus-subject book: Gener
 | Item | Detail |
 | --- | --- |
 | Edition | First edition, working draft v0.1 |
-| Publisher | \[Publisher name — to be added\] |
-| ISBN | \[To be assigned before print\] |
-| Copyright | © 2026 \[Rights holder\]. All rights reserved. |
+| Publisher | Exam Books Publisher |
+| Copyright | © 2026 Exam Books. All rights reserved. |
 
 ## Preface / প্ৰাক্‌কথন
 
