@@ -26,6 +26,8 @@ const userSchema = new mongoose.Schema(
     // Admins also get one browser session for the admin panel, separate from their phone.
     webSession: { type: activeSessionSchema, default: null },
     lastSeenAt: { type: Date, default: null },
+    // Muted students can read the community chat but not post in it.
+    chatMuted: { type: Boolean, default: false },
   },
   { timestamps: true }
 );

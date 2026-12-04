@@ -40,3 +40,6 @@ Thumbs.db
 *.swp
 *.apk
 *.aab
+
+# Photos students send in the community chat
+server/uploads/

@@ -10,6 +10,8 @@ export function setToken(token) {
   authToken = token;
 }
 
+export const getToken = () => authToken;
+
 // AuthContext registers a handler so any 401 (e.g. logged in on another phone) signs this phone out.
 export function setSessionEndedHandler(handler) {
   onSessionEnded = handler;

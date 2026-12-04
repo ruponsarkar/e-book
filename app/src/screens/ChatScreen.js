@@ -1,0 +1,532 @@
+import React, { memo, useCallback, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import {
+  ActivityIndicator,
+  Alert,
+  FlatList,
+  Image,
+  KeyboardAvoidingView,
+  Modal,
+  Platform,
+  Pressable,
+  StyleSheet,
+  Text,
+  TextInput,
+  View,
+} from 'react-native';
+import { Ionicons } from '@expo/vector-icons';
+import { useFocusEffect } from '@react-navigation/native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import * as ImagePicker from 'expo-image-picker';
+import { API_URL, getToken } from '../api';
+import { REACTIONS, useChat } from '../chat/ChatContext';
+import { GOLD, PAPER, SERIF } from '../components/BookCover';
+
+const NAVY = '#1f3a5f';
+const INK = '#2b2418';
+const MUTED = '#8a7a5c';
+const LINE = '#e6dcc8';
+const DOUBT = '#b4532a';
+
+const time = (d) => new Date(d).toLocaleTimeString('en-IN', { hour: 'numeric', minute: '2-digit' });
+function dayLabel(d) {
+  const date = new Date(d);
+  const today = new Date();
+  const y = new Date();
+  y.setDate(today.getDate() - 1);
+  if (date.toDateString() === today.toDateString()) return 'Today';
+  if (date.toDateString() === y.toDateString()) return 'Yesterday';
+  return date.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: date.getFullYear() === today.getFullYear() ? undefined : 'numeric' });
+}
+const imageSource = (url) => ({ uri: `${API_URL}${url}`, headers: { Authorization: `Bearer ${getToken()}` } });
+
+export default function ChatScreen({ navigation }) {
+  const chat = useChat();
+  const insets = useSafeAreaInsets();
+  const [text, setText] = useState('');
+  const [photo, setPhoto] = useState(null);
+  const [doubt, setDoubt] = useState(false);
+  const [replyTo, setReplyTo] = useState(null);
+  const [menuFor, setMenuFor] = useState(null);
+  const [viewer, setViewer] = useState(null);
+  const [flash, setFlash] = useState(null);
+  const listRef = useRef(null);
+  const inputRef = useRef(null);
+
+  useFocusEffect(
+    useCallback(() => {
+      chat.setFocused(true);
+      return () => chat.setFocused(false);
+      // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, [chat.setFocused])
+  );
+
+  useLayoutEffect(() => {
+    navigation.setOptions({
+      headerTitle: () => (
+        <View>
+          <Text style={styles.headerTitle}>Community</Text>
+          <Text style={styles.headerSub}>
+            {chat.status === 'online' ? `● ${chat.online} online` : chat.status === 'connecting' ? 'Connecting…' : 'Reconnecting…'}
+          </Text>
+        </View>
+      ),
+    });
+  }, [navigation, chat.status, chat.online]);
+
+  // The list is inverted (newest at the bottom), so data runs newest → oldest.
+  const data = useMemo(() => [...chat.messages].reverse(), [chat.messages]);
+
+  const pickPhoto = () => {
+    const open = async (camera) => {
+      // The gallery uses Android's photo picker, which needs no permission; only the camera asks.
+      if (camera && !(await ImagePicker.requestCameraPermissionsAsync()).granted) {
+        return Alert.alert('Permission needed', 'Allow camera access in your phone settings to take a photo.');
+      }
+      const opts = { mediaTypes: ['images'], quality: 1, allowsEditing: true };
+      const res = camera ? await ImagePicker.launchCameraAsync(opts) : await ImagePicker.launchImageLibraryAsync(opts);
+      if (!res.canceled && res.assets?.[0]) {
+        const a = res.assets[0];
+        setPhoto({ uri: a.uri, width: a.width, height: a.height });
+      }
+    };
+    Alert.alert('Send a photo', 'A question from your book, your working, a diagram…', [
+      { text: 'Take photo', onPress: () => open(true) },
+      { text: 'Choose from gallery', onPress: () => open(false) },
+      { text: 'Cancel', style: 'cancel' },
+    ]);
+  };
+
+  const submit = () => {
+    const body = text.trim();
+    if (!body && !photo) return;
+    chat.send({ text: body, photo, doubt, replyTo });
+    setText('');
+    setPhoto(null);
+    setDoubt(false);
+    setReplyTo(null);
+    listRef.current?.scrollToOffset({ offset: 0, animated: true });
+  };
+
+  const startReply = (m) => {
+    setReplyTo(m);
+    setMenuFor(null);
+    setTimeout(() => inputRef.current?.focus(), 50);
+  };
+
+  const jumpTo = (id) => {
+    const index = data.findIndex((m) => m.id === id);
+    if (index === -1) return Alert.alert('Older message', 'Scroll up to load older messages to see it.');
+    listRef.current?.scrollToIndex({ index, viewPosition: 0.5, animated: true });
+    setFlash(id);
+    setTimeout(() => setFlash(null), 1600);
+  };
+
+  const confirmDelete = (m) => {
+    setMenuFor(null);
+    Alert.alert('Delete message?', 'It will be removed for everyone.', [
+      { text: 'Cancel', style: 'cancel' },
+      {
+        text: 'Delete',
+        style: 'destructive',
+        onPress: async () => {
+          const r = await chat.remove(m.id);
+          if (!r?.ok) Alert.alert('Not deleted', r?.message || 'Try again.');
+        },
+      },
+    ]);
+  };
+
+  const doReport = async (m) => {
+    setMenuFor(null);
+    const r = await chat.report(m.id);
+    Alert.alert(r?.ok ? 'Reported' : 'Not reported', r?.ok ? 'Thanks. The team will review this message.' : r?.message || 'Try again.');
+  };
+
+  const renderItem = useCallback(
+    ({ item, index }) => {
+      const older = data[index + 1];
+      const newer = data[index - 1];
+      const newDay = !older || new Date(older.createdAt).toDateString() !== new Date(item.createdAt).toDateString();
+      const showName = newDay || !older || older.user !== item.user || older.deleted;
+      const lastInRun = !newer || newer.user !== item.user;
+      return (
+        <View>
+          {newDay ? (
+            <View style={styles.dayWrap}>
+              <Text style={styles.day}>{dayLabel(item.createdAt)}</Text>
+            </View>
+          ) : null}
+          <Message
+            m={item}
+            mine={item.user === chat.me}
+            me={chat.me}
+            showName={showName}
+            tail={lastInRun}
+            flash={flash === item.id}
+            onLongPress={setMenuFor}
+            onReact={chat.react}
+            onJump={jumpTo}
+            onImage={setViewer}
+            onRetry={(m) => chat.send({ ...m.retry, retryId: m.id })}
+          />
+        </View>
+      );
+    },
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [data, chat.me, flash, chat.react, chat.send]
+  );
+
+  const canSend = text.trim().length > 0 || photo;
+
+  return (
+    <KeyboardAvoidingView style={{ flex: 1, backgroundColor: PAPER }} behavior={Platform.OS === 'ios' ? 'padding' : undefined} keyboardVerticalOffset={90}>
+      {chat.status !== 'online' && chat.messages.length ? (
+        <View style={styles.offline}>
+          <Text style={styles.offlineText}>{chat.status === 'connecting' ? 'Connecting…' : 'No connection. Reconnecting…'}</Text>
+        </View>
+      ) : null}
+
+      <FlatList
+        ref={listRef}
+        inverted
+        data={data}
+        keyExtractor={(m) => m.id}
+        renderItem={renderItem}
+        contentContainerStyle={{ paddingHorizontal: 10, paddingVertical: 12 }}
+        onEndReached={chat.loadOlder}
+        onEndReachedThreshold={0.4}
+        onScrollToIndexFailed={({ index }) => setTimeout(() => listRef.current?.scrollToIndex({ index, viewPosition: 0.5 }), 300)}
+        keyboardShouldPersistTaps="handled"
+        ListFooterComponent={
+          chat.loadingOlder ? <ActivityIndicator color={GOLD} style={{ marginVertical: 12 }} /> : !chat.more && chat.messages.length ? <Welcome small /> : null
+        }
+        ListEmptyComponent={
+          chat.error ? (
+            <Text style={styles.empty}>{chat.error}</Text>
+          ) : chat.status === 'connecting' ? (
+            <ActivityIndicator color={GOLD} style={{ marginTop: 40 }} />
+          ) : (
+            <Welcome />
+          )
+        }
+      />
+
+      {chat.typing ? <Text style={styles.typing}>{chat.typing} is typing…</Text> : null}
+
+      <View style={[styles.composer, { paddingBottom: 8 }]}>
+        {replyTo ? (
+          <View style={styles.replyBar}>
+            <View style={styles.replyStripe} />
+            <View style={{ flex: 1 }}>
+              <Text style={styles.replyName}>Replying to {replyTo.user === chat.me ? 'yourself' : replyTo.name}</Text>
+              <Text style={styles.replyText} numberOfLines={1}>
+                {replyTo.text || (replyTo.image ? '📷 Photo' : '')}
+              </Text>
+            </View>
+            <Pressable onPress={() => setReplyTo(null)} hitSlop={10}>
+              <Ionicons name="close" size={20} color={MUTED} />
+            </Pressable>
+          </View>
+        ) : null}
+
+        {photo ? (
+          <View style={styles.photoPreview}>
+            <Image source={{ uri: photo.uri }} style={styles.photoThumb} />
+            <Text style={{ flex: 1, color: MUTED, marginLeft: 10 }}>Photo attached</Text>
+            <Pressable onPress={() => setPhoto(null)} hitSlop={10}>
+              <Ionicons name="close-circle" size={22} color={MUTED} />
+            </Pressable>
+          </View>
+        ) : null}
+
+        <View style={styles.inputRow}>
+          <Pressable onPress={pickPhoto} hitSlop={8} style={styles.roundBtn} accessibilityLabel="Attach a photo">
+            <Ionicons name="image-outline" size={24} color={NAVY} />
+          </Pressable>
+          <View style={styles.inputBox}>
+            <TextInput
+              ref={inputRef}
+              value={text}
+              onChangeText={(v) => {
+                setText(v);
+                if (v) chat.notifyTyping();
+              }}
+              placeholder={doubt ? 'Describe your doubt…' : replyTo ? 'Write your reply…' : 'Message everyone…'}
+              placeholderTextColor="#a99b80"
+              multiline
+              maxLength={2000}
+              style={styles.input}
+            />
+            <Pressable
+              onPress={() => setDoubt((d) => !d)}
+              style={[styles.doubtChip, doubt && { backgroundColor: DOUBT, borderColor: DOUBT }]}
+              accessibilityLabel="Mark as a doubt"
+            >
+              <Text style={[styles.doubtChipText, doubt && { color: '#fff' }]}>❓ Doubt</Text>
+            </Pressable>
+          </View>
+          <Pressable
+            onPress={submit}
+            disabled={!canSend}
+            style={[styles.sendBtn, { opacity: canSend ? 1 : 0.4 }]}
+            accessibilityLabel="Send"
+          >
+            <Ionicons name="send" size={18} color="#fff" />
+          </Pressable>
+        </View>
+      </View>
+
+      <ActionMenu
+        m={menuFor}
+        mine={menuFor?.user === chat.me}
+        isAdmin={chat.isAdmin}
+        me={chat.me}
+        onClose={() => setMenuFor(null)}
+        onReact={(e) => {
+          chat.react(menuFor.id, e);
+          setMenuFor(null);
+        }}
+        onReply={() => startReply(menuFor)}
+        onDelete={() => confirmDelete(menuFor)}
+        onReport={() => doReport(menuFor)}
+        onDiscard={() => {
+          chat.discard(menuFor.id);
+          setMenuFor(null);
+        }}
+      />
+
+      <Modal visible={Boolean(viewer)} transparent animationType="fade" onRequestClose={() => setViewer(null)}>
+        <Pressable style={styles.viewer} onPress={() => setViewer(null)}>
+          {viewer ? <Image source={viewer} style={{ width: '100%', height: '80%' }} resizeMode="contain" /> : null}
+          <Text style={styles.viewerHint}>Tap anywhere to close</Text>
+        </Pressable>
+      </Modal>
+    </KeyboardAvoidingView>
+  );
+}
+
+function Welcome({ small }) {
+  return (
+    <View style={[styles.welcome, small && { marginTop: 4, padding: 14 }]}>
+      {!small ? <Text style={{ fontSize: 34 }}>💬</Text> : null}
+      <Text style={styles.welcomeTitle}>{small ? 'Start of the community chat' : 'Ask, answer, learn together'}</Text>
+      <Text style={styles.welcomeText}>
+        Ask a doubt (tap ❓ Doubt), send a photo of a question, or answer someone. Long-press any message to react or reply. Be kind; messages that break the
+        rules are removed.
+      </Text>
+    </View>
+  );
+}
+
+const Message = memo(function Message({ m, mine, me, showName, tail, flash, onLongPress, onReact, onJump, onImage, onRetry }) {
+  if (m.deleted) {
+    return (
+      <View style={[styles.row, mine && styles.rowMine]}>
+        <View style={[styles.bubble, styles.deleted]}>
+          <Text style={styles.deletedText}>🚫 {m.deletedBy === 'admin' ? 'Removed by the team' : 'This message was deleted'}</Text>
+        </View>
+      </View>
+    );
+  }
+  const team = m.role === 'admin';
+  const img = m.localPhoto ? { uri: m.localPhoto.uri } : m.image ? imageSource(m.image.url) : null;
+  const ratio = m.localPhoto ? m.localPhoto.width / m.localPhoto.height : m.image?.w && m.image?.h ? m.image.w / m.image.h : 4 / 3;
+  return (
+    <View style={[styles.row, mine && styles.rowMine, { marginTop: showName ? 10 : 2 }]}>
+      <Pressable
+        onLongPress={() => onLongPress(m)}
+        onPress={m.failed ? () => onLongPress(m) : undefined}
+        delayLongPress={250}
+        style={[
+          styles.bubble,
+          mine ? styles.bubbleMine : styles.bubbleOther,
+          m.doubt && !mine && { borderColor: DOUBT, borderWidth: 1.5 },
+          tail && (mine ? { borderBottomRightRadius: 4 } : { borderBottomLeftRadius: 4 }),
+          flash && { borderColor: GOLD, borderWidth: 2 },
+          (m.pending || m.failed) && { opacity: 0.7 },
+        ]}
+      >
+        {showName && !mine ? (
+          <View style={styles.nameRow}>
+            <Text style={[styles.name, team && { color: DOUBT }]} numberOfLines={1}>
+              {m.name}
+            </Text>
+            {team ? (
+              <View style={styles.teamBadge}>
+                <Text style={styles.teamText}>TEAM</Text>
+              </View>
+            ) : null}
+          </View>
+        ) : null}
+
+        {m.doubt ? (
+          <View style={[styles.doubtTag, mine && { backgroundColor: 'rgba(255,255,255,0.16)' }]}>
+            <Text style={[styles.doubtTagText, mine && { color: '#ffd9c4' }]}>❓ DOUBT</Text>
+          </View>
+        ) : null}
+
+        {m.replyTo ? (
+          <Pressable onPress={() => onJump(m.replyTo.id)} style={[styles.quote, mine && styles.quoteMine]}>
+            <Text style={[styles.quoteName, mine && { color: GOLD }]} numberOfLines={1}>
+              {m.replyTo.name}
+            </Text>
+            <Text style={[styles.quoteText, mine && { color: '#d6dde8' }, m.replyTo.removed && { fontStyle: 'italic' }]} numberOfLines={2}>
+              {m.replyTo.removed ? '🚫 Deleted message' : m.replyTo.text || (m.replyTo.image ? '📷 Photo' : '')}
+            </Text>
+          </Pressable>
+        ) : null}
+
+        {img ? (
+          <Pressable onPress={() => onImage(img)} onLongPress={() => onLongPress(m)}>
+            <Image source={img} style={[styles.photo, { aspectRatio: Math.max(0.6, Math.min(1.8, ratio || 1)) }]} resizeMode="cover" />
+          </Pressable>
+        ) : null}
+
+        {m.text ? <Text style={[styles.text, mine && { color: '#fff' }]}>{m.text}</Text> : null}
+
+        <View style={styles.metaRow}>
+          {m.doubt && m.replies ? (
+            <Text style={[styles.meta, { marginRight: 'auto' }, mine && { color: '#c9d3e2' }]}>
+              💬 {m.replies} {m.replies === 1 ? 'answer' : 'answers'}
+            </Text>
+          ) : null}
+          <Text style={[styles.meta, mine && { color: '#c9d3e2' }]}>
+            {m.failed ? '' : m.pending ? 'Sending…' : time(m.createdAt)}
+          </Text>
+        </View>
+        {m.failed ? (
+          <Pressable onPress={() => onRetry(m)} style={styles.failRow}>
+            <Ionicons name="alert-circle" size={14} color="#ffb4a8" />
+            <Text style={styles.failText}>{m.error || 'Not sent'} · Tap to retry</Text>
+          </Pressable>
+        ) : null}
+      </Pressable>
+
+      {m.reactions?.length ? (
+        <View style={[styles.reactions, mine && { justifyContent: 'flex-end' }]}>
+          {m.reactions.map((r) => {
+            const on = r.users.includes(me);
+            return (
+              <Pressable key={r.emoji} onPress={() => onReact(m.id, r.emoji)} style={[styles.reaction, on && styles.reactionOn]}>
+                <Text style={{ fontSize: 13 }}>{r.emoji}</Text>
+                <Text style={[styles.reactionCount, on && { color: NAVY }]}>{r.users.length}</Text>
+              </Pressable>
+            );
+          })}
+        </View>
+      ) : null}
+    </View>
+  );
+});
+
+function ActionMenu({ m, mine, isAdmin, me, onClose, onReact, onReply, onDelete, onReport, onDiscard }) {
+  const insets = useSafeAreaInsets();
+  if (!m) return null;
+  const sent = !m.pending && !m.failed;
+  const myEmoji = m.reactions?.find((r) => r.users.includes(me))?.emoji;
+  return (
+    <Modal visible transparent animationType="slide" onRequestClose={onClose}>
+      <Pressable style={styles.scrim} onPress={onClose} />
+      <View style={[styles.sheet, { paddingBottom: 16 + insets.bottom }]}>
+        <View style={styles.grabber} />
+        <Text style={styles.sheetPreview} numberOfLines={2}>
+          {m.text || (m.image || m.localPhoto ? '📷 Photo' : '')}
+        </Text>
+        {sent ? (
+          <View style={styles.emojiRow}>
+            {REACTIONS.map((e) => (
+              <Pressable key={e} onPress={() => onReact(e)} style={[styles.emojiBtn, myEmoji === e && styles.emojiOn]}>
+                <Text style={{ fontSize: 26 }}>{e}</Text>
+              </Pressable>
+            ))}
+          </View>
+        ) : null}
+        {sent ? <MenuItem icon="arrow-undo-outline" label={m.doubt ? 'Answer this doubt' : 'Reply'} onPress={onReply} /> : null}
+        {sent && !mine ? <MenuItem icon="flag-outline" label="Report to the team" onPress={onReport} /> : null}
+        {sent && (mine || isAdmin) ? <MenuItem icon="trash-outline" label={mine ? 'Delete for everyone' : 'Remove (admin)'} danger onPress={onDelete} /> : null}
+        {m.failed ? <MenuItem icon="trash-outline" label="Discard unsent message" danger onPress={onDiscard} /> : null}
+      </View>
+    </Modal>
+  );
+}
+
+function MenuItem({ icon, label, onPress, danger }) {
+  return (
+    <Pressable onPress={onPress} style={({ pressed }) => [styles.menuItem, pressed && { backgroundColor: '#f3ecdc' }]}>
+      <Ionicons name={icon} size={21} color={danger ? '#c0392b' : NAVY} />
+      <Text style={[styles.menuLabel, danger && { color: '#c0392b' }]}>{label}</Text>
+    </Pressable>
+  );
+}
+
+const styles = StyleSheet.create({
+  headerTitle: { fontFamily: SERIF, fontSize: 19, fontWeight: '700', color: INK },
+  headerSub: { fontSize: 12, color: '#3f8f5a', marginTop: 1 },
+  offline: { backgroundColor: '#fff3cd', paddingVertical: 6, alignItems: 'center' },
+  offlineText: { color: '#7a5d00', fontSize: 12, fontWeight: '600' },
+  empty: { color: MUTED, textAlign: 'center', marginTop: 40, paddingHorizontal: 30 },
+
+  dayWrap: { alignItems: 'center', marginVertical: 10 },
+  day: { fontSize: 11, fontWeight: '700', color: MUTED, backgroundColor: '#efe6d3', paddingHorizontal: 10, paddingVertical: 3, borderRadius: 999, overflow: 'hidden' },
+
+  row: { alignItems: 'flex-start', maxWidth: '100%' },
+  rowMine: { alignItems: 'flex-end' },
+  bubble: { maxWidth: '82%', borderRadius: 16, paddingHorizontal: 12, paddingTop: 8, paddingBottom: 6 },
+  bubbleMine: { backgroundColor: NAVY },
+  bubbleOther: { backgroundColor: '#fff', borderWidth: StyleSheet.hairlineWidth, borderColor: LINE },
+  deleted: { backgroundColor: 'transparent', borderWidth: 1, borderColor: LINE, borderStyle: 'dashed', marginTop: 4 },
+  deletedText: { color: MUTED, fontStyle: 'italic', fontSize: 13 },
+  nameRow: { flexDirection: 'row', alignItems: 'center', marginBottom: 3 },
+  name: { fontWeight: '800', fontSize: 13, color: NAVY, flexShrink: 1 },
+  teamBadge: { backgroundColor: DOUBT, borderRadius: 4, paddingHorizontal: 5, marginLeft: 6 },
+  teamText: { color: '#fff', fontSize: 9, fontWeight: '800', letterSpacing: 0.8 },
+  doubtTag: { alignSelf: 'flex-start', backgroundColor: '#fbe9df', borderRadius: 6, paddingHorizontal: 6, paddingVertical: 1, marginBottom: 4 },
+  doubtTagText: { color: DOUBT, fontSize: 10, fontWeight: '800', letterSpacing: 0.8 },
+  quote: { borderLeftWidth: 3, borderLeftColor: GOLD, backgroundColor: '#f6f1e7', borderRadius: 8, paddingHorizontal: 8, paddingVertical: 5, marginBottom: 6 },
+  quoteMine: { backgroundColor: 'rgba(255,255,255,0.12)' },
+  quoteName: { fontWeight: '800', fontSize: 12, color: NAVY },
+  quoteText: { fontSize: 12, color: MUTED, marginTop: 1 },
+  photo: { width: 230, borderRadius: 10, marginBottom: 6, backgroundColor: '#e9e2d2' },
+  text: { fontSize: 15.5, lineHeight: 21, color: INK },
+  metaRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'flex-end', marginTop: 3 },
+  meta: { fontSize: 10.5, color: MUTED },
+  failRow: { flexDirection: 'row', alignItems: 'center', marginTop: 4 },
+  failText: { color: '#ffb4a8', fontSize: 11, marginLeft: 4, flexShrink: 1 },
+  reactions: { flexDirection: 'row', flexWrap: 'wrap', marginTop: -4, paddingHorizontal: 6 },
+  reaction: { flexDirection: 'row', alignItems: 'center', backgroundColor: '#fff', borderWidth: 1, borderColor: LINE, borderRadius: 999, paddingHorizontal: 7, paddingVertical: 2, marginRight: 4, marginTop: 2 },
+  reactionOn: { borderColor: NAVY, backgroundColor: '#e8eef6' },
+  reactionCount: { fontSize: 11, fontWeight: '700', color: MUTED, marginLeft: 3 },
+
+  welcome: { alignItems: 'center', backgroundColor: '#fffaf0', borderWidth: 1, borderColor: LINE, borderRadius: 16, padding: 22, marginTop: 30, marginHorizontal: 8 },
+  welcomeTitle: { fontFamily: SERIF, fontSize: 17, fontWeight: '700', color: INK, marginTop: 6 },
+  welcomeText: { color: MUTED, textAlign: 'center', marginTop: 6, lineHeight: 19, fontSize: 13 },
+
+  typing: { color: MUTED, fontStyle: 'italic', fontSize: 12, paddingHorizontal: 16, paddingBottom: 4 },
+  composer: { borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: LINE, backgroundColor: '#fbf7ee', paddingHorizontal: 8, paddingTop: 8 },
+  replyBar: { flexDirection: 'row', alignItems: 'center', backgroundColor: '#fff', borderRadius: 10, padding: 8, marginBottom: 6 },
+  replyStripe: { width: 3, alignSelf: 'stretch', backgroundColor: GOLD, borderRadius: 2, marginRight: 8 },
+  replyName: { fontWeight: '800', fontSize: 12, color: NAVY },
+  replyText: { fontSize: 12, color: MUTED },
+  photoPreview: { flexDirection: 'row', alignItems: 'center', backgroundColor: '#fff', borderRadius: 10, padding: 6, marginBottom: 6 },
+  photoThumb: { width: 44, height: 44, borderRadius: 8 },
+  inputRow: { flexDirection: 'row', alignItems: 'flex-end' },
+  roundBtn: { width: 40, height: 44, alignItems: 'center', justifyContent: 'center' },
+  inputBox: { flex: 1, flexDirection: 'row', alignItems: 'flex-end', backgroundColor: '#fff', borderRadius: 22, borderWidth: 1, borderColor: LINE, paddingLeft: 14, paddingRight: 6, minHeight: 44 },
+  input: { flex: 1, fontSize: 15.5, color: INK, maxHeight: 120, paddingTop: Platform.OS === 'ios' ? 12 : 10, paddingBottom: Platform.OS === 'ios' ? 12 : 10 },
+  doubtChip: { borderWidth: 1, borderColor: LINE, borderRadius: 999, paddingHorizontal: 8, paddingVertical: 4, marginBottom: 8, marginLeft: 6 },
+  doubtChipText: { fontSize: 11, fontWeight: '800', color: DOUBT },
+  sendBtn: { width: 44, height: 44, borderRadius: 22, backgroundColor: NAVY, alignItems: 'center', justifyContent: 'center', marginLeft: 6 },
+
+  scrim: { flex: 1, backgroundColor: 'rgba(0,0,0,0.35)' },
+  sheet: { backgroundColor: '#fff', borderTopLeftRadius: 22, borderTopRightRadius: 22, paddingHorizontal: 16, paddingTop: 10 },
+  grabber: { alignSelf: 'center', width: 40, height: 4, borderRadius: 2, backgroundColor: LINE, marginBottom: 10 },
+  sheetPreview: { color: MUTED, fontSize: 13, marginBottom: 10, paddingHorizontal: 4 },
+  emojiRow: { flexDirection: 'row', justifyContent: 'space-between', marginBottom: 8 },
+  emojiBtn: { width: 48, height: 48, borderRadius: 24, alignItems: 'center', justifyContent: 'center', backgroundColor: '#f6f1e7' },
+  emojiOn: { backgroundColor: '#e8eef6', borderWidth: 1.5, borderColor: NAVY },
+  menuItem: { flexDirection: 'row', alignItems: 'center', paddingVertical: 14, paddingHorizontal: 6, borderRadius: 10 },
+  menuLabel: { fontSize: 16, color: INK, marginLeft: 14, fontWeight: '500' },
+
+  viewer: { flex: 1, backgroundColor: 'rgba(0,0,0,0.94)', alignItems: 'center', justifyContent: 'center' },
+  viewerHint: { color: '#aaa', marginTop: 14, fontSize: 12 },
+});

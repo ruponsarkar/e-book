@@ -13,6 +13,7 @@ import Activity from './pages/Activity';
 import Notifications from './pages/Notifications';
 import Registrations from './pages/Registrations';
 import Settings from './pages/Settings';
+import Chat from './pages/Chat';
 
 // Hash routes: #/students/abc → ['students', 'abc']
 function useRoute() {
@@ -35,6 +36,7 @@ const NAV = [
   ['students', 'Students', '◎'],
   ['books', 'Books & questions', '▤'],
   ['queries', 'Queries', '✉'],
+  ['chat', 'Community chat', '☺'],
   ['activity', 'Activity', '◷'],
   ['notifications', 'Notifications', '◔'],
   ['settings', 'Settings', '⚙'],
@@ -74,6 +76,9 @@ function Shell({ me, onLogout }) {
       break;
     case 'queries':
       page = <Queries selected={id} />;
+      break;
+    case 'chat':
+      page = <Chat />;
       break;
     case 'activity':
       page = <Activity />;

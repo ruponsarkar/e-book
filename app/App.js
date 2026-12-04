@@ -2,11 +2,14 @@ import React from 'react';
 import { ActivityIndicator, View } from 'react-native';
 import { createNavigationContainerRef, NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
+import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
+import { Ionicons } from '@expo/vector-icons';
 import { StatusBar } from 'expo-status-bar';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { AuthProvider, useAuth } from './src/auth/AuthContext';
 import { useScreenProtection } from './src/security';
 import PrivacyCover from './src/components/PrivacyCover';
+import { SERIF } from './src/components/BookCover';
 import LoginScreen from './src/screens/LoginScreen';
 import LibraryScreen from './src/screens/LibraryScreen';
 import BookScreen from './src/screens/BookScreen';
@@ -15,15 +18,53 @@ import ProfileScreen from './src/screens/ProfileScreen';
 import NotificationsScreen from './src/screens/NotificationsScreen';
 import HelpScreen from './src/screens/HelpScreen';
 import QueryScreen from './src/screens/QueryScreen';
+import ChatScreen from './src/screens/ChatScreen';
+import { ChatProvider, useChat } from './src/chat/ChatContext';
 import NotificationBanner from './src/components/NotificationBanner';
 import { useSessionTracking } from './src/activity';
 
 const Stack = createNativeStackNavigator();
+const Tab = createBottomTabNavigator();
 const navigationRef = createNavigationContainerRef();
 const PAPER_HEADER = {
   headerStyle: { backgroundColor: '#f6f1e7' },
   headerShadowVisible: false,
 };
+
+const TAB_ICONS = {
+  Library: ['library', 'library-outline'],
+  Chat: ['chatbubbles', 'chatbubbles-outline'],
+  Help: ['help-buoy', 'help-buoy-outline'],
+  Profile: ['person-circle', 'person-circle-outline'],
+};
+
+// Bottom menu on the home screen: Books · Chat · Help · Profile.
+function HomeTabs() {
+  const chat = useChat();
+  return (
+    <Tab.Navigator
+      screenOptions={({ route }) => ({
+        ...PAPER_HEADER,
+        headerTitleStyle: { fontFamily: SERIF },
+        tabBarActiveTintColor: '#1f3a5f',
+        tabBarInactiveTintColor: '#a99b80',
+        tabBarStyle: { backgroundColor: '#fbf7ee', borderTopColor: '#e6dcc8' },
+        tabBarLabelStyle: { fontSize: 11, fontWeight: '700' },
+        tabBarHideOnKeyboard: true,
+        tabBarIcon: ({ focused, color, size }) => <Ionicons name={TAB_ICONS[route.name][focused ? 0 : 1]} size={size} color={color} />,
+      })}
+    >
+      <Tab.Screen name="Library" component={LibraryScreen} options={{ title: 'My Books', tabBarLabel: 'Books' }} />
+      <Tab.Screen
+        name="Chat"
+        component={ChatScreen}
+        options={{ title: 'Community', tabBarLabel: 'Chat', tabBarBadge: chat?.unread ? (chat.unread > 99 ? '99+' : chat.unread) : undefined, tabBarBadgeStyle: { backgroundColor: '#c0392b', fontSize: 10 } }}
+      />
+      <Tab.Screen name="Help" component={HelpScreen} options={{ title: 'Help & feedback', tabBarLabel: 'Help' }} />
+      <Tab.Screen name="Profile" component={ProfileScreen} options={{ title: 'Profile' }} />
+    </Tab.Navigator>
+  );
+}
 
 function Root() {
   const { user, loading } = useAuth();
@@ -44,7 +85,7 @@ function Root() {
     <Stack.Navigator>
       {user ? (
         <>
-          <Stack.Screen name="Library" component={LibraryScreen} options={{ title: 'My Books' }} />
+          <Stack.Screen name="Home" component={HomeTabs} options={{ headerShown: false }} />
           <Stack.Screen
             name="Book"
             component={BookScreen}
@@ -55,13 +96,11 @@ function Root() {
             }}
           />
           <Stack.Screen name="Reader" component={ReaderScreen} options={({ route }) => ({ title: route.params.title })} />
-          <Stack.Screen name="Profile" component={ProfileScreen} options={{ title: 'Profile', ...PAPER_HEADER }} />
           <Stack.Screen
             name="Notifications"
             component={NotificationsScreen}
             options={{ title: 'Notifications', ...PAPER_HEADER }}
           />
-          <Stack.Screen name="Help" component={HelpScreen} options={{ title: 'Help & feedback', ...PAPER_HEADER }} />
           <Stack.Screen name="Query" component={QueryScreen} options={{ title: 'Conversation', ...PAPER_HEADER }} />
         </>
       ) : (
@@ -80,6 +119,7 @@ export default function App() {
   return (
     <SafeAreaProvider>
       <AuthProvider>
+        <ChatProvider>
         <NavigationContainer ref={navigationRef}>
           <StatusBar style="dark" />
           <Root />
@@ -94,6 +134,7 @@ export default function App() {
             />
           </SignedInOnly>
         </NavigationContainer>
+        </ChatProvider>
         {/* Hides the page in the app switcher so content can't be read from the recent-apps view. */}
         <PrivacyCover />
       </AuthProvider>
