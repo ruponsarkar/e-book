@@ -17,6 +17,7 @@ import { syncAll } from '../cache/sync';
 import { vault } from '../cache/vault';
 import OfflineBanner from '../components/OfflineBanner';
 import { useAuth } from '../auth/AuthContext';
+import Avatar, { chooseAndUploadAvatar, removeAvatar } from '../components/Avatar';
 import { GOLD, PAPER, SERIF } from '../components/BookCover';
 
 const INK = '#2a2418';
@@ -299,6 +300,8 @@ function SyncCard({ onProfile, onOnline }) {
 }
 
 function Header({ user, onRenamed }) {
+  const { user: me, updateUser } = useAuth();
+  const [photoBusy, setPhotoBusy] = useState(false);
   const [editing, setEditing] = useState(false);
   const [name, setName] = useState(user.name || '');
   const [saving, setSaving] = useState(false);
@@ -316,13 +319,40 @@ function Header({ user, onRenamed }) {
     }
   };
 
+  // Change, take or remove the profile picture (shown next to your chat messages).
+  const changePhoto = () => {
+    const run = async (fn) => {
+      setPhotoBusy(true);
+      try {
+        const avatar = await fn();
+        if (avatar !== undefined) updateUser({ avatar });
+      } catch (e) {
+        Alert.alert('Could not update your picture', e.message);
+      } finally {
+        setPhotoBusy(false);
+      }
+    };
+    Alert.alert('Profile picture', 'Shown next to your messages in the community chat.', [
+      { text: 'Take photo', onPress: () => run(() => chooseAndUploadAvatar({ camera: true })) },
+      { text: 'Choose from gallery', onPress: () => run(() => chooseAndUploadAvatar()) },
+      ...(me?.avatar ? [{ text: 'Remove picture', style: 'destructive', onPress: () => run(removeAvatar) }] : []),
+      { text: 'Cancel', style: 'cancel' },
+    ]);
+  };
+
   return (
     <View style={styles.header}>
-      <View style={styles.avatarRing}>
-        <View style={styles.avatar}>
-          <Text style={styles.avatarText}>{initials(user.name, user.email)}</Text>
+      <Pressable onPress={changePhoto} disabled={photoBusy} style={styles.avatarRing} accessibilityLabel="Change profile picture">
+        <Avatar name={user.name || user.email} uri={me?.avatar} size={92} />
+        {photoBusy ? (
+          <View style={styles.avatarBusy}>
+            <ActivityIndicator color="#fff" />
+          </View>
+        ) : null}
+        <View style={styles.cameraBadge}>
+          <Ionicons name="camera" size={15} color="#fff" />
         </View>
-      </View>
+      </Pressable>
       {editing ? (
         <View style={styles.editRow}>
           <TextInput
@@ -452,6 +482,8 @@ const styles = StyleSheet.create({
 
   header: { alignItems: 'center', paddingTop: 12, paddingBottom: 20 },
   avatarRing: { padding: 3, borderRadius: 52, borderWidth: 1.5, borderColor: GOLD },
+  avatarBusy: { position: 'absolute', top: 3, left: 3, width: 92, height: 92, borderRadius: 46, backgroundColor: 'rgba(0,0,0,0.45)', alignItems: 'center', justifyContent: 'center' },
+  cameraBadge: { position: 'absolute', right: -2, bottom: -2, width: 30, height: 30, borderRadius: 15, backgroundColor: NAVY, borderWidth: 2, borderColor: '#fff', alignItems: 'center', justifyContent: 'center' },
   avatar: { width: 92, height: 92, borderRadius: 46, backgroundColor: NAVY, alignItems: 'center', justifyContent: 'center' },
   avatarText: { fontFamily: SERIF, color: GOLD, fontSize: 34, fontWeight: '700', letterSpacing: 1 },
   name: { fontFamily: SERIF, fontSize: 24, color: INK, marginTop: 14, fontWeight: '700' },

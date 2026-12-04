@@ -22,6 +22,7 @@ app.post('/public/razorpay-webhook', express.raw({ type: '*/*', limit: '1mb' }),
 );
 // Community chat (mounted before the 1 MB JSON limit: its photo upload route allows bigger bodies).
 app.use('/chat', require('./routes/chat'));
+app.use('/avatars', express.json({ limit: '300kb' }), require('./routes/avatars').router);
 app.use(express.json({ limit: '1mb' }));
 
 // Health check: is the API up and can it reach MongoDB? Safe to call without logging in.

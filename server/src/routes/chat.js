@@ -4,9 +4,11 @@ const express = require('express');
 const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
+const mongoose = require('mongoose');
 const ChatMessage = require('../models/ChatMessage');
+const User = require('../models/User');
 const { requireAuth } = require('../middleware/auth');
-const { serialize, UPLOAD_DIR, FILE_RE } = require('../lib/chat');
+const { serialize, displayName, onlineUserIds, UPLOAD_DIR, FILE_RE } = require('../lib/chat');
 
 const router = express.Router();
 const wrap = (fn) => (req, res, next) => Promise.resolve(fn(req, res, next)).catch(next);
@@ -24,18 +26,76 @@ router.post('/images', express.json({ limit: '6mb' }), requireAuth, wrap(async (
 
 router.use(requireAuth);
 
-// Newest first from the server's side; returned oldest → newest. Pass ?before=<message id> for older pages.
+// Pages through the chat with a stable cursor (time, then id, so messages sent in the same
+// millisecond are never skipped). Results are always oldest → newest.
+//   ?before=<id>  older messages (scrolling up)        → { messages, more: older ones exist }
+//   ?after=<id>   messages missed while disconnected   → { messages, more: even newer ones exist }
+//   neither       the latest page
 router.get('/messages', wrap(async (req, res) => {
   const limit = Math.min(60, Math.max(1, Number(req.query.limit) || 40));
-  const filter = {};
-  if (req.query.before) {
-    const ref = await ChatMessage.findById(req.query.before).select('createdAt').lean().catch(() => null);
-    if (ref) filter.createdAt = { $lt: ref.createdAt };
+  const cursorId = req.query.before || req.query.after;
+  const newer = Boolean(req.query.after);
+  let filter = {};
+  if (cursorId) {
+    const ref = await ChatMessage.findById(cursorId).select('createdAt').lean().catch(() => null);
+    if (!ref) return res.status(404).json({ code: 'NOT_FOUND', message: 'That message no longer exists.' });
+    const op = newer ? '$gt' : '$lt';
+    filter = { $or: [{ createdAt: { [op]: ref.createdAt } }, { createdAt: ref.createdAt, _id: { [op]: ref._id } }] };
   }
-  const rows = await ChatMessage.find(filter).sort({ createdAt: -1 }).limit(limit + 1).lean();
+  const dir = newer ? 1 : -1;
+  const rows = await ChatMessage.find(filter).sort({ createdAt: dir, _id: dir }).limit(limit + 1).lean();
   const more = rows.length > limit;
+  const page = rows.slice(0, limit);
+  if (!newer) page.reverse();
   res.set('Cache-Control', 'no-store, private');
-  res.json({ messages: rows.slice(0, limit).reverse().map(serialize), more });
+  res.json({ messages: page.map(serialize), more });
+}));
+
+// Who reacted to a message: [{ emoji, users: [{ id, name, role }] }]. Names only, never emails.
+router.get('/messages/:id/reactions', wrap(async (req, res) => {
+  const msg = await ChatMessage.findById(req.params.id).select('reactions deleted').lean().catch(() => null);
+  if (!msg || msg.deleted) return res.status(404).json({ code: 'NOT_FOUND', message: 'Message not found.' });
+  const ids = [...new Set(msg.reactions.flatMap((r) => r.users.map(String)))];
+  const users = await User.find({ _id: { $in: ids } }).select('name role avatar').lean();
+  const byId = new Map(users.map((u) => [String(u._id), { id: String(u._id), name: displayName(u), role: u.role, avatar: u.avatar ? `/avatars/${u.avatar}` : null }]));
+  res.json({
+    reactions: msg.reactions
+      .filter((r) => r.users.length)
+      .map((r) => ({ emoji: r.emoji, users: r.users.map((u) => byId.get(String(u)) || { id: String(u), name: 'Former student', role: 'student' }) })),
+  });
+}));
+
+// A student's public chat profile: name, when they joined, whether they're online now, and
+// their chat activity. Nothing private (no email, phone, books, scores or last-seen time).
+router.get('/users/:id', wrap(async (req, res) => {
+  if (!mongoose.isValidObjectId(req.params.id)) return res.status(404).json({ code: 'NOT_FOUND', message: 'Profile not found.' });
+  const user = await User.findById(req.params.id).select('name role createdAt disabled avatar').lean();
+  if (!user) return res.status(404).json({ code: 'NOT_FOUND', message: 'This account no longer exists.' });
+  const uid = user._id;
+  const live = { user: uid, deleted: false };
+  const [messages, doubts, repliedTo, reactions, recentDoubts] = await Promise.all([
+    ChatMessage.countDocuments(live),
+    ChatMessage.countDocuments({ ...live, doubt: true }),
+    ChatMessage.distinct('replyTo.id', { ...live, 'replyTo.id': { $ne: null } }),
+    ChatMessage.aggregate([{ $match: live }, { $unwind: '$reactions' }, { $group: { _id: null, n: { $sum: { $size: '$reactions.users' } } } }]),
+    ChatMessage.find({ ...live, doubt: true }).sort({ createdAt: -1 }).limit(5).select('text image replies createdAt').lean(),
+  ]);
+  // Doubts this student answered: replies to someone else's doubt.
+  const answers = repliedTo.length ? await ChatMessage.countDocuments({ _id: { $in: repliedTo }, doubt: true, user: { $ne: uid } }) : 0;
+  res.set('Cache-Control', 'no-store, private');
+  res.json({
+    profile: {
+      id: String(uid),
+      name: displayName(user),
+      role: user.role,
+      avatar: user.avatar ? `/avatars/${user.avatar}` : null,
+      joined: user.createdAt,
+      online: onlineUserIds().has(String(uid)),
+      active: !user.disabled,
+      stats: { messages, doubts, answers, reactions: reactions[0]?.n || 0 },
+      recentDoubts: recentDoubts.map((d) => ({ id: String(d._id), text: d.text, image: Boolean(d.image?.file), replies: d.replies || 0, createdAt: d.createdAt })),
+    },
+  });
 }));
 
 // Photos are only served to signed-in users (the app sends its token with the image request).

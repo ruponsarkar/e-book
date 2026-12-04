@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
-import { ActivityIndicator, KeyboardAvoidingView, Platform, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
+import { ActivityIndicator, Platform, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
+import KeyboardScreen from '../components/KeyboardScreen';
 import { useAuth } from '../auth/AuthContext';
 
 export default function LoginScreen() {
@@ -22,7 +23,7 @@ export default function LoginScreen() {
   }
 
   return (
-    <KeyboardAvoidingView style={styles.wrap} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
+    <KeyboardScreen style={styles.wrap}>
       <View style={styles.card}>
         <Text style={styles.title}>Exam Books</Text>
         <Text style={styles.subtitle}>Assam & India competitive exam series</Text>
@@ -50,7 +51,7 @@ export default function LoginScreen() {
         </Pressable>
         <Text style={styles.note}>Your account works on one phone at a time. Logging in here signs out any other phone.</Text>
       </View>
-    </KeyboardAvoidingView>
+    </KeyboardScreen>
   );
 }
 
