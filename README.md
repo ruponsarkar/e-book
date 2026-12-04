@@ -273,6 +273,7 @@ http://72.62.75.203:4000
 Students get a **Chat** tab in the app's bottom menu (Books · Chat · Help · Profile): one live chat for everyone. They can post messages, tap **❓ Doubt** to ask a question, send a photo (camera or gallery), reply to any message (replies to a doubt count as answers), and react with 👍 ❤️ 😂 😮 🙏 ✅. Long-press a message to react, reply, report or delete it. Names are shown, emails never; a student without a name shows as "Student 1A2B". Admins signed in on the app post with a **TEAM** badge and can remove any message.
 
 - Live updates use **Socket.IO** on the same port as the API. Photos are saved in `server/uploads/chat/` (keep this folder in your backups; it is not in git) and are only served to signed-in users.
+- **Profile pictures**: students set one from **Profile** (tap the picture). The app crops it to a square and shrinks it to 256×256 JPEG (about 15–30 KB) before uploading; the server refuses anything over 150 KB. Pictures are saved in `server/uploads/avatars/` (back this folder up too), shown next to chat messages, and cached on the phone. Admins can remove a picture from **Community chat**.
 - Limits: 2,000 characters a message, 1 message a second and 20 a minute per student, photos up to 4 MB (the app shrinks them to about 1200px first).
 - **Admin panel → Community chat**: latest and reported messages, **Remove**, **Keep** (clear reports), and **Mute** / **Unmute** (a muted student can read but not post).
 

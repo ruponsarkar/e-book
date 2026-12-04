@@ -5,6 +5,7 @@ import { useCached } from '../cache/useCached';
 import OfflineBanner from '../components/OfflineBanner';
 import { useAuth } from '../auth/AuthContext';
 import BookCover, { PAPER, SERIF } from '../components/BookCover';
+import Avatar from '../components/Avatar';
 
 const PADDING = 16;
 const GAP = 20;
@@ -37,8 +38,8 @@ export default function LibraryScreen({ navigation }) {
               </View>
             ) : null}
           </Pressable>
-          <Pressable onPress={() => navigation.navigate('Profile')} hitSlop={10} style={styles.avatar}>
-            <Text style={styles.avatarText}>{initials(user)}</Text>
+          <Pressable onPress={() => navigation.navigate('Profile')} hitSlop={10} accessibilityLabel="Profile">
+            <Avatar name={user.name || user.email.split('@')[0]} uri={user.avatar} size={34} ring />
           </Pressable>
         </View>
       ),

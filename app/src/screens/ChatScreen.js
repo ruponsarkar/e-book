@@ -4,21 +4,24 @@ import {
   Alert,
   FlatList,
   Image,
-  KeyboardAvoidingView,
   Modal,
   Platform,
   Pressable,
+  ScrollView,
   StyleSheet,
   Text,
   TextInput,
   View,
 } from 'react-native';
+import KeyboardScreen from '../components/KeyboardScreen';
 import { Ionicons } from '@expo/vector-icons';
 import { useFocusEffect } from '@react-navigation/native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import * as ImagePicker from 'expo-image-picker';
 import { API_URL, getToken } from '../api';
 import { REACTIONS, useChat } from '../chat/ChatContext';
+import { ProfileSheet, ReactionsSheet } from '../chat/Sheets';
+import Avatar from '../components/Avatar';
 import { GOLD, PAPER, SERIF } from '../components/BookCover';
 
 const NAVY = '#1f3a5f';
@@ -46,6 +49,10 @@ export default function ChatScreen({ navigation }) {
   const [photo, setPhoto] = useState(null);
   const [doubt, setDoubt] = useState(false);
   const [replyTo, setReplyTo] = useState(null);
+  const [editing, setEditing] = useState(null); // own message being edited
+  const [profileId, setProfileId] = useState(null);
+  const [reactionsId, setReactionsId] = useState(null);
+  const draftBeforeEdit = useRef('');
   const [menuFor, setMenuFor] = useState(null);
   const [viewer, setViewer] = useState(null);
   const [flash, setFlash] = useState(null);
@@ -96,8 +103,30 @@ export default function ChatScreen({ navigation }) {
     ]);
   };
 
+  const startEdit = (m) => {
+    setMenuFor(null);
+    draftBeforeEdit.current = editing ? draftBeforeEdit.current : text;
+    setReplyTo(null);
+    setEditing(m);
+    setText(m.text || '');
+    setTimeout(() => inputRef.current?.focus(), 50);
+  };
+  const cancelEdit = () => {
+    setEditing(null);
+    setText(draftBeforeEdit.current);
+    draftBeforeEdit.current = '';
+  };
+
   const submit = () => {
     const body = text.trim();
+    if (editing) {
+      const m = editing;
+      if (!body && !m.image) return Alert.alert('Message is empty', 'Write something, or delete the message instead.');
+      cancelEdit();
+      if (body === (m.text || '').trim()) return;
+      chat.edit(m.id, body).then((r) => !r?.ok && Alert.alert('Not edited', r?.message || 'Try again.'));
+      return;
+    }
     if (!body && !photo) return;
     chat.send({ text: body, photo, doubt, replyTo });
     setText('');
@@ -168,6 +197,8 @@ export default function ChatScreen({ navigation }) {
             onJump={jumpTo}
             onImage={setViewer}
             onRetry={(m) => chat.send({ ...m.retry, retryId: m.id })}
+            onProfile={setProfileId}
+            onReactions={(m) => setReactionsId(m.id)}
           />
         </View>
       );
@@ -176,44 +207,63 @@ export default function ChatScreen({ navigation }) {
     [data, chat.me, flash, chat.react, chat.send]
   );
 
-  const canSend = text.trim().length > 0 || photo;
+  const canSend = editing ? text.trim().length > 0 || Boolean(editing.image) : text.trim().length > 0 || photo;
 
   return (
-    <KeyboardAvoidingView style={{ flex: 1, backgroundColor: PAPER }} behavior={Platform.OS === 'ios' ? 'padding' : undefined} keyboardVerticalOffset={90}>
+    <KeyboardScreen style={{ backgroundColor: PAPER }}>
       {chat.status !== 'online' && chat.messages.length ? (
         <View style={styles.offline}>
           <Text style={styles.offlineText}>{chat.status === 'connecting' ? 'Connecting…' : 'No connection. Reconnecting…'}</Text>
         </View>
       ) : null}
 
-      <FlatList
-        ref={listRef}
-        inverted
-        data={data}
-        keyExtractor={(m) => m.id}
-        renderItem={renderItem}
-        contentContainerStyle={{ paddingHorizontal: 10, paddingVertical: 12 }}
-        onEndReached={chat.loadOlder}
-        onEndReachedThreshold={0.4}
-        onScrollToIndexFailed={({ index }) => setTimeout(() => listRef.current?.scrollToIndex({ index, viewPosition: 0.5 }), 300)}
-        keyboardShouldPersistTaps="handled"
-        ListFooterComponent={
-          chat.loadingOlder ? <ActivityIndicator color={GOLD} style={{ marginVertical: 12 }} /> : !chat.more && chat.messages.length ? <Welcome small /> : null
-        }
-        ListEmptyComponent={
-          chat.error ? (
+      {data.length === 0 ? (
+        // Shown outside the list: an inverted FlatList also flips its empty placeholder on Android.
+        <ScrollView contentContainerStyle={styles.emptyWrap} keyboardShouldPersistTaps="handled">
+          {chat.error ? (
             <Text style={styles.empty}>{chat.error}</Text>
           ) : chat.status === 'connecting' ? (
             <ActivityIndicator color={GOLD} style={{ marginTop: 40 }} />
           ) : (
             <Welcome />
-          )
-        }
-      />
+          )}
+        </ScrollView>
+      ) : (
+        <FlatList
+          ref={listRef}
+          inverted
+          data={data}
+          keyExtractor={(m) => m.id}
+          renderItem={renderItem}
+          contentContainerStyle={{ paddingHorizontal: 10, paddingVertical: 12 }}
+          onEndReached={chat.loadOlder}
+          onEndReachedThreshold={0.4}
+          onScrollToIndexFailed={({ index }) => setTimeout(() => listRef.current?.scrollToIndex({ index, viewPosition: 0.5 }), 300)}
+          keyboardShouldPersistTaps="handled"
+          ListFooterComponent={
+            chat.loadingOlder ? <ActivityIndicator color={GOLD} style={{ marginVertical: 12 }} /> : !chat.more ? <Welcome small /> : null
+          }
+        />
+      )}
 
       {chat.typing ? <Text style={styles.typing}>{chat.typing} is typing…</Text> : null}
 
       <View style={[styles.composer, { paddingBottom: 8 }]}>
+        {editing ? (
+          <View style={styles.replyBar}>
+            <Ionicons name="create-outline" size={18} color={GOLD} style={{ marginRight: 8 }} />
+            <View style={{ flex: 1 }}>
+              <Text style={styles.replyName}>Editing message</Text>
+              <Text style={styles.replyText} numberOfLines={1}>
+                {editing.text || '📷 Photo'}
+              </Text>
+            </View>
+            <Pressable onPress={cancelEdit} hitSlop={10} accessibilityLabel="Cancel editing">
+              <Ionicons name="close" size={20} color={MUTED} />
+            </Pressable>
+          </View>
+        ) : null}
+
         {replyTo ? (
           <View style={styles.replyBar}>
             <View style={styles.replyStripe} />
@@ -240,9 +290,13 @@ export default function ChatScreen({ navigation }) {
         ) : null}
 
         <View style={styles.inputRow}>
-          <Pressable onPress={pickPhoto} hitSlop={8} style={styles.roundBtn} accessibilityLabel="Attach a photo">
-            <Ionicons name="image-outline" size={24} color={NAVY} />
-          </Pressable>
+          {editing ? (
+            <View style={styles.roundBtn} />
+          ) : (
+            <Pressable onPress={pickPhoto} hitSlop={8} style={styles.roundBtn} accessibilityLabel="Attach a photo">
+              <Ionicons name="image-outline" size={24} color={NAVY} />
+            </Pressable>
+          )}
           <View style={styles.inputBox}>
             <TextInput
               ref={inputRef}
@@ -251,27 +305,29 @@ export default function ChatScreen({ navigation }) {
                 setText(v);
                 if (v) chat.notifyTyping();
               }}
-              placeholder={doubt ? 'Describe your doubt…' : replyTo ? 'Write your reply…' : 'Message everyone…'}
+              placeholder={editing ? 'Edit your message…' : doubt ? 'Describe your doubt…' : replyTo ? 'Write your reply…' : 'Message everyone…'}
               placeholderTextColor="#a99b80"
               multiline
               maxLength={2000}
               style={styles.input}
             />
-            <Pressable
-              onPress={() => setDoubt((d) => !d)}
-              style={[styles.doubtChip, doubt && { backgroundColor: DOUBT, borderColor: DOUBT }]}
-              accessibilityLabel="Mark as a doubt"
-            >
-              <Text style={[styles.doubtChipText, doubt && { color: '#fff' }]}>❓ Doubt</Text>
-            </Pressable>
+            {editing ? null : (
+              <Pressable
+                onPress={() => setDoubt((d) => !d)}
+                style={[styles.doubtChip, doubt && { backgroundColor: DOUBT, borderColor: DOUBT }]}
+                accessibilityLabel="Mark as a doubt"
+              >
+                <Text style={[styles.doubtChipText, doubt && { color: '#fff' }]}>❓ Doubt</Text>
+              </Pressable>
+            )}
           </View>
           <Pressable
             onPress={submit}
             disabled={!canSend}
             style={[styles.sendBtn, { opacity: canSend ? 1 : 0.4 }]}
-            accessibilityLabel="Send"
+            accessibilityLabel={editing ? 'Save edit' : 'Send'}
           >
-            <Ionicons name="send" size={18} color="#fff" />
+            <Ionicons name={editing ? 'checkmark' : 'send'} size={editing ? 22 : 18} color="#fff" />
           </Pressable>
         </View>
       </View>
@@ -287,11 +343,36 @@ export default function ChatScreen({ navigation }) {
           setMenuFor(null);
         }}
         onReply={() => startReply(menuFor)}
+        onEdit={() => startEdit(menuFor)}
         onDelete={() => confirmDelete(menuFor)}
         onReport={() => doReport(menuFor)}
         onDiscard={() => {
           chat.discard(menuFor.id);
           setMenuFor(null);
+        }}
+      />
+
+      <ReactionsSheet
+        message={reactionsId ? chat.messages.find((x) => x.id === reactionsId && !x.deleted) || null : null}
+        me={chat.me}
+        onClose={() => setReactionsId(null)}
+        onRemoveMine={(emoji) => {
+          chat.react(reactionsId, emoji);
+          setReactionsId(null);
+        }}
+        onProfile={(id) => {
+          setReactionsId(null);
+          setTimeout(() => setProfileId(id), 300); // one sheet at a time
+        }}
+      />
+
+      <ProfileSheet
+        userId={profileId}
+        me={chat.me}
+        onClose={() => setProfileId(null)}
+        onOpenMessage={(id) => {
+          setProfileId(null);
+          setTimeout(() => jumpTo(id), 300);
         }}
       />
 
@@ -301,7 +382,7 @@ export default function ChatScreen({ navigation }) {
           <Text style={styles.viewerHint}>Tap anywhere to close</Text>
         </Pressable>
       </Modal>
-    </KeyboardAvoidingView>
+    </KeyboardScreen>
   );
 }
 
@@ -318,7 +399,7 @@ function Welcome({ small }) {
   );
 }
 
-const Message = memo(function Message({ m, mine, me, showName, tail, flash, onLongPress, onReact, onJump, onImage, onRetry }) {
+function MessageBody({ nested, m, mine, me, showName, tail, flash, onLongPress, onReact, onJump, onImage, onRetry, onProfile, onReactions }) {
   if (m.deleted) {
     return (
       <View style={[styles.row, mine && styles.rowMine]}>
@@ -332,7 +413,7 @@ const Message = memo(function Message({ m, mine, me, showName, tail, flash, onLo
   const img = m.localPhoto ? { uri: m.localPhoto.uri } : m.image ? imageSource(m.image.url) : null;
   const ratio = m.localPhoto ? m.localPhoto.width / m.localPhoto.height : m.image?.w && m.image?.h ? m.image.w / m.image.h : 4 / 3;
   return (
-    <View style={[styles.row, mine && styles.rowMine, { marginTop: showName ? 10 : 2 }]}>
+    <View style={[styles.row, mine && styles.rowMine, { marginTop: nested ? 0 : showName ? 10 : 2 }]}>
       <Pressable
         onLongPress={() => onLongPress(m)}
         onPress={m.failed ? () => onLongPress(m) : undefined}
@@ -347,7 +428,7 @@ const Message = memo(function Message({ m, mine, me, showName, tail, flash, onLo
         ]}
       >
         {showName && !mine ? (
-          <View style={styles.nameRow}>
+          <Pressable onPress={() => onProfile(m.user)} hitSlop={6} style={styles.nameRow} accessibilityLabel={`Open ${m.name}'s profile`}>
             <Text style={[styles.name, team && { color: DOUBT }]} numberOfLines={1}>
               {m.name}
             </Text>
@@ -356,7 +437,7 @@ const Message = memo(function Message({ m, mine, me, showName, tail, flash, onLo
                 <Text style={styles.teamText}>TEAM</Text>
               </View>
             ) : null}
-          </View>
+          </Pressable>
         ) : null}
 
         {m.doubt ? (
@@ -391,7 +472,7 @@ const Message = memo(function Message({ m, mine, me, showName, tail, flash, onLo
             </Text>
           ) : null}
           <Text style={[styles.meta, mine && { color: '#c9d3e2' }]}>
-            {m.failed ? '' : m.pending ? 'Sending…' : time(m.createdAt)}
+            {m.failed ? '' : m.pending ? 'Sending…' : `${m.editedAt ? 'edited · ' : ''}${time(m.createdAt)}`}
           </Text>
         </View>
         {m.failed ? (
@@ -407,7 +488,12 @@ const Message = memo(function Message({ m, mine, me, showName, tail, flash, onLo
           {m.reactions.map((r) => {
             const on = r.users.includes(me);
             return (
-              <Pressable key={r.emoji} onPress={() => onReact(m.id, r.emoji)} style={[styles.reaction, on && styles.reactionOn]}>
+              <Pressable
+                key={r.emoji}
+                onPress={() => onReactions(m)}
+                style={[styles.reaction, on && styles.reactionOn]}
+                accessibilityLabel={`${r.users.length} reacted ${r.emoji}. Show who reacted`}
+              >
                 <Text style={{ fontSize: 13 }}>{r.emoji}</Text>
                 <Text style={[styles.reactionCount, on && { color: NAVY }]}>{r.users.length}</Text>
               </Pressable>
@@ -417,9 +503,33 @@ const Message = memo(function Message({ m, mine, me, showName, tail, flash, onLo
       ) : null}
     </View>
   );
+}
+
+// Other people's messages get their picture on the left, on the first message of each run
+// (later ones in the run line up under it). Tapping it opens their profile.
+const Message = memo(function Message(props) {
+  const { m, mine, showName, onProfile } = props;
+  if (mine) return <MessageBody {...props} />;
+  const first = showName && !m.deleted;
+  return (
+    <View style={[styles.line, { marginTop: first ? 10 : 2 }]}>
+      <View style={styles.avatarCol}>
+        {first ? (
+          <Pressable onPress={() => onProfile(m.user)} hitSlop={4} accessibilityLabel={`Open ${m.name}'s profile`}>
+            <Avatar name={m.name} uri={m.avatar} size={30} team={m.role === 'admin'} />
+          </Pressable>
+        ) : null}
+      </View>
+      <View style={{ flex: 1 }}>
+        <MessageBody {...props} nested />
+      </View>
+    </View>
+  );
 });
 
-function ActionMenu({ m, mine, isAdmin, me, onClose, onReact, onReply, onDelete, onReport, onDiscard }) {
+const EDIT_WINDOW_MS = 24 * 60 * 60 * 1000; // same as the server
+
+function ActionMenu({ m, mine, isAdmin, me, onClose, onReact, onReply, onEdit, onDelete, onReport, onDiscard }) {
   const insets = useSafeAreaInsets();
   if (!m) return null;
   const sent = !m.pending && !m.failed;
@@ -442,6 +552,7 @@ function ActionMenu({ m, mine, isAdmin, me, onClose, onReact, onReply, onDelete,
           </View>
         ) : null}
         {sent ? <MenuItem icon="arrow-undo-outline" label={m.doubt ? 'Answer this doubt' : 'Reply'} onPress={onReply} /> : null}
+        {sent && mine && Date.now() - new Date(m.createdAt).getTime() < EDIT_WINDOW_MS ? <MenuItem icon="create-outline" label="Edit" onPress={onEdit} /> : null}
         {sent && !mine ? <MenuItem icon="flag-outline" label="Report to the team" onPress={onReport} /> : null}
         {sent && (mine || isAdmin) ? <MenuItem icon="trash-outline" label={mine ? 'Delete for everyone' : 'Remove (admin)'} danger onPress={onDelete} /> : null}
         {m.failed ? <MenuItem icon="trash-outline" label="Discard unsent message" danger onPress={onDiscard} /> : null}
@@ -464,14 +575,17 @@ const styles = StyleSheet.create({
   headerSub: { fontSize: 12, color: '#3f8f5a', marginTop: 1 },
   offline: { backgroundColor: '#fff3cd', paddingVertical: 6, alignItems: 'center' },
   offlineText: { color: '#7a5d00', fontSize: 12, fontWeight: '600' },
+  emptyWrap: { flexGrow: 1, justifyContent: 'center', paddingHorizontal: 10, paddingBottom: 40 },
   empty: { color: MUTED, textAlign: 'center', marginTop: 40, paddingHorizontal: 30 },
 
   dayWrap: { alignItems: 'center', marginVertical: 10 },
   day: { fontSize: 11, fontWeight: '700', color: MUTED, backgroundColor: '#efe6d3', paddingHorizontal: 10, paddingVertical: 3, borderRadius: 999, overflow: 'hidden' },
 
+  line: { flexDirection: 'row', alignItems: 'flex-start' },
+  avatarCol: { width: 36, paddingTop: 2 },
   row: { alignItems: 'flex-start', maxWidth: '100%' },
   rowMine: { alignItems: 'flex-end' },
-  bubble: { maxWidth: '82%', borderRadius: 16, paddingHorizontal: 12, paddingTop: 8, paddingBottom: 6 },
+  bubble: { maxWidth: '86%', borderRadius: 16, paddingHorizontal: 12, paddingTop: 8, paddingBottom: 6 },
   bubbleMine: { backgroundColor: NAVY },
   bubbleOther: { backgroundColor: '#fff', borderWidth: StyleSheet.hairlineWidth, borderColor: LINE },
   deleted: { backgroundColor: 'transparent', borderWidth: 1, borderColor: LINE, borderStyle: 'dashed', marginTop: 4 },

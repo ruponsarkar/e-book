@@ -3,6 +3,7 @@
 // Client → server events (each answers through the ack callback with { ok, ... } or { ok: false, message }):
 //   send   { text, image, doubt, replyTo }   new message (image = file name from POST /chat/images)
 //   react  { id, emoji }                     toggle a reaction (one per person per message)
+//   edit   { id, text }                      the author changes their text (within 24 hours)
 //   delete { id }                            the author or an admin removes a message
 //   report { id }                            flag a message for the admins
 //   typing                                   "… is typing" for everyone else (no ack)
@@ -18,6 +19,7 @@ const { authenticate, AuthError } = require('../middleware/auth');
 
 const ROOM = 'global';
 const MAX_TEXT = 2000;
+const EDIT_WINDOW_MS = 24 * 60 * 60 * 1000; // messages can be edited for 24 hours
 const EMOJIS = ['👍', '❤️', '😂', '😮', '🙏', '✅'];
 const UPLOAD_DIR = path.join(__dirname, '../../uploads/chat');
 // Photos of deleted messages: kept for the admins, never served to students.
@@ -38,6 +40,7 @@ function serialize(m) {
     user: String(m.user),
     name: m.name,
     role: m.role,
+    avatar: m.avatar ? `/avatars/${m.avatar}` : null,
     text: deleted ? '' : m.text,
     image: !deleted && m.image?.file ? { url: `/chat/images/${m.image.file}`, w: m.image.w, h: m.image.h } : null,
     doubt: m.doubt,
@@ -48,6 +51,7 @@ function serialize(m) {
     reactions: deleted ? [] : (m.reactions || []).filter((r) => r.users.length).map((r) => ({ emoji: r.emoji, users: r.users.map(String) })),
     deleted,
     deletedBy: m.deletedBy || '',
+    editedAt: deleted ? null : m.editedAt || null,
     createdAt: m.createdAt,
   };
 }
@@ -63,14 +67,26 @@ function rateLimited(userId) {
   return false;
 }
 
+// Edits: at most 10 a minute per user.
+const edited = new Map();
+function editLimited(userId) {
+  const now = Date.now();
+  const list = (edited.get(userId) || []).filter((t) => now - t < 60 * 1000);
+  if (list.length >= 10) return true;
+  list.push(now);
+  edited.set(userId, list);
+  return false;
+}
+
 let io = null;
 const getIo = () => io;
 
-function onlineCount() {
+function onlineUserIds() {
   const users = new Set();
-  for (const s of io.sockets.sockets.values()) if (s.data.userId) users.add(s.data.userId);
-  return users.size;
+  if (io) for (const s of io.sockets.sockets.values()) if (s.data.userId) users.add(s.data.userId);
+  return users;
 }
+const onlineCount = () => onlineUserIds().size;
 const broadcastOnline = () => io.to(ROOM).emit('online', onlineCount());
 
 // Re-reads the user so a disabled, muted or signed-out-elsewhere account can't keep posting.
@@ -146,6 +162,7 @@ function attach(httpServer) {
           user: user._id,
           name: displayName(user),
           role: user.role,
+          avatar: user.avatar || null,
           text: body,
           image: img,
           doubt: Boolean(doubt),
@@ -190,6 +207,39 @@ function attach(httpServer) {
         if (String(msg.user) !== String(user._id) && !isAdmin) return fail(ack, 'You can only delete your own messages.');
         await removeMessage(msg, String(msg.user) === String(user._id) ? 'author' : 'admin', user._id);
         if (typeof ack === 'function') ack({ ok: true });
+      })
+    );
+
+    socket.on(
+      'edit',
+      handle(async ({ id, text }, ack) => {
+        const user = await freshUser(socket);
+        if (user.chatMuted) return fail(ack, 'You have been muted in the chat by the admins.', 'MUTED');
+        const msg = await ChatMessage.findById(id).catch(() => null);
+        if (!msg || msg.deleted) return fail(ack, 'Message not found.');
+        if (String(msg.user) !== String(user._id)) return fail(ack, 'You can only edit your own messages.');
+        if (Date.now() - new Date(msg.createdAt).getTime() > EDIT_WINDOW_MS) return fail(ack, 'Messages can only be edited for 24 hours after sending.', 'TOO_OLD');
+        const body = String(text || '').replace(/\r\n/g, '\n').trim().slice(0, MAX_TEXT);
+        if (!body && !msg.image?.file) return fail(ack, 'The message cannot be empty. Delete it instead.');
+        if (body === msg.text) return typeof ack === 'function' && ack({ ok: true, message: serialize(msg) });
+        if (editLimited(String(user._id))) return fail(ack, 'You are editing too fast. Wait a moment.', 'RATE_LIMITED');
+
+        // Keep what it said before, for the admins.
+        msg.edits.push({ text: msg.text, at: msg.editedAt || msg.createdAt });
+        msg.text = body;
+        msg.editedAt = new Date();
+        await msg.save();
+        const out = serialize(msg);
+        io.to(ROOM).emit('update', out);
+
+        // Replies quote this message; show them the new text.
+        for (const r of await ChatMessage.find({ 'replyTo.id': msg._id, 'replyTo.removed': { $ne: true } })) {
+          r.replyTo.text = body.slice(0, 160);
+          r.markModified('replyTo');
+          await r.save();
+          io.to(ROOM).emit('update', serialize(r));
+        }
+        if (typeof ack === 'function') ack({ ok: true, message: out });
       })
     );
 
@@ -242,4 +292,4 @@ async function removeMessage(msg, by, byUser) {
   }
 }
 
-module.exports = { attach, getIo, serialize, displayName, removeMessage, UPLOAD_DIR, REMOVED_DIR, FILE_RE, EMOJIS };
+module.exports = { attach, getIo, onlineUserIds, serialize, displayName, removeMessage, UPLOAD_DIR, REMOVED_DIR, FILE_RE, EMOJIS };

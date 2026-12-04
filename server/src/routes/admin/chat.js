@@ -12,19 +12,21 @@ module.exports = (router) => {
     const filter = {};
     if (req.query.filter === 'reported') Object.assign(filter, { 'reports.0': { $exists: true }, deleted: false });
     if (req.query.filter === 'removed') filter.deleted = true;
+    if (req.query.filter === 'edited') filter['edits.0'] = { $exists: true };
     if (req.query.before) {
       const ref = await ChatMessage.findById(req.query.before).select('createdAt').lean().catch(() => null);
-      if (ref) filter.createdAt = { $lt: ref.createdAt };
+      if (ref) filter.$or = [{ createdAt: { $lt: ref.createdAt } }, { createdAt: ref.createdAt, _id: { $lt: ref._id } }];
     }
-    const rows = await ChatMessage.find(filter).sort({ createdAt: -1 }).limit(51).lean();
+    const rows = await ChatMessage.find(filter).sort({ createdAt: -1, _id: -1 }).limit(51).lean();
     const page = rows.slice(0, 50);
     const ids = [...new Set(page.flatMap((m) => [String(m.user), m.removed?.by ? String(m.removed.by) : null]).filter(Boolean))];
     const users = await User.find({ _id: { $in: ids } }).select('name email role chatMuted').lean();
     const byId = new Map(users.map((u) => [String(u._id), u]));
-    const [total, reported, removed] = await Promise.all([
+    const [total, reported, removed, editedCount] = await Promise.all([
       ChatMessage.countDocuments({ deleted: false }),
       ChatMessage.countDocuments({ 'reports.0': { $exists: true }, deleted: false }),
       ChatMessage.countDocuments({ deleted: true }),
+      ChatMessage.countDocuments({ 'edits.0': { $exists: true } }),
     ]);
     res.json({
       messages: page.map((m) => {
@@ -34,6 +36,9 @@ module.exports = (router) => {
           reports: m.reports?.length || 0,
           email: byId.get(String(m.user))?.email || '',
           muted: Boolean(byId.get(String(m.user))?.chatMuted),
+          // Every earlier version, oldest first: { text, at } where `at` is when that version was written.
+          edits: (m.edits || []).map((e) => ({ text: e.text || '', at: e.at })),
+          editedAt: m.editedAt || null,
           // The original content of a removed message (null for ones removed before this was kept).
           original: m.deleted && m.removed
             ? {
@@ -48,7 +53,7 @@ module.exports = (router) => {
         };
       }),
       more: rows.length > 50,
-      counts: { total, reported, removed },
+      counts: { total, reported, removed, edited: editedCount },
     });
   });
 
@@ -96,6 +101,14 @@ module.exports = (router) => {
   // Clears the reports on a message the admin has checked and decided to keep.
   router.post('/chat/:id/keep', async (req, res) => {
     await ChatMessage.updateOne({ _id: req.params.id }, { $set: { reports: [] } });
+    res.json({ ok: true });
+  });
+
+  // Removes a student's profile picture (e.g. an inappropriate photo).
+  router.delete('/users/:id/avatar', async (req, res) => {
+    const user = await User.findById(req.params.id);
+    if (!user) return res.status(404).json({ code: 'NOT_FOUND', message: 'User not found.' });
+    await require('../avatars').setAvatar(user, null);
     res.json({ ok: true });
   });
 

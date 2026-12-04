@@ -28,6 +28,8 @@ const userSchema = new mongoose.Schema(
     lastSeenAt: { type: Date, default: null },
     // Muted students can read the community chat but not post in it.
     chatMuted: { type: Boolean, default: false },
+    // Profile picture file name in uploads/avatars/ (256×256 JPEG), or null.
+    avatar: { type: String, default: null },
   },
   { timestamps: true }
 );

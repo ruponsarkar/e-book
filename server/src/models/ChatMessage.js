@@ -15,6 +15,8 @@ const chatMessageSchema = new mongoose.Schema(
     user: { type: mongoose.Schema.Types.ObjectId, ref: 'User', required: true, index: true },
     name: { type: String, default: '' },
     role: { type: String, default: 'student' },
+    // Author's profile picture file, kept in step when they change it (routes/avatars.js).
+    avatar: { type: String, default: null },
     text: { type: String, default: '' },
     // Uploaded photo (e.g. a question from a book): file name under uploads/chat/.
     image: {
@@ -36,6 +38,13 @@ const chatMessageSchema = new mongoose.Schema(
     deleted: { type: Boolean, default: false },
     deletedBy: { type: String, default: '' }, // 'author' | 'admin'
     reports: { type: [mongoose.Schema.Types.ObjectId], default: [] },
+    // Earlier versions of an edited message, oldest first. Admins only; students see just the
+    // current text with an "edited" label.
+    edits: {
+      type: [new mongoose.Schema({ text: String, at: Date }, { _id: false })],
+      default: [],
+    },
+    editedAt: { type: Date, default: null },
     // What a deleted message said, kept for the admins only (students just see "deleted").
     // The photo is moved to uploads/chat/removed/ so it can no longer be fetched by students.
     removed: {
@@ -58,5 +67,6 @@ chatMessageSchema.index({ createdAt: -1 });
 chatMessageSchema.index({ 'reports.0': 1, createdAt: -1 });
 chatMessageSchema.index({ deleted: 1, createdAt: -1 });
 chatMessageSchema.index({ 'replyTo.id': 1 });
+chatMessageSchema.index({ editedAt: -1 });
 
 module.exports = mongoose.model('ChatMessage', chatMessageSchema);

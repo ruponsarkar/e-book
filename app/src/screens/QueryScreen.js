@@ -2,7 +2,6 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import {
   ActivityIndicator,
   Alert,
-  KeyboardAvoidingView,
   Platform,
   Pressable,
   ScrollView,
@@ -11,6 +10,7 @@ import {
   TextInput,
   View,
 } from 'react-native';
+import KeyboardScreen from '../components/KeyboardScreen';
 import { Ionicons } from '@expo/vector-icons';
 import { api } from '../api';
 import { GOLD, PAPER, SERIF } from '../components/BookCover';
@@ -73,11 +73,7 @@ export default function QueryScreen({ route, navigation }) {
   const category = CATEGORIES.find((c) => c[0] === q.category)?.[1] || '';
 
   return (
-    <KeyboardAvoidingView
-      style={{ flex: 1, backgroundColor: PAPER }}
-      behavior={Platform.OS === 'ios' ? 'padding' : undefined}
-      keyboardVerticalOffset={Platform.OS === 'ios' ? 90 : 0}
-    >
+    <KeyboardScreen style={{ backgroundColor: PAPER }}>
       <ScrollView ref={scroll} contentContainerStyle={styles.content} onContentSizeChange={() => scroll.current?.scrollToEnd({ animated: false })}>
         <View style={styles.head}>
           <Text style={styles.subject}>{q.subject}</Text>
@@ -113,7 +109,7 @@ export default function QueryScreen({ route, navigation }) {
           {sending ? <ActivityIndicator color="#fff" size="small" /> : <Ionicons name="send" size={18} color="#fff" />}
         </Pressable>
       </View>
-    </KeyboardAvoidingView>
+    </KeyboardScreen>
   );
 }
 

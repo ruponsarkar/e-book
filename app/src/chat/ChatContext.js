@@ -27,7 +27,7 @@ async function uploadPhoto(local) {
 }
 
 export function ChatProvider({ children }) {
-  const { user } = useAuth();
+  const { user, updateUser } = useAuth();
   const me = user ? String(user.id) : null;
   const [messages, setMessages] = useState([]); // oldest → newest
   const [more, setMore] = useState(false);
@@ -40,6 +40,8 @@ export function ChatProvider({ children }) {
   const socketRef = useRef(null);
   const focused = useRef(false);
   const typingTimer = useRef(null);
+  const messagesRef = useRef([]);
+  messagesRef.current = messages;
 
   // Adds or replaces messages by id, keeping order by time.
   const merge = useCallback((incoming, { onlyExisting = false } = {}) => {
@@ -69,6 +71,27 @@ export function ChatProvider({ children }) {
     }
   }, []);
 
+  // After a reconnect: fetch everything sent since the newest message we have, so nothing in
+  // between goes missing. If a lot was missed, start again from the latest page instead.
+  const catchUp = useCallback(async () => {
+    const newest = [...messagesRef.current].reverse().find((m) => !m.pending && !m.failed && !String(m.id).startsWith('tmp-'));
+    if (!newest) return loadLatest();
+    try {
+      let after = newest.id;
+      for (let page = 0; page < 3; page++) {
+        const d = await api(`/chat/messages?after=${after}&limit=60`);
+        merge(d.messages);
+        if (!d.more) return;
+        after = d.messages[d.messages.length - 1].id;
+      }
+      setMessages((list) => list.filter((m) => m.pending || m.failed)); // too far behind: reset
+      setMore(false);
+      await loadLatest();
+    } catch {
+      loadLatest();
+    }
+  }, [loadLatest, merge]);
+
   useEffect(() => {
     if (!me) return undefined;
     setMessages([]);
@@ -87,7 +110,7 @@ export function ChatProvider({ children }) {
     socketRef.current = socket;
     socket.on('connect', () => {
       setStatus('online');
-      loadLatest(); // fill in anything missed while disconnected
+      catchUp(); // fill in anything missed while disconnected
     });
     socket.on('disconnect', () => setStatus('offline'));
     socket.on('connect_error', (err) => {
@@ -100,6 +123,11 @@ export function ChatProvider({ children }) {
     });
     socket.on('update', (m) => merge([m], { onlyExisting: true }));
     socket.on('online', setOnline);
+    // Someone changed their profile picture: show it on all their messages.
+    socket.on('avatar', ({ user: uid, avatar }) => {
+      setMessages((list) => list.map((m) => (m.user === uid ? { ...m, avatar } : m)));
+      if (uid === me) updateUser({ avatar });
+    });
     socket.on('typing', ({ name }) => {
       setTyping(name);
       clearTimeout(typingTimer.current);
@@ -118,7 +146,7 @@ export function ChatProvider({ children }) {
       socket.disconnect();
       socketRef.current = null;
     };
-  }, [me, loadLatest, merge]);
+  }, [me, loadLatest, merge, catchUp, updateUser]);
 
   const emit = useCallback((event, payload) => {
     const socket = socketRef.current;
@@ -137,6 +165,7 @@ export function ChatProvider({ children }) {
         user: me,
         name: user?.name || 'You',
         role: user?.role,
+        avatar: user?.avatar || null,
         text: text || '',
         localPhoto: photo || null,
         image: null,
@@ -198,6 +227,19 @@ export function ChatProvider({ children }) {
     [emit, me, merge, loadLatest]
   );
 
+  // Shows the new text at once; puts the old one back if the server refuses.
+  const edit = useCallback(
+    async (id, text) => {
+      const before = messagesRef.current.find((m) => m.id === id);
+      setMessages((list) => list.map((m) => (m.id === id ? { ...m, text, editedAt: new Date().toISOString() } : m)));
+      const res = await emit('edit', { id, text });
+      if (res?.ok) merge([res.message], { onlyExisting: true });
+      else if (before) setMessages((list) => list.map((m) => (m.id === id ? before : m)));
+      return res;
+    },
+    [emit, merge]
+  );
+
   const remove = useCallback((id) => emit('delete', { id }), [emit]);
   const report = useCallback((id) => emit('report', { id }), [emit]);
 
@@ -229,8 +271,8 @@ export function ChatProvider({ children }) {
   }, []);
 
   const value = useMemo(
-    () => ({ me, isAdmin: user?.role === 'admin', messages, more, loadingOlder, status, online, typing, unread, error, send, discard, react, remove, report, loadOlder, notifyTyping, setFocused, reload: loadLatest }),
-    [me, user, messages, more, loadingOlder, status, online, typing, unread, error, send, discard, react, remove, report, loadOlder, notifyTyping, setFocused, loadLatest]
+    () => ({ me, isAdmin: user?.role === 'admin', messages, more, loadingOlder, status, online, typing, unread, error, send, discard, react, edit, remove, report, loadOlder, notifyTyping, setFocused, reload: loadLatest }),
+    [me, user, messages, more, loadingOlder, status, online, typing, unread, error, send, discard, react, edit, remove, report, loadOlder, notifyTyping, setFocused, loadLatest]
   );
   return <ChatContext.Provider value={value}>{children}</ChatContext.Provider>;
 }

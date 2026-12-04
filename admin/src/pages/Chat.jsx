@@ -6,7 +6,7 @@ import { Badge, Empty, Loading, Page, useAction, useLoad } from '../ui';
 
 // Community chat moderation: read the latest messages, review reports, remove messages, mute students.
 export default function Chat() {
-  const [filter, setFilter] = useState('all'); // all | reported | removed
+  const [filter, setFilter] = useState('all'); // all | reported | removed | edited
   const q = filter === 'all' ? '' : `filter=${filter}`;
   const { data, error, reload, setData } = useLoad(`/admin/chat${q ? `?${q}` : ''}`, [filter]);
   const [run, busy] = useAction();
@@ -30,6 +30,9 @@ export default function Chat() {
     confirm('Remove this message for everyone?') && run(() => api(`/admin/chat/${m.id}`, { method: 'DELETE' }), 'Message removed').then(reload);
   const restore = (m) =>
     confirm('Put this message back in the chat for everyone?') && run(() => api(`/admin/chat/${m.id}/restore`, { method: 'POST' }), 'Message restored').then(reload);
+  const removePicture = (m) =>
+    confirm(`Remove ${m.name}'s profile picture? They can upload a new one.`) &&
+    run(() => api(`/admin/users/${m.user}/avatar`, { method: 'DELETE' }), 'Picture removed').then(reload);
   const keep = (m) => run(() => api(`/admin/chat/${m.id}/keep`, { method: 'POST' }), 'Reports cleared').then(reload);
   const mute = (m) =>
     (m.muted || confirm(`Mute ${m.name}? They can still read the chat but can't post.`)) &&
@@ -55,11 +58,12 @@ export default function Chat() {
           <button className={filter === 'all' ? 'on' : ''} onClick={() => setFilter('all')}>Latest</button>
           <button className={filter === 'reported' ? 'on' : ''} onClick={() => setFilter('reported')}>Reported{counts.reported ? ` (${counts.reported})` : ''}</button>
           <button className={filter === 'removed' ? 'on' : ''} onClick={() => setFilter('removed')}>Removed{counts.removed ? ` (${counts.removed})` : ''}</button>
+          <button className={filter === 'edited' ? 'on' : ''} onClick={() => setFilter('edited')}>Edited{counts.edited ? ` (${counts.edited})` : ''}</button>
         </div>
       </div>
 
       {messages.length === 0 ? (
-        <Empty>{filter === 'reported' ? 'No reported messages.' : filter === 'removed' ? 'No removed messages.' : 'No messages yet.'}</Empty>
+        <Empty>{filter === 'reported' ? 'No reported messages.' : filter === 'removed' ? 'No removed messages.' : filter === 'edited' ? 'No edited messages.' : 'No messages yet.'}</Empty>
       ) : (
         <div className="card flush">
           <table className="table">
@@ -75,7 +79,8 @@ export default function Chat() {
               {messages.map((m) => (
                 <tr key={m.id} style={m.deleted ? { background: '#fbf3ef' } : null}>
                   <td>
-                    <div className="strong">
+                    <div className="strong" style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+                      {m.avatar ? <AuthImage url={m.avatar} size={32} round /> : null}
                       {m.name}
                       {m.role === 'admin' ? <Badge kind="gold">team</Badge> : null}
                     </div>
@@ -100,6 +105,7 @@ export default function Chat() {
                       <>
                         {m.image ? <AuthImage url={m.image.url} /> : null}
                         <div style={{ whiteSpace: 'pre-wrap' }}>{m.text}</div>
+                        {m.edits.length ? <EditHistory edits={m.edits} current={m.text} editedAt={m.editedAt} /> : null}
                         {m.reactions.length ? (
                           <div className="small muted" style={{ marginTop: 4 }}>
                             {m.reactions.map((r) => `${r.emoji} ${r.users.length}`).join('  ')}
@@ -115,6 +121,11 @@ export default function Chat() {
                     {m.deleted && m.original ? <button className="btn" disabled={busy} onClick={() => restore(m)}>Restore</button> : null}{' '}
                     {m.role !== 'admin' ? (
                       <button className="btn" disabled={busy} onClick={() => mute(m)}>{m.muted ? 'Unmute' : 'Mute'}</button>
+                    ) : null}
+                    {m.avatar && m.role !== 'admin' ? (
+                      <div style={{ marginTop: 6 }}>
+                        <button className="link small" disabled={busy} onClick={() => removePicture(m)}>Remove profile picture</button>
+                      </div>
                     ) : null}
                   </td>
                 </tr>
@@ -132,6 +143,30 @@ export default function Chat() {
   );
 }
 
+// Every version of an edited message, oldest first, ending with what it says now.
+function EditHistory({ edits, current, editedAt }) {
+  return (
+    <details style={{ marginTop: 6 }}>
+      <summary className="small" style={{ cursor: 'pointer', color: '#8a5a12', fontWeight: 700 }}>
+        ✎ Edited {edits.length} time{edits.length === 1 ? '' : 's'}
+        {editedAt ? <span className="muted" style={{ fontWeight: 400 }}> · last {ago(editedAt)}</span> : null} — show earlier versions
+      </summary>
+      <ol style={{ margin: '6px 0 0', paddingLeft: 20 }}>
+        {edits.map((e, i) => (
+          <li key={i} style={{ marginBottom: 6 }}>
+            <div className="small muted">{i === 0 ? 'Original' : `Version ${i + 1}`} · written {ago(e.at)}</div>
+            <div style={{ whiteSpace: 'pre-wrap', background: '#f7f1e4', borderRadius: 6, padding: '4px 8px' }}>{e.text || <i className="muted">(no text)</i>}</div>
+          </li>
+        ))}
+        <li>
+          <div className="small muted">Current · written {ago(editedAt)}</div>
+          <div style={{ whiteSpace: 'pre-wrap', padding: '4px 8px' }}>{current || <i className="muted">(no text)</i>}</div>
+        </li>
+      </ol>
+    </details>
+  );
+}
+
 // A removed message: who removed it and when, then what it said (kept for admins only).
 function Removed({ m }) {
   const o = m.original;
@@ -146,6 +181,7 @@ function Removed({ m }) {
         <div style={{ borderLeft: '3px solid #e2b9ad', paddingLeft: 10, marginTop: 6 }}>
           {o.image ? <AuthImage url={o.image.url} /> : null}
           {o.text ? <div style={{ whiteSpace: 'pre-wrap' }}>{o.text}</div> : null}
+          {m.edits.length ? <EditHistory edits={m.edits} current={o.text} editedAt={m.editedAt} /> : null}
           {!o.text && !o.image ? <i className="muted">(empty)</i> : null}
           {o.reactions.length ? (
             <div className="small muted" style={{ marginTop: 4 }}>
@@ -163,7 +199,7 @@ function Removed({ m }) {
 
 // Chat photos need the admin's token, so they're fetched and shown as a data: URL
 // (the panel's security policy allows data: images but not blob: ones).
-function AuthImage({ url }) {
+function AuthImage({ url, size, round }) {
   const [src, setSrc] = useState(null);
   useEffect(() => {
     let live = true;
@@ -181,8 +217,8 @@ function AuthImage({ url }) {
     };
   }, [url]);
   return src ? (
-    <img src={src} alt="" style={{ maxWidth: 220, maxHeight: 220, borderRadius: 8, display: 'block', margin: '4px 0', cursor: 'zoom-in' }} onClick={() => window.open().document.write(`<img src="${src}" style="max-width:100%">`)} />
+    <img src={src} alt="" style={size ? { width: size, height: size, borderRadius: round ? '50%' : 6, objectFit: 'cover', flex: 'none' } : { maxWidth: 220, maxHeight: 220, borderRadius: 8, display: 'block', margin: '4px 0', cursor: 'zoom-in' }} onClick={() => window.open().document.write(`<img src="${src}" style="max-width:100%">`)} />
   ) : (
-    <div className="small muted">📷 loading photo…</div>
+    size ? <span style={{ width: size, height: size, borderRadius: '50%', background: '#ece6da', flex: 'none' }} /> : <div className="small muted">📷 loading photo…</div>
   );
 }
