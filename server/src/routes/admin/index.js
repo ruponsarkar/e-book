@@ -30,5 +30,6 @@ require('./activity')(router);
 require('./notifications')(router);
 require('./registrations')(router);
 require('./settings')(router);
+require('./chat')(router);
 
 module.exports = router;

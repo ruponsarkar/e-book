@@ -268,3 +268,24 @@ adb reverse tcp:4000 tcp:4000
 
 http://72.62.75.203:4000
 "apiUrl": "https://exambook.frontwebtech.com"
+## Community chat
+
+Students get a **Chat** tab in the app's bottom menu (Books · Chat · Help · Profile): one live chat for everyone. They can post messages, tap **❓ Doubt** to ask a question, send a photo (camera or gallery), reply to any message (replies to a doubt count as answers), and react with 👍 ❤️ 😂 😮 🙏 ✅. Long-press a message to react, reply, report or delete it. Names are shown, emails never; a student without a name shows as "Student 1A2B". Admins signed in on the app post with a **TEAM** badge and can remove any message.
+
+- Live updates use **Socket.IO** on the same port as the API. Photos are saved in `server/uploads/chat/` (keep this folder in your backups; it is not in git) and are only served to signed-in users.
+- Limits: 2,000 characters a message, 1 message a second and 20 a minute per student, photos up to 4 MB (the app shrinks them to about 1200px first).
+- **Admin panel → Community chat**: latest and reported messages, **Remove**, **Keep** (clear reports), and **Mute** / **Unmute** (a muted student can read but not post).
+
+If the server is behind **Nginx**, pass WebSockets through and allow photo uploads:
+
+```nginx
+location /socket.io/ {
+    proxy_pass http://127.0.0.1:4000;
+    proxy_http_version 1.1;
+    proxy_set_header Upgrade $http_upgrade;
+    proxy_set_header Connection "upgrade";
+    proxy_set_header Host $host;
+    proxy_read_timeout 120s;
+}
+client_max_body_size 8m;   # in the server block, for chat photo uploads
+```
