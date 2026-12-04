@@ -3,11 +3,13 @@
     "name": "Exam Books",
     "slug": "exam-books",
     "version": "1.0.0",
+    "newArchEnabled": false,
     "orientation": "portrait",
     "userInterfaceStyle": "light",
     "icon": "./assets/icon.png",
     "android": {
       "package": "com.pageuptech.exambooks",
+      "versionCode": 2,
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#1F3A5F"
@@ -27,11 +29,16 @@
         "expo-build-properties",
         {
           "android": {
-            "usesCleartextTraffic": true
+            "usesCleartextTraffic": true,
+            "compileSdkVersion": 36,
+            "targetSdkVersion": 36,
+            "buildToolsVersion": "36.0.0"
           }
         }
       ],
-      "expo-font"
+      "expo-font",
+      "expo-secure-store",
+      "./plugins/withAndroidReleaseSigning"
     ],
     "web": {
       "favicon": "./assets/favicon.png"
