@@ -4,9 +4,9 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{{SITE_NAME}} — ADRE, Assam Police & SSC practice in English and Assamese</title>
-  <meta name="description" content="{{QUESTIONS}} exam-tagged practice questions with explanations, {{TESTS}} test papers and {{BOOKS_COUNT}} complete books for ADRE Grade III & IV, Assam Police and SSC, with new subjects added over time and mixed test papers at exam time. English + অসমীয়া, read-aloud and a live student chat. ₹{{PRICE}} one-time." />
+  <meta name="description" content="{{QUESTIONS}} exam-tagged practice questions with explanations, {{TESTS}} test papers and {{BOOKS_COUNT}} complete books for ADRE Grade III & IV, Assam Police and SSC, with new subjects added over time and mixed test papers at exam time. English + অসমীয়া, read-aloud and a live student chat. {{#FREE}}Free till {{FREE_UNTIL}}.{{/FREE}}{{^FREE}}₹{{PRICE}} one-time.{{/FREE}}" />
   <meta property="og:title" content="{{SITE_NAME}} — Prepare for your Assam government job" />
-  <meta property="og:description" content="{{QUESTIONS}} bilingual practice questions, {{TESTS}} test papers, {{BOOKS_COUNT}} books. ₹{{PRICE}} one-time." />
+  <meta property="og:description" content="{{QUESTIONS}} bilingual practice questions, {{TESTS}} test papers, {{BOOKS_COUNT}} books. {{#FREE}}Free till {{FREE_UNTIL}}.{{/FREE}}{{^FREE}}₹{{PRICE}} one-time.{{/FREE}}" />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="{{LOGO_URL}}" />
   <meta property="og:url" content="{{SITE_URL}}" />
@@ -33,10 +33,11 @@
         <a href="#how">How it works</a>
         <a href="#faq">FAQ</a>
       </nav>
-      <a href="#register" class="btn btn-gold btn-sm">Register · ₹{{PRICE}}</a>
+      <a href="#register" class="btn btn-gold btn-sm">Register · {{PRICE_TAG}}</a>
     </div>
   </header>
 
+  {{#FREE}}<a href="#register" class="offer-bar">🎉 <b>Free registration till {{FREE_UNTIL}}</b> <s>₹{{PRICE}}</s> · No payment needed · <u>Register now</u></a>{{/FREE}}
   <main>
     <!-- HERO -->
     <section class="hero">
@@ -51,11 +52,11 @@
             important for, so you practise what's actually asked.
           </p>
           <div class="hero-cta">
-            <a href="#register" class="btn btn-gold btn-lg">Get full access for ₹{{PRICE}}</a>
+            <a href="#register" class="btn btn-gold btn-lg">Get full access for {{PRICE_TAG}}</a>
             <a href="#try" class="btn btn-ghost btn-lg">Try a free question</a>
           </div>
           <ul class="ticks">
-            <li>One-time payment, no subscription</li>
+            <li>{{#FREE}}Free till {{FREE_UNTIL}}, no payment needed{{/FREE}}{{^FREE}}One-time payment, no subscription{{/FREE}}</li>
             <li>Works on Android, even offline</li>
             <li>Listen in English or অসমীয়া</li>
             <li>Ask doubts in the live student chat</li>
@@ -99,7 +100,7 @@
         <div><b>{{CHAPTERS}}</b><span>chapters</span></div>
         <div><b>{{TESTS}}</b><span>full test papers</span></div>
         <div><b>{{BOOKS_COUNT}}</b><span>books, and growing</span></div>
-        <div><b>₹{{PRICE}}</b><span>one-time</span></div>
+        {{#FREE}}<div><b>Free</b><span>till {{FREE_UNTIL_SHORT}} · <s>₹{{PRICE}}</s></span></div>{{/FREE}}{{^FREE}}<div><b>₹{{PRICE}}</b><span>one-time</span></div>{{/FREE}}
       </div>
     </section>
 
@@ -134,8 +135,8 @@
     <section class="section" id="growing">
       <div class="wrap">
         <p class="kicker">Always up to date</p>
-        <h2>Your ₹{{PRICE}} keeps getting you more</h2>
-        <p class="sub">The app grows with your preparation. Everything we add is included in your one-time payment.</p>
+        <h2>{{#FREE}}Register once, keep getting more{{/FREE}}{{^FREE}}Your ₹{{PRICE}} keeps getting you more{{/FREE}}</h2>
+        <p class="sub">The app grows with your preparation. Everything we add is included in your {{#FREE}}access{{/FREE}}{{^FREE}}one-time payment{{/FREE}}.</p>
         <div class="grow">
           <div class="grow-card"><div class="grow-ico">＋</div><h3>New subjects, from time to time</h3><p>We keep writing new subject books. When one is ready it shows up in your library, ready to read.</p></div>
           <div class="grow-card"><div class="grow-ico">✎</div><h3>New questions, regularly</h3><p>Fresh practice questions with explanations are added to the books, including current affairs updates.</p></div>
@@ -183,7 +184,7 @@
         <p class="kicker">How it works</p>
         <h2>Start in three simple steps</h2>
         <ol class="steps">
-          <li><span class="step-n">1</span><h3>Register &amp; pay ₹{{PRICE}}</h3><p>Fill in the short form below and pay securely with UPI, card or net banking.</p></li>
+          <li><span class="step-n">1</span>{{#FREE}}<h3>Register for free</h3><p>Fill in the short form below. No payment is needed for registrations till {{FREE_UNTIL}}.</p>{{/FREE}}{{^FREE}}<h3>Register &amp; pay ₹{{PRICE}}</h3><p>Fill in the short form below and pay securely with UPI, card or net banking.</p>{{/FREE}}</li>
           <li><span class="step-n">2</span><h3>Get your login</h3><p>Within {{DELIVERY_HOURS}} hours we send your user ID, password and the Play Store link to your WhatsApp and email.</p></li>
           <li><span class="step-n">3</span><h3>Install &amp; start practising</h3><p>Install {{SITE_NAME}} from the Play Store, log in, and every book is ready.</p></li>
         </ol>
@@ -195,8 +196,14 @@
       <div class="wrap reg-in">
         <div class="price-card">
           <p class="kicker">Full access</p>
+{{#FREE}}
+          <div class="price-was"><s>₹{{PRICE}}</s> <span class="offer-pill">Free till {{FREE_UNTIL}}</span></div>
+          <div class="price">Free<span class="per">no payment</span></div>
+          <p class="price-note">Register free till {{FREE_UNTIL}} and get every book in the app.</p>
+          {{/FREE}}{{^FREE}}
           <div class="price"><span class="cur">₹</span>{{PRICE}}<span class="per">one-time</span></div>
           <p class="price-note">One small payment for every book in the app.</p>
+          {{/FREE}}
           <ul class="checks">
             <li>All {{BOOKS_COUNT}} books: {{BOOK_NAMES}}</li>
             <li>{{QUESTIONS}} questions with explanations, and more added regularly</li>
@@ -210,10 +217,17 @@
             <li>Offline reading on your Android phone</li>
             <li>Help from our team inside the app</li>
           </ul>
+{{#FREE}}
+          <div class="secure">
+            <span class="lock">🎁</span>
+            <div><b>No payment needed</b><br />No card or UPI details asked. Just fill in the form.</div>
+          </div>
+          {{/FREE}}{{^FREE}}
           <div class="secure">
             <span class="lock">🔒</span>
             <div><b>Secure payment by Razorpay</b><br />UPI · Google Pay · PhonePe · Cards · Net banking</div>
           </div>
+          {{/FREE}}
         </div>
 
         <form class="card reg-form" id="reg-form" novalidate>
@@ -244,16 +258,16 @@
             <span>I agree to the <a href="/terms" target="_blank">Terms</a>, <a href="/privacy" target="_blank">Privacy Policy</a> and <a href="/refund" target="_blank">Refund Policy</a>.</span>
           </label>
           <p class="err" id="form-err" role="alert" hidden></p>
-          <button class="btn btn-gold btn-lg btn-block" id="pay-btn" type="submit">Pay ₹{{PRICE}} &amp; register</button>
-          <p class="tiny">You'll see the Razorpay payment window. Your card or UPI details go only to Razorpay, never to us.</p>
+          <button class="btn btn-gold btn-lg btn-block" id="pay-btn" type="submit">{{#FREE}}Register for free{{/FREE}}{{^FREE}}Pay ₹{{PRICE}} &amp; register{{/FREE}}</button>
+          <p class="tiny">{{#FREE}}Registration is free till {{FREE_UNTIL}}. We'll send your login within {{DELIVERY_HOURS}} hours.{{/FREE}}{{^FREE}}You'll see the Razorpay payment window. Your card or UPI details go only to Razorpay, never to us.{{/FREE}}</p>
         </form>
 
         <div class="card success" id="success" hidden>
           <div class="success-ico">✓</div>
-          <h2>Payment successful!</h2>
+          <h2 id="success-title">Payment successful!</h2>
           <p id="success-text"></p>
           <div class="receipt" id="receipt"></div>
-          <p class="muted">Save a screenshot of this page. If you don't receive your login in time, message us with your payment ID.</p>
+          <p class="muted" id="success-note">Save a screenshot of this page. If you don't receive your login in time, message us with your payment ID.</p>
           <a class="btn btn-ghost" id="success-wa" target="_blank" rel="noopener">Message us on WhatsApp</a>
         </div>
       </div>
@@ -268,7 +282,7 @@
           <p class="sub">Still unsure? Message us on WhatsApp at <a href="https://wa.me/{{CONTACT_PHONE_DIGITS}}" target="_blank" rel="noopener">{{CONTACT_PHONE}}</a> or email <a href="mailto:{{CONTACT_EMAIL}}">{{CONTACT_EMAIL}}</a>.</p>
         </div>
         <div class="faq">
-          <details open><summary>How and when will I get my login?</summary><p>Within {{DELIVERY_HOURS}} hours of payment we send your user ID (your email), a password and the Play Store link to your WhatsApp number and email.</p></details>
+          <details open><summary>How and when will I get my login?</summary><p>Within {{DELIVERY_HOURS}} hours of {{#FREE}}registering{{/FREE}}{{^FREE}}payment{{/FREE}} we send your user ID (your email), a password and the Play Store link to your WhatsApp number and email.</p></details>
           <details><summary>Which phones does it work on?</summary><p>Android phones, through the Google Play Store. One account works on one phone at a time; logging in on a new phone signs the old one out.</p></details>
           <details><summary>Do I need internet all the time?</summary><p>No. You need internet to log in and to download a book. After that, downloaded books open without internet. The app needs to go online at least once every {{OFFLINE_DAYS}} days to keep your access active.</p></details>
           <details><summary>Will new books and questions be added?</summary><p>Yes. We upload new subjects and questions from time to time. When a recruitment exam is announced, we add exam-specific subjects for its syllabus, and close to the exam we publish mixed test papers set like the real exam. Everything appears in your app automatically, at no extra cost.</p></details>
@@ -276,8 +290,12 @@
           <details><summary>Can the app read questions aloud?</summary><p>Yes, on selected books. Tap the headphones button inside a chapter and choose English, অসমীয়া or both. The app reads each question and its answer, and you can skip ahead or start from any question number. It uses the voices on your phone, so no extra download is usually needed.</p></details>
           <details><summary>What is the student chat?</summary><p>A live group chat inside the app for everyone preparing with {{SITE_NAME}}. Ask doubts, share a photo of a question, reply and react. You can add a profile picture if you like. Please be respectful: messages are moderated and accounts that misuse the chat can be muted.</p></details>
           <details><summary>Is everything in Assamese too?</summary><p>Yes. Questions, options and explanations are given in English and Assamese (অসমীয়া) together.</p></details>
+{{#FREE}}
+          <details><summary>Is it really free?</summary><p>Yes. Registrations made till {{FREE_UNTIL}} are free: no payment, no card or UPI details. After that, new registrations will be ₹{{PRICE}} one-time.</p></details>
+          {{/FREE}}{{^FREE}}
           <details><summary>Is this a monthly subscription?</summary><p>No. You pay ₹{{PRICE}} once. There is no auto-renewal and we never charge you again without asking.</p></details>
           <details><summary>Money was deducted but I didn't see a success message</summary><p>Don't pay again. Payments are confirmed with Razorpay automatically, so your registration is usually recorded anyway. Message us with the UPI/transaction reference and we'll check. If a payment didn't reach us, your bank returns it automatically.</p></details>
+          {{/FREE}}
           <details><summary>Are you connected to ADRE, SLPRB or SSC?</summary><p>No. {{SITE_NAME}} is an independent study app. Exam names are used only to show which questions are relevant for which exam.</p></details>
           <details><summary>Can I get a refund?</summary><p>Please read our <a href="/refund">Refund Policy</a>. If we can't give you access for any reason, you get your money back.</p></details>
         </div>
@@ -288,7 +306,7 @@
       <div class="wrap cta-in">
         <div>
           <h2>Your exam won't wait. Start today.</h2>
-          <p>Every book, {{QUESTIONS}} questions and {{TESTS}} test papers, plus new subjects and exam-time mixed papers as they come, for ₹{{PRICE}}.</p>
+          <p>Every book, {{QUESTIONS}} questions and {{TESTS}} test papers, plus new subjects and exam-time mixed papers as they come, {{#FREE}}free till {{FREE_UNTIL}}{{/FREE}}{{^FREE}}for ₹{{PRICE}}{{/FREE}}.</p>
         </div>
         <a href="#register" class="btn btn-gold btn-lg">Register now</a>
       </div>
@@ -316,7 +334,7 @@
     </div>
   </footer>
 
-  <a href="#register" class="mobile-cta" id="mobile-cta">Register · ₹{{PRICE}}</a>
+  <a href="#register" class="mobile-cta" id="mobile-cta">Register · {{PRICE_TAG}}</a>
 
   <script id="site-data" type="application/json">{{SITE_JSON}}</script>
   <script src="/site/app.js?v={{VERSION}}" defer></script>

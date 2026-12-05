@@ -26,6 +26,7 @@ router.get('/info', async (req, res) => {
     name: config.site.name,
     price: config.site.priceInr,
     paymentsReady: razorpay.ready(),
+    free: config.site.free.active ? { until: config.site.free.until, label: config.site.free.label } : null,
     deliveryHours: config.site.deliveryHours,
     // Already shown on the public website; the app's login screen uses them for help links.
     contactEmail: config.site.contactEmail,
@@ -38,8 +39,10 @@ router.get('/info', async (req, res) => {
 });
 
 // Step 1: save the details and create a Razorpay order.
+// During a free offer (admin → Settings), the registration is recorded straight away with no payment.
 router.post('/register', limiter, async (req, res) => {
-  if (!razorpay.ready()) return bad(res, 'Online payment is not available yet. Please contact us.', 503);
+  const free = config.site.free.active;
+  if (!free && !razorpay.ready()) return bad(res, 'Online payment is not available yet. Please contact us.', 503);
   const b = req.body || {};
   const name = clip(b.name, 80);
   const email = clip(b.email, 120).toLowerCase();
@@ -53,7 +56,7 @@ router.post('/register', limiter, async (req, res) => {
   if (paid) {
     return bad(
       res,
-      `You have already paid with this ${paid.email === email ? 'email' : 'mobile number'}. Your login is sent within ${config.site.deliveryHours} hours; if you haven't received it, please contact us.`,
+      `You have already ${paid.paidVia === 'free' ? 'registered' : 'paid'} with this ${paid.email === email ? 'email' : 'mobile number'}. Your login is sent within ${config.site.deliveryHours} hours; if you haven't received it, please contact us.`,
       409
     );
   }
@@ -61,18 +64,27 @@ router.post('/register', limiter, async (req, res) => {
     return bad(res, 'An account with this email already exists. Please log in to the app, or contact us for help.', 409);
   }
 
-  const amount = config.site.priceInr * 100;
-  const reg = await Registration.create({
+  const details = {
     name,
     email,
     phone,
     district: clip(b.district, 60),
     exams: (Array.isArray(b.exams) ? b.exams : []).filter((e) => EXAMS.includes(e)),
-    amount,
     ip: req.ip,
     userAgent: clip(req.get('user-agent'), 200),
     source: clip(b.source, 120),
-  });
+  };
+
+  if (free) {
+    // Pending first, then markPaid: the same path as a real payment, so the emails and the
+    // admin's "send login" list work exactly as before.
+    const reg = await Registration.create({ ...details, amount: 0, adminNote: `Free registration (offer until ${config.site.free.label || 'switched off'})` });
+    await markPaid(reg, { paymentId: '', method: 'free', via: 'free' });
+    return res.json({ free: true, ok: true, name, email, phone, deliveryHours: config.site.deliveryHours, until: config.site.free.label });
+  }
+
+  const amount = config.site.priceInr * 100;
+  const reg = await Registration.create({ ...details, amount });
   try {
     const order = await razorpay.createOrder({ amount, receipt: String(reg._id), notes: { registrationId: String(reg._id), email, phone } });
     reg.orderId = order.id;

@@ -17,7 +17,7 @@ const registrationSchema = new mongoose.Schema(
     paymentId: { type: String, default: '' },
     method: { type: String, default: '' }, // upi, card, netbanking … (from Razorpay)
     paidAt: { type: Date, default: null },
-    paidVia: { type: String, enum: ['', 'checkout', 'webhook', 'manual'], default: '' },
+    paidVia: { type: String, enum: ['', 'checkout', 'webhook', 'manual', 'free'], default: '' }, // 'free' = registered during a free offer, amount 0
 
     fulfilled: { type: Boolean, default: false, index: true },
     fulfilledAt: { type: Date, default: null },

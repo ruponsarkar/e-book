@@ -51,6 +51,11 @@ async function values() {
     SITE_URL: esc(s.url),
     LOGO_URL: esc(`${String(s.url || '').replace(/\/+$/, '')}/site/logo-512.png`),
     PRICE: esc(s.priceInr),
+    // Free offer (admin → Settings). PRICE_TAG shows the price struck through while it's free.
+    FREE: s.free.active,
+    FREE_UNTIL: esc(s.free.label || 'further notice'),
+    FREE_UNTIL_SHORT: esc(s.free.short || ''),
+    PRICE_TAG: s.free.active ? `<s class="was">₹${esc(s.priceInr)}</s> Free` : `₹${esc(s.priceInr)}`,
     QUESTIONS: plus(totals.questions),
     CHAPTERS: plus(totals.chapters),
     TESTS: plus(totals.tests),
@@ -75,6 +80,7 @@ async function values() {
     SITE_JSON: JSON.stringify({
       name: s.name,
       price: s.priceInr,
+      free: s.free.active ? { until: s.free.label } : null,
       questions: round(totals.questions),
       exams: EXAMS,
       paymentsReady: razorpay.ready(),
@@ -83,7 +89,12 @@ async function values() {
   };
 }
 
-const fill = (tpl, v) => tpl.replace(/\{\{([A-Z0-9_]+)\}\}/g, (m, k) => (k in v ? v[k] : m));
+// {{KEY}} inserts a value. {{#KEY}}…{{/KEY}} keeps its content only when KEY is truthy,
+// {{^KEY}}…{{/KEY}} only when it's falsy (used for the free-registration offer).
+const fill = (tpl, v) =>
+  tpl
+    .replace(/\{\{([#^])([A-Z0-9_]+)\}\}([\s\S]*?)\{\{\/\2\}\}/g, (m, kind, k, body) => ((kind === '#') === Boolean(v[k]) ? body : ''))
+    .replace(/\{\{([A-Z0-9_]+)\}\}/g, (m, k) => (k in v ? (typeof v[k] === 'boolean' ? '' : v[k]) : m));
 const read = (f) => fs.readFileSync(path.join(DIR, f), 'utf8');
 
 function landing() {

@@ -121,7 +121,9 @@
   const errBox = $('#form-err');
   const btnText = btn.textContent;
 
-  if (!DATA.paymentsReady) {
+  const FREE = Boolean(DATA.free); // free registration offer: no Razorpay at all
+
+  if (!FREE && !DATA.paymentsReady) {
     $('#pay-off').hidden = false;
     btn.disabled = true;
   }
@@ -147,7 +149,7 @@
     });
   }
   // Start loading early once the visitor shows interest.
-  form.addEventListener('focusin', () => loadCheckout().catch(() => {}), { once: true });
+  if (!FREE) form.addEventListener('focusin', () => loadCheckout().catch(() => {}), { once: true });
 
   async function post(path, body) {
     const res = await fetch(path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
@@ -185,20 +187,22 @@
     const params = new URLSearchParams(location.search);
     const source = params.get('utm_source') || params.get('ref') || (document.referrer && !document.referrer.includes(location.host) ? new URL(document.referrer).host : '');
 
-    busy(true, 'Starting payment…');
+    const details = {
+      name: f.name.value,
+      phone: f.phone.value,
+      email: f.email.value,
+      district: f.district.value,
+      exams: [...chosen],
+      agree: f.agree.checked,
+      source,
+    };
+
+    busy(true, FREE ? 'Registering…' : 'Starting payment…');
     try {
-      const [order] = await Promise.all([
-        post('/public/register', {
-          name: f.name.value,
-          phone: f.phone.value,
-          email: f.email.value,
-          district: f.district.value,
-          exams: [...chosen],
-          agree: f.agree.checked,
-          source,
-        }),
-        loadCheckout(),
-      ]);
+      const [order] = await Promise.all([post('/public/register', details), FREE ? null : loadCheckout()]);
+      // The server decides: if the offer is on (even if it started after this page loaded), we're done.
+      if (order.free) return showSuccess(order);
+      if (!window.Razorpay) await loadCheckout();
 
       const rzp = new window.Razorpay({
         key: order.keyId,
@@ -242,9 +246,16 @@
     const box = $('#success');
     box.hidden = false;
     $('#success-text').innerHTML = `Thank you, <b>${esc(d.name)}</b>. Your user ID, password and the Play Store link will be sent to <b>+91 ${esc(d.phone)}</b> on WhatsApp and to <b>${esc(d.email)}</b> within ${esc(d.deliveryHours)} hours.`;
-    $('#receipt').innerHTML = `<dt>Payment ID</dt><dd>${esc(d.paymentId)}</dd><dt>Amount</dt><dd>₹${esc(DATA.price)}</dd><dt>Email</dt><dd>${esc(d.email)}</dd>`;
+    if (d.free) {
+      $('#success-title').textContent = 'Registration successful!';
+      $('#success-note').textContent = "Save a screenshot of this page. If you don't receive your login in time, message us with your registered mobile number.";
+      $('#receipt').innerHTML = `<dt>Amount</dt><dd><s>₹${esc(DATA.price)}</s> Free</dd><dt>Mobile</dt><dd>+91 ${esc(d.phone)}</dd><dt>Email</dt><dd>${esc(d.email)}</dd>`;
+    } else {
+      $('#receipt').innerHTML = `<dt>Payment ID</dt><dd>${esc(d.paymentId)}</dd><dt>Amount</dt><dd>₹${esc(DATA.price)}</dd><dt>Email</dt><dd>${esc(d.email)}</dd>`;
+    }
     const wa = $('#success-wa');
-    if (DATA.whatsapp) wa.href = `https://wa.me/${DATA.whatsapp}?text=${encodeURIComponent(`Hi, I registered for ${DATA.name}. Payment ID: ${d.paymentId}`)}`;
+    const waText = d.free ? `Hi, I registered for ${DATA.name} (free). Mobile: +91 ${d.phone}` : `Hi, I registered for ${DATA.name}. Payment ID: ${d.paymentId}`;
+    if (DATA.whatsapp) wa.href = `https://wa.me/${DATA.whatsapp}?text=${encodeURIComponent(waText)}`;
     else wa.hidden = true;
     box.scrollIntoView({ block: 'center', behavior: 'smooth' });
   }

@@ -15,6 +15,8 @@ const FIELDS = {
   businessName: { max: 120 },
   businessAddress: { max: 300 },
   deliveryHours: { number: [1, 720] },
+  freeEnabled: { bool: true },
+  freeUntil: { max: 10, date: true },
   razorpayKeyId: { max: 60, pattern: /^rzp_(test|live)_[A-Za-z0-9]+$/, hint: 'Key ID starts with rzp_test_ or rzp_live_.' },
   razorpayKeySecret: { max: 120, secret: true },
   razorpayWebhookSecret: { max: 120, secret: true },
@@ -42,6 +44,7 @@ function view() {
     sources: src,
     razorpayMode: s.razorpayKeyId.startsWith('rzp_live_') ? 'live' : s.razorpayKeyId.startsWith('rzp_test_') ? 'test' : 'off',
     paymentsReady: razorpay.ready(),
+    free: settings.offer(),
     emailReady: mailer.ready(),
     webhookPath: '/public/razorpay-webhook',
   };
@@ -79,6 +82,7 @@ function clean(body) {
       throw new Error('Notification emails: enter valid addresses separated by commas.');
     }
     if (v && rule.pattern && !rule.pattern.test(v)) throw new Error(rule.hint);
+    if (v && rule.date && (!/^\d{4}-\d{2}-\d{2}$/.test(v) || Number.isNaN(Date.parse(v)))) throw new Error('Free until: choose a valid date.');
     patch[k] = v;
   }
   return patch;

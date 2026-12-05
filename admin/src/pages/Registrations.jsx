@@ -96,7 +96,7 @@ export default function Registrations() {
                   </td>
                   <td>
                     <PayBadge r={r} />
-                    <div className="muted small">{rupees(r.amount)}{r.method ? ` · ${r.method}` : ''}</div>
+                    <div className="muted small">{r.paidVia === 'free' ? 'Free offer' : `${rupees(r.amount)}${r.method ? ` · ${r.method}` : ''}`}</div>
                   </td>
                   <td className="small nowrap">{ago(r.paidAt || r.createdAt)}</td>
                   <td>
@@ -133,6 +133,7 @@ export default function Registrations() {
 }
 
 function PayBadge({ r }) {
+  if (r.status === 'paid' && r.paidVia === 'free') return <Badge kind="gold">Free</Badge>;
   if (r.status === 'paid') return <Badge kind="green">Paid{r.paidVia === 'manual' ? ' (manual)' : ''}</Badge>;
   if (r.status === 'failed') return <Badge kind="red">Failed</Badge>;
   return <Badge>Not paid</Badge>;
@@ -193,7 +194,7 @@ function Detail({ reg, site, onClose, onChanged }) {
           <dt>Status</dt>
           <dd><PayBadge r={reg} /></dd>
           <dt>Amount</dt>
-          <dd>{rupees(reg.amount)}</dd>
+          <dd>{reg.paidVia === 'free' ? 'Free (registered during the free offer)' : rupees(reg.amount)}</dd>
           <dt>Paid</dt>
           <dd>{reg.paidAt ? `${dateTime(reg.paidAt)}${reg.method ? ` · ${reg.method}` : ''}` : <span className="muted">—</span>}</dd>
           <dt>Payment ID</dt>
