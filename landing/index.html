@@ -4,13 +4,15 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{{SITE_NAME}} — ADRE, Assam Police & SSC practice in English and Assamese</title>
-  <meta name="description" content="{{QUESTIONS}}+ exam-tagged practice questions with explanations, {{TESTS}} test papers and {{BOOKS_COUNT}} complete books for ADRE Grade III & IV, Assam Police and SSC. English + অসমীয়া. ₹{{PRICE}} one-time." />
+  <meta name="description" content="{{QUESTIONS}} exam-tagged practice questions with explanations, {{TESTS}} test papers and {{BOOKS_COUNT}} complete books for ADRE Grade III & IV, Assam Police and SSC, with new subjects added over time and mixed test papers at exam time. English + অসমীয়া, read-aloud and a live student chat. ₹{{PRICE}} one-time." />
   <meta property="og:title" content="{{SITE_NAME}} — Prepare for your Assam government job" />
-  <meta property="og:description" content="{{QUESTIONS}}+ bilingual practice questions, {{TESTS}} test papers, {{BOOKS_COUNT}} books. ₹{{PRICE}} one-time." />
+  <meta property="og:description" content="{{QUESTIONS}} bilingual practice questions, {{TESTS}} test papers, {{BOOKS_COUNT}} books. ₹{{PRICE}} one-time." />
   <meta property="og:type" content="website" />
+  <meta property="og:image" content="{{LOGO_URL}}" />
   <meta property="og:url" content="{{SITE_URL}}" />
   <meta name="theme-color" content="#1f3a5f" />
-  <link rel="icon" href="/site/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/site/favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="/site/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;600&display=swap" rel="stylesheet" />
@@ -20,12 +22,13 @@
   <header class="nav" id="top">
     <div class="wrap nav-in">
       <a href="#top" class="logo" aria-label="{{SITE_NAME}} home">
-        <span class="logo-mark">EB</span>
+        <img class="logo-mark" src="/site/logo.png" width="40" height="40" alt="" />
         <span class="logo-name">{{SITE_NAME}}</span>
       </a>
       <nav class="nav-links" aria-label="Main">
         <a href="#exams">Exams</a>
         <a href="#books">Books</a>
+        <a href="#features">Features</a>
         <a href="#try">Try a question</a>
         <a href="#how">How it works</a>
         <a href="#faq">FAQ</a>
@@ -42,9 +45,10 @@
           <p class="eyebrow"><span class="dot"></span> For ADRE Grade III &amp; IV · Assam Police · SSC</p>
           <h1>Prepare for your Assam government job, in <em>English</em> and <span class="as">অসমীয়া</span>.</h1>
           <p class="lead">
-            <strong>{{QUESTIONS}}+ practice questions</strong> with full explanations, <strong>{{TESTS}} test papers</strong> and
-            <strong>{{BOOKS_COUNT}} complete books</strong>, with new questions and books added regularly. Every question is tagged
-            with the exams it's important for, so you practise what's actually asked.
+            <strong>{{QUESTIONS}} practice questions</strong> with full explanations, <strong>{{TESTS}} test papers</strong> and
+            <strong>{{BOOKS_COUNT}} complete books</strong> so far. New subjects and questions are added from time to time, and at exam
+            time you get <strong>mixed test papers set like the real exam</strong>. Every question is tagged with the exams it's
+            important for, so you practise what's actually asked.
           </p>
           <div class="hero-cta">
             <a href="#register" class="btn btn-gold btn-lg">Get full access for ₹{{PRICE}}</a>
@@ -53,7 +57,8 @@
           <ul class="ticks">
             <li>One-time payment, no subscription</li>
             <li>Works on Android, even offline</li>
-            <li>Secure payment by Razorpay</li>
+            <li>Listen in English or অসমীয়া</li>
+            <li>Ask doubts in the live student chat</li>
           </ul>
         </div>
 
@@ -82,6 +87,7 @@
           </div>
           <div class="float f1"><b>{{TESTS}}</b> test papers<br /><span>graded instantly</span></div>
           <div class="float f2"><b>2</b> languages<br /><span>side by side</span></div>
+          <div class="float f3"><b>🎧</b> Listen<br /><span>questions read aloud</span></div>
         </div>
       </div>
     </section>
@@ -89,10 +95,10 @@
     <!-- NUMBERS -->
     <section class="numbers">
       <div class="wrap numbers-in">
-        <div><b>{{QUESTIONS}}+</b><span>practice questions</span></div>
+        <div><b>{{QUESTIONS}}</b><span>practice questions</span></div>
         <div><b>{{CHAPTERS}}</b><span>chapters</span></div>
         <div><b>{{TESTS}}</b><span>full test papers</span></div>
-        <div><b>{{BOOKS_COUNT}}</b><span>subject books</span></div>
+        <div><b>{{BOOKS_COUNT}}</b><span>books, and growing</span></div>
         <div><b>₹{{PRICE}}</b><span>one-time</span></div>
       </div>
     </section>
@@ -109,7 +115,7 @@
           <div class="exam"><div class="exam-top"><span class="exam-badge">Police</span>Assam Police Constable</div><b class="exam-n">{{EXAM_APC}}</b><p>questions marked important for the written test</p></div>
           <div class="exam"><div class="exam-top"><span class="exam-badge">Police</span>Assam Police SI</div><b class="exam-n">{{EXAM_APSI}}</b><p>questions marked important for the written test</p></div>
           <div class="exam"><div class="exam-top"><span class="exam-badge">SSC</span>SSC CGL &amp; CHSL</div><b class="exam-n">{{EXAM_SSC}}</b><p>questions marked important for SSC papers</p></div>
-          <div class="exam exam-more"><p><b>Exam coming up?</b> When a recruitment exam is announced, we add exam-specific subjects and test papers for its syllabus. The core subjects also help with other state-level exams.</p></div>
+          <div class="exam exam-more"><p><b>Exam coming up?</b> When a recruitment exam is announced, we add exam-specific subjects for its syllabus and mixed test papers set like the real exam. The core subjects also help with other state-level exams.</p></div>
         </div>
       </div>
     </section>
@@ -119,8 +125,23 @@
       <div class="wrap">
         <p class="kicker">Everything in one app</p>
         <h2>{{BOOKS_COUNT}} complete books so far, all included</h2>
-        <p class="sub">Chapter-wise notes and practice questions, then full test papers to check yourself. New questions are added regularly, new books over time, and exam-specific subjects when an exam is announced.</p>
+        <p class="sub">Chapter-wise notes and practice questions, then full test papers to check yourself. New subjects and questions are uploaded from time to time, and appear in your app automatically at no extra cost.</p>
         <div class="books">{{BOOK_CARDS}}</div>
+      </div>
+    </section>
+
+    <!-- GROWING -->
+    <section class="section" id="growing">
+      <div class="wrap">
+        <p class="kicker">Always up to date</p>
+        <h2>Your ₹{{PRICE}} keeps getting you more</h2>
+        <p class="sub">The app grows with your preparation. Everything we add is included in your one-time payment.</p>
+        <div class="grow">
+          <div class="grow-card"><div class="grow-ico">＋</div><h3>New subjects, from time to time</h3><p>We keep writing new subject books. When one is ready it shows up in your library, ready to read.</p></div>
+          <div class="grow-card"><div class="grow-ico">✎</div><h3>New questions, regularly</h3><p>Fresh practice questions with explanations are added to the books, including current affairs updates.</p></div>
+          <div class="grow-card hot"><div class="grow-ico">⏱</div><span class="grow-badge">At exam time</span><h3>Mixed test papers, like the real exam</h3><p>When an exam is near, we publish full test papers that mix questions from every subject, in the same pattern as the real paper, so the exam hall feels familiar.</p></div>
+          <div class="grow-card"><div class="grow-ico">◎</div><h3>Exam-specific subjects</h3><p>When a recruitment exam is announced, we add the subjects its syllabus asks for, such as special papers that only that exam has.</p></div>
+        </div>
       </div>
     </section>
 
@@ -138,7 +159,7 @@
     </section>
 
     <!-- FEATURES -->
-    <section class="section dark">
+    <section class="section dark" id="features">
       <div class="wrap">
         <p class="kicker light">Why students like it</p>
         <h2>Study the smart way, right on your phone</h2>
@@ -149,6 +170,9 @@
           <div class="feat"><div class="ico">⇣</div><h3>Read without internet</h3><p>Download a book once and keep reading on the bus or when the network drops.</p></div>
           <div class="feat"><div class="ico">↗</div><h3>Your progress, saved</h3><p>Pick up where you stopped. Scores and answers are saved to your account.</p></div>
           <div class="feat"><div class="ico">?</div><h3>Help inside the app</h3><p>Stuck, or found a mistake? Message us from the app and get a reply right there.</p></div>
+          <div class="feat new"><span class="new-badge">New</span><div class="ico">🎧</div><h3>Listen to questions</h3><p>Have questions and answers read aloud in English, অসমীয়া or both. Skip ahead or start from any question. Great for revision on the move. Available on selected books.</p></div>
+          <div class="feat new"><span class="new-badge">New</span><div class="ico">💬</div><h3>Live student chat</h3><p>Ask a doubt, send a photo of a tricky question, and get answers from other students. Reply to and react on messages, live, for everyone preparing with you.</p></div>
+          <div class="feat new"><span class="new-badge">New</span><div class="ico">⏱</div><h3>Exam-time mixed papers</h3><p>Before an exam, practise with full mixed test papers in the real exam's pattern, then see your score instantly.</p></div>
         </div>
       </div>
     </section>
@@ -175,9 +199,13 @@
           <p class="price-note">One small payment for every book in the app.</p>
           <ul class="checks">
             <li>All {{BOOKS_COUNT}} books: {{BOOK_NAMES}}</li>
-            <li>{{QUESTIONS}}+ questions with explanations, and more added regularly</li>
+            <li>{{QUESTIONS}} questions with explanations, and more added regularly</li>
             <li>{{TESTS}} test papers with instant scores</li>
+            <li>New subjects added from time to time, free</li>
+            <li>Mixed test papers like the real exam, at exam time</li>
             <li>Exam-specific subjects added when an exam is announced</li>
+            <li>Listen to questions in English or অসমীয়া</li>
+            <li>Live student chat to ask and answer doubts</li>
             <li>English + অসমীয়া throughout</li>
             <li>Offline reading on your Android phone</li>
             <li>Help from our team inside the app</li>
@@ -243,7 +271,10 @@
           <details open><summary>How and when will I get my login?</summary><p>Within {{DELIVERY_HOURS}} hours of payment we send your user ID (your email), a password and the Play Store link to your WhatsApp number and email.</p></details>
           <details><summary>Which phones does it work on?</summary><p>Android phones, through the Google Play Store. One account works on one phone at a time; logging in on a new phone signs the old one out.</p></details>
           <details><summary>Do I need internet all the time?</summary><p>No. You need internet to log in and to download a book. After that, downloaded books open without internet. The app needs to go online at least once every {{OFFLINE_DAYS}} days to keep your access active.</p></details>
-          <details><summary>Will new books and questions be added?</summary><p>Yes. We add new questions regularly and new books over time. When a recruitment exam is announced, we add exam-specific subjects and test papers for that exam's syllabus. They appear in your app automatically.</p></details>
+          <details><summary>Will new books and questions be added?</summary><p>Yes. We upload new subjects and questions from time to time. When a recruitment exam is announced, we add exam-specific subjects for its syllabus, and close to the exam we publish mixed test papers set like the real exam. Everything appears in your app automatically, at no extra cost.</p></details>
+          <details><summary>What are the exam-time mixed test papers?</summary><p>Full-length practice papers that mix questions from all the subjects of an exam, in the same pattern as the real paper. You attempt them in the app and see your score, right and wrong answers straight away.</p></details>
+          <details><summary>Can the app read questions aloud?</summary><p>Yes, on selected books. Tap the headphones button inside a chapter and choose English, অসমীয়া or both. The app reads each question and its answer, and you can skip ahead or start from any question number. It uses the voices on your phone, so no extra download is usually needed.</p></details>
+          <details><summary>What is the student chat?</summary><p>A live group chat inside the app for everyone preparing with {{SITE_NAME}}. Ask doubts, share a photo of a question, reply and react. You can add a profile picture if you like. Please be respectful: messages are moderated and accounts that misuse the chat can be muted.</p></details>
           <details><summary>Is everything in Assamese too?</summary><p>Yes. Questions, options and explanations are given in English and Assamese (অসমীয়া) together.</p></details>
           <details><summary>Is this a monthly subscription?</summary><p>No. You pay ₹{{PRICE}} once. There is no auto-renewal and we never charge you again without asking.</p></details>
           <details><summary>Money was deducted but I didn't see a success message</summary><p>Don't pay again. Payments are confirmed with Razorpay automatically, so your registration is usually recorded anyway. Message us with the UPI/transaction reference and we'll check. If a payment didn't reach us, your bank returns it automatically.</p></details>
@@ -257,7 +288,7 @@
       <div class="wrap cta-in">
         <div>
           <h2>Your exam won't wait. Start today.</h2>
-          <p>Every book, {{QUESTIONS}}+ questions and {{TESTS}} test papers, with more added regularly, for ₹{{PRICE}}.</p>
+          <p>Every book, {{QUESTIONS}} questions and {{TESTS}} test papers, plus new subjects and exam-time mixed papers as they come, for ₹{{PRICE}}.</p>
         </div>
         <a href="#register" class="btn btn-gold btn-lg">Register now</a>
       </div>
@@ -267,7 +298,7 @@
   <footer class="foot">
     <div class="wrap foot-in">
       <div>
-        <a href="#top" class="logo"><span class="logo-mark">EB</span><span class="logo-name">{{SITE_NAME}}</span></a>
+        <a href="#top" class="logo"><img class="logo-mark" src="/site/logo.png" width="40" height="40" alt="" /><span class="logo-name">{{SITE_NAME}}</span></a>
         <p class="muted">{{BUSINESS_NAME}}<br />{{BUSINESS_ADDRESS}}</p>
       </div>
       <div class="foot-links">

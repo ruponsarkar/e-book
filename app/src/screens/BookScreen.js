@@ -3,7 +3,7 @@ import { useFocusEffect } from '@react-navigation/native';
 import { ActivityIndicator, Alert, Pressable, ScrollView, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import * as SecureStore from 'expo-secure-store';
 import { api } from '../api';
-import BookCover, { GOLD, PAPER, SERIF } from '../components/BookCover';
+import BookCover, { GOLD, PAPER, SERIF, splitTitle } from '../components/BookCover';
 import { splitBilingual } from '../reader/parse';
 import { prefetch, useCached } from '../cache/useCached';
 import { vault } from '../cache/vault';
@@ -100,7 +100,7 @@ export default function BookScreen({ route, navigation }) {
   const doneTests = papers.filter((p) => tests[p.key]?.best != null).length;
   const coverW = Math.min(width * 0.36, 150);
   const { book } = data;
-  const [mainTitle, tagline] = book.title.split(/\s+[—–]\s+/);
+  const { main: mainTitle, tagline, assamese } = splitTitle(book.title);
 
   return (
     <ScrollView style={{ backgroundColor: PAPER }} contentContainerStyle={styles.content}>
@@ -110,6 +110,7 @@ export default function BookScreen({ route, navigation }) {
         <BookCover book={book} width={coverW} />
         <View style={styles.heroText}>
           <Text style={styles.title}>{mainTitle}</Text>
+          {assamese ? <Text style={styles.assamese}>{assamese}</Text> : null}
           {tagline ? <Text style={styles.tagline}>{tagline}</Text> : null}
           {book.edition ? <Text style={styles.edition}>{book.edition}</Text> : null}
           <View style={styles.facts}>
@@ -332,6 +333,7 @@ const styles = StyleSheet.create({
   hero: { flexDirection: 'row', alignItems: 'center', marginTop: 8 },
   heroText: { flex: 1, marginLeft: 18 },
   title: { fontFamily: SERIF, fontSize: 22, lineHeight: 28, fontWeight: '700', color: INK },
+  assamese: { fontSize: 15, lineHeight: 22, fontWeight: '600', color: INK, opacity: 0.8, marginTop: 2 },
   tagline: { fontFamily: SERIF, fontStyle: 'italic', fontSize: 14, color: MUTED, marginTop: 4 },
   edition: { fontSize: 12, color: MUTED, marginTop: 8 },
   facts: { flexDirection: 'row', marginTop: 14 },

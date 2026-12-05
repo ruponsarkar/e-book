@@ -2,6 +2,17 @@
 const { Book, Section } = require('../models/Book');
 
 let cache = null;
+
+// "Social Studies — ADRE Complete Guide / সমাজ অধ্যয়ন" → { title, tagline, assamese }.
+// The Assamese part can come after the title or after the tagline, so it's picked out by script.
+const BENGALI = /[\u0980-\u09FF]/;
+function parseTitle(raw = '') {
+  const parts = raw.split(/\s+\/\s+/);
+  const en = parts.filter((p) => !BENGALI.test(p)).join(' / ');
+  const as = parts.find((p) => BENGALI.test(p)) || '';
+  const [title, tagline = ''] = en.split(/\s+[—–]\s+/);
+  return { title: title.trim(), tagline: tagline.trim(), assamese: as.split(/\s+[—–]\s+/)[0].trim(), raw };
+}
 let at = 0;
 
 async function catalog() {
@@ -26,11 +37,7 @@ async function catalog() {
       if (tags.some((t) => t.startsWith('SSC'))) exams.ssc++;
     }
   }
-  const list = books.map((b) => {
-    const [title, tagline = ''] = b.title.split(/\s+[—–]\s+/);
-    const [en, as = ''] = title.split(/\s+\/\s+/);
-    return { slug: b.slug, title: en.trim(), assamese: as.trim(), tagline: tagline.split(/\s+\/\s+/)[0].trim(), ...per[b.slug] };
-  });
+  const list = books.map((b) => ({ slug: b.slug, ...parseTitle(b.title), listen: Boolean(b.listen), ...per[b.slug] }));
   const sum = (k) => list.reduce((n, b) => n + b[k], 0);
   cache = { books: list, exams, totals: { books: list.length, chapters: sum('chapters'), tests: sum('tests'), questions: sum('questions') } };
   at = Date.now();
@@ -41,4 +48,4 @@ const clearCatalog = () => {
   cache = null;
 };
 
-module.exports = { catalog, clearCatalog };
+module.exports = { catalog, clearCatalog, parseTitle };

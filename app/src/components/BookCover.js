@@ -12,7 +12,7 @@ const IMPRINT = Constants.expoConfig?.name ?? '';
 const ASPECT = 1.48;
 
 // Deep bookcloth colours; each book always gets the same one.
-const CLOTH = ['#1f3a5f', '#6b1f2a', '#1f4d3a', '#43284f', '#3b3024', '#22303f', '#5a2a1c'];
+const CLOTH = ['#1f3a5f', '#6b1f2a', '#1f4d3a', '#43284f', '#3b3024', '#1d4b55', '#5a2a1c', '#2c2f5e', '#4a3a1a', '#5b2341', '#22303f'];
 function hash(str = '') {
   let h = 0;
   for (const ch of str) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
@@ -26,6 +26,7 @@ const SUBJECTS = [
   [/general knowledge|\bg\.?k\b|general studies|\bg\.?s\b|general awareness/i, 'earth', 'General Knowledge'],
   [/math|arithmetic|algebra|geometry|quant|numerical/i, 'calculator', 'Mathematics'],
   [/reason|aptitude|logic|mental ability|puzzle/i, 'bulb', 'Reasoning'],
+  [/social stud|sociology/i, 'people', 'Social Studies'],
   [/biology|botany|zoology|environment|ecology/i, 'leaf', 'Life Science'],
   [/physics|chemistry|science/i, 'flask', 'Science'],
   [/history|heritage|culture/i, 'hourglass', 'History'],
@@ -45,10 +46,15 @@ function subjectFor(book) {
   return hit ? { icon: hit[1], label: hit[2] } : { icon: 'book', label: 'Study Guide' };
 }
 
-// "Assam General Knowledge — Complete Guide" → main title + tagline.
-function splitTitle(title = '') {
-  const m = title.match(/^(.*?)\s+[—–]\s+(.*)$/);
-  return m ? { main: m[1], tagline: m[2] } : { main: title, tagline: '' };
+// "Social Studies — ADRE Complete Guide / সমাজ অধ্যয়ন" → { main, tagline, assamese }.
+// The Assamese name can follow the title or the tagline, so it's picked out by script.
+const BENGALI = /[\u0980-\u09FF]/;
+export function splitTitle(title = '') {
+  const parts = title.split(/\s+\/\s+/);
+  const en = parts.filter((p) => !BENGALI.test(p)).join(' / ');
+  const as = parts.find((p) => BENGALI.test(p)) || '';
+  const [main, tagline = ''] = en.split(/\s+[—–]\s+/);
+  return { main: main.trim(), tagline: tagline.trim(), assamese: as.split(/\s+[—–]\s+/)[0].trim() };
 }
 
 // Outer width including the page block that peeks out on the right.
@@ -216,7 +222,7 @@ export default function BookCover({ book, width }) {
   const height = Math.round(width * ASPECT);
   const cloth = clothFor(book.slug);
   const subject = subjectFor(book);
-  const { main, tagline } = splitTitle(book.title);
+  const { main, tagline, assamese } = splitTitle(book.title);
   const pages = pageBlockWidth(width);
   const u = (n) => width * n; // sizes are fractions of the cover width
   const hair = Math.max(StyleSheet.hairlineWidth, width / 260);
@@ -232,11 +238,16 @@ export default function BookCover({ book, width }) {
   const padY = Math.round(u(0.05));
   const contentW = width - hingeW - inset * 2 - (outerRule + frameGap + hair) * 2 - padX * 2;
 
-  const title = layoutTitle(main, contentW, 4, u(0.125), u(0.072));
+  const title = layoutTitle(main, contentW, assamese ? 3 : 4, u(0.125), u(0.072));
+  const asSize = Math.max(7, u(0.056));
   const lineH = Math.round(title.size * 1.18);
   const taglineSize = Math.max(8, Math.min(14, u(0.058)));
   const labelSize = Math.max(6, Math.min(10, u(0.038)));
   const track = u(0.012);
+  // Long subject labels ("GENERAL KNOWLEDGE") get tighter, slightly smaller type so they fit.
+  const longLabel = subject.label.length > 13;
+  const subjSize = longLabel ? Math.max(6, Math.min(9, u(0.034))) : labelSize;
+  const subjTrack = longLabel ? u(0.006) : track;
   const corner = Math.max(4, u(0.03));
   const medallion = Math.round(u(title.lines.length > 3 ? 0.2 : 0.24));
   const radius = u(0.02);
@@ -302,7 +313,7 @@ export default function BookCover({ book, width }) {
               {/* Subject label. paddingLeft offsets the trailing letter-spacing so it centres exactly. */}
               <Rule width="100%" thickness={hair}>
                 <Text
-                  style={[styles.label, { fontSize: labelSize, letterSpacing: track, paddingLeft: track, marginHorizontal: u(0.025) }]}
+                  style={[styles.label, { fontSize: subjSize, letterSpacing: subjTrack, paddingLeft: subjTrack, marginHorizontal: u(longLabel ? 0.018 : 0.025) }]}
                   numberOfLines={1}
                 >
                   {subject.label.toUpperCase()}
@@ -326,6 +337,15 @@ export default function BookCover({ book, width }) {
                     {line}
                   </Text>
                 ))}
+
+                {assamese ? (
+                  <Text
+                    style={[styles.assamese, { fontSize: asSize, lineHeight: Math.round(asSize * 1.45), width: contentW, marginTop: u(0.015) }]}
+                    numberOfLines={2}
+                  >
+                    {assamese}
+                  </Text>
+                ) : null}
 
                 <View style={{ marginVertical: u(0.04) }}>
                   <Rule width={contentW * 0.6} thickness={hair} diamond={u(0.028)} gap={u(0.028)} />
@@ -444,5 +464,6 @@ const styles = StyleSheet.create({
     opacity: 0.92,
     textAlign: 'center',
   },
+  assamese: { ...textBase, color: CREAM, opacity: 0.95, fontWeight: '600', textAlign: 'center' },
   imprint: { ...textBase, ...foil, fontFamily: SERIF, color: GOLD, fontWeight: '700', textAlign: 'center' },
 });

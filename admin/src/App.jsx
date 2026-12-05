@@ -94,7 +94,7 @@ function Shell({ me, onLogout }) {
     <div className="shell">
       <aside className={`side ${open ? 'open' : ''}`}>
         <div className="brand">
-          <div className="brand-mark">EB</div>
+          <img className="brand-mark" src={`${import.meta.env.BASE_URL}logo.png`} alt="" />
           <div>
             <div className="brand-name">ExamBook</div>
             <div className="brand-sub">Admin</div>
