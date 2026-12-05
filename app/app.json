@@ -14,7 +14,7 @@
     },
     "android": {
       "package": "com.pageuptech.exambooks",
-      "versionCode": 3,
+      "versionCode": 5,
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundImage": "./assets/adaptive-icon-background.png",
@@ -39,7 +39,10 @@
             "usesCleartextTraffic": true,
             "compileSdkVersion": 36,
             "targetSdkVersion": 36,
-            "buildToolsVersion": "36.0.0"
+            "buildToolsVersion": "36.0.0",
+            "enableMinifyInReleaseBuilds": true,
+            "enableShrinkResourcesInReleaseBuilds": true,
+            "extraProguardRules": "# React Native: Hermes and the JNI bridge are called from native code by name.\n-keep class com.facebook.hermes.unicode.** { *; }\n-keep class com.facebook.jni.** { *; }"
           }
         }
       ],
@@ -53,7 +56,8 @@
           "cameraPermission": "Allow ExamBook to take a photo for the community chat or your profile picture.",
           "microphonePermission": false
         }
-      ]
+      ],
+      "./plugins/withOptionalCamera"
     ],
     "web": {
       "favicon": "./assets/favicon.png"
