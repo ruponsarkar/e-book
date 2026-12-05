@@ -18,7 +18,7 @@ import { vault } from '../cache/vault';
 import OfflineBanner from '../components/OfflineBanner';
 import { useAuth } from '../auth/AuthContext';
 import Avatar, { chooseAndUploadAvatar, removeAvatar } from '../components/Avatar';
-import { GOLD, PAPER, SERIF } from '../components/BookCover';
+import { GOLD, PAPER, SERIF, splitTitle } from '../components/BookCover';
 
 const INK = '#2a2418';
 const MUTED = '#8a7a5c';
@@ -124,7 +124,7 @@ export default function ProfileScreen({ navigation }) {
             >
               <View style={{ flex: 1 }}>
                 <Text style={styles.bookTitle} numberOfLines={1}>
-                  {b.title.split(/\s+[—–]\s+/)[0]}
+                  {splitTitle(b.title).main}
                 </Text>
                 <View style={styles.track}>
                   <View style={[styles.fill, { width: `${pct * 100}%` }]} />

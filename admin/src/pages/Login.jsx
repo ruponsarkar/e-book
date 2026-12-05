@@ -26,7 +26,7 @@ export default function Login({ onDone, notice }) {
     <div className="center-screen login-bg">
       <form className="card login" onSubmit={submit}>
         <div className="brand big">
-          <div className="brand-mark">EB</div>
+          <img className="brand-mark" src={`${import.meta.env.BASE_URL}logo.png`} alt="" />
           <div>
             <div className="brand-name">ExamBook</div>
             <div className="brand-sub">Admin panel</div>

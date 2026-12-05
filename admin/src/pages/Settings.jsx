@@ -161,6 +161,37 @@ export default function Settings() {
 
         <section className="card">
           <div className="row between">
+            <h3>Free registration offer</h3>
+            {data.free?.active ? (
+              <Badge kind="green">{data.free.until ? `Free now, till ${data.free.label}` : 'Free now'}</Badge>
+            ) : data.free?.enabled ? (
+              <Badge kind="red">Ended: payment is on</Badge>
+            ) : (
+              <Badge>Off: payment is on</Badge>
+            )}
+          </div>
+          <p className="muted small">
+            While on, the website shows the price struck through as <b>Free</b> and students register without paying. Registrations still appear in
+            Registrations (marked Free) for you to send the login. After the last day (end of the day, India time) payment switches back on by itself.
+          </p>
+          <label className="check strong mt">
+            <input type="checkbox" checked={Boolean(form.freeEnabled)} onChange={check('freeEnabled')} />
+            Make registration free
+          </label>
+          <div className="settings-grid mt">
+            <Field label={label('freeUntil', 'Free until (last day)')} hint="Leave empty to keep it free until you switch it off.">
+              <div className="row gap">
+                <input type="date" value={form.freeUntil ?? ''} onChange={set('freeUntil')} style={{ maxWidth: 200 }} />
+                {form.freeUntil ? (
+                  <button type="button" className="btn small" onClick={() => setForm((f) => ({ ...f, freeUntil: '' }))}>Clear</button>
+                ) : null}
+              </div>
+            </Field>
+          </div>
+        </section>
+
+        <section className="card">
+          <div className="row between">
             <h3>Razorpay</h3>
             {data.razorpayMode === 'live' ? (
               <Badge kind="green">Live mode: real payments</Badge>

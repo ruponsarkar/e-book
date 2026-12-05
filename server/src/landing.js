@@ -5,6 +5,7 @@ const path = require('path');
 const helmet = require('helmet');
 const config = require('./config');
 const { catalog } = require('./lib/catalog');
+const { coverHtml } = require('./lib/coverHtml');
 const razorpay = require('./lib/razorpay');
 const { EXAMS } = require('./routes/public');
 
@@ -16,7 +17,6 @@ const PAGES = {
   delivery: 'Delivery Policy',
   contact: 'Contact us',
 };
-const COVERS = ['#1f3a5f', '#5a2a35', '#234a3a', '#4a3566', '#7a4a1e', '#1f4f5f', '#3d3d5c', '#6b2f2f'];
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const n = (x) => Number(x || 0).toLocaleString('en-IN');
 const VERSION = String(Date.now()).slice(-6); // busts browser caches of CSS/JS after a restart
@@ -24,39 +24,48 @@ const VERSION = String(Date.now()).slice(-6); // busts browser caches of CSS/JS 
 function bookCards(books) {
   return books
     .map(
-      (b, i) => `<div class="book">
-  <div class="cover" style="background:linear-gradient(135deg, ${COVERS[i % COVERS.length]}, #0f1e33)">
-    <div class="cover-top">${esc(config.site.name)}</div>
-    <div class="cover-title">${esc(b.title)}</div>
-    ${b.assamese ? `<div class="cover-as">${esc(b.assamese)}</div>` : ''}
-    <div class="cover-rule"></div>
-    <div class="cover-tag">${esc(b.tagline || 'Complete guide')}</div>
-  </div>
+      (b) => `<div class="book">
+${coverHtml(b, config.site.name)}
   <div class="book-stats"><span><b>${n(b.chapters)}</b> chapters</span><span><b>${n(b.tests)}</b> tests</span><span><b>${n(b.questions)}</b> questions</span></div>
 </div>`
     )
     .join('\n');
 }
 
+// Counts on the page are shown as "5,600+", "170+", "70+": they keep growing, so a rounded
+// floor stays true for longer and reads more honestly than an exact "5,658".
+function plus(x) {
+  x = Number(x || 0);
+  const step = x >= 1000 ? 100 : x >= 100 ? 10 : x >= 30 ? 5 : 1;
+  const r = Math.floor(x / step) * step;
+  return r < x ? `${n(r)}+` : n(r);
+}
+
 async function values() {
   const { books, totals, exams } = await catalog();
   const s = config.site;
   const phoneDigits = s.contactPhone.replace(/\D/g, '');
-  const round = (x) => (x >= 1000 ? Math.floor(x / 100) * 100 : x); // "5,600+" reads more honestly than an exact "5,658+"
+  const round = (x) => (x >= 1000 ? Math.floor(x / 100) * 100 : x);
   return {
     SITE_NAME: esc(s.name),
     SITE_URL: esc(s.url),
+    LOGO_URL: esc(`${String(s.url || '').replace(/\/+$/, '')}/site/logo-512.png`),
     PRICE: esc(s.priceInr),
-    QUESTIONS: n(round(totals.questions)),
-    CHAPTERS: n(totals.chapters),
-    TESTS: n(totals.tests),
+    // Free offer (admin → Settings). PRICE_TAG shows the price struck through while it's free.
+    FREE: s.free.active,
+    FREE_UNTIL: esc(s.free.label || 'further notice'),
+    FREE_UNTIL_SHORT: esc(s.free.short || ''),
+    PRICE_TAG: s.free.active ? `<s class="was">₹${esc(s.priceInr)}</s> Free` : `₹${esc(s.priceInr)}`,
+    QUESTIONS: plus(totals.questions),
+    CHAPTERS: plus(totals.chapters),
+    TESTS: plus(totals.tests),
     BOOKS_COUNT: n(totals.books),
     BOOK_NAMES: esc(books.map((b) => b.title).join(', ')),
-    EXAM_ADRE3: n(exams.adre3),
-    EXAM_ADRE4: n(exams.adre4),
-    EXAM_APC: n(exams.apc),
-    EXAM_APSI: n(exams.apsi),
-    EXAM_SSC: n(exams.ssc),
+    EXAM_ADRE3: plus(exams.adre3),
+    EXAM_ADRE4: plus(exams.adre4),
+    EXAM_APC: plus(exams.apc),
+    EXAM_APSI: plus(exams.apsi),
+    EXAM_SSC: plus(exams.ssc),
     BOOK_CARDS: bookCards(books),
     CONTACT_EMAIL: esc(s.contactEmail),
     CONTACT_PHONE: esc(s.contactPhone),
@@ -71,6 +80,7 @@ async function values() {
     SITE_JSON: JSON.stringify({
       name: s.name,
       price: s.priceInr,
+      free: s.free.active ? { until: s.free.label } : null,
       questions: round(totals.questions),
       exams: EXAMS,
       paymentsReady: razorpay.ready(),
@@ -79,7 +89,12 @@ async function values() {
   };
 }
 
-const fill = (tpl, v) => tpl.replace(/\{\{([A-Z0-9_]+)\}\}/g, (m, k) => (k in v ? v[k] : m));
+// {{KEY}} inserts a value. {{#KEY}}…{{/KEY}} keeps its content only when KEY is truthy,
+// {{^KEY}}…{{/KEY}} only when it's falsy (used for the free-registration offer).
+const fill = (tpl, v) =>
+  tpl
+    .replace(/\{\{([#^])([A-Z0-9_]+)\}\}([\s\S]*?)\{\{\/\2\}\}/g, (m, kind, k, body) => ((kind === '#') === Boolean(v[k]) ? body : ''))
+    .replace(/\{\{([A-Z0-9_]+)\}\}/g, (m, k) => (k in v ? (typeof v[k] === 'boolean' ? '' : v[k]) : m));
 const read = (f) => fs.readFileSync(path.join(DIR, f), 'utf8');
 
 function landing() {

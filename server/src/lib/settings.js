@@ -15,6 +15,10 @@ const DEFAULTS = () => ({
   businessName: env.BUSINESS_NAME || '',
   businessAddress: env.BUSINESS_ADDRESS || '',
   deliveryHours: Number(env.LOGIN_DELIVERY_HOURS) || 24,
+  // Free registration offer: while on (and until the end of freeUntil, India time), the website
+  // takes registrations without payment. Empty date = free until switched off.
+  freeEnabled: env.FREE_ENABLED === 'true',
+  freeUntil: env.FREE_UNTIL || '', // YYYY-MM-DD
   razorpayKeyId: env.RAZORPAY_KEY_ID || '',
   razorpayKeySecret: env.RAZORPAY_KEY_SECRET || '',
   razorpayWebhookSecret: env.RAZORPAY_WEBHOOK_SECRET || '',
@@ -98,6 +102,23 @@ async function save(patch) {
   await load();
 }
 
+// Is registration free right now? The offer ends at the end of freeUntil in India time (IST, UTC+5:30).
+function offer() {
+  const s = all();
+  const until = /^\d{4}-\d{2}-\d{2}$/.test(String(s.freeUntil || '')) ? s.freeUntil : '';
+  const endsAt = until ? new Date(`${until}T23:59:59.999+05:30`) : null;
+  const active = Boolean(s.freeEnabled) && (!endsAt || Date.now() <= endsAt.getTime());
+  const fmt = (opts) => (endsAt ? endsAt.toLocaleDateString('en-IN', { timeZone: 'Asia/Kolkata', ...opts }) : '');
+  return {
+    active,
+    enabled: Boolean(s.freeEnabled),
+    until,
+    endsAt,
+    label: fmt({ day: 'numeric', month: 'long', year: 'numeric' }), // "31 January 2027"
+    short: fmt({ day: 'numeric', month: 'short' }), // "31 Jan"
+  };
+}
+
 const site = () => {
   const s = all();
   return {
@@ -110,6 +131,7 @@ const site = () => {
     businessName: s.businessName,
     businessAddress: s.businessAddress,
     deliveryHours: Number(s.deliveryHours) || 24,
+    free: offer(),
   };
 };
 
@@ -136,4 +158,4 @@ const email = () => {
   };
 };
 
-module.exports = { load, all, sources, save, site, razorpay, email, DEFAULTS, SECRETS };
+module.exports = { load, all, sources, save, site, offer, razorpay, email, DEFAULTS, SECRETS };

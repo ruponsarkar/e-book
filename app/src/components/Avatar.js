@@ -49,7 +49,14 @@ export async function chooseAndUploadAvatar({ camera = false } = {}) {
     return undefined;
   }
   const opts = { mediaTypes: ['images'], allowsEditing: true, aspect: [1, 1], quality: 1 };
-  const res = camera ? await ImagePicker.launchCameraAsync(opts) : await ImagePicker.launchImageLibraryAsync(opts);
+  let res;
+  try {
+    res = camera ? await ImagePicker.launchCameraAsync(opts) : await ImagePicker.launchImageLibraryAsync(opts);
+  } catch {
+    // e.g. a tablet or Chromebook without a camera
+    Alert.alert(camera ? 'Camera not available' : 'Could not open your photos', camera ? 'Choose a photo from your gallery instead.' : 'Please try again.');
+    return undefined;
+  }
   if (res.canceled || !res.assets?.[0]) return undefined;
   const a = res.assets[0];
 

@@ -90,7 +90,13 @@ export default function ChatScreen({ navigation }) {
         return Alert.alert('Permission needed', 'Allow camera access in your phone settings to take a photo.');
       }
       const opts = { mediaTypes: ['images'], quality: 1, allowsEditing: true };
-      const res = camera ? await ImagePicker.launchCameraAsync(opts) : await ImagePicker.launchImageLibraryAsync(opts);
+      let res;
+      try {
+        res = camera ? await ImagePicker.launchCameraAsync(opts) : await ImagePicker.launchImageLibraryAsync(opts);
+      } catch {
+        // e.g. a tablet or Chromebook without a camera
+        return Alert.alert(camera ? 'Camera not available' : 'Could not open your photos', camera ? 'Choose a photo from your gallery instead.' : 'Please try again.');
+      }
       if (!res.canceled && res.assets?.[0]) {
         const a = res.assets[0];
         setPhoto({ uri: a.uri, width: a.width, height: a.height });

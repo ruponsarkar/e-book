@@ -25,5 +25,10 @@ fs.mkdirSync(dist, { recursive: true });
 const out = path.join(dist, `ExamBook-${version}-API36-${stamp}.aab`);
 fs.copyFileSync(built, out);
 
+// R8 obfuscates release builds; keep its mapping so crash reports can be decoded
+// (the .aab also carries it, and Play Console uses that copy automatically).
+const mapping = path.join(android, 'app/build/outputs/mapping/release/mapping.txt');
+if (fs.existsSync(mapping)) fs.copyFileSync(mapping, out.replace(/\.(aab|apk)$/, '-mapping.txt'));
+
 const mb = (fs.statSync(out).size / 1024 / 1024).toFixed(1);
 console.log(`\n✔ Ready for Play Console: ${out} (${mb} MB)`);

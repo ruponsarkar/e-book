@@ -33,28 +33,41 @@ const rows = (pairs) =>
 function studentPaid(reg) {
   const s = config.site;
   const first = reg.name.split(' ')[0];
-  const subject = `Payment received: welcome to ${s.name}!`;
+  const free = reg.paidVia === 'free';
+  const what = free ? 'registration' : 'payment';
+  const subject = free ? `Registration received: welcome to ${s.name}!` : `Payment received: welcome to ${s.name}!`;
   const html = layout({
     title: `Thank you, ${esc(first)}! 🎉`,
-    body: `<p style="font-size:15px;line-height:1.6">We have received your payment for <b>${esc(s.name)}</b>. Your user ID, password and the Play Store link will be sent to your WhatsApp number <b>+91 ${esc(reg.phone)}</b> and to this email <b>within ${esc(s.deliveryHours)} hours</b>.</p>
-${rows([
-  ['Name', reg.name],
-  ['Amount paid', rupees(reg.amount)],
-  ['Payment ID', reg.paymentId],
-  ['Paid on', when(reg.paidAt)],
-])}
-<p style="font-size:14px;line-height:1.6;color:#4a4030">Please keep this email as your receipt. If you don't receive your login in time, reply to this email${s.contactPhone ? ` or message us on WhatsApp at ${esc(s.contactPhone)}` : ''} with your payment ID.</p>`,
+    body: `<p style="font-size:15px;line-height:1.6">We have received your ${what} for <b>${esc(s.name)}</b>. Your user ID, password and the Play Store link will be sent to your WhatsApp number <b>+91 ${esc(reg.phone)}</b> and to this email <b>within ${esc(s.deliveryHours)} hours</b>.</p>
+${rows(
+  free
+    ? [
+        ['Name', reg.name],
+        ['Amount', 'Free (no payment needed)'],
+        ['Registered on', when(reg.paidAt)],
+      ]
+    : [
+        ['Name', reg.name],
+        ['Amount paid', rupees(reg.amount)],
+        ['Payment ID', reg.paymentId],
+        ['Paid on', when(reg.paidAt)],
+      ]
+)}
+<p style="font-size:14px;line-height:1.6;color:#4a4030">Please keep this email${free ? '' : ' as your receipt'}. If you don't receive your login in time, reply to this email${s.contactPhone ? ` or message us on WhatsApp at ${esc(s.contactPhone)}` : ''}${free ? '' : ' with your payment ID'}.</p>`,
   });
-  const text = `Thank you, ${first}!\n\nWe have received your payment for ${s.name}. Your login and the Play Store link will be sent to +91 ${reg.phone} on WhatsApp and to this email within ${s.deliveryHours} hours.\n\nAmount: ${rupees(reg.amount)}\nPayment ID: ${reg.paymentId}\nPaid on: ${when(reg.paidAt)}\n\nIf you don't receive your login in time, reply to this email with your payment ID.`;
+  const text = free
+    ? `Thank you, ${first}!\n\nWe have received your registration for ${s.name}. Your login and the Play Store link will be sent to +91 ${reg.phone} on WhatsApp and to this email within ${s.deliveryHours} hours.\n\nAmount: Free (no payment needed)\nRegistered on: ${when(reg.paidAt)}\n\nIf you don't receive your login in time, reply to this email.`
+    : `Thank you, ${first}!\n\nWe have received your payment for ${s.name}. Your login and the Play Store link will be sent to +91 ${reg.phone} on WhatsApp and to this email within ${s.deliveryHours} hours.\n\nAmount: ${rupees(reg.amount)}\nPayment ID: ${reg.paymentId}\nPaid on: ${when(reg.paidAt)}\n\nIf you don't receive your login in time, reply to this email with your payment ID.`;
   return { to: reg.email, subject, html, text, replyTo: s.contactEmail || undefined };
 }
 
 function adminPaid(reg, to) {
   const s = config.site;
   const panel = s.url ? `${s.url}/panel/#/registrations` : '';
-  const subject = `New registration: ${reg.name} paid ${rupees(reg.amount)}`;
+  const free = reg.paidVia === 'free';
+  const subject = free ? `New free registration: ${reg.name}` : `New registration: ${reg.name} paid ${rupees(reg.amount)}`;
   const html = layout({
-    title: 'New paid registration',
+    title: free ? 'New free registration' : 'New paid registration',
     body: `<p style="font-size:15px">Create the account and send the login${s.deliveryHours ? ` within ${esc(s.deliveryHours)} hours` : ''}.</p>
 ${rows([
   ['Name', reg.name],
@@ -62,16 +75,16 @@ ${rows([
   ['Email', reg.email],
   ['District', reg.district],
   ['Preparing for', reg.exams.join(', ')],
-  ['Amount', rupees(reg.amount)],
-  ['Method', reg.method],
+  ['Amount', free ? 'Free (offer)' : rupees(reg.amount)],
+  ['Method', free ? '' : reg.method],
   ['Payment ID', reg.paymentId],
   ['Recorded via', reg.paidVia],
   ['Paid on', when(reg.paidAt)],
 ])}
 ${panel ? `<p><a href="${esc(panel)}" style="display:inline-block;background:#1f3a5f;color:#fff;text-decoration:none;padding:12px 20px;border-radius:999px;font-weight:bold">Open Registrations</a></p>` : ''}`,
-    footer: 'Sent by your website because a student paid. Change who gets these in the admin panel → Settings → Email.',
+    footer: `Sent by your website because a student ${free ? 'registered' : 'paid'}. Change who gets these in the admin panel → Settings → Email.`,
   });
-  const text = `New paid registration\n\nName: ${reg.name}\nMobile: +91 ${reg.phone}\nEmail: ${reg.email}\nDistrict: ${reg.district || '-'}\nPreparing for: ${reg.exams.join(', ') || '-'}\nAmount: ${rupees(reg.amount)}\nPayment ID: ${reg.paymentId}\n${panel ? `\n${panel}` : ''}`;
+  const text = `New ${free ? 'free' : 'paid'} registration\n\nName: ${reg.name}\nMobile: +91 ${reg.phone}\nEmail: ${reg.email}\nDistrict: ${reg.district || '-'}\nPreparing for: ${reg.exams.join(', ') || '-'}\nAmount: ${free ? 'Free (offer)' : rupees(reg.amount)}\n${free ? '' : `Payment ID: ${reg.paymentId}\n`}${panel ? `\n${panel}` : ''}`;
   return { to, subject, html, text, replyTo: reg.email };
 }
 
