@@ -1,5 +1,5 @@
 // Builds a standalone APK (app code included, no Metro needed) to share with testers.
-// Usage: npm run apk      → app/dist/ExamBooks-<version>-<date>.apk
+// Usage: npm run apk      → app/dist/ExamBook-<version>-<date>.apk
 const { execSync } = require('child_process');
 const fs = require('fs');
 const path = require('path');
@@ -24,7 +24,7 @@ const built = path.join(android, 'app/build/outputs/apk/release/app-release.apk'
 const stamp = new Date().toISOString().slice(0, 16).replace('T', '-').replace(':', '');
 const dist = path.join(root, 'dist');
 fs.mkdirSync(dist, { recursive: true });
-const out = path.join(dist, `ExamBooks-${version}-${stamp}.apk`);
+const out = path.join(dist, `ExamBook-${version}-${stamp}.apk`);
 fs.copyFileSync(built, out);
 
 const mb = (fs.statSync(out).size / 1024 / 1024).toFixed(1);

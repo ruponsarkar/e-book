@@ -18,8 +18,8 @@ Competitive Examination Series — India & Assam · Syllabus-subject book: Gener
 | --- | --- |
 | Edition | First edition, working draft v0.1 |
 | Facts verified as of | 18 November 2026 (each chapter shows its own check date; current-affairs chapters show their coverage period) |
-| Publisher | Exam Books Publisher |
-| Copyright | © 2026 Exam Books. All rights reserved. |
+| Publisher | ExamBook Publisher |
+| Copyright | © 2026 ExamBook. All rights reserved. |
 
 **Disclaimer.** Facts such as office-holders, records and award winners change. Each fact carries its check date; confirm anything older than three months before the exam.\
 **দায়বদ্ধতা।** পদাধিকাৰী, অভিলেখ আৰু বঁটা বিজয়ীৰ দৰে তথ্য সলনি হয়। প্ৰতিটো তথ্যত পৰীক্ষা কৰাৰ তাৰিখ দিয়া আছে; তিনি মাহতকৈ পুৰণি তথ্য পৰীক্ষাৰ আগতে মিলাই চাওক।

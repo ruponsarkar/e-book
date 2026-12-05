@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "Exam Books",
+    "name": "ExamBook",
     "slug": "exam-books",
     "version": "1.0.0",
     "newArchEnabled": false,
@@ -45,7 +45,15 @@
       ],
       "expo-font",
       "expo-secure-store",
-      "./plugins/withAndroidReleaseSigning"
+      "./plugins/withAndroidReleaseSigning",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow ExamBook to choose a photo for the community chat or your profile picture.",
+          "cameraPermission": "Allow ExamBook to take a photo for the community chat or your profile picture.",
+          "microphonePermission": false
+        }
+      ]
     ],
     "web": {
       "favicon": "./assets/favicon.png"

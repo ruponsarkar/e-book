@@ -18,8 +18,8 @@ Competitive Examination Series — India & Assam · Book 7: Computer Knowledge
 | --- | --- |
 | Edition | First edition, working draft v0.1 |
 | Facts verified as of | 19 November 2026 (each chapter shows its own check date) |
-| Publisher | Exam Books Publisher |
-| Copyright | © 2026 Exam Books. All rights reserved. |
+| Publisher | ExamBook Publisher |
+| Copyright | © 2026 ExamBook. All rights reserved. |
 
 **Disclaimer.** Software menus and shortcuts can differ between versions; this book follows current Microsoft Office and Windows. Figures such as UPI volumes change every month; confirm them before the exam.\
 **দায়বদ্ধতা।** ছফ্টৱেৰৰ সংস্কৰণ অনুসৰি মেনু আৰু শ্বৰ্টকাট বেলেগ হ'ব পাৰে; এই কিতাপে বৰ্তমানৰ মাইক্ৰ'ছফ্ট অফিচ আৰু উইণ্ড'জ অনুসৰণ কৰিছে। UPI-ৰ লেনদেনৰ দৰে তথ্য প্ৰতিমাহে সলনি হয়; পৰীক্ষাৰ আগতে মিলাই চাওক।
