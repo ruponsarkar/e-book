@@ -27,6 +27,10 @@ router.get('/info', async (req, res) => {
     price: config.site.priceInr,
     paymentsReady: razorpay.ready(),
     deliveryHours: config.site.deliveryHours,
+    // Already shown on the public website; the app's login screen uses them for help links.
+    contactEmail: config.site.contactEmail,
+    contactPhone: config.site.contactPhone,
+    url: config.site.url,
     exams: EXAMS,
     books,
     totals,
