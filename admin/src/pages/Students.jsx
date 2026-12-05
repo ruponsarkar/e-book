@@ -118,7 +118,7 @@ function AddStudent({ books, onClose, onDone }) {
   };
 
   if (created) {
-    const text = `Exam Books login\nEmail: ${created.email}\nPassword: ${form.password}`;
+    const text = `ExamBook login\nEmail: ${created.email}\nPassword: ${form.password}`;
     return (
       <Modal title="Student added" onClose={() => onDone(created)}>
         <p>Send these login details to the student. The password won’t be shown again.</p>

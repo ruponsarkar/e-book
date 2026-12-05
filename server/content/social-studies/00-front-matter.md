@@ -18,8 +18,8 @@ Competitive Examination Series — India & Assam · Syllabus-subject book: Socia
 | --- | --- |
 | Edition | First edition, working draft v0.1 |
 | Facts verified as of | 18 November 2026 (each chapter shows its own check date) |
-| Publisher | Exam Books Publisher |
-| Copyright | © 2026 Exam Books. All rights reserved. No part of this book may be reproduced without written permission. |
+| Publisher | ExamBook Publisher |
+| Copyright | © 2026 ExamBook. All rights reserved. No part of this book may be reproduced without written permission. |
 
 **Disclaimer.** Every fact is checked against the sources listed at the end of its chapter. Exam patterns are set by SLRC, Assam and can change; confirm with the latest official notification. Report errors by question ID.\
 **দায়বদ্ধতা।** প্ৰতিটো তথ্য অধ্যায়ৰ শেষত দিয়া উৎসৰ সৈতে মিলাই চোৱা হৈছে। পৰীক্ষাৰ আৰ্হি SLRC, অসমে নিৰ্ধাৰণ কৰে আৰু সলনি হ'ব পাৰে; শেহতীয়া চৰকাৰী জাননী চাই লওক। ভুল পালে প্ৰশ্নৰ ID উল্লেখ কৰি জনাওক।

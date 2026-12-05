@@ -88,7 +88,7 @@ export default function QueryScreen({ route, navigation }) {
         </View>
         {q.messages.map((m, i) => (
           <View key={i} style={[styles.bubble, m.from === 'admin' ? styles.admin : styles.me]}>
-            {m.from === 'admin' ? <Text style={styles.from}>Exam Books team</Text> : null}
+            {m.from === 'admin' ? <Text style={styles.from}>ExamBook team</Text> : null}
             <Text style={[styles.text, m.from === 'student' && { color: '#fff' }]}>{m.text}</Text>
             <Text style={[styles.time, m.from === 'student' && { color: '#c9d4e2' }]}>{when(m.at)}</Text>
           </View>

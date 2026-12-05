@@ -235,7 +235,7 @@ function ResetPassword({ id, email, onClose, onDone }) {
   const [pw, setPw] = useState(randomPassword());
   const [done, setDone] = useState(false);
   const [run, busy] = useAction();
-  const text = `Exam Books login\nEmail: ${email}\nPassword: ${pw}`;
+  const text = `ExamBook login\nEmail: ${email}\nPassword: ${pw}`;
   const save = async (e) => {
     e.preventDefault();
     const r = await run(() => api(`/admin/users/${id}`, { method: 'PATCH', body: { password: pw } }), 'Password changed');

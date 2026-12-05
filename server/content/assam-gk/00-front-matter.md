@@ -16,8 +16,8 @@ Book 1 of the Competitive Examination Series — India & Assam
 | --- | --- |
 | Edition | First edition, working draft v0.1 |
 | Facts verified as of | 19 November 2026 (each chapter shows its own check date) |
-| Publisher | Exam Books Publisher |
-| Copyright | © 2026 Exam Books. All rights reserved. No part of this book may be reproduced without written permission. |
+| Publisher | ExamBook Publisher |
+| Copyright | © 2026 ExamBook. All rights reserved. No part of this book may be reproduced without written permission. |
 
 **Disclaimer.** Every fact has been checked against the sources cited at the end of its chapter. Exam patterns are set by SLRC and SLPRB and can change; always confirm with the latest official notification. Report errors by question ID; corrections are published on the errata page.
 

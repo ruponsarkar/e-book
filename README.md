@@ -1,4 +1,4 @@
-# Exam Books — protected e-book app
+# ExamBook — protected e-book app
 
 Two parts:
 

@@ -6,7 +6,7 @@ const Setting = require('../models/Setting');
 
 const env = process.env;
 const DEFAULTS = () => ({
-  name: env.SITE_NAME || 'Exam Books',
+  name: env.SITE_NAME || 'ExamBook',
   url: env.SITE_URL || '',
   priceInr: Number(env.PRICE_INR) || 199,
   playStoreUrl: env.PLAY_STORE_URL || '',

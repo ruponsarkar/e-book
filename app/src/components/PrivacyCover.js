@@ -14,7 +14,7 @@ export default function PrivacyCover() {
   if (!hidden) return null;
   return (
     <View style={styles.cover} pointerEvents="none">
-      <Text style={styles.text}>Exam Books</Text>
+      <Text style={styles.text}>ExamBook</Text>
     </View>
   );
 }

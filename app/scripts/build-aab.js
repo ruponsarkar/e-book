@@ -1,5 +1,5 @@
 // Builds a Play Store Android App Bundle signed with the configured upload key.
-// Usage: npm run aab → app/dist/ExamBooks-<version>-API36-<date>.aab
+// Usage: npm run aab → app/dist/ExamBook-<version>-API36-<date>.aab
 const { execSync } = require('child_process');
 const fs = require('fs');
 const path = require('path');
@@ -22,7 +22,7 @@ const built = path.join(android, 'app/build/outputs/bundle/release/app-release.a
 const stamp = new Date().toISOString().slice(0, 10);
 const dist = path.join(root, 'dist');
 fs.mkdirSync(dist, { recursive: true });
-const out = path.join(dist, `ExamBooks-${version}-API36-${stamp}.aab`);
+const out = path.join(dist, `ExamBook-${version}-API36-${stamp}.aab`);
 fs.copyFileSync(built, out);
 
 const mb = (fs.statSync(out).size / 1024 / 1024).toFixed(1);

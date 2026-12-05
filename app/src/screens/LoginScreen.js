@@ -25,7 +25,7 @@ export default function LoginScreen() {
   return (
     <KeyboardScreen style={styles.wrap}>
       <View style={styles.card}>
-        <Text style={styles.title}>Exam Books</Text>
+        <Text style={styles.title}>ExamBook</Text>
         <Text style={styles.subtitle}>Assam & India competitive exam series</Text>
         <TextInput
           style={styles.input}

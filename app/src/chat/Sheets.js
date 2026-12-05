@@ -70,7 +70,7 @@ export function ProfileSheet({ userId, me, onClose, onOpenMessage }) {
             </View>
             <Text style={styles.sub}>
               {userId === me ? 'This is you · ' : ''}
-              {team ? 'Exam Books team' : 'Student'} · joined {since(profile.joined)}
+              {team ? 'ExamBook team' : 'Student'} · joined {since(profile.joined)}
             </Text>
             {profile.online ? (
               <View style={styles.onlinePill}>

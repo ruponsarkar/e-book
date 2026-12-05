@@ -28,7 +28,7 @@ export default function Login({ onDone, notice }) {
         <div className="brand big">
           <div className="brand-mark">EB</div>
           <div>
-            <div className="brand-name">Exam Books</div>
+            <div className="brand-name">ExamBook</div>
             <div className="brand-sub">Admin panel</div>
           </div>
         </div>
