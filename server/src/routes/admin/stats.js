@@ -46,7 +46,26 @@ module.exports = (router) => {
       Activity.find().sort({ at: -1 }).limit(12).lean(),
     ]);
 
+    const Subscription = require('../../models/Subscription');
+    const { PaperAttempt } = require('../../models/Paper');
+    const { Team } = require('../../models/Team');
+    const Challenge = require('../../models/Challenge');
+    const [premiumMembers, signupsToday, signupsWeek, salesToday, revenue30, mocksToday, teams, challengesOpen] = await Promise.all([
+      User.countDocuments({ ...students, premiumUntil: { $gt: new Date() } }),
+      User.countDocuments({ ...students, createdAt: { $gte: today } }),
+      User.countDocuments({ ...students, createdAt: { $gte: weekAgo } }),
+      Subscription.countDocuments({ status: 'paid', via: 'razorpay', paidAt: { $gte: today } }),
+      Subscription.aggregate([{ $match: { status: 'paid', via: 'razorpay', paidAt: { $gte: daysAgo(29) } } }, { $group: { _id: null, sum: { $sum: '$amount' } } }]),
+      PaperAttempt.countDocuments({ status: 'submitted', submittedAt: { $gte: today } }),
+      Team.countDocuments({ disbanded: false }),
+      Challenge.countDocuments({ status: { $in: ['pending', 'active'] } }),
+    ]);
     res.json({
+      premium: { members: premiumMembers, salesToday, revenue30: (revenue30[0]?.sum || 0) / 100 },
+      signups: { today: signupsToday, week: signupsWeek },
+      mocksToday,
+      teams,
+      challengesOpen,
       students: { total, disabled, activeToday, activeWeek },
       openQueries,
       testsToday,

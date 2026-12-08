@@ -19,6 +19,7 @@ router.get('/', async (req, res) => {
       body: n.body,
       kind: n.kind,
       queryId: n.queryId,
+      link: n.link || null,
       createdAt: n.createdAt,
       read: read.has(String(n._id)),
     })),

@@ -8,7 +8,7 @@ const mongoose = require('mongoose');
 const ChatMessage = require('../models/ChatMessage');
 const User = require('../models/User');
 const { requireAuth } = require('../middleware/auth');
-const { serialize, displayName, onlineUserIds, UPLOAD_DIR, FILE_RE } = require('../lib/chat');
+const { serialize, displayName, onlineUserIds, canUseRoom, ROOM, UPLOAD_DIR, FILE_RE } = require('../lib/chat');
 
 const router = express.Router();
 const wrap = (fn) => (req, res, next) => Promise.resolve(fn(req, res, next)).catch(next);
@@ -35,12 +35,14 @@ router.get('/messages', wrap(async (req, res) => {
   const limit = Math.min(60, Math.max(1, Number(req.query.limit) || 40));
   const cursorId = req.query.before || req.query.after;
   const newer = Boolean(req.query.after);
-  let filter = {};
+  const room = String(req.query.room || ROOM);
+  if (!(await canUseRoom(req.user, room))) return res.status(403).json({ code: 'FORBIDDEN', message: 'You are not a member of this team.' });
+  let filter = { room };
   if (cursorId) {
     const ref = await ChatMessage.findById(cursorId).select('createdAt').lean().catch(() => null);
     if (!ref) return res.status(404).json({ code: 'NOT_FOUND', message: 'That message no longer exists.' });
     const op = newer ? '$gt' : '$lt';
-    filter = { $or: [{ createdAt: { [op]: ref.createdAt } }, { createdAt: ref.createdAt, _id: { [op]: ref._id } }] };
+    filter = { room, $or: [{ createdAt: { [op]: ref.createdAt } }, { createdAt: ref.createdAt, _id: { [op]: ref._id } }] };
   }
   const dir = newer ? 1 : -1;
   const rows = await ChatMessage.find(filter).sort({ createdAt: dir, _id: dir }).limit(limit + 1).lean();
@@ -53,8 +55,8 @@ router.get('/messages', wrap(async (req, res) => {
 
 // Who reacted to a message: [{ emoji, users: [{ id, name, role }] }]. Names only, never emails.
 router.get('/messages/:id/reactions', wrap(async (req, res) => {
-  const msg = await ChatMessage.findById(req.params.id).select('reactions deleted').lean().catch(() => null);
-  if (!msg || msg.deleted) return res.status(404).json({ code: 'NOT_FOUND', message: 'Message not found.' });
+  const msg = await ChatMessage.findById(req.params.id).select('reactions deleted room').lean().catch(() => null);
+  if (!msg || msg.deleted || !(await canUseRoom(req.user, msg.room || ROOM))) return res.status(404).json({ code: 'NOT_FOUND', message: 'Message not found.' });
   const ids = [...new Set(msg.reactions.flatMap((r) => r.users.map(String)))];
   const users = await User.find({ _id: { $in: ids } }).select('name role avatar').lean();
   const byId = new Map(users.map((u) => [String(u._id), { id: String(u._id), name: displayName(u), role: u.role, avatar: u.avatar ? `/avatars/${u.avatar}` : null }]));
@@ -72,7 +74,7 @@ router.get('/users/:id', wrap(async (req, res) => {
   const user = await User.findById(req.params.id).select('name role createdAt disabled avatar').lean();
   if (!user) return res.status(404).json({ code: 'NOT_FOUND', message: 'This account no longer exists.' });
   const uid = user._id;
-  const live = { user: uid, deleted: false };
+  const live = { user: uid, deleted: false, room: ROOM };
   const [messages, doubts, repliedTo, reactions, recentDoubts] = await Promise.all([
     ChatMessage.countDocuments(live),
     ChatMessage.countDocuments({ ...live, doubt: true }),

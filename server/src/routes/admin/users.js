@@ -24,6 +24,12 @@ function row(u, extra = {}) {
     lastSeenAt: u.lastSeenAt,
     device: u.activeSession ? [u.activeSession.deviceName, u.activeSession.platform].filter(Boolean).join(' · ') : '',
     signedIn: Boolean(u.activeSession),
+    phone: u.phone || '',
+    exam: u.exam || '',
+    source: u.source || 'admin',
+    premiumUntil: u.premiumUntil || null,
+    premiumPlan: u.premiumPlan || '',
+    premium: Boolean(u.premiumUntil && new Date(u.premiumUntil) > new Date()),
     ...extra,
   };
 }
@@ -134,6 +140,20 @@ module.exports = (router) => {
         opens: r.opens,
         last: r.last,
       })),
+      premiumHistory: (await require('../../models/Subscription').find({ user: uid }).sort({ createdAt: -1 }).limit(30).lean()).map(require('../../lib/subscriptions').row),
+      teams: (await require('../../models/Team').Team.find({ 'members.user': uid, disbanded: false }).select('name members stats').lean()).map((t) => ({
+        id: String(t._id),
+        name: t.name,
+        role: t.members.find((m) => String(m.user) === String(uid))?.role,
+        size: t.members.length,
+        stats: t.stats,
+      })),
+      mockTests: await (async () => {
+        const { PaperAttempt, Paper } = require('../../models/Paper');
+        const rows = await PaperAttempt.find({ user: uid, status: 'submitted' }).sort({ submittedAt: -1 }).limit(30).lean();
+        const titles = new Map((await Paper.find({ _id: { $in: rows.map((r) => r.paper) } }).select('title kind').lean()).map((p) => [String(p._id), p]));
+        return rows.map((a) => ({ id: String(a._id), paper: String(a.paper), title: titles.get(String(a.paper))?.title || 'Test', kind: titles.get(String(a.paper))?.kind || a.kind, marks: a.marks, total: a.total, correct: a.correct, wrong: a.wrong, percent: a.percent, seconds: a.seconds, submittedAt: a.submittedAt }));
+      })(),
       tests: tests.map((t) => ({
         id: t._id,
         bookTitle: books.get(t.bookSlug) || t.bookSlug,
@@ -198,7 +218,12 @@ module.exports = (router) => {
     const user = await User.findById(req.params.id).catch(() => null);
     if (!user) return bad(res, 'User not found.', 404);
     const userId = user._id;
+    const { PaperAttempt } = require('../../models/Paper');
+    const { Team, TeamRequest } = require('../../models/Team');
+    await Team.updateMany({ 'members.user': userId }, { $pull: { members: { user: userId } } });
     await Promise.all([
+      PaperAttempt.deleteMany({ user: userId }),
+      TeamRequest.deleteMany({ $or: [{ user: userId }, { by: userId }] }),
       Activity.deleteMany({ userId }),
       TestAttempt.deleteMany({ userId }),
       Query.deleteMany({ userId }),

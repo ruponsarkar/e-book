@@ -3,7 +3,7 @@ import { api } from '../api';
 import { dateTime, describe, EVENT_LABEL } from '../format';
 import { Badge, Empty, Loading, Page, useLoad } from '../ui';
 
-const KIND = { login: 'green', logout: 'grey', session: 'blue', read: 'gold', test_submit: 'blue', query: 'red', screenshot: 'red' };
+const KIND = { login: 'green', logout: 'grey', session: 'blue', read: 'gold', test_submit: 'blue', query: 'red', screenshot: 'red', signup: 'green', test_start: 'gold' };
 
 export default function Activity() {
   const users = useLoad('/admin/users');

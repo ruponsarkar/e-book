@@ -11,7 +11,7 @@ import {
   TextInput,
   View,
 } from 'react-native';
-import KeyboardScreen from '../components/KeyboardScreen';
+import { KeyboardScrollView } from '../components/KeyboardScreen';
 import { useFocusEffect } from '@react-navigation/native';
 import Constants from 'expo-constants';
 import { Ionicons } from '@expo/vector-icons';
@@ -93,8 +93,9 @@ export default function HelpScreen({ navigation, route }) {
   };
 
   return (
-    <KeyboardScreen style={{ backgroundColor: PAPER }}>
-      <ScrollView
+    <KeyboardScrollView
+        style={{ backgroundColor: PAPER }}
+        safeBottom
         contentContainerStyle={styles.content}
         keyboardShouldPersistTaps="handled"
         refreshControl={
@@ -189,8 +190,7 @@ export default function HelpScreen({ navigation, route }) {
             </Pressable>
           );
         })}
-      </ScrollView>
-    </KeyboardScreen>
+    </KeyboardScrollView>
   );
 }
 

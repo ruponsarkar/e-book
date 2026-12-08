@@ -230,3 +230,7 @@ td > .badge:first-child { margin-left: 0; }
 .settings .field-label .badge { margin-left: 0; text-transform: none; }
 .ok-text { color: var(--green); font-weight: 600; }
 @media (max-width: 760px) { .settings-grid { grid-template-columns: 1fr; } }
+
+/* teams */
+.dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; vertical-align: middle; margin-right: 4px; }
+a.badge { text-decoration: none; }

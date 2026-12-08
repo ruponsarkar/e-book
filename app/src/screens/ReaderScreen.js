@@ -16,6 +16,7 @@ import Watermark from '../components/Watermark';
 import { parseSection } from '../reader/parse';
 import { isMostlyBengali } from '../reader/Inline';
 import QuestionCard from '../reader/QuestionCard';
+import ShareSheet from '../chat/ShareSheet';
 import ReaderSettings from '../reader/ReaderSettings';
 import { FAMILIES, THEMES, useReaderPrefs } from '../reader/theme';
 import { ListenBar, ListenSheet, chosenVoice, useVoices } from '../reader/Listen';
@@ -228,6 +229,10 @@ export default function ReaderScreen({ route, navigation }) {
     [md, rules]
   );
 
+  // Share a question to the community or a team (Premium; the sheet offers the upgrade otherwise).
+  const [sharing, setSharing] = useState(null);
+  const onShare = useCallback((qid) => setSharing({ qid, source: routeTitle || '' }), [routeTitle]);
+
   const idx = sections.findIndex((s) => s.key === key);
   const prev = idx > 0 ? sections[idx - 1] : null;
   const next = idx >= 0 && idx < sections.length - 1 ? sections[idx + 1] : null;
@@ -427,6 +432,7 @@ export default function ReaderScreen({ route, navigation }) {
                   renderTable={renderTable}
                   speaking={speakingNum === b.num}
                   onListen={canListen ? listenFrom : undefined}
+                  onShare={mode !== 'test' || submitted ? onShare : undefined}
                 />
                 </View>
               );
@@ -535,12 +541,13 @@ export default function ReaderScreen({ route, navigation }) {
           onStart={startListening}
         />
       ) : null}
+      <ShareSheet share={sharing} onClose={() => setSharing(null)} navigation={navigation} />
     </View>
   );
 }
 
 // Re-parsing Markdown is the expensive part of a render; only redo it when the text or look changes.
-const MdBlock = memo(function MdBlock({ text, md, rules }) {
+export const MdBlock = memo(function MdBlock({ text, md, rules }) {
   return (
     <Markdown style={md} rules={rules}>
       {text}
@@ -640,7 +647,7 @@ function NavCard({ t, dir, s, onPress }) {
 }
 
 // Text cannot be long-pressed and copied. Assamese lines are set as the secondary language.
-function markdownRules(t) {
+export function markdownRules(t) {
   return {
     text: (node, children, parent, styles, inheritedStyles = {}) => (
       <Text
@@ -665,7 +672,7 @@ function markdownRules(t) {
   };
 }
 
-function markdownStyles(t, size, font) {
+export function markdownStyles(t, size, font) {
   const cell = { width: 170, flex: 0, padding: 10, borderColor: t.border };
   return {
     body: { fontFamily: font, fontSize: size, lineHeight: size * 1.65, color: t.text },

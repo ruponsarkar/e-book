@@ -60,6 +60,11 @@ app.use('/activity', require('./routes/activity'));
 app.use('/queries', require('./routes/queries'));
 app.use('/notifications', require('./routes/notifications'));
 app.use('/public', publicRoutes.router);
+app.use('/papers', require('./routes/papers'));
+app.use('/teams', require('./routes/teams').router);
+app.use('/challenges', require('./routes/challenges'));
+app.use('/premium', require('./routes/premium'));
+app.use('/pay', require('./routes/pay'));
 
 // Public website (landing page, policy pages) at /.
 app.use(require('./landing').landing());
@@ -81,6 +86,18 @@ mongoose
   .connect(config.mongoUri)
   .then(async () => {
     await require('./lib/settings').load();
+    await require('./lib/premium').load();
+    await require('./lib/exams').load();
+    // Messages from before team chats existed belong to the community chat.
+    await require('./models/ChatMessage').updateMany({ room: { $exists: false } }, { $set: { room: 'global' } });
+    require('./lib/bank').get().catch((e) => console.error('Question bank:', e.message)); // warm up
+    // Every minute: submit tests whose time ran out, expire and settle challenges.
+    const sweep = async () => {
+      await require('./lib/papers').sweep().catch((e) => console.error('sweep papers:', e.message));
+      await require('./lib/challenges').sweep().catch((e) => console.error('sweep challenges:', e.message));
+    };
+    setInterval(sweep, 60 * 1000).unref();
+    setTimeout(sweep, 5000).unref();
     const server = require('http').createServer(app);
     require('./lib/chat').attach(server); // live chat (Socket.IO) on the same port
     server.listen(config.port, () => console.log(`E-book API listening on port ${config.port}`));

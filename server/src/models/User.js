@@ -30,8 +30,20 @@ const userSchema = new mongoose.Schema(
     chatMuted: { type: Boolean, default: false },
     // Profile picture file name in uploads/avatars/ (256×256 JPEG), or null.
     avatar: { type: String, default: null },
+    phone: { type: String, default: '' },
+    // Exam the student is preparing for (an exam key from the admin's exam list), used to
+    // pick mock tests and auto-generated papers for them.
+    exam: { type: String, default: '' },
+    // How the account was made: 'app' (signed up in the app), 'admin' or 'website'.
+    source: { type: String, default: 'admin' },
+    // Premium: active while premiumUntil is in the future (see lib/premium.js).
+    premiumUntil: { type: Date, default: null },
+    premiumPlan: { type: String, default: '' },
   },
   { timestamps: true }
 );
+
+userSchema.index({ name: 1 });
+userSchema.index({ premiumUntil: 1 });
 
 module.exports = mongoose.model('User', userSchema);

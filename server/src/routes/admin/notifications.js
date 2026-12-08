@@ -6,7 +6,7 @@ const bad = (res, message, status = 400) => res.status(status).json({ code: 'BAD
 
 module.exports = (router) => {
   router.get('/notifications', async (req, res) => {
-    const rows = await Notification.find({ kind: 'message' }).sort({ createdAt: -1 }).limit(200).lean();
+    const rows = await Notification.find({ kind: 'message', auto: { $ne: true } }).sort({ createdAt: -1 }).limit(200).lean();
     const [reads, students] = await Promise.all([
       NotificationRead.aggregate([
         { $match: { notificationId: { $in: rows.map((r) => r._id) } } },

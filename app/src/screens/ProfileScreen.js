@@ -2,6 +2,7 @@ import React, { useCallback, useState } from 'react';
 import {
   ActivityIndicator,
   Alert,
+  Modal,
   Pressable,
   RefreshControl,
   ScrollView,
@@ -11,14 +12,17 @@ import {
   View,
 } from 'react-native';
 import { useFocusEffect } from '@react-navigation/native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import { api } from '../api';
 import { syncAll } from '../cache/sync';
 import { vault } from '../cache/vault';
 import OfflineBanner from '../components/OfflineBanner';
+import { KeyboardScrollView } from '../components/KeyboardScreen';
 import { useAuth } from '../auth/AuthContext';
 import Avatar, { chooseAndUploadAvatar, removeAvatar } from '../components/Avatar';
 import { GOLD, PAPER, SERIF, splitTitle } from '../components/BookCover';
+import { day as fmtDay, usePremium } from '../ui/kit';
 
 const INK = '#2a2418';
 const MUTED = '#8a7a5c';
@@ -91,7 +95,7 @@ export default function ProfileScreen({ navigation }) {
   const { user, stats, books, recent } = data;
 
   return (
-    <ScrollView
+    <KeyboardScrollView
       style={{ backgroundColor: PAPER }}
       contentContainerStyle={styles.content}
       refreshControl={<RefreshControl refreshing={refreshing} onRefresh={refresh} />}
@@ -109,6 +113,15 @@ export default function ProfileScreen({ navigation }) {
         <Stat label="Tests done" value={`${stats.papersDone}`} sub={`of ${stats.papersTotal}`} />
         <Stat label="Average" value={stats.average == null ? '—' : `${stats.average}%`} sub={`${stats.attempts} attempt${stats.attempts === 1 ? '' : 's'}`} />
         <Stat label="Best" value={stats.best == null ? '—' : `${stats.best}%`} sub={stats.inProgress ? `${stats.inProgress} in progress` : ' '} />
+      </View>
+
+      <PremiumCard onPress={() => navigation.navigate('Premium')} />
+
+      <SectionTitle>Mock tests & teams</SectionTitle>
+      <View style={styles.card}>
+        <ExamRow />
+        <LinkRow icon="trophy-outline" label="My test results" sub="Mock, live and challenge papers" onPress={() => navigation.navigate('History')} divider />
+        <LinkRow icon="people-outline" label="Teams & challenges" onPress={() => navigation.navigate('Home', { screen: 'Teams' })} divider />
       </View>
 
       <SectionTitle>Your books</SectionTitle>
@@ -222,7 +235,7 @@ export default function ProfileScreen({ navigation }) {
       >
         <Text style={styles.logoutText}>Log out</Text>
       </Pressable>
-    </ScrollView>
+    </KeyboardScrollView>
   );
 }
 
@@ -302,6 +315,7 @@ function SyncCard({ onProfile, onOnline }) {
 function Header({ user, onRenamed }) {
   const { user: me, updateUser } = useAuth();
   const [photoBusy, setPhotoBusy] = useState(false);
+  const [photoSheet, setPhotoSheet] = useState(false);
   const [editing, setEditing] = useState(false);
   const [name, setName] = useState(user.name || '');
   const [saving, setSaving] = useState(false);
@@ -320,8 +334,13 @@ function Header({ user, onRenamed }) {
   };
 
   // Change, take or remove the profile picture (shown next to your chat messages).
-  const changePhoto = () => {
-    const run = async (fn) => {
+  // A bottom sheet, not Alert.alert: Android alerts show at most 3 buttons, so with
+  // "Remove picture" the Cancel button was dropped and there was no way back.
+  const runPhoto = (fn) => {
+    setPhotoSheet(false);
+    // Let the sheet finish closing before the camera/gallery opens (iOS refuses to
+    // present it over a closing modal).
+    setTimeout(async () => {
       setPhotoBusy(true);
       try {
         const avatar = await fn();
@@ -331,18 +350,12 @@ function Header({ user, onRenamed }) {
       } finally {
         setPhotoBusy(false);
       }
-    };
-    Alert.alert('Profile picture', 'Shown next to your messages in the community chat.', [
-      { text: 'Take photo', onPress: () => run(() => chooseAndUploadAvatar({ camera: true })) },
-      { text: 'Choose from gallery', onPress: () => run(() => chooseAndUploadAvatar()) },
-      ...(me?.avatar ? [{ text: 'Remove picture', style: 'destructive', onPress: () => run(removeAvatar) }] : []),
-      { text: 'Cancel', style: 'cancel' },
-    ]);
+    }, 350);
   };
 
   return (
     <View style={styles.header}>
-      <Pressable onPress={changePhoto} disabled={photoBusy} style={styles.avatarRing} accessibilityLabel="Change profile picture">
+      <Pressable onPress={() => setPhotoSheet(true)} disabled={photoBusy} style={styles.avatarRing} accessibilityLabel="Change profile picture">
         <Avatar name={user.name || user.email} uri={me?.avatar} size={92} />
         {photoBusy ? (
           <View style={styles.avatarBusy}>
@@ -383,7 +396,41 @@ function Header({ user, onRenamed }) {
           <Text style={styles.roleText}>ADMIN</Text>
         </View>
       ) : null}
+      <PhotoSheet
+        visible={photoSheet}
+        hasPhoto={Boolean(me?.avatar)}
+        onClose={() => setPhotoSheet(false)}
+        onCamera={() => runPhoto(() => chooseAndUploadAvatar({ camera: true }))}
+        onGallery={() => runPhoto(() => chooseAndUploadAvatar())}
+        onRemove={() => runPhoto(removeAvatar)}
+      />
     </View>
+  );
+}
+
+function PhotoSheet({ visible, hasPhoto, onClose, onCamera, onGallery, onRemove }) {
+  const insets = useSafeAreaInsets();
+  const Row = ({ icon, label, onPress, danger }) => (
+    <Pressable onPress={onPress} style={({ pressed }) => [styles.sheetRow, pressed && styles.pressed]}>
+      <Ionicons name={icon} size={21} color={danger ? '#b3402f' : NAVY} style={{ width: 30 }} />
+      <Text style={[styles.sheetRowText, danger && { color: '#b3402f' }]}>{label}</Text>
+    </Pressable>
+  );
+  return (
+    <Modal visible={visible} transparent animationType="slide" onRequestClose={onClose}>
+      <Pressable style={styles.sheetScrim} onPress={onClose} />
+      <View style={[styles.sheet, { paddingBottom: 14 + insets.bottom }]}>
+        <View style={styles.sheetGrabber} />
+        <Text style={styles.sheetTitle}>Profile picture</Text>
+        <Text style={styles.sheetSub}>Shown next to your messages in the community chat.</Text>
+        <Row icon="camera-outline" label="Take photo" onPress={onCamera} />
+        <Row icon="images-outline" label="Choose from gallery" onPress={onGallery} />
+        {hasPhoto ? <Row icon="trash-outline" label="Remove picture" onPress={onRemove} danger /> : null}
+        <Pressable onPress={onClose} style={({ pressed }) => [styles.sheetCancel, pressed && styles.pressed]}>
+          <Text style={styles.sheetCancelText}>Cancel</Text>
+        </Pressable>
+      </View>
+    </Modal>
   );
 }
 
@@ -444,6 +491,71 @@ function ChangePassword() {
         </Pressable>
       </View>
     </View>
+  );
+}
+
+// Premium status at the top of the profile.
+function PremiumCard({ onPress }) {
+  const p = usePremium();
+  const own = p.via === 'plan' && p.until;
+  return (
+    <Pressable onPress={onPress} style={({ pressed }) => [styles.premium, p.active && styles.premiumOn, pressed && { opacity: 0.9 }]}>
+      <View style={styles.premiumStar}>
+        <Ionicons name="star" size={18} color={p.active ? '#162b47' : GOLD} />
+      </View>
+      <View style={{ flex: 1 }}>
+        <Text style={[styles.premiumTitle, p.active && { color: '#fff' }]}>
+          {p.via === 'admin' ? 'Premium (admin)' : own ? 'Premium' : p.via === 'promo' ? 'Premium — free offer' : 'Free plan'}
+        </Text>
+        <Text style={[styles.small, p.active && { color: '#c9d3e2' }]}>
+          {own ? `Active until ${fmtDay(p.until)}` : p.via === 'promo' && p.promo ? `Free for everyone until ${fmtDay(p.promo.until)}` : p.via === 'admin' ? 'Every feature unlocked' : 'Unlock mock & live tests, teams and challenges'}
+        </Text>
+      </View>
+      <Text style={[styles.chev, p.active && { color: GOLD }]}>›</Text>
+    </Pressable>
+  );
+}
+
+// The exam the student is preparing for (sets the mock tests on Home and challenge defaults).
+function ExamRow() {
+  const { user, updateUser } = useAuth();
+  const [open, setOpen] = useState(false);
+  const [exams, setExams] = useState(null);
+  const insets = useSafeAreaInsets();
+  const show = async () => {
+    setOpen(true);
+    if (!exams) api('/auth/signup-info').then((d) => setExams(d.exams || [])).catch(() => setExams([]));
+  };
+  const choose = async (key) => {
+    setOpen(false);
+    try {
+      await api('/papers/exam', { method: 'PATCH', body: { exam: key } });
+      updateUser({ exam: key });
+    } catch (e) {
+      Alert.alert('Not saved', e.message);
+    }
+  };
+  const current = user?.exam ? exams?.find((e) => e.key === user.exam)?.name || user.exam.toUpperCase() : 'Not chosen';
+  return (
+    <>
+      <LinkRow icon="school-outline" label="My exam" sub={current} onPress={show} />
+      <Modal visible={open} transparent animationType="slide" onRequestClose={() => setOpen(false)}>
+        <Pressable style={styles.sheetScrim} onPress={() => setOpen(false)} />
+        <View style={[styles.examSheet, { paddingBottom: 18 + insets.bottom }]}>
+          <Text style={styles.examSheetTitle}>Which exam are you preparing for?</Text>
+          {!exams ? <ActivityIndicator color={GOLD} style={{ margin: 20 }} /> : null}
+          {(exams || []).map((e) => (
+            <Pressable key={e.key} onPress={() => choose(e.key)} style={({ pressed }) => [styles.examOption, pressed && styles.pressed]}>
+              <Ionicons name={user?.exam === e.key ? 'radio-button-on' : 'radio-button-off'} size={20} color={NAVY} />
+              <Text style={styles.examOptionText}>{e.name}</Text>
+            </Pressable>
+          ))}
+          <Pressable onPress={() => setOpen(false)} style={styles.examCancel}>
+            <Text style={{ color: MUTED, fontWeight: '700', fontSize: 15 }}>Cancel</Text>
+          </Pressable>
+        </View>
+      </Modal>
+    </>
   );
 }
 
@@ -590,4 +702,24 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   logoutText: { color: '#b3402f', fontWeight: '800', fontSize: 15 },
+
+  sheetScrim: { flex: 1, backgroundColor: 'rgba(0,0,0,0.35)' },
+  sheet: { backgroundColor: '#fff', borderTopLeftRadius: 22, borderTopRightRadius: 22, paddingHorizontal: 18, paddingTop: 10 },
+  sheetGrabber: { alignSelf: 'center', width: 40, height: 4, borderRadius: 2, backgroundColor: LINE, marginBottom: 12 },
+  sheetTitle: { fontFamily: SERIF, fontSize: 20, fontWeight: '700', color: INK },
+  sheetSub: { color: MUTED, fontSize: 13, marginTop: 2, marginBottom: 8 },
+  sheetRow: { flexDirection: 'row', alignItems: 'center', paddingVertical: 14, paddingHorizontal: 4, borderRadius: 10 },
+  sheetRowText: { fontSize: 16, fontWeight: '600', color: INK },
+  sheetCancel: { marginTop: 8, borderWidth: 1, borderColor: LINE, borderRadius: 12, paddingVertical: 13, alignItems: 'center' },
+  sheetCancelText: { fontSize: 15, fontWeight: '800', color: NAVY },
+  premium: { flexDirection: 'row', alignItems: 'center', backgroundColor: CARD, borderWidth: 1, borderColor: GOLD, borderRadius: 16, padding: 14, marginTop: 16 },
+  premiumOn: { backgroundColor: NAVY, borderColor: NAVY },
+  premiumStar: { width: 36, height: 36, borderRadius: 18, backgroundColor: '#f6ecd3', alignItems: 'center', justifyContent: 'center', marginRight: 12 },
+  premiumTitle: { fontWeight: '800', fontSize: 15.5, color: INK },
+  sheetScrim: { flex: 1, backgroundColor: 'rgba(0,0,0,0.35)' },
+  examSheet: { backgroundColor: '#fff', borderTopLeftRadius: 22, borderTopRightRadius: 22, paddingHorizontal: 18, paddingTop: 18 },
+  examSheetTitle: { fontFamily: SERIF, fontSize: 19, fontWeight: '700', color: INK, marginBottom: 8 },
+  examOption: { flexDirection: 'row', alignItems: 'center', paddingVertical: 13, paddingHorizontal: 4, borderRadius: 10 },
+  examOptionText: { marginLeft: 12, fontSize: 16, color: INK },
+  examCancel: { alignItems: 'center', paddingVertical: 14 },
 });

@@ -13,6 +13,8 @@ const reactionSchema = new mongoose.Schema(
 const chatMessageSchema = new mongoose.Schema(
   {
     user: { type: mongoose.Schema.Types.ObjectId, ref: 'User', required: true, index: true },
+    // 'global' (the community chat) or 'team:<teamId>' (a team's own chat)
+    room: { type: String, default: 'global' },
     name: { type: String, default: '' },
     role: { type: String, default: 'student' },
     // Author's profile picture file, kept in step when they change it (routes/avatars.js).
@@ -23,6 +25,13 @@ const chatMessageSchema = new mongoose.Schema(
       type: new mongoose.Schema({ file: String, w: Number, h: Number }, { _id: false }),
       default: null,
     },
+    // A question shared from a test paper or chapter (copied from the question bank).
+    question: {
+      type: new mongoose.Schema({ qid: String, q: String, full: String, answer: String, source: String }, { _id: false }),
+      default: null,
+    },
+    // A challenge result or invitation posted to a team chat by the system.
+    system: { type: String, default: '' },
     // "Doubt" messages are questions asking for help; they get a badge and an answer count.
     doubt: { type: Boolean, default: false },
     // A short copy of the message being replied to, so replies still make sense if it is deleted.
@@ -64,6 +73,7 @@ const chatMessageSchema = new mongoose.Schema(
   { timestamps: true }
 );
 chatMessageSchema.index({ createdAt: -1 });
+chatMessageSchema.index({ room: 1, createdAt: -1 });
 chatMessageSchema.index({ 'reports.0': 1, createdAt: -1 });
 chatMessageSchema.index({ deleted: 1, createdAt: -1 });
 chatMessageSchema.index({ 'replyTo.id': 1 });

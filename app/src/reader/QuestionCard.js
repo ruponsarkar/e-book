@@ -7,10 +7,11 @@ import { splitBilingual } from './parse';
 // One multiple-choice question.
 // practice: tapping an option marks it right/wrong at once and shows the explanation.
 // test:     options can be changed freely; nothing is marked until the test is submitted.
-function QuestionCard({ q, t, size, font, mode, pick, submitted, onPick, renderTable, speaking, onListen }) {
+function QuestionCard({ q, t, size, font, mode, pick, submitted, onPick, renderTable, speaking, onListen, onShare }) {
   const feedback = mode === 'practice' ? pick != null : submitted;
   const locked = mode === 'practice' ? pick != null : submitted;
-  const [id, topic, level, exams] = q.meta || [];
+  const [metaId, topic, level, exams] = q.meta || [];
+  const id = q.qid || metaId;
 
   const body = { fontFamily: font, fontSize: size, lineHeight: size * 1.5, color: t.text };
   const second = { fontFamily: font, fontSize: size - 1, lineHeight: (size - 1) * 1.5, color: t.muted };
@@ -36,6 +37,11 @@ function QuestionCard({ q, t, size, font, mode, pick, submitted, onPick, renderT
           <View style={{ flex: 1 }} />
         )}
         {level ? <LevelChip level={level} t={t} /> : null}
+        {onShare && id ? (
+          <Pressable onPress={() => onShare(id)} hitSlop={10} style={styles.listen} accessibilityLabel={`Share question ${q.num}`}>
+            <Ionicons name="share-social-outline" size={17} color={t.muted} />
+          </Pressable>
+        ) : null}
         {onListen ? (
           <Pressable onPress={() => onListen(q.num)} hitSlop={10} style={styles.listen} accessibilityLabel={`Listen from question ${q.num}`}>
             <Ionicons name={speaking ? 'volume-high' : 'headset-outline'} size={17} color={speaking ? t.accent : t.muted} />
