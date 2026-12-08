@@ -2,6 +2,7 @@ import React, { useCallback, useState } from 'react';
 import {
   ActivityIndicator,
   Alert,
+  Modal,
   Pressable,
   RefreshControl,
   ScrollView,
@@ -11,6 +12,7 @@ import {
   View,
 } from 'react-native';
 import { useFocusEffect } from '@react-navigation/native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import { api } from '../api';
 import { syncAll } from '../cache/sync';
@@ -302,6 +304,7 @@ function SyncCard({ onProfile, onOnline }) {
 function Header({ user, onRenamed }) {
   const { user: me, updateUser } = useAuth();
   const [photoBusy, setPhotoBusy] = useState(false);
+  const [photoSheet, setPhotoSheet] = useState(false);
   const [editing, setEditing] = useState(false);
   const [name, setName] = useState(user.name || '');
   const [saving, setSaving] = useState(false);
@@ -320,8 +323,13 @@ function Header({ user, onRenamed }) {
   };
 
   // Change, take or remove the profile picture (shown next to your chat messages).
-  const changePhoto = () => {
-    const run = async (fn) => {
+  // A bottom sheet, not Alert.alert: Android alerts show at most 3 buttons, so with
+  // "Remove picture" the Cancel button was dropped and there was no way back.
+  const runPhoto = (fn) => {
+    setPhotoSheet(false);
+    // Let the sheet finish closing before the camera/gallery opens (iOS refuses to
+    // present it over a closing modal).
+    setTimeout(async () => {
       setPhotoBusy(true);
       try {
         const avatar = await fn();
@@ -331,18 +339,12 @@ function Header({ user, onRenamed }) {
       } finally {
         setPhotoBusy(false);
       }
-    };
-    Alert.alert('Profile picture', 'Shown next to your messages in the community chat.', [
-      { text: 'Take photo', onPress: () => run(() => chooseAndUploadAvatar({ camera: true })) },
-      { text: 'Choose from gallery', onPress: () => run(() => chooseAndUploadAvatar()) },
-      ...(me?.avatar ? [{ text: 'Remove picture', style: 'destructive', onPress: () => run(removeAvatar) }] : []),
-      { text: 'Cancel', style: 'cancel' },
-    ]);
+    }, 350);
   };
 
   return (
     <View style={styles.header}>
-      <Pressable onPress={changePhoto} disabled={photoBusy} style={styles.avatarRing} accessibilityLabel="Change profile picture">
+      <Pressable onPress={() => setPhotoSheet(true)} disabled={photoBusy} style={styles.avatarRing} accessibilityLabel="Change profile picture">
         <Avatar name={user.name || user.email} uri={me?.avatar} size={92} />
         {photoBusy ? (
           <View style={styles.avatarBusy}>
@@ -383,7 +385,41 @@ function Header({ user, onRenamed }) {
           <Text style={styles.roleText}>ADMIN</Text>
         </View>
       ) : null}
+      <PhotoSheet
+        visible={photoSheet}
+        hasPhoto={Boolean(me?.avatar)}
+        onClose={() => setPhotoSheet(false)}
+        onCamera={() => runPhoto(() => chooseAndUploadAvatar({ camera: true }))}
+        onGallery={() => runPhoto(() => chooseAndUploadAvatar())}
+        onRemove={() => runPhoto(removeAvatar)}
+      />
     </View>
+  );
+}
+
+function PhotoSheet({ visible, hasPhoto, onClose, onCamera, onGallery, onRemove }) {
+  const insets = useSafeAreaInsets();
+  const Row = ({ icon, label, onPress, danger }) => (
+    <Pressable onPress={onPress} style={({ pressed }) => [styles.sheetRow, pressed && styles.pressed]}>
+      <Ionicons name={icon} size={21} color={danger ? '#b3402f' : NAVY} style={{ width: 30 }} />
+      <Text style={[styles.sheetRowText, danger && { color: '#b3402f' }]}>{label}</Text>
+    </Pressable>
+  );
+  return (
+    <Modal visible={visible} transparent animationType="slide" onRequestClose={onClose}>
+      <Pressable style={styles.sheetScrim} onPress={onClose} />
+      <View style={[styles.sheet, { paddingBottom: 14 + insets.bottom }]}>
+        <View style={styles.sheetGrabber} />
+        <Text style={styles.sheetTitle}>Profile picture</Text>
+        <Text style={styles.sheetSub}>Shown next to your messages in the community chat.</Text>
+        <Row icon="camera-outline" label="Take photo" onPress={onCamera} />
+        <Row icon="images-outline" label="Choose from gallery" onPress={onGallery} />
+        {hasPhoto ? <Row icon="trash-outline" label="Remove picture" onPress={onRemove} danger /> : null}
+        <Pressable onPress={onClose} style={({ pressed }) => [styles.sheetCancel, pressed && styles.pressed]}>
+          <Text style={styles.sheetCancelText}>Cancel</Text>
+        </Pressable>
+      </View>
+    </Modal>
   );
 }
 
@@ -590,4 +626,14 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   logoutText: { color: '#b3402f', fontWeight: '800', fontSize: 15 },
+
+  sheetScrim: { flex: 1, backgroundColor: 'rgba(0,0,0,0.35)' },
+  sheet: { backgroundColor: '#fff', borderTopLeftRadius: 22, borderTopRightRadius: 22, paddingHorizontal: 18, paddingTop: 10 },
+  sheetGrabber: { alignSelf: 'center', width: 40, height: 4, borderRadius: 2, backgroundColor: LINE, marginBottom: 12 },
+  sheetTitle: { fontFamily: SERIF, fontSize: 20, fontWeight: '700', color: INK },
+  sheetSub: { color: MUTED, fontSize: 13, marginTop: 2, marginBottom: 8 },
+  sheetRow: { flexDirection: 'row', alignItems: 'center', paddingVertical: 14, paddingHorizontal: 4, borderRadius: 10 },
+  sheetRowText: { fontSize: 16, fontWeight: '600', color: INK },
+  sheetCancel: { marginTop: 8, borderWidth: 1, borderColor: LINE, borderRadius: 12, paddingVertical: 13, alignItems: 'center' },
+  sheetCancelText: { fontSize: 15, fontWeight: '800', color: NAVY },
 });

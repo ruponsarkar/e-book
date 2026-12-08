@@ -252,7 +252,7 @@ export default function ChatScreen({ navigation }) {
         />
       )}
 
-      {chat.typing ? <Text style={styles.typing}>{chat.typing} is typing…</Text> : null}
+      {chat.typing ? <Text style={styles.typing} numberOfLines={1} textBreakStrategy="simple">{chat.typing} is typing…</Text> : null}
 
       <View style={[styles.composer, { paddingBottom: 8 }]}>
         {editing ? (
@@ -409,8 +409,13 @@ function MessageBody({ nested, m, mine, me, showName, tail, flash, onLongPress, 
   if (m.deleted) {
     return (
       <View style={[styles.row, mine && styles.rowMine]}>
+        {/* Icon + plain (non-italic) text: on some Android phones an emoji or italic text is measured
+            narrower than it draws, which cut the last word off ("This message was"). */}
         <View style={[styles.bubble, styles.deleted]}>
-          <Text style={styles.deletedText}>🚫 {m.deletedBy === 'admin' ? 'Removed by the team' : 'This message was deleted'}</Text>
+          <Ionicons name="ban-outline" size={14} color={MUTED} style={styles.deletedIcon} />
+          <Text style={styles.deletedText} textBreakStrategy="simple">
+            {m.deletedBy === 'admin' ? 'Removed by the team' : 'This message was deleted'}
+          </Text>
         </View>
       </View>
     );
@@ -457,7 +462,7 @@ function MessageBody({ nested, m, mine, me, showName, tail, flash, onLongPress, 
             <Text style={[styles.quoteName, mine && { color: GOLD }]} numberOfLines={1}>
               {m.replyTo.name}
             </Text>
-            <Text style={[styles.quoteText, mine && { color: '#d6dde8' }, m.replyTo.removed && { fontStyle: 'italic' }]} numberOfLines={2}>
+            <Text style={[styles.quoteText, mine && { color: '#d6dde8' }, m.replyTo.removed && !mine && { color: MUTED }]} numberOfLines={2} textBreakStrategy="simple">
               {m.replyTo.removed ? '🚫 Deleted message' : m.replyTo.text || (m.replyTo.image ? '📷 Photo' : '')}
             </Text>
           </Pressable>
@@ -594,8 +599,9 @@ const styles = StyleSheet.create({
   bubble: { maxWidth: '86%', borderRadius: 16, paddingHorizontal: 12, paddingTop: 8, paddingBottom: 6 },
   bubbleMine: { backgroundColor: NAVY },
   bubbleOther: { backgroundColor: '#fff', borderWidth: StyleSheet.hairlineWidth, borderColor: LINE },
-  deleted: { backgroundColor: 'transparent', borderWidth: 1, borderColor: LINE, borderStyle: 'dashed', marginTop: 4 },
-  deletedText: { color: MUTED, fontStyle: 'italic', fontSize: 13 },
+  deleted: { backgroundColor: 'transparent', borderWidth: 1, borderColor: LINE, borderStyle: 'dashed', marginTop: 4, flexDirection: 'row', alignItems: 'center' },
+  deletedIcon: { marginRight: 6 },
+  deletedText: { color: MUTED, fontSize: 13, lineHeight: 18, flexShrink: 1 },
   nameRow: { flexDirection: 'row', alignItems: 'center', marginBottom: 3 },
   name: { fontWeight: '800', fontSize: 13, color: NAVY, flexShrink: 1 },
   teamBadge: { backgroundColor: DOUBT, borderRadius: 4, paddingHorizontal: 5, marginLeft: 6 },
@@ -621,7 +627,7 @@ const styles = StyleSheet.create({
   welcomeTitle: { fontFamily: SERIF, fontSize: 17, fontWeight: '700', color: INK, marginTop: 6 },
   welcomeText: { color: MUTED, textAlign: 'center', marginTop: 6, lineHeight: 19, fontSize: 13 },
 
-  typing: { color: MUTED, fontStyle: 'italic', fontSize: 12, paddingHorizontal: 16, paddingBottom: 4 },
+  typing: { color: MUTED, fontSize: 12, paddingHorizontal: 16, paddingBottom: 4 },
   composer: { borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: LINE, backgroundColor: '#fbf7ee', paddingHorizontal: 8, paddingTop: 8 },
   replyBar: { flexDirection: 'row', alignItems: 'center', backgroundColor: '#fff', borderRadius: 10, padding: 8, marginBottom: 6 },
   replyStripe: { width: 3, alignSelf: 'stretch', backgroundColor: GOLD, borderRadius: 2, marginRight: 8 },
