@@ -64,8 +64,35 @@ function requireAdmin(req, res, next) {
   next();
 }
 
+// Books are free for every account when the admin's "free books" setting is "all" (the default);
+// otherwise only the books granted to the student. Unpublished books are refused by the routes.
 function canReadBook(user, slug) {
-  return user.role === 'admin' || user.books.includes(slug);
+  if (user.role === 'admin' || user.books.includes(slug)) return true;
+  return require('../lib/premium').get().freeBooks === 'all';
 }
 
-module.exports = { authenticate, AuthError, requireAuth, requireAdmin, canReadBook };
+// Published book slugs, cached for a minute (used for "every book is free").
+let published = { at: 0, slugs: [] };
+async function publishedSlugs() {
+  if (Date.now() - published.at > 60 * 1000) {
+    const { Book } = require('../models/Book');
+    published = { at: Date.now(), slugs: (await Book.find({ published: true }).select('slug').lean()).map((b) => b.slug) };
+  }
+  return published.slugs;
+}
+const clearPublished = () => (published = { at: 0, slugs: [] });
+
+// The books this user can open (slugs). Admins see every book.
+async function readableBooks(user) {
+  const all = await publishedSlugs();
+  if (user.role === 'admin' || require('../lib/premium').get().freeBooks === 'all') return all;
+  return all.filter((s) => user.books.includes(s));
+}
+
+// Mongo filter for the books list.
+async function bookFilterFor(user) {
+  if (user.role === 'admin') return { published: true };
+  return { published: true, slug: { $in: await readableBooks(user) } };
+}
+
+module.exports = { authenticate, AuthError, requireAuth, requireAdmin, canReadBook, readableBooks, bookFilterFor, clearPublished };

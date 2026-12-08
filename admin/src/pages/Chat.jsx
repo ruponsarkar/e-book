@@ -5,10 +5,11 @@ import { ago } from '../format';
 import { Badge, Empty, Loading, Page, useAction, useLoad } from '../ui';
 
 // Community chat moderation: read the latest messages, review reports, remove messages, mute students.
-export default function Chat() {
+export default function Chat({ room = '' }) {
   const [filter, setFilter] = useState('all'); // all | reported | removed | edited
-  const q = filter === 'all' ? '' : `filter=${filter}`;
-  const { data, error, reload, setData } = useLoad(`/admin/chat${q ? `?${q}` : ''}`, [filter]);
+  // room: '' (everything) | 'global' | 'teams' | 'team:<id>' (from the URL: #/chat/<room>)
+  const q = [filter === 'all' ? '' : `filter=${filter}`, room ? `room=${encodeURIComponent(room)}` : ''].filter(Boolean).join('&');
+  const { data, error, reload, setData } = useLoad(`/admin/chat${q ? `?${q}` : ''}`, [filter, room]);
   const [run, busy] = useAction();
   const [loadingMore, setLoadingMore] = useState(false);
 
@@ -55,6 +56,13 @@ export default function Chat() {
 
       <div className="toolbar">
         <div className="seg">
+          <button className={!room ? 'on' : ''} onClick={() => go('chat')}>All rooms</button>
+          <button className={room === 'global' ? 'on' : ''} onClick={() => go('chat', 'global')}>Community</button>
+          <button className={room === 'teams' || room.startsWith('team:') ? 'on' : ''} onClick={() => go('chat', 'teams')}>
+            {room.startsWith('team:') && messages[0]?.roomName ? messages[0].roomName : 'Team chats'}
+          </button>
+        </div>
+        <div className="seg">
           <button className={filter === 'all' ? 'on' : ''} onClick={() => setFilter('all')}>Latest</button>
           <button className={filter === 'reported' ? 'on' : ''} onClick={() => setFilter('reported')}>Reported{counts.reported ? ` (${counts.reported})` : ''}</button>
           <button className={filter === 'removed' ? 'on' : ''} onClick={() => setFilter('removed')}>Removed{counts.removed ? ` (${counts.removed})` : ''}</button>
@@ -92,6 +100,10 @@ export default function Chat() {
                     {m.muted ? <div><Badge kind="red">muted</Badge></div> : null}
                   </td>
                   <td>
+                    {m.room && m.room !== 'global' ? (
+                      <a className="badge blue" style={{ marginLeft: 0 }} href={`#/chat/${m.room}`}>⚑ {m.roomName}</a>
+                    ) : null}
+                    {m.system ? <Badge>app message</Badge> : null}
                     {m.doubt ? <Badge kind="red">doubt</Badge> : null}
                     {m.reports ? <Badge kind="red">⚑ {m.reports} report{m.reports === 1 ? '' : 's'}</Badge> : null}
                     {m.replyTo ? (
@@ -104,6 +116,12 @@ export default function Chat() {
                     ) : (
                       <>
                         {m.image ? <AuthImage url={m.image.url} /> : null}
+                        {m.question ? (
+                          <div className="small" style={{ border: '1px solid #e6dcc8', borderRadius: 8, padding: '6px 10px', margin: '4px 0', background: '#fff' }}>
+                            📝 Shared question <span className="mono muted">{m.question.qid}</span>
+                            <div className="pre muted">{m.question.q.replace(/\\$/gm, '').replace(/\*\*/g, '').slice(0, 300)}</div>
+                          </div>
+                        ) : null}
                         <div style={{ whiteSpace: 'pre-wrap' }}>{m.text}</div>
                         {m.edits.length ? <EditHistory edits={m.edits} current={m.text} editedAt={m.editedAt} /> : null}
                         {m.reactions.length ? (

@@ -5,7 +5,9 @@ const jwt = require('jsonwebtoken');
 const rateLimit = require('express-rate-limit');
 const config = require('../config');
 const User = require('../models/User');
-const { requireAuth } = require('../middleware/auth');
+const { requireAuth, readableBooks } = require('../middleware/auth');
+const premium = require('../lib/premium');
+const exams = require('../lib/exams');
 const { logActivity } = require('../models/Activity');
 const { unreadCount } = require('../models/Notification');
 
@@ -14,8 +16,19 @@ const router = express.Router();
 // Slow down password guessing: 10 attempts per 15 minutes per IP.
 const loginLimiter = rateLimit({ windowMs: 15 * 60 * 1000, limit: 10, standardHeaders: true, legacyHeaders: false });
 
-function publicUser(user) {
-  return { id: user._id, name: user.name, email: user.email, role: user.role, books: user.books, avatar: user.avatar ? `/avatars/${user.avatar}` : null, offlineDays: config.offlineDays };
+async function publicUser(user) {
+  return {
+    id: user._id,
+    name: user.name,
+    email: user.email,
+    phone: user.phone || '',
+    role: user.role,
+    books: await readableBooks(user),
+    avatar: user.avatar ? `/avatars/${user.avatar}` : null,
+    exam: user.exam || '',
+    premium: premium.status(user),
+    offlineDays: config.offlineDays,
+  };
 }
 
 function startSession(user, { deviceId, deviceName, platform }) {
@@ -40,7 +53,7 @@ router.post('/login', loginLimiter, async (req, res) => {
   const token = startSession(user, { deviceId, deviceName, platform });
   await user.save();
   logActivity(user._id, 'login', { detail: [deviceName, platform].filter(Boolean).join(' · ') });
-  res.json({ token, user: publicUser(user), replacedOtherDevice });
+  res.json({ token, user: await publicUser(user), replacedOtherDevice });
 });
 
 // Admin panel login (browser). Uses its own session, so it doesn't sign the admin's phone out.
@@ -60,18 +73,47 @@ router.post('/admin-login', loginLimiter, async (req, res) => {
   res.json({ token, user: { id: user._id, name: user.name, email: user.email, role: user.role } });
 });
 
-router.post('/signup', loginLimiter, async (req, res) => {
-  if (!config.allowSignup) return res.status(403).json({ code: 'SIGNUP_CLOSED', message: 'Accounts are created by the publisher.' });
-  const { name, email, password, deviceId, deviceName, platform } = req.body || {};
-  if (!email || !password || String(password).length < 8 || !deviceId) {
-    return res.status(400).json({ code: 'BAD_REQUEST', message: 'Email, a password of 8+ characters and device id are required.' });
+// Sign-up from the app (free account). The admin can close it (Premium page → Sign-up).
+const signupLimiter = rateLimit({ windowMs: 60 * 60 * 1000, limit: 8, standardHeaders: true, legacyHeaders: false });
+router.post('/signup', signupLimiter, async (req, res) => {
+  if (!premium.get().signupOpen && !config.allowSignup) {
+    return res.status(403).json({ code: 'SIGNUP_CLOSED', message: 'New sign-ups are paused. Please try again later.' });
   }
-  const exists = await User.findOne({ email: String(email).toLowerCase().trim() });
-  if (exists) return res.status(409).json({ code: 'EMAIL_TAKEN', message: 'An account with this email already exists.' });
-  const user = new User({ name, email, passwordHash: await bcrypt.hash(String(password), 12) });
-  const token = startSession(user, { deviceId, deviceName, platform });
-  await user.save();
-  res.status(201).json({ token, user: publicUser(user) });
+  const b = req.body || {};
+  const name = String(b.name || '').trim().replace(/\s+/g, ' ').slice(0, 80);
+  const email = String(b.email || '').toLowerCase().trim();
+  const phone = String(b.phone || '').replace(/\D/g, '').replace(/^(91|0)(?=\d{10}$)/, '');
+  const password = String(b.password || '');
+  if (name.length < 2) return res.status(400).json({ code: 'BAD_REQUEST', message: 'Please enter your full name.' });
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) || email.length > 120) return res.status(400).json({ code: 'BAD_REQUEST', message: 'Please enter a valid email address.' });
+  if (phone && !/^[6-9]\d{9}$/.test(phone)) return res.status(400).json({ code: 'BAD_REQUEST', message: 'Please enter a valid 10-digit mobile number, or leave it empty.' });
+  if (password.length < 8) return res.status(400).json({ code: 'BAD_REQUEST', message: 'Choose a password of at least 8 characters.' });
+  if (!b.deviceId) return res.status(400).json({ code: 'BAD_REQUEST', message: 'Device id is required.' });
+  if (!b.agree) return res.status(400).json({ code: 'BAD_REQUEST', message: 'Please accept the terms to continue.' });
+  if (await User.exists({ email })) return res.status(409).json({ code: 'EMAIL_TAKEN', message: 'An account with this email already exists. Log in instead.' });
+  const user = new User({
+    name,
+    email,
+    phone,
+    exam: exams.byKey(b.exam) ? b.exam : '',
+    source: 'app',
+    passwordHash: await bcrypt.hash(password, 12),
+  });
+  const token = startSession(user, { deviceId: b.deviceId, deviceName: b.deviceName, platform: b.platform });
+  try {
+    await user.save();
+  } catch (e) {
+    if (e.code === 11000) return res.status(409).json({ code: 'EMAIL_TAKEN', message: 'An account with this email already exists. Log in instead.' });
+    throw e;
+  }
+  logActivity(user._id, 'signup', { detail: [b.deviceName, b.platform].filter(Boolean).join(' · ') });
+  logActivity(user._id, 'login', { detail: [b.deviceName, b.platform].filter(Boolean).join(' · ') });
+  res.status(201).json({ token, user: await publicUser(user) });
+});
+
+// Shown on the sign-up screen.
+router.get('/signup-info', (req, res) => {
+  res.json({ open: Boolean(premium.get().signupOpen || config.allowSignup), exams: exams.active().map((e) => ({ key: e.key, name: e.name })) });
 });
 
 // The app calls this on start, on returning to the foreground and every minute,
@@ -79,7 +121,7 @@ router.post('/signup', loginLimiter, async (req, res) => {
 // Also returns the unread notification count, so the app's badge stays current.
 router.get('/me', requireAuth, async (req, res) => {
   const unread = req.isWeb ? 0 : await unreadCount(req.user);
-  res.json({ user: publicUser(req.user), unread });
+  res.json({ user: await publicUser(req.user), unread });
 });
 
 router.post('/logout', requireAuth, async (req, res) => {
@@ -95,3 +137,4 @@ router.post('/logout', requireAuth, async (req, res) => {
 });
 
 module.exports = router;
+module.exports.publicUser = publicUser;

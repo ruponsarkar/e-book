@@ -10,6 +10,11 @@ module.exports = (router) => {
   // ?filter=reported | removed narrows the list. ?before=<id> pages back.
   router.get('/chat', async (req, res) => {
     const filter = {};
+    // ?room=global | teams | team:<id>   (default: every room)
+    const room = String(req.query.room || '');
+    if (room === 'global') filter.room = 'global';
+    else if (room === 'teams') filter.room = /^team:/;
+    else if (/^team:[a-f0-9]{24}$/.test(room)) filter.room = room;
     if (req.query.filter === 'reported') Object.assign(filter, { 'reports.0': { $exists: true }, deleted: false });
     if (req.query.filter === 'removed') filter.deleted = true;
     if (req.query.filter === 'edited') filter['edits.0'] = { $exists: true };
@@ -22,6 +27,9 @@ module.exports = (router) => {
     const ids = [...new Set(page.flatMap((m) => [String(m.user), m.removed?.by ? String(m.removed.by) : null]).filter(Boolean))];
     const users = await User.find({ _id: { $in: ids } }).select('name email role chatMuted').lean();
     const byId = new Map(users.map((u) => [String(u._id), u]));
+    const { Team } = require('../../models/Team');
+    const teamIds = [...new Set(page.map((m) => m.room).filter((r) => r && r.startsWith('team:')).map((r) => r.slice(5)))];
+    const teamNames = new Map((await Team.find({ _id: { $in: teamIds } }).select('name').lean()).map((t) => [`team:${t._id}`, t.name]));
     const [total, reported, removed, editedCount] = await Promise.all([
       ChatMessage.countDocuments({ deleted: false }),
       ChatMessage.countDocuments({ 'reports.0': { $exists: true }, deleted: false }),
@@ -33,6 +41,7 @@ module.exports = (router) => {
         const remover = m.removed?.by ? byId.get(String(m.removed.by)) : null;
         return {
           ...serialize(m),
+          roomName: !m.room || m.room === 'global' ? 'Community' : teamNames.get(m.room) || 'Team (closed)',
           reports: m.reports?.length || 0,
           email: byId.get(String(m.user))?.email || '',
           muted: Boolean(byId.get(String(m.user))?.chatMuted),

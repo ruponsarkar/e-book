@@ -18,11 +18,16 @@ export default function Dashboard() {
         <Stat label="Open queries" value={data.openQueries} sub={data.openQueries ? 'waiting for a reply' : 'all answered'} onClick={() => go('queries')} />
       </div>
       <div className="stats">
-        <Stat label="Logins to send" value={data.registrations.todo} sub={data.registrations.todo ? 'paid, waiting for account' : 'all sent'} onClick={() => go('registrations')} />
-        <Stat label="Paid today" value={data.registrations.paidToday} onClick={() => go('registrations')} />
-        <Stat label="Paid registrations" value={data.registrations.paid} />
-        <Stat label="Revenue" value={`₹${data.registrations.revenue.toLocaleString('en-IN')}`} sub="before Razorpay fees" />
+        <Stat label="New sign-ups" value={data.signups.today} sub={`${data.signups.week} this week`} onClick={() => go('students')} />
+        <Stat label="Premium members" value={data.premium.members} sub={`${data.premium.salesToday} bought today`} onClick={() => go('premium', 'members')} />
+        <Stat label="Premium sales · 30 days" value={`₹${data.premium.revenue30.toLocaleString('en-IN')}`} sub="before Razorpay fees" onClick={() => go('premium', 'purchases')} />
+        <Stat label="Mock & live tests today" value={data.mocksToday} sub={`${data.teams} teams · ${data.challengesOpen} open challenges`} onClick={() => go('tests')} />
       </div>
+      {data.registrations.todo ? (
+        <p className="note warn">
+          {data.registrations.todo} website registration{data.registrations.todo === 1 ? '' : 's'} still waiting for a login. <a href="#/registrations">Open web registrations</a>
+        </p>
+      ) : null}
 
       <div className="grid2">
         <section className="card">

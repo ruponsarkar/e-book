@@ -101,18 +101,23 @@ function parseTrueFalse(ls, start) {
 }
 
 // Rows like "| 2 | C | B1-C01-0002 | 15 | A | B1-C02-0004 |" → { 2: 'C', 15: 'A' }
+const QID = /^B\d+-C\d+-\d+$/;
 function parseAnswerKey(markdown) {
   const key = {};
+  const ids = {};
   for (const row of markdown.split('\n')) {
     if (!row.trim().startsWith('|')) continue;
     const cells = row.split('|').map((c) => c.trim());
     for (let c = 0; c < cells.length - 1; c++) {
       // "C", or "A (True)" for a true/false item
       const letter = cells[c + 1].match(/^([A-E])(?:\s*\(.*\))?$/);
-      if (/^\d+$/.test(cells[c]) && letter) key[Number(cells[c])] = letter[1];
+      if (/^\d+$/.test(cells[c]) && letter) {
+        key[Number(cells[c])] = letter[1];
+        if (QID.test(cells[c + 2] || '')) ids[Number(cells[c])] = cells[c + 2]; // the "Question ID" column
+      }
     }
   }
-  return key;
+  return { key, ids };
 }
 
 export function parseSection(markdown) {
@@ -204,8 +209,11 @@ export function parseSection(markdown) {
   const questions = blocks.filter((b) => b.type === 'question');
   const isTest = questions.length > 0 && questions.every((q) => !q.answer) && answerKeyParts.length > 0;
   if (isTest) {
-    const key = parseAnswerKey(answerKeyParts.join('\n'));
-    for (const q of questions) q.answer = key[q.num] ?? null;
+    const { key, ids } = parseAnswerKey(answerKeyParts.join('\n'));
+    for (const q of questions) {
+      q.answer = key[q.num] ?? null;
+      if (ids[q.num]) q.qid = ids[q.num];
+    }
   } else if (answerKeyParts.length) {
     blocks.push({ type: 'md', text: answerKeyParts.join('\n\n') });
   }

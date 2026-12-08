@@ -1,6 +1,6 @@
 const express = require('express');
 const { Book, Section, ScreenshotEvent } = require('../models/Book');
-const { requireAuth, canReadBook } = require('../middleware/auth');
+const { requireAuth, canReadBook, bookFilterFor } = require('../middleware/auth');
 const { logActivity } = require('../models/Activity');
 
 const router = express.Router();
@@ -17,8 +17,7 @@ router.use((req, res, next) => {
 });
 
 router.get('/', async (req, res) => {
-  const filter = { published: true };
-  if (req.user.role !== 'admin') filter.slug = { $in: req.user.books };
+  const filter = await bookFilterFor(req.user);
   const books = await Book.find(filter).sort({ title: 1 }).lean();
   res.json({ books: books.map(({ slug, title, subtitle, edition, listen }) => ({ slug, title, subtitle, edition, listen: Boolean(listen) })) });
 });

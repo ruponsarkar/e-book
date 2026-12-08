@@ -161,12 +161,20 @@ async function webhook(req, res) {
     const orderId = p?.order_id || event.payload?.order?.entity?.id;
     const reg = orderId ? await Registration.findOne({ orderId }) : null;
     if (reg && p && Number(p.amount) === reg.amount) await markPaid(reg, { paymentId: p.id, method: p.method || '', via: 'webhook' });
+    // Premium bought in the app (routes/pay.js)
+    const Subscription = require('../models/Subscription');
+    const sub = !reg && orderId ? await Subscription.findOne({ orderId }) : null;
+    if (sub && p && Number(p.amount) === sub.amount) await require('../lib/subscriptions').activate(sub, { paymentId: p.id, method: p.method || '' });
   } else if (event.event === 'payment.failed') {
     const p = event.payload?.payment?.entity;
     const reg = p?.order_id ? await Registration.findOne({ orderId: p.order_id }) : null;
     if (reg && reg.status === 'pending') {
       reg.adminNote = `Payment attempt failed: ${p.error_description || p.error_reason || 'unknown'}`;
       await reg.save();
+    }
+    const Subscription = require('../models/Subscription');
+    if (!reg && p?.order_id) {
+      await Subscription.updateOne({ orderId: p.order_id, status: 'pending' }, { $set: { note: `Payment attempt failed: ${p.error_description || p.error_reason || 'unknown'}` } });
     }
   }
   res.json({ ok: true });

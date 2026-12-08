@@ -18,9 +18,11 @@ import { api } from '../api';
 import { syncAll } from '../cache/sync';
 import { vault } from '../cache/vault';
 import OfflineBanner from '../components/OfflineBanner';
+import { KeyboardScrollView } from '../components/KeyboardScreen';
 import { useAuth } from '../auth/AuthContext';
 import Avatar, { chooseAndUploadAvatar, removeAvatar } from '../components/Avatar';
 import { GOLD, PAPER, SERIF, splitTitle } from '../components/BookCover';
+import { day as fmtDay, usePremium } from '../ui/kit';
 
 const INK = '#2a2418';
 const MUTED = '#8a7a5c';
@@ -93,7 +95,7 @@ export default function ProfileScreen({ navigation }) {
   const { user, stats, books, recent } = data;
 
   return (
-    <ScrollView
+    <KeyboardScrollView
       style={{ backgroundColor: PAPER }}
       contentContainerStyle={styles.content}
       refreshControl={<RefreshControl refreshing={refreshing} onRefresh={refresh} />}
@@ -111,6 +113,15 @@ export default function ProfileScreen({ navigation }) {
         <Stat label="Tests done" value={`${stats.papersDone}`} sub={`of ${stats.papersTotal}`} />
         <Stat label="Average" value={stats.average == null ? '—' : `${stats.average}%`} sub={`${stats.attempts} attempt${stats.attempts === 1 ? '' : 's'}`} />
         <Stat label="Best" value={stats.best == null ? '—' : `${stats.best}%`} sub={stats.inProgress ? `${stats.inProgress} in progress` : ' '} />
+      </View>
+
+      <PremiumCard onPress={() => navigation.navigate('Premium')} />
+
+      <SectionTitle>Mock tests & teams</SectionTitle>
+      <View style={styles.card}>
+        <ExamRow />
+        <LinkRow icon="trophy-outline" label="My test results" sub="Mock, live and challenge papers" onPress={() => navigation.navigate('History')} divider />
+        <LinkRow icon="people-outline" label="Teams & challenges" onPress={() => navigation.navigate('Home', { screen: 'Teams' })} divider />
       </View>
 
       <SectionTitle>Your books</SectionTitle>
@@ -224,7 +235,7 @@ export default function ProfileScreen({ navigation }) {
       >
         <Text style={styles.logoutText}>Log out</Text>
       </Pressable>
-    </ScrollView>
+    </KeyboardScrollView>
   );
 }
 
@@ -483,6 +494,71 @@ function ChangePassword() {
   );
 }
 
+// Premium status at the top of the profile.
+function PremiumCard({ onPress }) {
+  const p = usePremium();
+  const own = p.via === 'plan' && p.until;
+  return (
+    <Pressable onPress={onPress} style={({ pressed }) => [styles.premium, p.active && styles.premiumOn, pressed && { opacity: 0.9 }]}>
+      <View style={styles.premiumStar}>
+        <Ionicons name="star" size={18} color={p.active ? '#162b47' : GOLD} />
+      </View>
+      <View style={{ flex: 1 }}>
+        <Text style={[styles.premiumTitle, p.active && { color: '#fff' }]}>
+          {p.via === 'admin' ? 'Premium (admin)' : own ? 'Premium' : p.via === 'promo' ? 'Premium — free offer' : 'Free plan'}
+        </Text>
+        <Text style={[styles.small, p.active && { color: '#c9d3e2' }]}>
+          {own ? `Active until ${fmtDay(p.until)}` : p.via === 'promo' && p.promo ? `Free for everyone until ${fmtDay(p.promo.until)}` : p.via === 'admin' ? 'Every feature unlocked' : 'Unlock mock & live tests, teams and challenges'}
+        </Text>
+      </View>
+      <Text style={[styles.chev, p.active && { color: GOLD }]}>›</Text>
+    </Pressable>
+  );
+}
+
+// The exam the student is preparing for (sets the mock tests on Home and challenge defaults).
+function ExamRow() {
+  const { user, updateUser } = useAuth();
+  const [open, setOpen] = useState(false);
+  const [exams, setExams] = useState(null);
+  const insets = useSafeAreaInsets();
+  const show = async () => {
+    setOpen(true);
+    if (!exams) api('/auth/signup-info').then((d) => setExams(d.exams || [])).catch(() => setExams([]));
+  };
+  const choose = async (key) => {
+    setOpen(false);
+    try {
+      await api('/papers/exam', { method: 'PATCH', body: { exam: key } });
+      updateUser({ exam: key });
+    } catch (e) {
+      Alert.alert('Not saved', e.message);
+    }
+  };
+  const current = user?.exam ? exams?.find((e) => e.key === user.exam)?.name || user.exam.toUpperCase() : 'Not chosen';
+  return (
+    <>
+      <LinkRow icon="school-outline" label="My exam" sub={current} onPress={show} />
+      <Modal visible={open} transparent animationType="slide" onRequestClose={() => setOpen(false)}>
+        <Pressable style={styles.sheetScrim} onPress={() => setOpen(false)} />
+        <View style={[styles.examSheet, { paddingBottom: 18 + insets.bottom }]}>
+          <Text style={styles.examSheetTitle}>Which exam are you preparing for?</Text>
+          {!exams ? <ActivityIndicator color={GOLD} style={{ margin: 20 }} /> : null}
+          {(exams || []).map((e) => (
+            <Pressable key={e.key} onPress={() => choose(e.key)} style={({ pressed }) => [styles.examOption, pressed && styles.pressed]}>
+              <Ionicons name={user?.exam === e.key ? 'radio-button-on' : 'radio-button-off'} size={20} color={NAVY} />
+              <Text style={styles.examOptionText}>{e.name}</Text>
+            </Pressable>
+          ))}
+          <Pressable onPress={() => setOpen(false)} style={styles.examCancel}>
+            <Text style={{ color: MUTED, fontWeight: '700', fontSize: 15 }}>Cancel</Text>
+          </Pressable>
+        </View>
+      </Modal>
+    </>
+  );
+}
+
 function LinkRow({ icon, label, sub, right, onPress, divider }) {
   return (
     <Pressable onPress={onPress} style={({ pressed }) => [styles.linkRow, divider && styles.divider, pressed && styles.pressed]}>
@@ -636,4 +712,14 @@ const styles = StyleSheet.create({
   sheetRowText: { fontSize: 16, fontWeight: '600', color: INK },
   sheetCancel: { marginTop: 8, borderWidth: 1, borderColor: LINE, borderRadius: 12, paddingVertical: 13, alignItems: 'center' },
   sheetCancelText: { fontSize: 15, fontWeight: '800', color: NAVY },
+  premium: { flexDirection: 'row', alignItems: 'center', backgroundColor: CARD, borderWidth: 1, borderColor: GOLD, borderRadius: 16, padding: 14, marginTop: 16 },
+  premiumOn: { backgroundColor: NAVY, borderColor: NAVY },
+  premiumStar: { width: 36, height: 36, borderRadius: 18, backgroundColor: '#f6ecd3', alignItems: 'center', justifyContent: 'center', marginRight: 12 },
+  premiumTitle: { fontWeight: '800', fontSize: 15.5, color: INK },
+  sheetScrim: { flex: 1, backgroundColor: 'rgba(0,0,0,0.35)' },
+  examSheet: { backgroundColor: '#fff', borderTopLeftRadius: 22, borderTopRightRadius: 22, paddingHorizontal: 18, paddingTop: 18 },
+  examSheetTitle: { fontFamily: SERIF, fontSize: 19, fontWeight: '700', color: INK, marginBottom: 8 },
+  examOption: { flexDirection: 'row', alignItems: 'center', paddingVertical: 13, paddingHorizontal: 4, borderRadius: 10 },
+  examOptionText: { marginLeft: 12, fontSize: 16, color: INK },
+  examCancel: { alignItems: 'center', paddingVertical: 14 },
 });

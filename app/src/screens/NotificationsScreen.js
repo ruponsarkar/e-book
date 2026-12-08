@@ -7,6 +7,7 @@ import { vault } from '../cache/vault';
 import { useAuth } from '../auth/AuthContext';
 import OfflineBanner from '../components/OfflineBanner';
 import { GOLD, PAPER, SERIF } from '../components/BookCover';
+import { noticeIcon, openNotice } from '../ui/kit';
 
 const INK = '#2a2418';
 const MUTED = '#8a7a5c';
@@ -84,19 +85,19 @@ export default function NotificationsScreen({ navigation }) {
         <View style={styles.empty}>
           <Ionicons name="notifications-outline" size={40} color={GOLD} />
           <Text style={styles.emptyTitle}>No notifications yet</Text>
-          <Text style={styles.emptyText}>News about your books and replies to your questions will appear here.</Text>
+          <Text style={styles.emptyText}>News, replies to your questions, team invites and challenges will appear here.</Text>
         </View>
       }
       renderItem={({ item: n }) => {
-        const reply = n.kind === 'reply' && n.queryId;
+        const reply = Boolean((n.kind === 'reply' && n.queryId) || n.link?.screen);
         return (
           <Pressable
             disabled={!reply}
-            onPress={() => navigation.navigate('Query', { id: n.queryId })}
+            onPress={() => openNotice(navigation, n)}
             style={({ pressed }) => [styles.card, pressed && { opacity: 0.8 }]}
           >
             <View style={[styles.icon, reply && { backgroundColor: '#e6eef7' }]}>
-              <Ionicons name={reply ? 'chatbubble-ellipses' : 'megaphone'} size={18} color={reply ? NAVY : '#8a6a24'} />
+              <Ionicons name={noticeIcon(n)} size={18} color={reply ? NAVY : '#8a6a24'} />
             </View>
             <View style={{ flex: 1 }}>
               <View style={styles.row}>
@@ -106,7 +107,7 @@ export default function NotificationsScreen({ navigation }) {
               {n.body ? <Text style={styles.body}>{n.body}</Text> : null}
               <Text style={styles.meta}>
                 {when(n.createdAt)}
-                {reply ? ' · tap to open the conversation' : ''}
+                {reply ? (n.kind === 'reply' ? ' · tap to open the conversation' : ' · tap to open') : ''}
               </Text>
             </View>
           </Pressable>

@@ -25,6 +25,8 @@ export default function Students() {
       if (filter === 'students' && u.role !== 'student') return false;
       if (filter === 'admins' && u.role !== 'admin') return false;
       if (filter === 'disabled' && !u.disabled) return false;
+      if (filter === 'premium' && !u.premium) return false;
+      if (filter === 'free' && (u.premium || u.role !== 'student')) return false;
       return !term || u.email.includes(term) || (u.name || '').toLowerCase().includes(term);
     });
   }, [data, q, filter]);
@@ -38,7 +40,7 @@ export default function Students() {
       <div className="toolbar">
         <input className="search" placeholder="Search by name or email" value={q} onChange={(e) => setQ(e.target.value)} />
         <div className="seg">
-          {['students', 'disabled', 'admins', 'all'].map((f) => (
+          {['students', 'premium', 'free', 'disabled', 'admins', 'all'].map((f) => (
             <button key={f} className={filter === f ? 'on' : ''} onClick={() => setFilter(f)}>
               {f[0].toUpperCase() + f.slice(1)}
             </button>
@@ -68,10 +70,10 @@ export default function Students() {
                 <tr key={u.id} onClick={() => go('students', u.id)}>
                   <td>
                     <div className="strong">{u.name || u.email.split('@')[0]}</div>
-                    <div className="muted small">{u.email}</div>
+                    <div className="muted small">{u.email}{u.source === 'app' ? ' · signed up in app' : ''}</div>
                   </td>
                   <td className="small">
-                    {u.role === 'admin' ? 'All (admin)' : u.books.length === 0 ? <span className="muted">None</span> : u.books.map((b) => titles.get(b) || b).join(', ')}
+                    {u.role === 'admin' ? 'All (admin)' : u.books.length === 0 ? <span className="muted">All free books</span> : u.books.map((b) => titles.get(b) || b).join(', ')}
                   </td>
                   <td className="small nowrap">{ago(u.lastSeenAt)}</td>
                   <td className="num">{minutes(u.minutesWeek)}</td>
@@ -81,7 +83,7 @@ export default function Students() {
                   </td>
                   <td>
                     {u.disabled ? <Badge kind="red">Disabled</Badge> : u.signedIn ? <Badge kind="green">Signed in</Badge> : <Badge>Signed out</Badge>}
-                    {u.role === 'admin' ? <Badge kind="gold">Admin</Badge> : null}
+                    {u.role === 'admin' ? <Badge kind="gold">Admin</Badge> : u.premium ? <Badge kind="gold">★ Premium</Badge> : null}
                   </td>
                 </tr>
               ))}

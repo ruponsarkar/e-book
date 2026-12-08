@@ -8,6 +8,25 @@ const { catalog } = require('./lib/catalog');
 const { coverHtml } = require('./lib/coverHtml');
 const razorpay = require('./lib/razorpay');
 const { EXAMS } = require('./routes/public');
+const premium = require('./lib/premium');
+
+const PLAY_FALLBACK = 'https://play.google.com/store/apps/details?id=com.pageuptech.exambooks';
+const fmtDay = (d) => new Date(d).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
+
+// Premium plans as price cards (admin → Premium → Plans).
+function planCards(plans) {
+  if (!plans.length) return '<p class="muted">Premium plans are coming soon.</p>';
+  return plans
+    .map(
+      (p) => `<div class="plan${p.badge ? ' plan-best' : ''}">
+  ${p.badge ? `<span class="plan-badge">${esc(p.badge)}</span>` : ''}
+  <b class="plan-name">${esc(p.name)}</b>
+  <div class="plan-price"><span class="cur">₹</span>${n(p.price)}</div>
+  <span class="plan-per">${n(p.days)} days${p.days > 31 ? ` · ₹${n(Math.round((p.price / p.days) * 30))}/month` : ''}</span>
+</div>`
+    )
+    .join('\n');
+}
 
 const DIR = path.join(__dirname, '../../landing');
 const PAGES = {
@@ -46,7 +65,15 @@ async function values() {
   const s = config.site;
   const phoneDigits = s.contactPhone.replace(/\D/g, '');
   const round = (x) => (x >= 1000 ? Math.floor(x / 100) * 100 : x);
+  const plans = premium.activePlans();
+  const promo = premium.promo();
   return {
+    PLAY_URL: esc(s.playStoreUrl || PLAY_FALLBACK),
+    PLAN_CARDS: planCards(plans),
+    PREMIUM_FROM: plans.length ? `₹${n(Math.min(...plans.map((p) => p.price)))}` : '',
+    PREMIUM_FROM_TEXT: plans.length ? ` (plans from ₹${n(Math.min(...plans.map((p) => p.price)))})` : '',
+    PROMO: Boolean(promo.active),
+    PROMO_UNTIL: promo.active && promo.until ? esc(fmtDay(promo.until)) : '',
     SITE_NAME: esc(s.name),
     SITE_URL: esc(s.url),
     LOGO_URL: esc(`${String(s.url || '').replace(/\/+$/, '')}/site/logo-512.png`),

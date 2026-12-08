@@ -8,8 +8,13 @@ const notificationSchema = new mongoose.Schema(
     body: { type: String, default: '' },
     audience: { type: String, enum: ['all', 'users'], required: true },
     userIds: { type: [mongoose.Schema.Types.ObjectId], default: [], index: true },
-    kind: { type: String, enum: ['message', 'reply'], default: 'message' }, // reply = answer to a query
+    // reply = answer to a query; team / challenge / live / premium are sent by the app itself
+    kind: { type: String, enum: ['message', 'reply', 'team', 'challenge', 'live', 'premium'], default: 'message' },
     queryId: { type: mongoose.Schema.Types.ObjectId, default: null },
+    // Where tapping it goes in the app, e.g. { screen: 'Team', params: { id } }.
+    link: { type: mongoose.Schema.Types.Mixed, default: null },
+    // Sent automatically (not by an admin): hidden from the admin's "sent" list.
+    auto: { type: Boolean, default: false },
   },
   { timestamps: true }
 );
@@ -39,4 +44,14 @@ async function unreadCount(user) {
   return ids.length - read;
 }
 
-module.exports = { Notification, NotificationRead, visibleTo, unreadCount };
+// Sends an in-app notification to some users, and pings their open apps so the bell updates at once.
+async function notify(userIds, { title, body = '', kind = 'message', link = null }) {
+  const ids = [...new Set((userIds || []).map(String))];
+  if (!ids.length) return null;
+  const n = await Notification.create({ title, body, kind, link, audience: 'users', userIds: ids, auto: true });
+  const io = require('../lib/chat').getIo();
+  if (io) for (const id of ids) io.to(`user:${id}`).emit('notify', { id: String(n._id), title, body, kind, link });
+  return n;
+}
+
+module.exports = { Notification, NotificationRead, visibleTo, unreadCount, notify };

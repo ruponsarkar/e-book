@@ -38,6 +38,8 @@ export const EVENT_LABEL = {
   test_submit: 'Submitted a test',
   query: 'Sent a query',
   screenshot: 'Screenshot attempt',
+  signup: 'Signed up in the app',
+  test_start: 'Started a test',
 };
 
 export function describe(e) {
@@ -55,6 +57,10 @@ export function describe(e) {
       return `Logged in${e.detail ? ` on ${e.detail}` : ''}`;
     case 'screenshot':
       return `Tried a screenshot${where ? ` in ${where}` : ''}`;
+    case 'signup':
+      return `Created an account in the app${e.detail ? ` on ${e.detail}` : ''}`;
+    case 'test_start':
+      return `Started ${e.detail || 'a test'}`;
     default:
       return EVENT_LABEL[e.type] || e.type;
   }

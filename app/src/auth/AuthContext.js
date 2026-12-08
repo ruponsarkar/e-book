@@ -132,6 +132,21 @@ export function AuthProvider({ children }) {
     [syncAccount]
   );
 
+  // Creates a free account and signs in on this phone.
+  const signup = useCallback(
+    async (details) => {
+      const device = await getDeviceInfo();
+      const data = await api('/auth/signup', { method: 'POST', body: { ...details, ...device } });
+      await SecureStore.setItemAsync(TOKEN_KEY, data.token);
+      setToken(data.token);
+      signedIn.current = true;
+      lease.touch();
+      await syncAccount(data.user);
+      setUser(data.user);
+    },
+    [syncAccount]
+  );
+
   const logout = useCallback(async () => {
     await flushActivity(); // send the last recorded time before the queue is wiped
     try {
@@ -154,7 +169,7 @@ export function AuthProvider({ children }) {
   // Local update after the profile is edited (e.g. a new name).
   const updateUser = useCallback((patch) => setUser((u) => (u ? { ...u, ...patch } : u)), []);
 
-  return <AuthContext.Provider value={{ user, loading, login, logout, updateUser, refreshAccount, unread, setUnread }}>{children}</AuthContext.Provider>;
+  return <AuthContext.Provider value={{ user, loading, login, signup, logout, updateUser, refreshAccount, unread, setUnread }}>{children}</AuthContext.Provider>;
 }
 
 export function useAuth() {

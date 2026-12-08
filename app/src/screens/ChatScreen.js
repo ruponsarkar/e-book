@@ -19,7 +19,9 @@ import { useFocusEffect } from '@react-navigation/native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import * as ImagePicker from 'expo-image-picker';
 import { API_URL, getToken } from '../api';
-import { REACTIONS, useChat } from '../chat/ChatContext';
+import { GLOBAL, REACTIONS, useChat, useRoomChat } from '../chat/ChatContext';
+import SharedQuestion from '../chat/SharedQuestion';
+import { askUpgrade, usePremium } from '../ui/kit';
 import { ProfileSheet, ReactionsSheet } from '../chat/Sheets';
 import Avatar from '../components/Avatar';
 import { GOLD, PAPER, SERIF } from '../components/BookCover';
@@ -42,8 +44,31 @@ function dayLabel(d) {
 }
 const imageSource = (url) => ({ uri: `${API_URL}${url}`, headers: { Authorization: `Bearer ${getToken()}` } });
 
-export default function ChatScreen({ navigation }) {
+// The community chat (a tab) and team chats (route param `room`, e.g. 'team:<id>') share this screen.
+export default function ChatScreen({ navigation, route }) {
+  const room = route?.params?.room;
+  return room && room !== GLOBAL ? <TeamChat navigation={navigation} route={route} room={room} /> : <GlobalChat navigation={navigation} />;
+}
+
+function GlobalChat({ navigation }) {
   const chat = useChat();
+  return <ChatView navigation={navigation} chat={chat} />;
+}
+
+function TeamChat({ navigation, route, room }) {
+  const chat = useRoomChat(room);
+  const name = route.params?.name;
+  const color = route.params?.color;
+  const team = useMemo(() => ({ id: room.slice(5), name: name || 'Team chat', color }), [room, name, color]);
+  return <ChatView navigation={navigation} chat={chat} team={team} />;
+}
+
+function ChatView({ navigation, chat, team }) {
+  const premium = usePremium();
+  // Premium locks apply to the community chat only; a team chat is already a Premium space.
+  const replyLocked = !team && premium.isLocked('chatReply');
+  const postLocked = !team && premium.isLocked('chatPost');
+  const [picks, setPicks] = useState({}); // answers tapped on shared questions, by message id
   const insets = useSafeAreaInsets();
   const [text, setText] = useState('');
   const [photo, setPhoto] = useState(null);
@@ -71,14 +96,34 @@ export default function ChatScreen({ navigation }) {
     navigation.setOptions({
       headerTitle: () => (
         <View>
-          <Text style={styles.headerTitle}>Community</Text>
+          <Text style={styles.headerTitle} numberOfLines={1}>{team ? team.name : 'Community'}</Text>
           <Text style={styles.headerSub}>
-            {chat.status === 'online' ? `● ${chat.online} online` : chat.status === 'connecting' ? 'Connecting…' : 'Reconnecting…'}
+            {chat.status === 'online' ? (team ? '● Team chat' : `● ${chat.online} online`) : chat.status === 'connecting' ? 'Connecting…' : 'Reconnecting…'}
           </Text>
         </View>
       ),
+      ...(team
+        ? {
+            headerRight: () => (
+              <Pressable onPress={() => navigation.navigate('Team', { id: team.id })} hitSlop={10} accessibilityLabel="Team page">
+                <Ionicons name="people-circle-outline" size={28} color={NAVY} />
+              </Pressable>
+            ),
+          }
+        : {}),
     });
-  }, [navigation, chat.status, chat.online]);
+  }, [navigation, chat.status, chat.online, team]);
+
+  // A send refused for Premium: offer the upgrade (the draft is put back in the box).
+  const sendChecked = async (payload) => {
+    const r = await chat.send(payload);
+    if (r?.code === 'PREMIUM') {
+      if (payload.text) setText((cur) => cur || payload.text);
+      if (payload.replyTo) setReplyTo(payload.replyTo);
+      askUpgrade(navigation, r.message);
+    }
+    return r;
+  };
 
   // The list is inverted (newest at the bottom), so data runs newest → oldest.
   const data = useMemo(() => [...chat.messages].reverse(), [chat.messages]);
@@ -134,7 +179,8 @@ export default function ChatScreen({ navigation }) {
       return;
     }
     if (!body && !photo) return;
-    chat.send({ text: body, photo, doubt, replyTo });
+    if (replyTo && replyLocked) return askUpgrade(navigation, 'Replying in the community chat is a Premium feature. Upgrade to join the conversation.');
+    sendChecked({ text: body, photo, doubt, replyTo });
     setText('');
     setPhoto(null);
     setDoubt(false);
@@ -143,8 +189,9 @@ export default function ChatScreen({ navigation }) {
   };
 
   const startReply = (m) => {
-    setReplyTo(m);
     setMenuFor(null);
+    if (replyLocked) return askUpgrade(navigation, 'Replying in the community chat is a Premium feature. Upgrade to join the conversation.');
+    setReplyTo(m);
     setTimeout(() => inputRef.current?.focus(), 50);
   };
 
@@ -182,16 +229,29 @@ export default function ChatScreen({ navigation }) {
       const older = data[index + 1];
       const newer = data[index - 1];
       const newDay = !older || new Date(older.createdAt).toDateString() !== new Date(item.createdAt).toDateString();
-      const showName = newDay || !older || older.user !== item.user || older.deleted;
+      const showName = newDay || !older || older.user !== item.user || older.deleted || older.system || Boolean(item.question);
       const lastInRun = !newer || newer.user !== item.user;
+      const dayRow = newDay ? (
+        <View style={styles.dayWrap}>
+          <Text style={styles.day}>{dayLabel(item.createdAt)}</Text>
+        </View>
+      ) : null;
+      if (item.system) {
+        return (
+          <View>
+            {dayRow}
+            <View style={styles.systemWrap}>
+              <Text style={styles.systemText} textBreakStrategy="simple">{item.text}</Text>
+            </View>
+          </View>
+        );
+      }
       return (
         <View>
-          {newDay ? (
-            <View style={styles.dayWrap}>
-              <Text style={styles.day}>{dayLabel(item.createdAt)}</Text>
-            </View>
-          ) : null}
+          {dayRow}
           <Message
+            pick={picks[item.id]}
+            onPick={(id, letter) => setPicks((p) => ({ ...p, [id]: letter }))}
             m={item}
             mine={item.user === chat.me}
             me={chat.me}
@@ -202,7 +262,7 @@ export default function ChatScreen({ navigation }) {
             onReact={chat.react}
             onJump={jumpTo}
             onImage={setViewer}
-            onRetry={(m) => chat.send({ ...m.retry, retryId: m.id })}
+            onRetry={(m) => sendChecked({ ...m.retry, retryId: m.id })}
             onProfile={setProfileId}
             onReactions={(m) => setReactionsId(m.id)}
           />
@@ -210,13 +270,13 @@ export default function ChatScreen({ navigation }) {
       );
     },
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [data, chat.me, flash, chat.react, chat.send]
+    [data, chat.me, flash, chat.react, chat.send, picks]
   );
 
   const canSend = editing ? text.trim().length > 0 || Boolean(editing.image) : text.trim().length > 0 || photo;
 
   return (
-    <KeyboardScreen style={{ backgroundColor: PAPER }}>
+    <KeyboardScreen style={{ backgroundColor: PAPER }} safeBottom={Boolean(team)}>
       {chat.status !== 'online' && chat.messages.length ? (
         <View style={styles.offline}>
           <Text style={styles.offlineText}>{chat.status === 'connecting' ? 'Connecting…' : 'No connection. Reconnecting…'}</Text>
@@ -231,7 +291,7 @@ export default function ChatScreen({ navigation }) {
           ) : chat.status === 'connecting' ? (
             <ActivityIndicator color={GOLD} style={{ marginTop: 40 }} />
           ) : (
-            <Welcome />
+            <Welcome team={Boolean(team)} />
           )}
         </ScrollView>
       ) : (
@@ -247,13 +307,19 @@ export default function ChatScreen({ navigation }) {
           onScrollToIndexFailed={({ index }) => setTimeout(() => listRef.current?.scrollToIndex({ index, viewPosition: 0.5 }), 300)}
           keyboardShouldPersistTaps="handled"
           ListFooterComponent={
-            chat.loadingOlder ? <ActivityIndicator color={GOLD} style={{ marginVertical: 12 }} /> : !chat.more ? <Welcome small /> : null
+            chat.loadingOlder ? <ActivityIndicator color={GOLD} style={{ marginVertical: 12 }} /> : !chat.more ? <Welcome small team={Boolean(team)} /> : null
           }
         />
       )}
 
       {chat.typing ? <Text style={styles.typing} numberOfLines={1} textBreakStrategy="simple">{chat.typing} is typing…</Text> : null}
 
+      {postLocked ? (
+        <Pressable onPress={() => navigation.navigate('Premium')} style={[styles.composer, styles.lockedBar]}>
+          <Ionicons name="lock-closed" size={16} color="#8a6a24" />
+          <Text style={styles.lockedText}>Posting in the community is part of Premium. Tap to see plans.</Text>
+        </Pressable>
+      ) : (
       <View style={[styles.composer, { paddingBottom: 8 }]}>
         {editing ? (
           <View style={styles.replyBar}>
@@ -311,7 +377,7 @@ export default function ChatScreen({ navigation }) {
                 setText(v);
                 if (v) chat.notifyTyping();
               }}
-              placeholder={editing ? 'Edit your message…' : doubt ? 'Describe your doubt…' : replyTo ? 'Write your reply…' : 'Message everyone…'}
+              placeholder={editing ? 'Edit your message…' : doubt ? 'Describe your doubt…' : replyTo ? 'Write your reply…' : team ? 'Message your team…' : 'Message everyone…'}
               placeholderTextColor="#a99b80"
               multiline
               maxLength={2000}
@@ -337,8 +403,10 @@ export default function ChatScreen({ navigation }) {
           </Pressable>
         </View>
       </View>
+      )}
 
       <ActionMenu
+        replyLocked={replyLocked}
         m={menuFor}
         mine={menuFor?.user === chat.me}
         isAdmin={chat.isAdmin}
@@ -392,7 +460,18 @@ export default function ChatScreen({ navigation }) {
   );
 }
 
-function Welcome({ small }) {
+function Welcome({ small, team }) {
+  if (team) {
+    return (
+      <View style={[styles.welcome, small && { marginTop: 4, padding: 14 }]}>
+        {!small ? <Text style={{ fontSize: 34 }}>🤝</Text> : null}
+        <Text style={styles.welcomeTitle}>{small ? 'Start of the team chat' : 'Your team’s room'}</Text>
+        <Text style={styles.welcomeText}>
+          Only team members can read this. Plan challenges, share questions from your books, and help each other.
+        </Text>
+      </View>
+    );
+  }
   return (
     <View style={[styles.welcome, small && { marginTop: 4, padding: 14 }]}>
       {!small ? <Text style={{ fontSize: 34 }}>💬</Text> : null}
@@ -405,7 +484,7 @@ function Welcome({ small }) {
   );
 }
 
-function MessageBody({ nested, m, mine, me, showName, tail, flash, onLongPress, onReact, onJump, onImage, onRetry, onProfile, onReactions }) {
+function MessageBody({ nested, m, mine, me, showName, tail, flash, onLongPress, onReact, onJump, onImage, onRetry, onProfile, onReactions, pick, onPick }) {
   if (m.deleted) {
     return (
       <View style={[styles.row, mine && styles.rowMine]}>
@@ -432,6 +511,7 @@ function MessageBody({ nested, m, mine, me, showName, tail, flash, onLongPress, 
         style={[
           styles.bubble,
           mine ? styles.bubbleMine : styles.bubbleOther,
+          m.question && styles.bubbleWide,
           m.doubt && !mine && { borderColor: DOUBT, borderWidth: 1.5 },
           tail && (mine ? { borderBottomRightRadius: 4 } : { borderBottomLeftRadius: 4 }),
           flash && { borderColor: GOLD, borderWidth: 2 },
@@ -474,7 +554,9 @@ function MessageBody({ nested, m, mine, me, showName, tail, flash, onLongPress, 
           </Pressable>
         ) : null}
 
-        {m.text ? <Text style={[styles.text, mine && { color: '#fff' }]}>{m.text}</Text> : null}
+        {m.question ? <SharedQuestion question={m.question} mine={mine} pick={pick} onPick={(letter) => onPick(m.id, letter)} /> : null}
+
+        {m.text ? <Text style={[styles.text, mine && { color: '#fff' }, m.question && { marginTop: 6 }]}>{m.text}</Text> : null}
 
         <View style={styles.metaRow}>
           {m.doubt && m.replies ? (
@@ -540,7 +622,7 @@ const Message = memo(function Message(props) {
 
 const EDIT_WINDOW_MS = 24 * 60 * 60 * 1000; // same as the server
 
-function ActionMenu({ m, mine, isAdmin, me, onClose, onReact, onReply, onEdit, onDelete, onReport, onDiscard }) {
+function ActionMenu({ replyLocked, m, mine, isAdmin, me, onClose, onReact, onReply, onEdit, onDelete, onReport, onDiscard }) {
   const insets = useSafeAreaInsets();
   if (!m) return null;
   const sent = !m.pending && !m.failed;
@@ -551,7 +633,7 @@ function ActionMenu({ m, mine, isAdmin, me, onClose, onReact, onReply, onEdit, o
       <View style={[styles.sheet, { paddingBottom: 16 + insets.bottom }]}>
         <View style={styles.grabber} />
         <Text style={styles.sheetPreview} numberOfLines={2}>
-          {m.text || (m.image || m.localPhoto ? '📷 Photo' : '')}
+          {m.text || (m.image || m.localPhoto ? '📷 Photo' : m.question ? '📝 Shared question' : '')}
         </Text>
         {sent ? (
           <View style={styles.emojiRow}>
@@ -562,7 +644,7 @@ function ActionMenu({ m, mine, isAdmin, me, onClose, onReact, onReply, onEdit, o
             ))}
           </View>
         ) : null}
-        {sent ? <MenuItem icon="arrow-undo-outline" label={m.doubt ? 'Answer this doubt' : 'Reply'} onPress={onReply} /> : null}
+        {sent && !m.system ? <MenuItem icon={replyLocked ? 'lock-closed-outline' : 'arrow-undo-outline'} label={`${m.doubt ? 'Answer this doubt' : 'Reply'}${replyLocked ? ' · Premium' : ''}`} onPress={onReply} /> : null}
         {sent && mine && Date.now() - new Date(m.createdAt).getTime() < EDIT_WINDOW_MS ? <MenuItem icon="create-outline" label="Edit" onPress={onEdit} /> : null}
         {sent && !mine ? <MenuItem icon="flag-outline" label="Report to the team" onPress={onReport} /> : null}
         {sent && (mine || isAdmin) ? <MenuItem icon="trash-outline" label={mine ? 'Delete for everyone' : 'Remove (admin)'} danger onPress={onDelete} /> : null}
@@ -599,6 +681,11 @@ const styles = StyleSheet.create({
   bubble: { maxWidth: '86%', borderRadius: 16, paddingHorizontal: 12, paddingTop: 8, paddingBottom: 6 },
   bubbleMine: { backgroundColor: NAVY },
   bubbleOther: { backgroundColor: '#fff', borderWidth: StyleSheet.hairlineWidth, borderColor: LINE },
+  bubbleWide: { width: '90%', maxWidth: 420 },
+  systemWrap: { alignItems: 'center', marginVertical: 8, paddingHorizontal: 24 },
+  systemText: { fontSize: 12, color: MUTED, textAlign: 'center', backgroundColor: '#efe6d3', paddingHorizontal: 12, paddingVertical: 5, borderRadius: 10, overflow: 'hidden', lineHeight: 17 },
+  lockedBar: { flexDirection: 'row', alignItems: 'center', paddingVertical: 14, paddingHorizontal: 16 },
+  lockedText: { flex: 1, marginLeft: 8, color: '#8a6a24', fontWeight: '700', fontSize: 13 },
   deleted: { backgroundColor: 'transparent', borderWidth: 1, borderColor: LINE, borderStyle: 'dashed', marginTop: 4, flexDirection: 'row', alignItems: 'center' },
   deletedIcon: { marginRight: 6 },
   deletedText: { color: MUTED, fontSize: 13, lineHeight: 18, flexShrink: 1 },

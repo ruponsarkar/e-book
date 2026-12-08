@@ -6,6 +6,7 @@ import { Badge, Bars, Empty, Field, Loading, Modal, Page, Stat, useAction, useLo
 import BookPicker from './BookPicker';
 import { randomPassword } from './Students';
 import { SendForm } from './Notifications';
+import { PremiumCard } from './Premium';
 
 export default function Student({ id }) {
   const { data, error, reload } = useLoad(`/admin/users/${id}`);
@@ -27,7 +28,8 @@ export default function Student({ id }) {
         <>
           {u.email} · joined {date(u.createdAt)} · last seen {ago(u.lastSeenAt)}{' '}
           {u.disabled ? <Badge kind="red">Disabled</Badge> : u.signedIn ? <Badge kind="green">Signed in</Badge> : <Badge>Signed out</Badge>}
-          {u.role === 'admin' ? <Badge kind="gold">Admin</Badge> : null}
+          {u.role === 'admin' ? <Badge kind="gold">Admin</Badge> : u.premium ? <Badge kind="gold">★ Premium</Badge> : <Badge>Free</Badge>}
+          {u.source === 'app' ? <Badge kind="blue">Signed up in app</Badge> : null}
         </>
       }
       actions={
@@ -66,6 +68,10 @@ export default function Student({ id }) {
                 </button>
               ) : null}
             </dd>
+            <dt>Mobile</dt>
+            <dd>{u.phone || <span className="muted">Not given</span>}</dd>
+            <dt>Exam</dt>
+            <dd>{u.exam || <span className="muted">Not chosen</span>}</dd>
             <dt>Name</dt>
             <dd>
               {u.name || <span className="muted">Not set</span>}
@@ -88,6 +94,38 @@ export default function Student({ id }) {
               Delete
             </button>
           </div>
+        </section>
+      </div>
+
+      <div className="grid2">
+        {u.role !== 'admin' ? <PremiumCard user={u} history={data.premiumHistory || []} onChanged={reload} /> : <section className="card"><h3>Premium</h3><p className="muted">Admins have every feature.</p></section>}
+        <section className="card">
+          <h3>Teams</h3>
+          {(data.teams || []).length === 0 ? <Empty>Not in a team.</Empty> : null}
+          <ul className="feed">
+            {(data.teams || []).map((t) => (
+              <li key={t.id}>
+                <a href={`#/teams/${t.id}`} className="strong">{t.name}</a>
+                <span>{t.role === 'captain' ? <Badge kind="gold">Captain</Badge> : null} {t.size} members</span>
+                <span className="muted small nowrap">{t.stats.won}W {t.stats.drawn}D {t.stats.lost}L</span>
+              </li>
+            ))}
+          </ul>
+          <h3 className="mt">Mock, live & challenge papers</h3>
+          {(data.mockTests || []).length === 0 ? <Empty>None taken yet.</Empty> : null}
+          <table className="table compact">
+            <tbody>
+              {(data.mockTests || []).map((t) => (
+                <tr key={t.id}>
+                  <td>
+                    <a href={t.kind === 'challenge' ? undefined : `#/tests/${t.paper}`}>{t.title}</a>
+                    <div className="muted small">{t.kind} · {dateTime(t.submittedAt)} · {t.correct} right, {t.wrong} wrong</div>
+                  </td>
+                  <td className="num"><Badge kind={t.percent >= 75 ? 'green' : t.percent >= 50 ? 'gold' : 'red'}>{t.marks} / {t.total}</Badge></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </section>
       </div>
 

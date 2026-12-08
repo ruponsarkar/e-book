@@ -2,7 +2,7 @@ const express = require('express');
 const bcrypt = require('bcryptjs');
 const { Book, Section } = require('../models/Book');
 const TestAttempt = require('../models/TestAttempt');
-const { requireAuth, canReadBook } = require('../middleware/auth');
+const { requireAuth, canReadBook, bookFilterFor } = require('../middleware/auth');
 const { grade, cleanAnswers } = require('../lib/testKey');
 const { logActivity } = require('../models/Activity');
 
@@ -126,7 +126,7 @@ router.get('/books/:slug', async (req, res) => {
 
 router.get('/profile', async (req, res) => {
   const u = req.user;
-  const bookFilter = { published: true, ...(u.role === 'admin' ? {} : { slug: { $in: u.books } }) };
+  const bookFilter = await bookFilterFor(u);
   const books = await Book.find(bookFilter).sort({ title: 1 }).lean();
   const slugs = books.map((b) => b.slug);
 

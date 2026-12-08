@@ -19,6 +19,16 @@ import NotificationsScreen from './src/screens/NotificationsScreen';
 import HelpScreen from './src/screens/HelpScreen';
 import QueryScreen from './src/screens/QueryScreen';
 import ChatScreen from './src/screens/ChatScreen';
+import HomeScreen from './src/screens/HomeScreen';
+import PaperScreen from './src/screens/PaperScreen';
+import LeaderboardScreen from './src/screens/LeaderboardScreen';
+import HistoryScreen from './src/screens/HistoryScreen';
+import PremiumScreen from './src/screens/PremiumScreen';
+import TeamsScreen from './src/screens/TeamsScreen';
+import TeamScreen from './src/screens/TeamScreen';
+import ChallengeScreen from './src/screens/ChallengeScreen';
+import NewChallengeScreen from './src/screens/NewChallengeScreen';
+import { openNotice } from './src/ui/kit';
 import { ChatProvider, useChat } from './src/chat/ChatContext';
 import NotificationBanner from './src/components/NotificationBanner';
 import { useSessionTracking } from './src/activity';
@@ -32,13 +42,20 @@ const PAPER_HEADER = {
 };
 
 const TAB_ICONS = {
+  Today: ['home', 'home-outline'],
   Library: ['library', 'library-outline'],
   Chat: ['chatbubbles', 'chatbubbles-outline'],
-  Help: ['help-buoy', 'help-buoy-outline'],
+  Teams: ['people', 'people-outline'],
   Profile: ['person-circle', 'person-circle-outline'],
 };
 
-// Bottom menu on the home screen: Books · Chat · Help · Profile.
+// The Premium page opens from the payment page's "back to the app" link: exambook://premium
+const linking = {
+  prefixes: ['exambook://'],
+  config: { screens: { Premium: 'premium' } },
+};
+
+// Bottom menu: Home · Books · Chat · Teams · Profile (Help is reached from Profile).
 function HomeTabs() {
   const chat = useChat();
   return (
@@ -54,13 +71,14 @@ function HomeTabs() {
         tabBarIcon: ({ focused, color, size }) => <Ionicons name={TAB_ICONS[route.name][focused ? 0 : 1]} size={size} color={color} />,
       })}
     >
+      <Tab.Screen name="Today" component={HomeScreen} options={{ title: 'ExamBook', tabBarLabel: 'Home' }} />
       <Tab.Screen name="Library" component={LibraryScreen} options={{ title: 'My Books', tabBarLabel: 'Books' }} />
       <Tab.Screen
         name="Chat"
         component={ChatScreen}
         options={{ title: 'Community', tabBarLabel: 'Chat', tabBarBadge: chat?.unread ? (chat.unread > 99 ? '99+' : chat.unread) : undefined, tabBarBadgeStyle: { backgroundColor: '#c0392b', fontSize: 10 } }}
       />
-      <Tab.Screen name="Help" component={HelpScreen} options={{ title: 'Help & feedback', tabBarLabel: 'Help' }} />
+      <Tab.Screen name="Teams" component={TeamsScreen} options={{ title: 'Teams & challenges', tabBarLabel: 'Teams' }} />
       <Tab.Screen name="Profile" component={ProfileScreen} options={{ title: 'Profile' }} />
     </Tab.Navigator>
   );
@@ -102,6 +120,15 @@ function Root() {
             options={{ title: 'Notifications', ...PAPER_HEADER }}
           />
           <Stack.Screen name="Query" component={QueryScreen} options={{ title: 'Conversation', ...PAPER_HEADER }} />
+          <Stack.Screen name="Help" component={HelpScreen} options={{ title: 'Help & feedback', ...PAPER_HEADER }} />
+          <Stack.Screen name="Paper" component={PaperScreen} options={{ title: '', ...PAPER_HEADER }} />
+          <Stack.Screen name="Leaderboard" component={LeaderboardScreen} options={{ title: 'Leaderboard', ...PAPER_HEADER }} />
+          <Stack.Screen name="History" component={HistoryScreen} options={{ title: 'My results', ...PAPER_HEADER }} />
+          <Stack.Screen name="Premium" component={PremiumScreen} options={{ title: 'Premium', ...PAPER_HEADER }} />
+          <Stack.Screen name="Team" component={TeamScreen} options={{ title: 'Team', ...PAPER_HEADER }} />
+          <Stack.Screen name="TeamChat" component={ChatScreen} options={{ title: 'Team chat', ...PAPER_HEADER }} />
+          <Stack.Screen name="Challenge" component={ChallengeScreen} options={{ title: 'Challenge', ...PAPER_HEADER }} />
+          <Stack.Screen name="NewChallenge" component={NewChallengeScreen} options={{ title: 'New challenge', ...PAPER_HEADER }} />
         </>
       ) : (
         <Stack.Screen name="Login" component={LoginScreen} options={{ headerShown: false }} />
@@ -120,16 +147,13 @@ export default function App() {
     <SafeAreaProvider>
       <AuthProvider>
         <ChatProvider>
-        <NavigationContainer ref={navigationRef}>
+        <NavigationContainer ref={navigationRef} linking={linking}>
           <StatusBar style="dark" />
           <Root />
           <SignedInOnly>
             <NotificationBanner
               onOpen={(n) =>
-                navigationRef.isReady() &&
-                (n.kind === 'reply' && n.queryId
-                  ? navigationRef.navigate('Query', { id: n.queryId })
-                  : navigationRef.navigate('Notifications'))
+                navigationRef.isReady() && (openNotice(navigationRef, n) || navigationRef.navigate('Notifications'))
               }
             />
           </SignedInOnly>

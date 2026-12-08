@@ -73,7 +73,7 @@ export default function QueryScreen({ route, navigation }) {
   const category = CATEGORIES.find((c) => c[0] === q.category)?.[1] || '';
 
   return (
-    <KeyboardScreen style={{ backgroundColor: PAPER }}>
+    <KeyboardScreen style={{ backgroundColor: PAPER }} safeBottom>
       <ScrollView ref={scroll} contentContainerStyle={styles.content} onContentSizeChange={() => scroll.current?.scrollToEnd({ animated: false })}>
         <View style={styles.head}>
           <Text style={styles.subject}>{q.subject}</Text>

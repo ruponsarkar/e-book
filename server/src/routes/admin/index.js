@@ -10,8 +10,13 @@ router.use((req, res, next) => {
 
 // Book edits change the numbers shown on the website.
 const { clearCatalog } = require('../../lib/catalog');
+const { clearPublished } = require('../../middleware/auth');
 router.use((req, res, next) => {
-  if (req.method !== 'GET' && req.path.startsWith('/books')) clearCatalog();
+  if (req.method !== 'GET' && req.path.startsWith('/books')) {
+    clearCatalog();
+    clearPublished();
+    require('../../lib/bank').invalidate(); // chapter questions feed the mock tests and challenges
+  }
   next();
 });
 
@@ -31,5 +36,8 @@ require('./notifications')(router);
 require('./registrations')(router);
 require('./settings')(router);
 require('./chat')(router);
+require('./premium')(router);
+require('./papers')(router);
+require('./teams')(router);
 
 module.exports = router;

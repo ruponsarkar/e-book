@@ -4,7 +4,7 @@ const mongoose = require('mongoose');
 // (login, logout, test_submit, query), the rest are sent by the app in batches:
 //   session   time the app was open in the foreground (durationSec)
 //   read      time spent on one chapter or test paper (bookSlug, sectionKey, durationSec)
-const TYPES = ['login', 'logout', 'session', 'read', 'test_submit', 'query', 'screenshot'];
+const TYPES = ['login', 'logout', 'session', 'read', 'test_submit', 'query', 'screenshot', 'signup', 'test_start'];
 
 const activitySchema = new mongoose.Schema(
   {

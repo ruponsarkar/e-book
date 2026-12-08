@@ -14,6 +14,9 @@ import Notifications from './pages/Notifications';
 import Registrations from './pages/Registrations';
 import Settings from './pages/Settings';
 import Chat from './pages/Chat';
+import Premium from './pages/Premium';
+import Tests from './pages/Tests';
+import Teams from './pages/Teams';
 
 // Hash routes: #/students/abc → ['students', 'abc']
 function useRoute() {
@@ -32,11 +35,14 @@ function useRoute() {
 
 const NAV = [
   ['', 'Dashboard', '◧'],
-  ['registrations', 'Registrations', '₹'],
   ['students', 'Students', '◎'],
+  ['premium', 'Premium', '★'],
   ['books', 'Books & questions', '▤'],
-  ['queries', 'Queries', '✉'],
+  ['tests', 'Mock & live tests', '✎'],
+  ['teams', 'Teams & challenges', '⚑'],
   ['chat', 'Community chat', '☺'],
+  ['queries', 'Queries', '✉'],
+  ['registrations', 'Web registrations', '₹'],
   ['activity', 'Activity', '◷'],
   ['notifications', 'Notifications', '◔'],
   ['settings', 'Settings', '⚙'],
@@ -78,7 +84,16 @@ function Shell({ me, onLogout }) {
       page = <Queries selected={id} />;
       break;
     case 'chat':
-      page = <Chat />;
+      page = <Chat room={id} />;
+      break;
+    case 'premium':
+      page = <Premium tab={id || 'settings'} />;
+      break;
+    case 'tests':
+      page = <Tests id={id} />;
+      break;
+    case 'teams':
+      page = <Teams id={id} />;
       break;
     case 'activity':
       page = <Activity />;
