@@ -726,7 +726,7 @@ Explanation: Gait, an ICS officer, published it in 1906; it drew heavily on the 
 | S6 | Varman dynasty ([Wikipedia](https://en.wikipedia.org/wiki/Varman_dynasty)) | Checked; confirm against Barpujari (ed.), *Comprehensive History of Assam* Vol. I |
 | S7 | Bhaskaravarman ([article](https://kiwix.lema.org/wikipedia_en_all_mini_2024-02/A/Bhaskaravarman)); Lower Assam ([archived](https://webcf.waybackmachine.org/web/20220416194426/https://en.wikipedia.org/wiki/Lower_Assam)) | Checked; confirm against Barpujari Vol. I |
 | S8 | E.A. Gait, *A History of Assam*; SEBA Class IX–X Social Science | **Book check pending** for Q01, 04–06, 10–11, 13 |
-
 | X1 | Kamarupa Anusandhan Samiti (Assam Research Society), history of the Samiti; Assam State Museum | Checked December 2026 |
 | X2 | S. Beal (tr.), *Si-Yu-Ki*; E.A. Gait, *A History of Assam* (1906); Minhaj-us-Siraj, *Tabaqat-i-Nasiri*; Shihabuddin Talish, *Fathiya-i-Ibriya* | Standard reference facts |
+
 Questions relying on S8 stay at status Fact-checked (not Verified) until the book check is done.

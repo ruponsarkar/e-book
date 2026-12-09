@@ -335,7 +335,7 @@ Explanation: Deodhani is performed during Manasa (Maroi) puja, especially in Kam
 | Code | Source | Status |
 | --- | --- | --- |
 | A1 | Srimanta Sankaradeva Kalakshetra; Directorate of Sericulture, Assam; Geographical Indications Registry (Muga 2007, gamosa 2022, Bihu dhol, jaapi, Sarthebari metal craft and Asharikandi terracotta 2024); British Museum collection notes | Standard reference facts; GI years to be confirmed in the GI journal before print |
-
 | X1 | Sangeet Natak Akademi (Sattriya as a classical dance, 2000); Geographical Indications Registry (Majuli masks and manuscript painting, 2024); Maheswar Neog, *Sankaradeva and His Times* | Checked December 2026 |
+
 All 27 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

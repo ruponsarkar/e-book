@@ -360,7 +360,6 @@ Explanation: The project began at Kuno on 17 September 2022; 32 cubs have been b
 | Code | Source | Status |
 | --- | --- | --- |
 | G2 | Supreme Court of India and Vice-President's Secretariat; PIB (VB-G RAM G, 11 May 2026; Census 2027 notification); Ministry of Home Affairs and RGI; NobelPrize.org; The Booker Prizes; ICC, FIFA and Games results as reported by PTI/IANS, Outlook and The Week | Checked online, 19 Nov 2026 |
-
 | X1 | C4S Courses, *Current Affairs October 2026 revision sheet* (compiled from PIB, The Hindu, Indian Express and official sites) | Checked online 21 November 2026 |
 | X2 | C4S Courses, *Current Affairs December 2025 revision sheet* (compiled from PIB, The Hindu, Indian Express and official sites) | Checked online 21 November 2026 |
 | X3 | C4S Courses, *Current Affairs January 2026 revision sheet* (compiled from PIB, The Hindu, Indian Express and official sites) | Checked online 21 November 2026 |
@@ -370,5 +369,6 @@ Explanation: The project began at Kuno on 17 September 2022; 32 cubs have been b
 | X7 | All India Radio News (newsonair.gov.in), CBS Sports and the LTA on the Wimbledon 2026 finals, 11–13 July 2026 | Checked online 21 November 2026 |
 | X8 | C4S Courses, *Current Affairs September 2026 revision sheet* (compiled from PIB, The Hindu, Indian Express and official sites) | Checked online 21 November 2026 |
 | X9 | C4S Courses, *Current Affairs November 2026 (daily posts, 1–18 November) revision sheet* (compiled from PIB, The Hindu, Indian Express and official sites) | Checked online 21 November 2026 |
+
 All 29 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

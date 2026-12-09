@@ -805,7 +805,7 @@ Explanation: This alliance began Akbar's policy of friendship with Rajput rulers
 | M5 | NCERT, *Our Pasts III* (Class VIII), chapter "How, When and Where" / "From Trade to Territory" | **Book check pending** |
 | M6 | Satish Chandra, *History of Medieval India* (Orient BlackSwan) | **Book check pending** |
 | M7 | Assam GK (Book 1), Chapter 4; S.L. Baruah, *A Comprehensive History of Assam* | **Book check pending** |
-
 | X1 | NCERT *Our Pasts* II (Class 7) and *Themes in Indian History* Part II (Class 12); Satish Chandra, *Medieval India*; Archaeological Survey of India | Checked December 2026 |
+
 All 65 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

@@ -916,7 +916,7 @@ Explanation: General Bipin Rawat died in a helicopter crash in December 2021; Ge
 | G2 | Publications Division, *India Year Book 2024*, Chapter 2 "National Symbols" (summary: [Drishti](https://www.drishtiias.com/india-year-book/india-year-book-2024/indian-polity/chapter-2-national-symbols)) | Checked online, 18 Nov 2026 |
 | G3 | Standard reference for firsts and awards: *Manorama Yearbook 2026* / Lok Sabha, Supreme Court, ISRO and Ministry of Defence websites | **Book/site check pending** for Q21, Q33–Q60 |
 | G4 | Lok Sabha answer (eparlib.nic.in): Gangetic dolphin declared on 5 Oct 2009 and notified on 10 May 2010; elephant made National Heritage Animal in 2010; Ganga made National River in November 2008 | Checked online, 18 Nov 2026 |
-
 | X1 | Ministry of Home Affairs, *Flag Code of India, 2002* (amended 2022); Know India portal (national symbols); standard GK references (firsts) | Checked December 2026 |
+
 All 75 questions are **\[Practice\]**. Questions relying on G3 and G4 stay at status Fact-checked (not Verified) until those checks are done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। G3 আৰু G4ৰ ওপৰত নিৰ্ভৰশীল প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

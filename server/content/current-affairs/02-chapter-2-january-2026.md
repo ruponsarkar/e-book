@@ -338,7 +338,7 @@ Explanation: The contract was with NIBE Ltd. [X1]\
 | CA1 | C4S Courses, *Current Affairs January 2026 revision sheet* (compiled from PIB, The Hindu, Indian Express and official sites) | Checked online 21 November 2026 |
 | CA2 | PM India and All India Radio News releases on the Vande Bharat Sleeper flag-off, 17 January 2026; ThePrint/PTI on commercial runs, 22 January 2026 | Checked online 21 November 2026 |
 | CA3 | Australian Open official site (ausopen.com) and Tennis Australia, *AO26 By the Numbers*, 5 February 2026 | Checked online 21 November 2026 |
-
 | X1 | C4S Courses, *Current Affairs January 2026 revision sheet* (compiled from PIB, Ministry of Defence, DRDO, MEA, ILO, WEF and official releases) | Checked online 9 December 2026 |
+
 All 27 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

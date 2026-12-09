@@ -370,7 +370,7 @@ Explanation: Algal blooms then use up oxygen in the water, killing fish. [X1]\
 | Code | Source | Status |
 | --- | --- | --- |
 | G1 | NCERT Science (Our Environment; Natural Resources) and Geography; Ministry of Environment, Forest and Climate Change; UNFCCC; Ramsar Convention list; Assam Forest Department | Standard reference facts; page check before print |
-
 | X1 | NCERT Biology (Ecology) and Geography; MoEFCC; UNFCCC; IUCN; Government of Assam Forest Department | Checked December 2026 |
+
 All 30 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

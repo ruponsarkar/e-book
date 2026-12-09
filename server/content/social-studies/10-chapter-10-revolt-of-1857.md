@@ -562,7 +562,7 @@ Explanation: It also gave legal backing to the portfolio system. [X1]\
 | R2 | NCERT, *Themes in Indian History Part III* (Class XII), Theme 11 "Rebels and the Raj" | **Book check pending** |
 | R3 | M. Laxmikanth, *Indian Polity*, chapter "Historical Background" (Act of 1858) | **Book check pending** |
 | R4 | Assam GK (Book 1), Chapter 6; H.K. Barpujari (ed.), *Comprehensive History of Assam*, Vol. IV | **Book check pending** |
-
 | X1 | NCERT *Our Pasts* III (Class 8) and *Themes in Indian History* Part III (Class 12), Theme 11; Bipan Chandra, *History of Modern India*; S.N. Sen, *Eighteen Fifty-Seven* | Checked December 2026 |
+
 All 44 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

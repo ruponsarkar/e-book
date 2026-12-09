@@ -330,7 +330,7 @@ Explanation: The Sabha was founded at Sivasagar in 1917, but its permanent offic
 | Code | Source | Status |
 | --- | --- | --- |
 | A1 | Birinchi Kumar Barua, *History of Assamese Literature* (Sahitya Akademi); Asam Sahitya Sabha; Bharatiya Jnanpith; PIB release on classical languages (3 Oct 2024) | Standard reference facts; page check before print |
-
 | X1 | B.K. Barua, *History of Assamese Literature*; Sahitya Akademi (Assamese award list); Bharatiya Jnanpith (award list); Asam Sahitya Sabha | Standard reference facts |
+
 All 27 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

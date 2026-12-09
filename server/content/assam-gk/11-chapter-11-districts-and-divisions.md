@@ -331,7 +331,7 @@ Explanation: Gogamukh in Dhemaji district is the seat of the Mising council; Dud
 | --- | --- | --- |
 | A1 | Government of Assam district portals; Constitution of India, Sixth Schedule; Revenue and Disaster Management Department, Assam | Standard reference facts; page check before print |
 | A2 | Assam Cabinet decisions on restoring four districts (Aug 2023) and renaming Karimganj as Sribhumi (Nov 2024) | Checked online, 19 Nov 2026 |
-
 | X1 | Government of Assam, district administration websites and *Statistical Handbook of Assam*; Census of India 2011 (district population); Constitution of India, Sixth Schedule | Checked December 2026 |
+
 All 26 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

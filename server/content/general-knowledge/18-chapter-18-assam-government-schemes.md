@@ -336,7 +336,7 @@ Explanation: It helps BPL patients meet the cost of treating life-threatening di
 | --- | --- | --- |
 | G1 | Government of Assam department pages (Finance, Higher Education, Panchayat and Rural Development, Revenue, School Education) | Standard reference facts; amounts and eligibility to be rechecked against the latest notification before print |
 | G2 | GKToday *Assam Current Affairs* (January, July and October 2026) and state press reports on Orunodoi 3.0 (launched 7 Oct 2025), Nijut Moina/Nijut Babu, udasin bhakat assistance and Cabinet decisions of 4 Oct 2026 | Checked online, 19 Nov 2026 |
-
 | X1 | Government of Assam department portals and Assam budget speeches (scheme descriptions) | Checked December 2026 |
+
 All 27 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

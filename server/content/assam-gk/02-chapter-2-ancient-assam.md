@@ -811,8 +811,8 @@ Explanation: The Khens ruled the later Kamata kingdom in the 15th century, long 
 | T7 | Pala dynasty (Kamarupa), Durjaya, Ratna Pala, Dharma Pala ([Wikipedia](<https://en.wikipedia.org/wiki/Pala_dynasty_(Kamarupa)>)) | Checked online; Q41 needs an ASI or state archaeology source |
 | T8 | "Middle Kingdoms of India, Part 59" ([page](https://www.harekrsna.com/sun/features/07-15/features3484.htm)) | **Tier 3 only** — Q20, 42 need a Tier 1/2 source |
 | T9 | North Bengal University thesis on Kamarupa history ([PDF](https://ir.nbu.ac.in/bitstreams/15fe8ad7-cbf9-4fa3-b50a-0e05c40ae1a8/download)) | Checked online (Tier 2) |
-
 | X1 | E.A. Gait, *A History of Assam*; H.K. Barpujari (ed.), *Comprehensive History of Assam*, Vol. I; D. Neog (ed.), *Kamarupasasanavali* | Standard reference facts |
 | X2 | P. Pelliot, "Autour d'une traduction sanscrite du Tao tö king", *T'oung Pao* 13 (1912) — Tang embassy of Li Yi-piao and Wang Xuance | Checked online, December 2026 |
 | X3 | Archaeological Survey of India, Guwahati Circle — Da-Parbatia, Madan Kamdev; Kumar Bhaskar Varma Sanskrit and Ancient Studies University, Nalbari | Checked December 2026 |
+
 **Open point for the reviewer:** sources differ on the Pala kings' reign dates (for example, Ratnapala is given as 920–960 in one source and in the 11th century in others). This chapter therefore gives no reign dates for individual Pala kings.

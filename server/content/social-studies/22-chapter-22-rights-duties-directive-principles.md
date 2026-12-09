@@ -541,7 +541,7 @@ Explanation: Courts link it to freedom of expression, but the working right come
 | --- | --- | --- |
 | F1 | Text of the Constitution of India (Legislative Department); NCERT, *Indian Constitution at Work* (Class XI); M. Laxmikanth, *Indian Polity* | Standard textbook facts; page check before print |
 | F2 | Supreme Court: *K.S. Puttaswamy v. Union of India* (2017); *Janhit Abhiyan v. Union of India* (EWS, 2022). Uttarakhand Uniform Civil Code Act, 2024 | Widely reported judgments and law; links to be added before print |
-
 | X1 | Constitution of India (Legislative Department, Ministry of Law and Justice); NCERT *Indian Constitution at Work* (Class 11); Right to Information Act, 2005 | Checked December 2026 |
+
 All 42 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

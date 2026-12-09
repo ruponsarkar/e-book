@@ -814,7 +814,7 @@ Explanation: Some measurements argue that the Amazon is longer, but textbooks li
 | P2 | NCERT, *Fundamentals of Physical Geography* (Class XI) | Standard textbook facts; page check before print |
 | P3 | NCERT, *Contemporary India I* (Class IX), chapters "Physical Features of India" and "Climate"; Geological Survey of India on Barren Island | Standard textbook facts; page check before print |
 | P4 | Survey Department, Nepal and the Chinese authorities — joint announcement of Everest's height, 8,848.86 m (8 December 2020) | Widely reported official figure; link to be added before print |
-
 | X1 | NCERT *The Earth Our Habitat* (Class 6), *Our Environment* (Class 7) and *Fundamentals of Physical Geography* (Class 11) | Checked December 2026 |
+
 All 65 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

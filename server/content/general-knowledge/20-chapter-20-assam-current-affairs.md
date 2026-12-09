@@ -368,7 +368,6 @@ Explanation: The decision was announced on 10 November 2026. [X11]\
 | Code | Source | Status |
 | --- | --- | --- |
 | G2 | GKToday *Assam Current Affairs*, January–October 2026; PIB and All India Radio (oath-taking, 12 May 2026); PTI report on Nameri CA\|TS approval (8 Oct 2026); Drishti IAS state PCS notes (Oct 2026) | Checked online, 19 Nov 2026 |
-
 | X1 | PIB / All India Radio News (newsonair.gov.in) and PM India releases on the Prime Minister's Assam visit, 20–21 December 2025 | Checked online 21 November 2026 |
 | X2 | Outlook India, India Today NE and The Siasat Daily reports on the Namrup ammonia-urea project, 21 December 2025 | Checked online 21 November 2026 |
 | X3 | PM India and All India Radio News releases on the Vande Bharat Sleeper flag-off, 17 January 2026; ThePrint/PTI on commercial runs, 22 January 2026 | Checked online 21 November 2026 |
@@ -380,5 +379,6 @@ Explanation: The decision was announced on 10 November 2026. [X11]\
 | X9 | C4S Courses, *Current Affairs September 2026 revision sheet* (compiled from PIB, The Hindu, Indian Express and official sites) | Checked online 21 November 2026 |
 | X10 | NewKerala / IANS report on the Assam Cabinet decisions on Khel Maharan 3.0, 8 September 2026 | Checked online 21 November 2026 |
 | X11 | Swarajya, NewKerala/IANS and Asianet Newsable on Assam Cabinet decisions and the Assembly session, 3–13 November 2026 | Checked online 21 November 2026 |
+
 All 30 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

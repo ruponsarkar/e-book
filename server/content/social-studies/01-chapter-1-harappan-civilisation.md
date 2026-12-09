@@ -731,7 +731,7 @@ Explanation: Expeditions were sent to distant areas for raw materials. [X1]\
 | R5 | S.R. Rao, *Lothal and the Indus Civilization* (1973); ASI excavation at Lothal began February 1955 | Checked online, 18 Nov 2026 |
 | R6 | UNESCO World Heritage List, "Archaeological Ruins at Moenjodaro" (inscribed 1980) | Standard reference fact; site page check before print |
 | R7 | Dholavira layout and stone walls ([summary](https://iasscore.in/current-affairs/prelims/dholavira-the-40th-unescos-world-heritage-site-of-india)) | **Tier-3 source** — confirm against the UNESCO nomination dossier (affects Q39) |
-
 | X1 | NCERT, *Themes in Indian History* Part I (Class 12), Theme 1; NCERT *Our Pasts* I (Class 6); Archaeological Survey of India | Checked December 2026 |
+
 All 55 questions are **\[Practice\]**. Questions relying on R3–R7 stay at status Fact-checked (not Verified) until those checks are done.\
 R3–R5ৰ ওপৰত নিৰ্ভৰশীল প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

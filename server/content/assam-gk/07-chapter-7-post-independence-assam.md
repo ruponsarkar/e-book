@@ -335,8 +335,8 @@ Explanation: The 4.94 km double-deck bridge links Dibrugarh with Dhemaji distric
 | Code | Source | Status |
 | --- | --- | --- |
 | A1 | Text of the Assam Accord (Ministry of Home Affairs); Government of Assam (Assam Accord department, NRC coordinator's office); Brahmaputra Board; North-Eastern Areas (Reorganisation) Act, 1971; SEBA Social Science | Standard reference facts; page check before print |
-
 | X1 | Government of Assam and Ministry of Home Affairs releases (Bodo, Karbi and ULFA settlements; Assam–Meghalaya boundary agreement); Supreme Court of India, *Sarbananda Sonowal v. Union of India* (2005) | Checked December 2026 |
 | X2 | Arun Bhuyan & Sibopada De (eds.), *Political History of Assam*, Vol. III; SEBA Social Science; Indian Railways (Saraighat and Bogibeel bridges) | Standard reference facts |
+
 All 27 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

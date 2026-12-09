@@ -505,7 +505,7 @@ Explanation: In Assam the term "President" of the Gaon Panchayat is used. [X1]\
 | S3 | Assam Legislative Assembly — list of Chief Ministers | Standard reference facts; page check before print |
 | L1 | NCERT, *Indian Constitution at Work*, chapter "Local Governments"; Ministry of Panchayati Raj | Standard textbook facts; page check before print |
 | L2 | Assam Panchayat Act, 1994; Panchayat and Rural Development Department, Assam | Standard reference facts; page check before print |
-
 | X1 | Constitution of India (Parts VI, IX, IXA; Sixth Schedule); Panchayati Raj committee reports; Guwahati Municipal Corporation | Checked December 2026 |
+
 All 39 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

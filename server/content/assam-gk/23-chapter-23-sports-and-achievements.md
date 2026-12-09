@@ -312,7 +312,7 @@ Explanation: The Sarusajai sports complex hosted events of the 2007 National Gam
 | --- | --- | --- |
 | A1 | Sports Authority of India; Directorate of Sports and Youth Welfare, Assam; Assam Cricket Association; Olympic and Asian Games records | Standard reference facts; page check before print |
 | A2 | Asian Games 2026 results (Sunday Guardian, Deccan Chronicle, Outlook; Oct 2026) | Checked online, 19 Nov 2026 |
-
 | X1 | World Athletics (U20 Championships, Tampere 2018); International Olympic Committee (Tokyo 2020 boxing results); Ministry of Youth Affairs and Sports (Arjuna awards; Khelo India Youth Games 2020); Assam Police (appointments of Hima Das and Lovlina Borgohain as DSP) | Checked December 2026 |
+
 All 25 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

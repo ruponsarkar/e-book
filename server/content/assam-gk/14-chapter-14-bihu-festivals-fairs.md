@@ -331,7 +331,7 @@ Explanation: Rolls of *bora* (glutinous) rice powder are filled with sesame and 
 | Code | Source | Status |
 | --- | --- | --- |
 | A1 | Directorate of Cultural Affairs and Assam Tourism; Guinness World Records (largest Bihu dance, 13 Apr 2023); SEBA Social Science | Standard reference facts; page check before print |
-
 | X1 | Guinness World Records (largest Bihu dance and largest dhol ensemble, 13 April 2023); Geographical Indications Registry (Assam Gamosa, 2022); Government of Assam, Directorate of Cultural Affairs | Checked December 2026 |
+
 All 27 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

@@ -717,7 +717,7 @@ Explanation: Bengali was later given official status in the Barak Valley after t
 | I4 | NCERT, *Politics in India since Independence*, chapter "India's External Relations" | **Book check pending** |
 | I5 | Constitution of India (Articles 352, 356, 360); Constituent Assembly records | **Source check pending** |
 | I6 | NCERT, *Indian Economic Development* (Class XI), chapter "Liberalisation, Privatisation and Globalisation" | **Book check pending** |
-
 | X1 | NCERT *Politics in India since Independence* (Class 12); Bipan Chandra et al., *India since Independence*; Government of India and Government of Assam records | Checked December 2026 |
+
 All 57 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

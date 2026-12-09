@@ -453,7 +453,7 @@ Explanation: It marks the signing of a wetlands treaty in Iran on 2 February 197
 | Code | Source | Status |
 | --- | --- | --- |
 | G1 | United Nations list of International Days; Government of India and Government of Assam calendars of observances; *Manorama Yearbook* | Standard reference facts; page check before print |
-
 | X1 | United Nations list of International Days; Government of India (national days) | Checked December 2026 |
+
 All 38 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

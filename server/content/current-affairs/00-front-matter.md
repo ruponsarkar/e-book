@@ -17,8 +17,8 @@ Competitive Examination Series — India & Assam · Book 3: Current Affairs
 | Item | Detail |
 | --- | --- |
 | Edition | Edition 2026–27, working draft v0.1 |
-| **Coverage period** | **1 December 2025 – 20 November 2026** |
-| **Publication date** | **21 November 2026** |
+| **Coverage period** | **1 December 2025 – 30 November 2026** |
+| **Publication date** | **9 December 2026** |
 | Facts checked online | 21 November 2026 (each chapter shows its sources) |
 | Next update | Monthly — the December 2026 chapter will be added in early January 2027 |
 | Publisher | ExamBook Publisher |
@@ -38,8 +38,8 @@ Every exam in this series has a current-affairs component. This book arranges th
 **প্ৰথমে তাৰিখৰ তালিকা পঢ়ক।** প্ৰতিটো অধ্যায় মাহটোৰ মূল ঘটনা আৰু তাৰিখেৰে আৰম্ভ হয়।
 2. **Use the chapter's question bank as the monthly revision test.** The answer and explanation follow each question's options.\
 **অধ্যায়ৰ প্ৰশ্নৰ ভঁৰালক মাহেকীয়া পুনৰালোচনা পৰীক্ষা হিচাপে ব্যৱহাৰ কৰক।**
-3. **Revise month by month, then test in larger blocks.** Papers 1–5 cover December 2025–May 2026, Papers 6–10 cover June–November 2026, and Papers 11–12 are full-year mock tests.\
-**মাহে মাহে পুনৰালোচনা কৰক, তাৰ পিছত ডাঙৰ খণ্ডত পৰীক্ষা দিয়ক।** প্ৰশ্নকাকত ১–৫ ডিচেম্বৰ ২০২৫–মে' ২০২৬, প্ৰশ্নকাকত ৬–১০ জুন–নৱেম্বৰ ২০২৬, আৰু প্ৰশ্নকাকত ১১–১২ সম্পূৰ্ণ বছৰৰ আৰ্হি পৰীক্ষা।
+3. **Revise month by month, then test in larger blocks.** Papers 1–6 cover January–June 2026, Papers 7–11 cover July–December 2026 (December will be added after the month ends), and Papers 12–13 are full-year mock tests that also include December 2025.\
+**মাহে মাহে পুনৰালোচনা কৰক, তাৰ পিছত ডাঙৰ খণ্ডত পৰীক্ষা দিয়ক।** প্ৰশ্নকাকত ১–৬ জানুৱাৰী–জুন ২০২৬, প্ৰশ্নকাকত ৭–১১ জুলাই–ডিচেম্বৰ ২০২৬ (মাহটো শেষ হোৱাৰ পিছত ডিচেম্বৰ যোগ কৰা হ'ব), আৰু প্ৰশ্নকাকত ১২–১৩ সম্পূৰ্ণ বছৰৰ আৰ্হি পৰীক্ষা, য'ত ডিচেম্বৰ ২০২৫ও সামৰা হৈছে।
 
 ### Labels on every question / প্ৰতিটো প্ৰশ্নৰ চিন
 
@@ -67,12 +67,12 @@ Question IDs: **B3-C01-0001** (book, chapter, serial number).
 | 9 | August 2026 / আগষ্ট ২০২৬ | 40 | Drafted (25) |
 | 10 | September 2026 / ছেপ্তেম্বৰ ২০২৬ | 40 | Drafted (25) |
 | 11 | October 2026 / অক্টোবৰ ২০২৬ | 40 | Drafted (26) |
-| 12 | November 2026 (1–20) / নৱেম্বৰ ২০২৬ (১–২০) | 40 | Drafted (26) |
-|  | **Back matter:** 12 Test Papers (25 Qs each): 5 half-year-1, 5 half-year-2, 2 full-year | — | Drafted |
-|  | **Total** | **480** | **Drafted: 311** |
+| 12 | November 2026 / নৱেম্বৰ ২০২৬ | 40 | Drafted (41) |
+|  | **Back matter:** 13 Test Papers (25 Qs each): 6 for January–June 2026, 5 for July–December 2026, 2 full-year | — | Drafted |
+|  | **Total** | **480** | **Drafted: 326** |
 
-**Test Papers 1–12** — Papers 1–5: half-year 1 (December 2025–May 2026, Chapters 1–6); Papers 6–10: half-year 2 (June–November 2026, Chapters 7–12); Papers 11–12: full year (Chapters 1–12). Each has 25 questions with the answer key at the end; no question repeats within a paper or across papers — drafted.\
-**আৰ্হি প্ৰশ্নকাকত ১–১২** — প্ৰশ্নকাকত ১–৫: প্ৰথম ছমাহ (ডিচেম্বৰ ২০২৫–মে' ২০২৬, অধ্যায় ১–৬); প্ৰশ্নকাকত ৬–১০: দ্বিতীয় ছমাহ (জুন–নৱেম্বৰ ২০২৬, অধ্যায় ৭–১২); প্ৰশ্নকাকত ১১–১২: সম্পূৰ্ণ বছৰ (অধ্যায় ১–১২)। প্ৰতিখনত ২৫টা প্ৰশ্ন আৰু শেষত উত্তৰমালা আছে; কোনো প্ৰশ্ন এখন প্ৰশ্নকাকতত বা বেলেগ প্ৰশ্নকাকতত দুবাৰ নাই — প্ৰস্তুত।
+**Test Papers 1–13** — Papers 1–6: January–June 2026 (Chapters 2–7); Papers 7–11: July–December 2026 (Chapters 8–12; December to be added); Papers 12–13: full year, December 2025–November 2026 (Chapters 1–12). Each has 25 questions with the answer key at the end; no question repeats within a paper or across papers — drafted.\
+**আৰ্হি প্ৰশ্নকাকত ১–১৩** — প্ৰশ্নকাকত ১–৬: জানুৱাৰী–জুন ২০২৬ (অধ্যায় ২–৭); প্ৰশ্নকাকত ৭–১১: জুলাই–ডিচেম্বৰ ২০২৬ (অধ্যায় ৮–১২; ডিচেম্বৰ পিছত যোগ হ'ব); প্ৰশ্নকাকত ১২–১৩: সম্পূৰ্ণ বছৰ, ডিচেম্বৰ ২০২৫–নৱেম্বৰ ২০২৬ (অধ্যায় ১–১২)। প্ৰতিখনত ২৫টা প্ৰশ্ন আৰু শেষত উত্তৰমালা আছে; কোনো প্ৰশ্ন এখন প্ৰশ্নকাকতত বা বেলেগ প্ৰশ্নকাকতত দুবাৰ নাই — প্ৰস্তুত।
 
 ## Exam syllabus map / পৰীক্ষাৰ পাঠ্যক্ৰম মানচিত্ৰ
 

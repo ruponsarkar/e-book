@@ -329,7 +329,7 @@ Explanation: IIP measures the growth of industrial output. [X1]\
 | --- | --- | --- |
 | CA1 | C4S Courses, *Current Affairs March 2026 revision sheet* (compiled from PIB, The Hindu, Indian Express and official sites) | Checked online 21 November 2026 |
 | CA2 | Free Press Journal, India Today NE and ANI on the ECI schedule for Assam, 15 March 2026 | Checked online 21 November 2026 |
-
 | X1 | C4S Courses, *Current Affairs March 2026 revision notes* (compiled from PIB, RBI, NITI Aayog, Supreme Court, UIDAI and official releases) | Checked online 9 December 2026 |
+
 All 26 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

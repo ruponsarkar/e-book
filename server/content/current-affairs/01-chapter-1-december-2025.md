@@ -349,7 +349,7 @@ Explanation: It touched an intraday low of ₹90.29. [X1]\
 | CA1 | C4S Courses, *Current Affairs December 2025 revision sheet* (compiled from PIB, The Hindu, Indian Express and official sites) | Checked online 21 November 2026 |
 | CA2 | PIB / All India Radio News (newsonair.gov.in) and PM India releases on the Prime Minister's Assam visit, 20–21 December 2025 | Checked online 21 November 2026 |
 | CA3 | Outlook India, India Today NE and The Siasat Daily reports on the Namrup ammonia-urea project, 21 December 2025 | Checked online 21 November 2026 |
-
 | X1 | C4S Courses, *Current Affairs December 2025 revision sheet* (compiled from PIB, RBI, ISRO, WADA, ILO and official releases) | Checked online 9 December 2026 |
+
 All 28 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

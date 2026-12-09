@@ -403,7 +403,7 @@ Explanation: Established in 1969, it is the first agricultural university of the
 | Code | Source | Status |
 | --- | --- | --- |
 | G1 | Official websites of the UN system and the organisations named; Reserve Bank of India; ISRO; NITI Aayog; Oil India Ltd; NF Railway; Tea Research Association; North Eastern Council | Standard reference facts; page check before print |
-
 | X1 | Official websites of the UN and its agencies, NATO, AU, OPEC, ADB, WWF, BIMSTEC; ICAR and ICFRE institute pages | Checked December 2026 |
+
 All 33 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

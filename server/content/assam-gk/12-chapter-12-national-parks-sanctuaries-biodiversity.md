@@ -336,7 +336,7 @@ Explanation: It was a reserve forest from 1908, a wildlife sanctuary from 1950 a
 | A1 | Assam Forest Department (protected areas; Raimona and Dehing Patkai notified June 2021); UNESCO World Heritage Centre (Kaziranga, Manas); Ministry of Environment (national aquatic animal) | Standard reference facts; page check before print |
 | A2 | PTI report on Nameri CA\|TS approval (8 Oct 2026) | Checked online, 19 Nov 2026 |
 | A3 | Kaziranga rhino estimation 2022 (Assam Forest Department) | Standard reference figure; page check before print |
-
 | X1 | UNESCO World Heritage List (Kaziranga 1985, Manas 1985); National Tiger Conservation Authority (tiger reserves of Assam); Assam Forest Department (national parks, rhino-horn destruction, 22 September 2021) | Checked December 2026 |
+
 All 27 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

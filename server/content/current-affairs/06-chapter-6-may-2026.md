@@ -313,7 +313,7 @@ Explanation: It flies close to the sea surface (sea-skimming) to avoid detection
 | --- | --- | --- |
 | CA1 | C4S Courses, *Current Affairs May 2026 revision sheet* (compiled from PIB, The Hindu, Indian Express and official sites) | Checked online 21 November 2026 |
 | CA2 | IPL official site (iplt20.com) match report and Drishti IAS, Outlook India on the IPL 2026 final, 31 May–1 June 2026 | Checked online 21 November 2026 |
-
 | X1 | C4S Courses, *Current Affairs May 2026 revision sheet* (compiled from PIB, MHA, NCB, MoSPI, Ministry of Health, MEA and official releases) | Checked online 9 December 2026 |
+
 All 25 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

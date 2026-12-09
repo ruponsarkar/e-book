@@ -324,7 +324,7 @@ Explanation: Article 172 fixes a five-year term; one-third retirement applies to
 | --- | --- | --- |
 | A1 | Assam Legislative Assembly; Election Commission of India (delimitation order, 2023); Gauhati High Court; Assam Public Service Commission; Panchayat and Rural Development Department, Assam | Standard reference facts; page check before print |
 | A2 | All India Radio and PIB (oath-taking, 12 May 2026); Assam State Election Commission (Silchar Municipal Corporation, Oct 2026) | Checked online, 19 Nov 2026 |
-
 | X1 | Election Commission of India (Assam delimitation order, 2023); Gauhati High Court (history); Assam Legislative Assembly; Assam Police; SLPRB Assam; APSC; Constitution of India, Sixth Schedule | Checked December 2026 |
+
 All 26 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

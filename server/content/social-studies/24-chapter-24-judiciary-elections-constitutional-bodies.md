@@ -526,7 +526,7 @@ Explanation: It was set up in 1990 on the Sarkaria Commission's advice. [X1]\
 | E2 | Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023 | Standard reference fact; page check before print |
 | B1 | M. Laxmikanth, *Indian Polity*, chapters on constitutional and non-constitutional bodies | Standard textbook facts; page check before print |
 | B2 | Lokpal of India — appointment of Justice A.M. Khanwilkar as chairperson (2024) | Widely reported; link to be added before print |
-
 | X1 | Constitution of India; Supreme Court of India; Election Commission of India; Ministry of Finance (Sixteenth Finance Commission); NHRC; CVC | Checked December 2026 |
+
 All 41 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

@@ -339,7 +339,7 @@ Explanation: Drogue parachutes slow and stabilise the crew module during descent
 | CA3 | PM India, All India Radio News and NDB releases on the Kumar Bhaskar Varma Setu, 14 February 2026 | Checked online 21 November 2026 |
 | CA4 | The Assam Tribune, Deccan Herald and Drishti IAS on the Assam interim budget, 17–18 February 2026 | Checked online 21 November 2026 |
 | CA5 | Outlook India and NBC Olympics on the Milan–Cortina 2026 medal table | Checked online 21 November 2026 |
-
 | X1 | C4S Courses, *Current Affairs February 2026 revision notes* (compiled from PIB, MoSPI, Ministry of Defence, ISRO, MoEFCC and official releases) | Checked online 9 December 2026 |
+
 All 27 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

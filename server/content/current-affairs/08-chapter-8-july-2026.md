@@ -312,7 +312,7 @@ Explanation: The basin lies off the coast of Odisha. [X1]\
 | --- | --- | --- |
 | CA1 | C4S Courses, *Current Affairs July 2026 revision sheet* (compiled from PIB, The Hindu, Indian Express and official sites) | Checked online 21 November 2026 |
 | CA2 | All India Radio News (newsonair.gov.in), CBS Sports and the LTA on the Wimbledon 2026 finals, 11–13 July 2026 | Checked online 21 November 2026 |
-
 | X1 | C4S Courses, *Current Affairs July 2026 revision notes* (compiled from PIB, Ministry of Defence, Ministry of Education, IMF, EIU and official releases) | Checked online 9 December 2026 |
+
 All 25 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

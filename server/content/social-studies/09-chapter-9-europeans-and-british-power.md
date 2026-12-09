@@ -754,7 +754,7 @@ Explanation: He was recalled to France in 1754. [X1]\
 | E5 | NCERT, *Our Pasts III* (Class VIII), chapter "Women, Caste and Reform" | **Book check pending** |
 | E6 | NCERT, *Our Pasts III* (Class VIII), chapter "Civilising the 'Native', Educating the Nation" | **Book check pending** |
 | E7 | Assam GK (Book 1), Chapter 5; H.K. Barpujari (ed.), *Comprehensive History of Assam*, Vol. IV | **Book check pending** |
-
 | X1 | NCERT *Our Pasts* III (Class 8) and *Themes in Indian History* Part III (Class 12); Bipan Chandra, *History of Modern India*; Sekhar Bandyopadhyay, *From Plassey to Partition* | Checked December 2026 |
+
 All 59 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

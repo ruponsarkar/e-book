@@ -309,7 +309,7 @@ Explanation: It was the third edition; India sent Rafale and C-17 aircraft. [X1]
 | Code | Source | Status |
 | --- | --- | --- |
 | CA1 | C4S Courses, *Current Affairs August 2026 revision sheet* (compiled from PIB, The Hindu, Indian Express and official sites) | Checked online 21 November 2026 |
-
 | X1 | C4S Courses, *Current Affairs August 2026 revision notes* (compiled from PIB, Ministry of Defence, RBI, MoSPI, IN-SPACe, MEA and official releases) | Checked online 9 December 2026 |
+
 All 25 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

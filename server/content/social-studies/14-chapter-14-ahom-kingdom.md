@@ -728,7 +728,7 @@ Explanation: It was held at the Singarighar, the coronation hall. [X1]\
 | H3 | S.K. Bhuyan, *Lachit Barphukan and His Times*; Ministry of Culture, Indian Culture portal — "Battle of Saraighat" (Lachit chosen by Chakradhwaj Singha; Udayaditya Singha king from 1670) | Checked online, 18 Nov 2026 |
 | H4 | H.K. Barpujari (ed.), *Comprehensive History of Assam*, Vol. III–IV (Moamoria rebellion, Burmese invasions) | Standard textbook facts; book page check before print |
 | H5 | Directorate of Archaeology, Assam — "Inscription of Moidams as the 43rd World Heritage Property of India" (26 July 2024) ([report](https://charaideomoidamarch.assam.gov.in/reports/worldHeritage08aug24.pdf)) | Checked online, 18 Nov 2026 |
-
 | X1 | Edward Gait, *A History of Assam*; S.L. Baruah, *A Comprehensive History of Assam*; SCERT Assam Social Science textbooks | Checked December 2026 |
+
 All 57 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

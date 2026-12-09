@@ -961,7 +961,7 @@ Explanation: She was fatally injured by police in 1942 while in her sixties. [X1
 | N4 | NCERT, *Themes in Indian History Part III* (Class XII), Theme 13 "Mahatma Gandhi and the Nationalist Movement"; standard references on revolutionaries | **Book check pending** |
 | N5 | Assam GK (Book 1), Chapter 6; Arun Bhuyan (ed.), *Political History of Assam*, Vols. II–III | **Book check pending** |
 | N6 | Assam GK (Book 1), Chapter 5 (Eastern Bengal and Assam, 1905–1912) | Cross-checked |
-
 | X1 | NCERT *India and the Contemporary World* and *Themes in Indian History* Part III (Class 12), Theme 13; Bipan Chandra et al., *India's Struggle for Independence*; Government of Assam (Assam freedom fighters) | Checked December 2026 |
+
 All 78 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

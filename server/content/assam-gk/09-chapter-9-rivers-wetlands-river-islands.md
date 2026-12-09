@@ -333,7 +333,7 @@ Explanation: Its huge water and silt load causes yearly floods and bank erosion 
 | Code | Source | Status |
 | --- | --- | --- |
 | A1 | Brahmaputra Board and Water Resources Department, Assam; Assam State portal; Ramsar Sites Information Service (Deepor Beel); SEBA geography | Standard reference facts; page check before print |
-
 | X1 | Central Water Commission and Brahmaputra Board basin reports; Inland Waterways Authority of India (NW-2, NW-16); Ramsar Sites Information Service (Deepor Beel); Government of Assam (Majuli district, 2016) | Checked December 2026 |
+
 All 27 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

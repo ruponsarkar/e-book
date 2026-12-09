@@ -344,7 +344,7 @@ Explanation: Suhungmung created the post of Sadiya Khowa Gohain to govern the ne
 | Code | Source | Status |
 | --- | --- | --- |
 | A1 | E.A. Gait, *A History of Assam*; H.K. Barpujari (ed.), *The Comprehensive History of Assam*, Vol. II; SEBA Social Science (history of Assam) | Standard reference facts; page check before print |
-
 | X1 | E.A. Gait, *A History of Assam*; H.K. Barpujari (ed.), *Comprehensive History of Assam*, Vol. II; SEBA Social Science | Standard reference facts |
+
 All 28 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।
