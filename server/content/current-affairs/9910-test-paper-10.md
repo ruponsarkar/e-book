@@ -1,4 +1,4 @@
-# TEST PAPER 10 (JULY - DEC, 2026)
+# TEST PAPER 10 / JULY - DEC, 2026
 
 **Coverage:** Half-year — July to December 2026 (Chapters 8–12; December to be added) · **Time:** 30 minutes · **Total marks:** 25\
 **পাঠ্যক্ৰম:** ছমাহ — জুলাইৰ পৰা ডিচেম্বৰ ২০২৬লৈ (অধ্যায় ৮–১২; ডিচেম্বৰ পিছত যোগ হ'ব) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
