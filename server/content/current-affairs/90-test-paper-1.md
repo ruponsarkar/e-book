@@ -1,4 +1,4 @@
-# TEST PAPER 1 (JAN - JUNE, 2026)
+# TEST PAPER 1 / JAN - JUNE, 2026
 
 **Coverage:** Half-year — January to June 2026 (Chapters 2–7) · **Time:** 30 minutes · **Total marks:** 25\
 **পাঠ্যক্ৰম:** ছমাহ — জানুৱাৰীৰ পৰা জুন ২০২৬লৈ (অধ্যায় ২–৭) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
