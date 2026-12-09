@@ -356,7 +356,7 @@ Explanation: Local village-level entrepreneurs run them, offering services such 
 | Code | Source | Status |
 | --- | --- | --- |
 | G1 | NCERT/CBSE Computer Science basics; Ministry of Electronics and Information Technology (Digital India, DigiLocker); CERT-In awareness material | Standard reference facts; page check before print |
-
 | X1 | NCERT/NIELIT computer fundamentals; MeitY Digital India pages (UMANG, CSC) | Checked December 2026 |
+
 All 29 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

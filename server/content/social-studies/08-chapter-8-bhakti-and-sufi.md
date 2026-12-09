@@ -579,7 +579,7 @@ Explanation: He devised graded lessons still used to teach Carnatic music. [X1]\
 | B1 | NCERT, *Our Pasts II* (Class VII), chapter "Devotional Paths to the Divine" | **Book check pending** |
 | B2 | NCERT, *Themes in Indian History Part II* (Class XII), Theme 6 "Bhakti–Sufi Traditions" | **Book check pending** |
 | B3 | Assam GK (Book 1), Chapter 16; Maheswar Neog, *Sankaradeva and His Times* | **Book check pending** |
-
 | X1 | NCERT *Our Pasts* II (Class 7), ch. "Devotional Paths to the Divine"; *Themes in Indian History* Part II (Class 12), Theme 6; standard references on the Neo-Vaishnavite movement of Assam | Checked December 2026 |
+
 All 45 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

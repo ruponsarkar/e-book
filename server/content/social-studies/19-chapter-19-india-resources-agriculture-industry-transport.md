@@ -602,7 +602,7 @@ Explanation: It ran between Bombay VT and Kurla on 3 February 1925. [X1]\
 | T1 | NCERT, *Contemporary India II* (Class X), chapter "Lifelines of National Economy"; Inland Waterways Authority of India | Standard textbook facts; page check before print |
 | T2 | PIB — Dhola–Sadiya bridge (May 2017) and Bogibeel bridge (December 2018) | Widely reported official facts; link to be added before print |
 | T3 | PIB / Ministry of Railways — Chenab bridge, inaugurated June 2025 | Widely reported official fact; link to be added before print |
-
 | X1 | NCERT *Contemporary India* II (Class 10) and *India: People and Economy* (Class 12); Ministry of Agriculture (state-wise production); Indian Railways; Ministry of Ports, Shipping and Waterways; NHAI | Checked December 2026 |
+
 All 47 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

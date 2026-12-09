@@ -357,7 +357,7 @@ Explanation: The cryogenic stage uses liquid hydrogen and liquid oxygen. [X1]\
 | Code | Source | Status |
 | --- | --- | --- |
 | G1 | ISRO mission pages; Ministry of Defence and PIB releases (INS Vikrant, Operation Sindoor); DRDO; NPCI; UIDAI | Standard reference facts; page check before print |
-
 | X1 | ISRO mission pages (isro.gov.in); DRDO; PIB releases on defence and telecom | Checked December 2026 |
+
 All 29 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

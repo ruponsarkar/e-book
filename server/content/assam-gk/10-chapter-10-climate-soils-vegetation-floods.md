@@ -308,7 +308,7 @@ Explanation: The monsoon months bring most of the rain, though pre-monsoon storm
 | Code | Source | Status |
 | --- | --- | --- |
 | A1 | SEBA geography of Assam; India Meteorological Department (Guwahati); Assam State Disaster Management Authority; Brahmaputra Board; Assam Forest Department (forest types) | Standard reference facts; page check before print |
-
 | X1 | India Meteorological Department, Guwahati (climate normals); Rashtriya Barh Ayog (flood-prone area); Assam State Disaster Management Authority (FRIMS); Government of Assam (state symbols) | Checked December 2026 |
+
 All 25 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

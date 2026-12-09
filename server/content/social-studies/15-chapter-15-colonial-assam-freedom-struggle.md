@@ -705,7 +705,7 @@ Explanation: Rajanikanta Bordoloi later became known as the father of the Assame
 | C6 | Amalendu Guha, *Planter Raj to Swaraj*; Gandhiji's arrival in Guwahati on 18 August 1921 (Sentinel, on Chandranath Sarma) | Gandhiji's visit checked online; other items are standard textbook facts |
 | C7 | Asam Sahitya Sabha — first session at Sivasagar on 26 December 1917, president Padmanath Gohainbaruah; Asom Chatra Sanmilan founded 25 December 1916 at Latasil, Guwahati, president Lakshminath Bezbaroa (Assam Tribune) | Checked online, 18 Nov 2026 |
 | C8 | Ministry of Culture, *Dictionary of Martyrs: India's Freedom Struggle (1857–1947)*; Kushal Konwar hanged 15 June 1943 at Jorhat (Sentinel; Govt of Assam publication) | Kushal Konwar checked online; the other martyrs are standard textbook facts |
-
 | X1 | S.L. Baruah, *A Comprehensive History of Assam*; H.K. Barpujari (ed.), *The Comprehensive History of Assam*; SCERT Assam Social Science; Cotton University | Checked December 2026 |
+
 All 56 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

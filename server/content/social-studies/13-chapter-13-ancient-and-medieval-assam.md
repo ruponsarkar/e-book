@@ -657,7 +657,7 @@ Explanation: Madhav Kandali later rendered the Ramayana into Assamese. [X1]\
 | A3 | E.A. Gait, *A History of Assam*; S.L. Baruah, *A Comprehensive History of Assam* (Kamata, Chutiya, Kachari, Koch, Jaintia) | **Book check pending** |
 | A4 | Assam GK (Book 1), Chapter 4 (Ahoms) | Planned chapter |
 | A5 | Assam GK (Book 1), Chapter 16; Maheswar Neog, *Sankaradeva and His Times* | **Book check pending** |
-
 | X1 | Edward Gait, *A History of Assam*; P.C. Choudhury, *The History of Civilisation of the People of Assam*; SCERT Assam Class 9–10 Social Science; Directorate of Archaeology, Assam | Checked December 2026 |
+
 All 51 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

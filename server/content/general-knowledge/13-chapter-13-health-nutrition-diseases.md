@@ -399,7 +399,7 @@ Explanation: Its lack can cause pernicious anaemia. [X1]\
 | Code | Source | Status |
 | --- | --- | --- |
 | G1 | NCERT Science, Classes VI–X (Food, Health and Disease); Ministry of Health and Family Welfare; National Centre for Vector Borne Diseases Control; WHO (polio certification, 27 Mar 2014) | Standard reference facts; page check before print |
-
 | X1 | NCERT Science and Biology; WHO fact sheets; Ministry of Health & Family Welfare (immunisation) | Checked December 2026 |
+
 All 32 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

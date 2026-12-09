@@ -623,7 +623,7 @@ Explanation: It shifts its course often and causes severe floods. [X1]\
 | R2 | Assam GK (Book 1), Chapter 8 (Rivers of Assam); Brahmaputra Board | Standard reference facts; page check before print |
 | R3 | India Meteorological Department — monsoon onset and ENSO explainer | Standard reference facts; page check before print |
 | R4 | Forest Survey of India, *India State of Forest Report 2023* (released December 2024): forest cover 21.76%, tree cover 3.41%, total 25.17%; Lakshadweep 91.33%, Mizoram 85.34%. Indus Waters Treaty held in abeyance by India (April 2025) | ISFR figures checked online, 19 Nov 2026; IWT abeyance widely reported |
-
 | X1 | NCERT *Contemporary India* I (Class 9) and *India: Physical Environment* (Class 11); India Meteorological Department; Central Water Commission | Checked December 2026 |
+
 All 49 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

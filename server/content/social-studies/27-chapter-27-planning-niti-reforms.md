@@ -461,7 +461,7 @@ Explanation: FEMA stands for Foreign Exchange Management Act. [X1]\
 | P2 | NCERT, *Indian Economic Development* (Class XI), chapter "Indian Economy 1950–1990" | Standard textbook facts; page check before print |
 | P3 | NCERT, *Indian Economic Development* (Class XI), chapter "Liberalisation, Privatisation and Globalisation: An Appraisal" | Standard textbook facts; page check before print |
 | P4 | Reserve Bank of India — history of banking in India | Standard reference facts; page check before print |
-
 | X1 | NCERT *Indian Economic Development* (Class 12); NITI Aayog; Planning Commission documents (archived) | Checked December 2026 |
+
 All 35 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

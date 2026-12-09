@@ -822,7 +822,7 @@ Explanation: It is an early record of a foreigner following a Bhagavata cult. [X
 | K3 | NCERT, *Our Pasts I* (Class VI), chapters "Ashoka, the Emperor Who Gave Up War", "Vital Villages, Thriving Towns" and "Traders, Kings and Pilgrims" | **Book check pending** |
 | K4 | R.S. Sharma, *India's Ancient Past* (OUP) / Upinder Singh, *A History of Ancient and Early Medieval India* | **Book check pending** |
 | K5 | Government of India, State Emblem (from the Sarnath Lion Capital) | Checked with Book 9, Chapter 1 |
-
 | X1 | NCERT *Our Pasts* I (Class 6) and *Themes in Indian History* Part I (Class 12), Themes 2 and 4; R.S. Sharma, *India's Ancient Past* | Checked December 2026 |
+
 All 65 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

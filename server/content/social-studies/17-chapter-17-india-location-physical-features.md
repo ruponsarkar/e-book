@@ -678,7 +678,7 @@ Explanation: It is in North Andaman. [X1]\
 | I2 | Ministry of Ports, Shipping and Waterways circular, 29 April 2025 — coastline 11,098.81 km (NHO and Survey of India); Rajya Sabha reply reported by Manorama Yearbook (5 Dec 2025) | Checked online, 19 Nov 2026 |
 | I3 | Census of India / Survey of India — state areas and boundaries; Govt of Assam (Majuli district, 2016) | Standard reference facts; page check before print |
 | I4 | Ministry of Home Affairs — renaming of Port Blair as Sri Vijaya Puram (September 2024) | Widely reported official decision; link to be added before print |
-
 | X1 | NCERT *Contemporary India* I (Class 9) and *India: Physical Environment* (Class 11); Survey of India; Ministry of Home Affairs (states and UTs, land borders) | Checked December 2026 |
+
 All 54 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

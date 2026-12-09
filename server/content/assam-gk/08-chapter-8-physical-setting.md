@@ -322,7 +322,7 @@ Explanation: The Assam–Arunachal border runs for about 800 km along Assam's no
 | Code | Source | Status |
 | --- | --- | --- |
 | A1 | Government of Assam state portal (geography); SEBA geography of Assam; Bureau of Indian Standards seismic zoning map (IS 1893) | Standard reference facts; page check before print |
-
 | X1 | Government of Assam, *Statistical Handbook of Assam*; NCERT Class XI *India: Physical Environment*; Geological Survey of India (1897 and 1950 earthquakes) | Standard reference facts |
+
 All 26 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

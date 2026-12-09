@@ -1,7 +1,7 @@
-# Chapter 12 — November 2026 (1–20 November) / অধ্যায় ১২ — নৱেম্বৰ ২০২৬ (১–২০ নৱেম্বৰ)
+# Chapter 12 — November 2026 / অধ্যায় ১২ — নৱেম্বৰ ২০২৬
 
-*Facts checked: 21 November 2026 · Level: Coverage 1–20 November 2026; events after 20 November go into the next update · Sources in 12.3*\
-*তথ্য পৰীক্ষা: ২১ নৱেম্বৰ ২০২৬*
+*Facts checked: 9 December 2026 · Coverage: 1–30 November 2026 (full month) · Sources in 12.3*\
+*তথ্য পৰীক্ষা: ৯ ডিচেম্বৰ ২০২৬ · সামৰণি: ১–৩০ নৱেম্বৰ ২০২৬ (সম্পূৰ্ণ মাহ)*
 
 ## 12.1 Revision notes / পুনৰালোচনাৰ টোকা
 
@@ -17,14 +17,24 @@
 | Nov | **Climate Change Performance Index 2027**, released at **COP31 (Antalya, Türkiye)** — India **28th** |
 | 15 Nov | **Janjatiya Gaurav Diwas** — Birsa Munda's birth anniversary |
 | 14 Dec (announced 13 Nov) | **Winter Session** of the 16th Assam Legislative Assembly to begin |
+| 21 Nov | **4th India–Japan 2+2 Ministerial Dialogue**, Tokyo |
+| Nov | Union Cabinet approves a **₹2,014-crore greenfield airport at Doloo, Silchar** |
+| Nov | Two new cave geckos (*Cyrtodactylus bossmit*, *C. kremicola*) described from **Meghalaya** |
+| Nov | **Wayanad** (Kerala) declared India's first e-waste-free district |
+| Nov | **Kantar BrandZ 2026** — Bharti Airtel India's most valuable brand |
+| Nov | Cambridge Dictionary Word of the Year 2026 — **"Human"** |
+| Nov | **HARIMAU SHAKTI–VI** (India–Malaysia), Ipoh; 8th NSA meeting of the **Colombo Security Conclave**, Maldives |
+| 25 Nov | **Surya Kiran XX** (India–Nepal) begins at Saljhandi |
+| 28 Nov | Assam Cabinet: Bogibeel IWT terminal land; new municipal boards at **Dalgaon and Barhalla** |
+| 28 Nov | GRSE delivers **Vindhyagiri**, last Project 17A frigate; India beat China 3–1 to win the **Women's Asian Champions Trophy** |
 
 **Note:** Wholesale inflation was **12.3% in October 2026**, a second straight month in double digits.\
 অক্টোবৰ ২০২৬ত পাইকাৰী মুদ্ৰাস্ফীতি **১২.৩%**।
 
 ## 12.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 26 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২৬টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 41 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৪১টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Assam / অসম
 
@@ -321,6 +331,174 @@ Explanation: It was launched digitally on 4 November 2026. [X1]\
 ব্যাখ্যা: ৪ নৱেম্বৰ ২০২৬ত ইয়াক ডিজিটেল মাধ্যমেৰে মুকলি কৰা হৈছিল।\
 *B3-C12-0026 · Agriculture · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### E. Later November (21–30 November) / নৱেম্বৰৰ শেষ ভাগ (২১–৩০ নৱেম্বৰ)
+
+**27.** In November 2026, the Union Cabinet approved a ₹2,014-crore greenfield airport for Silchar. Where will it be built?\
+নৱেম্বৰ ২০২৬ত কেন্দ্ৰীয় কেবিনেটে শিলচৰৰ বাবে ₹২,০১৪ কোটিৰ এটা নতুন (গ্ৰীণফিল্ড) বিমানবন্দৰ অনুমোদন কৰিলে। ইয়াক ক'ত নিৰ্মাণ কৰা হ'ব?\
+(A) Doloo / ডলু\
+(B) Kumbhirgram / কুম্ভীৰগ্ৰাম\
+(C) Lilabari / লীলাবাৰী\
+(D) Rupsi / ৰূপচী\
+**Answer / উত্তৰ: (A) Doloo / ডলু**\
+Explanation: It will replace the limits of the existing Silchar airport and handle growing traffic. [X2]\
+ব্যাখ্যা: ই বৰ্তমানৰ শিলচৰ বিমানবন্দৰৰ সীমাবদ্ধতা দূৰ কৰি বৰ্ধিত যাত্ৰী সামৰিব।\
+*B3-C12-0027 · Assam · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** In late November 2026, the Assam Cabinet allotted 60 bighas at Bogibeel, Dibrugarh, for:\
+নৱেম্বৰ ২০২৬ৰ শেষ ভাগত অসম কেবিনেটে ডিব্ৰুগড়ৰ বগীবিলত ৬০ বিঘা মাটি কিহৰ বাবে আবণ্টন দিলে?\
+(A) A tourism and cargo inland water transport terminal / পৰ্যটন আৰু মালবাহী অন্তৰ্দেশীয় জলপথ টাৰ্মিনেল\
+(B) A new medical college / এখন নতুন চিকিৎসা মহাবিদ্যালয়\
+(C) An oil refinery / এটা তেল শোধনাগাৰ\
+(D) A cricket stadium / এখন ক্ৰিকেট ষ্টেডিয়াম\
+**Answer / উত্তৰ: (A) A tourism and cargo inland water transport terminal / পৰ্যটন আৰু মালবাহী অন্তৰ্দেশীয় জলপথ টাৰ্মিনেল**\
+Explanation: The same meeting also approved incentives for industrial projects in Cachar. [X3]\
+ব্যাখ্যা: একেখন বৈঠকত কাছাৰৰ উদ্যোগ প্ৰকল্পৰ বাবেও সুবিধা অনুমোদন কৰা হয়।\
+*B3-C12-0028 · Assam · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** In late November 2026, the Assam Cabinet approved new municipal boards at which two places?\
+নৱেম্বৰ ২০২৬ৰ শেষ ভাগত অসম কেবিনেটে কোন দুখন ঠাইত নতুন পৌৰসভা গঠনৰ অনুমোদন দিলে?\
+(A) Tezpur and Nagaon / তেজপুৰ আৰু নগাঁও\
+(B) Dalgaon and Barhalla / দলগাঁও আৰু বৰহোলা\
+(C) Jorhat and Golaghat / যোৰহাট আৰু গোলাঘাট\
+(D) Dhubri and Goalpara / ধুবুৰী আৰু গোৱালপাৰা\
+**Answer / উত্তৰ: (B) Dalgaon and Barhalla / দলগাঁও আৰু বৰহোলা**\
+Explanation: The Cabinet also changed the areas and ward boundaries of 12 urban local bodies. [X3]\
+ব্যাখ্যা: কেবিনেটে ১২খন নগৰীয়া স্থানীয় সংস্থাৰ এলেকা আৰু ৱাৰ্ডৰ সীমাও সলনি কৰিলে।\
+*B3-C12-0029 · Assam · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**30.** Two new cave-dwelling gecko species, Cyrtodactylus bossmit and C. kremicola, were described in November 2026 from:\
+নৱেম্বৰ ২০২৬ত গুহাবাসী দুবিধ নতুন জেকো প্ৰজাতি, Cyrtodactylus bossmit আৰু C. kremicola, ক'ৰ পৰা বৰ্ণনা কৰা হ'ল?\
+(A) Mizoram / মিজোৰাম\
+(B) Meghalaya / মেঘালয়\
+(C) Sikkim / ছিক্কিম\
+(D) Arunachal Pradesh / অৰুণাচল প্ৰদেশ\
+**Answer / উত্তৰ: (B) Meghalaya / মেঘালয়**\
+Explanation: They come from the Khasi Hills and West Jaintia Hills; Meghalaya now has nine species of the genus. [X2]\
+ব্যাখ্যা: এইবোৰ খাচি পাহাৰ আৰু পশ্চিম জয়ন্তীয়া পাহাৰৰ; মেঘালয়ত এতিয়া এই গোটৰ ন বিধ প্ৰজাতি আছে।\
+*B3-C12-0030 · Environment · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**31.** In November 2026, which district was declared India's first e-waste-free district?\
+নৱেম্বৰ ২০২৬ত কোনখন জিলাক ভাৰতৰ প্ৰথম ই-বৰ্জ্যমুক্ত জিলা ঘোষণা কৰা হ'ল?\
+(A) Idukki / ইদুক্কি\
+(B) Ernakulam / এৰ্ণাকুলাম\
+(C) Kottayam / কোট্টায়াম\
+(D) Wayanad / ৱায়নাড\
+**Answer / উত্তৰ: (D) Wayanad / ৱায়নাড**\
+Explanation: Kerala's Wayanad district collected 102.85 tonnes of e-waste in a three-month drive under the BHOOMI initiative. [X2]\
+ব্যাখ্যা: কেৰালাৰ ৱায়নাড জিলাই BHOOMI উদ্যোগৰ অধীনত তিনিমহীয়া অভিযানত ১০২.৮৫ টন ই-বৰ্জ্য সংগ্ৰহ কৰিছিল।\
+*B3-C12-0031 · Environment · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**32.** The 4th India–Japan 2+2 Ministerial Dialogue, held in November 2026, took place in:\
+নৱেম্বৰ ২০২৬ত অনুষ্ঠিত চতুৰ্থ ভাৰত-জাপান ২+২ মন্ত্ৰী পৰ্যায়ৰ সংলাপ ক'ত হৈছিল?\
+(A) New Delhi / নতুন দিল্লী\
+(B) Osaka / ওচাকা\
+(C) Tokyo / টোকিঅ'\
+(D) Kyoto / কিয়োটো\
+**Answer / উত্তৰ: (C) Tokyo / টোকিঅ'**\
+Explanation: Rajnath Singh and S. Jaishankar represented India. [X1]\
+ব্যাখ্যা: ৰাজনাথ সিং আৰু এছ. জয়শংকৰে ভাৰতক প্ৰতিনিধিত্ব কৰিছিল।\
+*B3-C12-0032 · International · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**33.** Who received the 2025 Indira Gandhi Prize for Peace, Disarmament and Development in New Delhi in November 2026?\
+নৱেম্বৰ ২০২৬ত নতুন দিল্লীত ২০২৫ৰ শান্তি, নিৰস্ত্ৰীকৰণ আৰু উন্নয়নৰ বাবে ইন্দিৰা গান্ধী বঁটা কোনে লাভ কৰিলে?\
+(A) Malala Yousafzai / মালালা ইউছুফজাই\
+(B) Ellen Johnson Sirleaf / এলেন জনছন চাৰলিফ\
+(C) Michelle Bachelet / মিচেল বাচেলেট\
+(D) Graça Machel / গ্ৰাচা মাচেল\
+**Answer / উত্তৰ: (D) Graça Machel / গ্ৰাচা মাচেল**\
+Explanation: She is a Mozambican advocate for women's and children's rights. [X1]\
+ব্যাখ্যা: তেওঁ মহিলা আৰু শিশু অধিকাৰৰ এগৰাকী মোজাম্বিকান প্ৰৱক্তা।\
+*B3-C12-0033 · Awards · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**34.** In November 2026, the AERB approved the First Approach to Criticality for RAPP-8, a 700 MWe reactor at:\
+নৱেম্বৰ ২০২৬ত AERB-এ ৭০০ মেগাৱাটৰ RAPP-8 ৰিয়েক্টৰৰ First Approach to Criticality অনুমোদন কৰিলে। এই ৰিয়েক্টৰটো ক'ত?\
+(A) Kudankulam, Tamil Nadu / কুডানকুলাম, তামিলনাডু\
+(B) Rawatbhata, Rajasthan / ৰাৱতভাটা, ৰাজস্থান\
+(C) Tarapur, Maharashtra / তাৰাপুৰ, মহাৰাষ্ট্ৰ\
+(D) Kakrapar, Gujarat / কাক্ৰাপাৰ, গুজৰাট\
+**Answer / উত্তৰ: (B) Rawatbhata, Rajasthan / ৰাৱতভাটা, ৰাজস্থান**\
+Explanation: RAPP stands for Rajasthan Atomic Power Project; RAPP-8 is a pressurised heavy water reactor. [X1]\
+ব্যাখ্যা: RAPP মানে ৰাজস্থান পাৰমাণৱিক শক্তি প্ৰকল্প; RAPP-8 এটা চাপযুক্ত গধুৰ পানীৰ ৰিয়েক্টৰ।\
+*B3-C12-0034 · Science and technology · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**35.** HARIMAU SHAKTI–VI, held at Ipoh in November 2026, is a joint military exercise between India and:\
+নৱেম্বৰ ২০২৬ত ইপোহত অনুষ্ঠিত HARIMAU SHAKTI–VI ভাৰত আৰু কোন দেশৰ যুটীয়া সামৰিক অনুশীলন?\
+(A) Malaysia / মালয়েছিয়া\
+(B) Indonesia / ইণ্ডোনেছিয়া\
+(C) Thailand / থাইলেণ্ড\
+(D) Singapore / ছিংগাপুৰ\
+**Answer / উত্তৰ: (A) Malaysia / মালয়েছিয়া**\
+Explanation: Ipoh is in Malaysia. [X1]\
+ব্যাখ্যা: ইপোহ মালয়েছিয়াত অৱস্থিত।\
+*B3-C12-0035 · Defence · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**36.** Which word did the Cambridge Dictionary name its Word of the Year 2026?\
+কেমব্ৰিজ ডিক্সনেৰীয়ে কোন শব্দক ২০২৬ৰ বৰ্ষৰ শব্দ (Word of the Year) ঘোষণা কৰিলে?\
+(A) Trust\
+(B) Climate\
+(C) Human\
+(D) Algorithm\
+**Answer / উত্তৰ: (C) Human**\
+Explanation: Searches for the word rose by 65%. [X1]\
+ব্যাখ্যা: শব্দটোৰ সন্ধান ৬৫% বাঢ়িছিল।\
+*B3-C12-0036 · Miscellaneous · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**37.** In November 2026, GRSE delivered Vindhyagiri, the seventh and final frigate of:\
+নৱেম্বৰ ২০২৬ত GRSE-এ কোন প্ৰকল্পৰ সপ্তম আৰু শেষ ফ্ৰিগেট বিন্ধ্যগিৰি হস্তান্তৰ কৰিলে?\
+(A) Project 75I / প্ৰকল্প 75I\
+(B) Project 15B / প্ৰকল্প 15B\
+(C) Project Seabird / প্ৰকল্প চীবাৰ্ড\
+(D) Project 17A / প্ৰকল্প 17A\
+**Answer / উত্তৰ: (D) Project 17A / প্ৰকল্প 17A**\
+Explanation: Project 17A frigates are stealth frigates for the Indian Navy. [X1]\
+ব্যাখ্যা: প্ৰকল্প 17Aৰ ফ্ৰিগেটবোৰ ভাৰতীয় নৌসেনাৰ ষ্টেলথ ফ্ৰিগেট।\
+*B3-C12-0037 · Defence · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**38.** On 28 November 2026, India won the Women's Asian Champions Trophy in hockey by beating:\
+২৮ নৱেম্বৰ ২০২৬ত ভাৰতে কোন দলক হৰুৱাই মহিলা এছিয়ান চেম্পিয়ন্স ট্ৰফী হকী জিকিলে?\
+(A) Japan / জাপান\
+(B) South Korea / দক্ষিণ কোৰিয়া\
+(C) Malaysia / মালয়েছিয়া\
+(D) China / চীন\
+**Answer / উত্তৰ: (D) China / চীন**\
+Explanation: India won the final 3–1. [X1]\
+ব্যাখ্যা: ভাৰতে ফাইনেলত ৩–১ গ'লত জয়লাভ কৰিলে।\
+*B3-C12-0038 · Sports · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**39.** Surya Kiran XX, which began on 25 November 2026 at Saljhandi, is a joint military exercise between India and:\
+২৫ নৱেম্বৰ ২০২৬ত চালঝাণ্ডিত আৰম্ভ হোৱা সূৰ্য কিৰণ XX ভাৰত আৰু কোন দেশৰ যুটীয়া সামৰিক অনুশীলন?\
+(A) Bhutan / ভূটান\
+(B) Nepal / নেপাল\
+(C) Bangladesh / বাংলাদেশ\
+(D) Sri Lanka / শ্ৰীলংকা\
+**Answer / উত্তৰ: (B) Nepal / নেপাল**\
+Explanation: The exercise was scheduled to run until 8 December 2026. [X1]\
+ব্যাখ্যা: অনুশীলনটো ৮ ডিচেম্বৰ ২০২৬লৈ চলাৰ কথা আছিল।\
+*B3-C12-0039 · Defence · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**40.** According to the Kantar BrandZ 2026 ranking, released in November 2026, India's most valuable brand is:\
+নৱেম্বৰ ২০২৬ত প্ৰকাশিত কান্তাৰ ব্ৰেণ্ডজেড ২০২৬ অনুসৰি ভাৰতৰ আটাইতকৈ মূল্যৱান ব্ৰেণ্ড কোনটো?\
+(A) Bharti Airtel / ভাৰতী এয়াৰটেল\
+(B) HDFC Bank / এইচ.ডি.এফ.চি. বেংক\
+(C) TCS / টি.চি.এছ.\
+(D) Reliance Jio / ৰিলায়েন্স জিঅ'\
+**Answer / উত্তৰ: (A) Bharti Airtel / ভাৰতী এয়াৰটেল**\
+Explanation: Airtel was valued at $43.2 billion, ahead of HDFC Bank at $35.6 billion. [X1]\
+ব্যাখ্যা: এয়াৰটেলৰ মূল্য $৪৩.২ বিলিয়ন, ইয়াৰ পিছতে $৩৫.৬ বিলিয়নৰ এইচ.ডি.এফ.চি. বেংক।\
+*B3-C12-0040 · Reports · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**41.** The 8th NSA-level meeting of the Colombo Security Conclave, held in November 2026, was hosted by:\
+নৱেম্বৰ ২০২৬ত অনুষ্ঠিত কলম্বো চিকিউৰিটি কনক্লেভৰ অষ্টম NSA পৰ্যায়ৰ বৈঠক কোন দেশে আয়োজন কৰিছিল?\
+(A) Sri Lanka / শ্ৰীলংকা\
+(B) Bangladesh / বাংলাদেশ\
+(C) The Maldives / মালদ্বীপ\
+(D) Mauritius / মৰিচাছ\
+**Answer / উত্তৰ: (C) The Maldives / মালদ্বীপ**\
+Explanation: Ajit Doval represented India, and a 2026–2027 cooperation roadmap was adopted. [X2]\
+ব্যাখ্যা: অজিত দোভালে ভাৰতক প্ৰতিনিধিত্ব কৰিছিল, আৰু ২০২৬-২০২৭ৰ সহযোগিতাৰ পথনিৰ্দেশিকা গ্ৰহণ কৰা হৈছিল।\
+*B3-C12-0041 · International · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
 ## 12.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -328,7 +506,9 @@ Explanation: It was launched digitally on 4 November 2026. [X1]\
 | CA1 | C4S Courses, *Current Affairs November 2026 (daily posts, 1–18 November) revision sheet* (compiled from PIB, The Hindu, Indian Express and official sites) | Checked online 21 November 2026 |
 | CA2 | Swarajya, NewKerala/IANS and Asianet Newsable on Assam Cabinet decisions and the Assembly session, 3–13 November 2026 | Checked online 21 November 2026 |
 | CA3 | Drishti IAS State PCS current affairs, 7 and 13 November 2026 | Checked online 21 November 2026 |
-
 | X1 | C4S Courses, *Current Affairs November 2026 revision notes* (compiled from PIB, MoSPI, ICMR, NASA, ITU and official releases) | Checked online 9 December 2026 |
-All 26 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X2 | AffairsCloud, *Current Affairs 28, 29 & 30 November 2026* (compiled from PIB and official releases) | Checked online 9 December 2026 |
+| X3 | GKToday, *Assam Cabinet approves industrial projects, proposed forest reserves and urban changes* (28 November 2026) | Checked online 9 December 2026 |
+
+All 41 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

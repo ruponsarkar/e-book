@@ -419,7 +419,7 @@ Explanation: It processes jute grown in the Brahmaputra valley. [X1]\
 | E5 | Tata Electronics / Govt of Assam — Jagiroad semiconductor unit (about ₹27,000 crore); Advantage Assam 2.0 (25–26 Feb 2025) | Checked online, 19 Nov 2026 |
 | E6 | NHPC — Lower Subansiri HE project (2,000 MW) | Standard reference fact; page check before print |
 | E7 | Government of Assam — Orunodoi and Nijut Moina scheme guidelines | Standard reference facts; check latest benefit amounts before print |
-
 | X1 | Government of Assam, *Economic Survey, Assam*; Tea Board of India; GI Registry (Controller General of Patents, Designs and Trade Marks); ONGC; Brahmaputra Valley Fertilizer Corporation | Checked December 2026 |
+
 All 32 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

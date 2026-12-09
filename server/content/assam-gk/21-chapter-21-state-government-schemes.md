@@ -326,7 +326,7 @@ Explanation: Indira Miri (1910–2011), a Padma Shri awardee, pioneered educatio
 | --- | --- | --- |
 | A1 | Government of Assam department pages (Finance, Higher Education, Health, Social Justice, School Education, Industries) | Standard reference facts; amounts and eligibility to be rechecked against the latest notification before print |
 | A2 | State press reports and GKToday *Assam Current Affairs* (Orunodoi 3.0 launch, 7 Oct 2025; Nijut Moina rates, Jul 2026) | Checked online, 19 Nov 2026 |
-
 | X1 | Government of Assam scheme pages (assam.gov.in, cm.assam.gov.in, district websites) — Arundhati, Abhinandan, Apun Ghar, SVAYEM, Banikanta Kakati Award, Ayushman Asom–MMJAY, Mission Basundhara, Mission Bhumiputra, MMUA, Krishi Sa-Sajuli, Swahid Kushal Konwar pension, Deen Dayal Divyangjan Sahajya; Vikaspedia (welfare schemes of Assam) | Checked online, December 2026 |
+
 All 26 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

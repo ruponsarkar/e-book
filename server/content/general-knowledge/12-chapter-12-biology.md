@@ -392,7 +392,7 @@ Explanation: Herbivores feed only on plants. [X1]\
 | Code | Source | Status |
 | --- | --- | --- |
 | G1 | NCERT Science, Classes VI–X, and Biology, Class XI (cell, plant physiology, human physiology); SEBA General Science textbooks; Assam Forest Department | Standard reference facts; page check before print |
-
 | X1 | NCERT Science, Classes 8–10 and Biology Class 11–12 | Checked December 2026 |
+
 All 32 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

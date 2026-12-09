@@ -317,7 +317,7 @@ Explanation: Zubeen Garg died on 19 September 2025 in Singapore; huge crowds joi
 | Code | Source | Status |
 | --- | --- | --- |
 | A1 | Government of Assam and Directorate of Information and Public Relations biographies; Rashtrapati Bhavan (former Presidents); Ministry of Home Affairs (Padma and Bharat Ratna lists); National Defence Academy | Standard reference facts; page check before print |
-
 | X1 | Government of Assam (state days: Silpi Divas, Rabha Divas); Directorate of Film Festivals (Dadasaheb Phalke Award, National Film Awards); Padma awards lists; Assam Legislative Assembly (list of Chief Ministers) | Checked December 2026 |
+
 All 25 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

@@ -769,7 +769,7 @@ Explanation: It appears on his coins, reflecting his dream of world conquest. [X
 | D4 | Ministry of Education list of World Heritage sites in India: "Qutb Minar and its Monuments, Delhi" (1993); "Group of Monuments at Hampi" (1986) | Checked online, 18 Nov 2026 |
 | D5 | NCERT, *Themes in Indian History Part II* (Class XII), Theme 7 "An Imperial Capital: Vijayanagara" | **Book check pending** |
 | D6 | Assam GK (Book 1), Chapter 3; E.A. Gait, *A History of Assam* (Kanai-Boroxiboa inscription) | **Book check pending** |
-
 | X1 | NCERT *Our Pasts* II (Class 7) and *Themes in Indian History* Part II (Class 12); Satish Chandra, *Medieval India* | Checked December 2026 |
+
 All 61 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

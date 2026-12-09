@@ -430,7 +430,7 @@ Explanation: Lajpat Rai, the "Punjab Kesari", rebutted Mayo's attack on Indian s
 | --- | --- | --- |
 | G1 | NCERT history and literature textbooks; Sahitya Akademi and Bharatiya Jnanpith award lists; Asam Sahitya Sabha publications | Standard reference facts; page check before print |
 | G2 | The Booker Prizes ([thebookerprizes.com](https://thebookerprizes.com/and-the-winner-is-0)) — Booker 2026 to *The End of Everything* (9 Nov 2026); International Booker 2025 *Heart Lamp*, 2026 *Taiwan Travelogue* | Checked online, 19 Nov 2026 |
-
 | X1 | Standard literary references; Booker Prize Foundation (past winners); Sahitya Akademi (Assamese awards) | Checked December 2026 |
+
 All 36 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

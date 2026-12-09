@@ -1,7 +1,7 @@
-# Test Paper 7 / আৰ্হি প্ৰশ্নকাকত ৭
+# TEST PAPER 7 (JULY - DEC, 2026)
 
-**Coverage:** Half-year 2 — June to November 2026 (Chapters 7–12) · **Time:** 30 minutes · **Total marks:** 25\
-**পাঠ্যক্ৰম:** দ্বিতীয় ছমাহ — জুন ২০২৬ৰ পৰা নৱেম্বৰ ২০২৬লৈ (অধ্যায় ৭–১২) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
+**Coverage:** Half-year — July to December 2026 (Chapters 8–12; December to be added) · **Time:** 30 minutes · **Total marks:** 25\
+**পাঠ্যক্ৰম:** ছমাহ — জুলাইৰ পৰা ডিচেম্বৰ ২০২৬লৈ (অধ্যায় ৮–১২; ডিচেম্বৰ পিছত যোগ হ'ব) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
 
 **Instructions:** Each question carries 1 mark. Choose the one correct option. For ADRE-style practice, deduct 0.25 mark for each wrong answer. The answer key is at the end.\
 **নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ মূল্য ১ নম্বৰ। এটা শুদ্ধ বিকল্প বাছি উলিওৱা। ADRE ধৰণৰ অনুশীলনৰ বাবে প্ৰতিটো ভুল উত্তৰৰ বাবে ০.২৫ নম্বৰ কাটি লওক। উত্তৰমালা শেষত দিয়া আছে।
@@ -13,173 +13,173 @@
 (C) Ayodhya / অযোধ্যা\
 (D) Sarnath / সাৰনাথ
 
-**2.** At its meeting on 5 August 2026, the RBI kept the repo rate unchanged at:\
-৫ আগষ্ট ২০২৬ৰ বৈঠকত ৰিজাৰ্ভ বেংকে ৰেপ' হাৰ কিমানত অপৰিৱৰ্তিত ৰাখে?\
-(A) 5.00%\
-(B) 5.25%\
-(C) 5.75%\
-(D) 6.25%
+**2.** Who won the men's singles title at Wimbledon 2026?\
+উইম্বলডন ২০২৬ত পুৰুষৰ একক খিতাপ কোনে জিকে?\
+(A) Carlos Alcaraz / কাৰ্লছ আলকাৰাজ\
+(B) Jannik Sinner / জেনিক ছিনাৰ\
+(C) Alexander Zverev / আলেক্সান্দাৰ জেভেৰেভ\
+(D) Novak Djokovic / নোভাক জকোভিচ
 
-**3.** On 15 August 2026, India celebrated its:\
-১৫ আগষ্ট ২০২৬ত ভাৰতে কিমানতম স্বাধীনতা দিৱস পালন কৰিছিল?\
-(A) 75th Independence Day / ৭৫তম স্বাধীনতা দিৱস\
-(B) 79th Independence Day / ৭৯তম স্বাধীনতা দিৱস\
-(C) 80th Independence Day / ৮০তম স্বাধীনতা দিৱস\
-(D) 85th Independence Day / ৮৫তম স্বাধীনতা দিৱস
+**3.** The Bill introduced in July 2026 proposed raising the number of Supreme Court judges (other than the CJI) from 33 to:\
+জুলাই ২০২৬ত উত্থাপিত বিধেয়কত উচ্চতম ন্যায়ালয়ৰ ন্যায়াধীশৰ সংখ্যা (মুখ্য ন্যায়াধীশৰ বাহিৰে) ৩৩ৰ পৰা কিমানলৈ বৃদ্ধিৰ প্ৰস্তাৱ আছিল?\
+(A) 37 / ৩৭\
+(B) 35 / ৩৫\
+(C) 40 / ৪০\
+(D) 45 / ৪৫
 
-**4.** In October 2026, which became India's first 100% organic Union Territory?\
-অক্টোবৰ ২০২৬ত কোনখন ভাৰতৰ প্ৰথম ১০০% জৈৱিক কেন্দ্ৰীয় শাসিত অঞ্চল হয়?\
-(A) Lakshadweep / লাক্ষাদ্বীপ\
-(B) Puducherry / পুডুচেৰী\
-(C) Andaman and Nicobar Islands / আন্দামান আৰু নিকোবৰ দ্বীপপুঞ্জ\
-(D) Ladakh / লাডাখ
-
-**5.** Who presented the Swachh Survekshan Awards 2025–26 on 11 November 2026?\
-১১ নৱেম্বৰ ২০২৬ত Swachh Survekshan Awards 2025–26 কোনে প্ৰদান কৰে?\
-(A) Prime Minister Narendra Modi / প্ৰধানমন্ত্ৰী নৰেন্দ্ৰ মোদী\
-(B) President Droupadi Murmu / ৰাষ্ট্ৰপতি দ্ৰৌপদী মুৰ্মু\
-(C) Vice-President C.P. Radhakrishnan / উপ-ৰাষ্ট্ৰপতি চি. পি. ৰাধাকৃষ্ণন\
-(D) Chief Justice Surya Kant / মুখ্য ন্যায়াধীশ সূৰ্য কান্ত
-
-**6.** In 2025, according to data reported in June 2026, India became the world's top nation in:\
-জুন ২০২৬ত প্ৰকাশিত তথ্য অনুসৰি ২০২৫ চনত ভাৰত কি খণ্ডত বিশ্বৰ শীৰ্ষ দেশ হয়?\
-(A) Shipbuilding / জাহাজ নিৰ্মাণ\
-(B) Ship recycling / জাহাজ পুনৰ্ব্যৱহাৰ (ship recycling)\
-(C) Crude oil production / কেঁচা তেল উৎপাদন\
-(D) Coffee exports / কফি ৰপ্তানি
-
-**7.** Who won the women's singles title at the French Open 2026?\
-ফ্ৰেঞ্চ অ'পেন ২০২৬ত মহিলা একক খিতাপ কোনে জিকে?\
-(A) Iga Swiatek / ইগা স্বিয়াটেক\
-(B) Mirra Andreeva / মিৰা আন্দ্ৰেয়েভা\
-(C) Coco Gauff / ক'ক' গাউফ\
-(D) Maja Chwalinska / মাজা চোৱালিনস্কা
-
-**8.** The noted Urdu poet who died in Bhopal on 1 June 2026, aged 91, was:\
-১ জুন ২০২৬ত ৯১ বছৰ বয়সত ভোপালত মৃত্যু হোৱা বিশিষ্ট উৰ্দু কবিজন কোন?\
-(A) Javed Akhtar / জাভেদ আখতাৰ\
-(B) Gulzar / গুলজাৰ\
-(C) Nida Fazli / নিদা ফাজলী\
-(D) Bashir Badr / বশীৰ বদ্ৰ
-
-**9.** PM-SETU, approved for nationwide rollout in July 2026, aims to upgrade:\
+**4.** PM-SETU, approved for nationwide rollout in July 2026, aims to upgrade:\
 জুলাই ২০২৬ত দেশজুৰি ৰূপায়ণৰ বাবে অনুমোদিত PM-SETU আঁচনিয়ে কি উন্নত কৰাৰ লক্ষ্য লৈছে?\
 (A) Rural roads / গ্ৰাম্য পথ\
 (B) Primary health centres / প্ৰাথমিক স্বাস্থ্য কেন্দ্ৰ\
 (C) Railway stations / ৰেল ষ্টেচন\
 (D) Industrial Training Institutes (ITIs) / ঔদ্যোগিক প্ৰশিক্ষণ প্ৰতিষ্ঠান (ITI)
 
-**10.** The IMF's World Economic Outlook Update of July 2026 projected India's GDP growth for FY27 at:\
+**5.** INS Mahendragiri, commissioned on 11 July 2026, is a:\
+১১ জুলাই ২০২৬ত কমিছন কৰা INS মহেন্দ্ৰগিৰি কি?\
+(A) Aircraft carrier / বিমানবাহী জাহাজ\
+(B) Stealth frigate / ষ্টেল্থ ফ্ৰিগেট\
+(C) Nuclear submarine / পাৰমাণৱিক ডুবজাহাজ\
+(D) Hospital ship / চিকিৎসালয় জাহাজ
+
+**6.** The women's singles champion at Wimbledon 2026 was:\
+উইম্বলডন ২০২৬ৰ মহিলা একক চেম্পিয়ন কোন?\
+(A) Karolina Muchova / কেৰোলিনা মুচোভা\
+(B) Aryna Sabalenka / আৰিনা ছাবালেংকা\
+(C) Linda Noskova / লিণ্ডা নোস্কোভা\
+(D) Iga Swiatek / ইগা স্বিয়াটেক
+
+**7.** Mission Golden Spice, in the news in July 2026, promotes which crop of Meghalaya?\
+জুলাই ২০২৬ত আলোচিত Mission Golden Spice মেঘালয়ৰ কোন শস্যৰ প্ৰসাৰৰ বাবে?\
+(A) Khasi mandarin / খাচী কমলা\
+(B) Bhoot Jolokia / ভূত জলকীয়া\
+(C) Lakadong turmeric / লাকাডং হালধি\
+(D) Joha rice / জহা ধান
+
+**8.** Who took charge as the 31st Chief of the Army Staff on 1 July 2026?\
+১ জুলাই ২০২৬ত ৩১তম সেনাধ্যক্ষ হিচাপে কোনে দায়িত্ব লৈছিল?\
+(A) General Upendra Dwivedi / জেনেৰেল উপেন্দ্ৰ দ্বিবেদী\
+(B) General Manoj Pande / জেনেৰেল মনোজ পাণ্ডে\
+(C) General Anil Chauhan / জেনেৰেল অনিল চৌহান\
+(D) General Dhiraj Seth / জেনেৰেল ধীৰাজ শেঠ
+
+**9.** In mid-2026, the Indian Navy took part in the 30th edition of the multinational exercise RIMPAC, held near:\
+২০২৬ চনৰ মাজভাগত ভাৰতীয় নৌসেনাই ক'ৰ ওচৰত অনুষ্ঠিত বহুৰাষ্ট্ৰীয় অনুশীলন ৰিমপেকৰ ৩০তম সংস্কৰণত অংশ লৈছিল?\
+(A) Darwin, Australia / ডাৰউইন, অষ্ট্ৰেলিয়া\
+(B) Goa, India / গোৱা, ভাৰত\
+(C) Okinawa, Japan / ওকিনাৱা, জাপান\
+(D) Hawaii, USA / হাৱাই, আমেৰিকা
+
+**10.** On 1 July 2026, Amit Shah launched the FCRA 2.0 portal along with:\
+১ জুলাই ২০২৬ত অমিত শ্বাহে এফ.চি.আৰ.এ. ২.০ পৰ্টেলৰ লগতে কি মুকলি কৰিছিল?\
+(A) e-OCI Card / ই-অ'.চি.আই. কাৰ্ড\
+(B) e-Passport / ই-পাছপ'ৰ্ট\
+(C) e-Ration Card / ই-ৰেচন কাৰ্ড\
+(D) e-PAN / ই-পেন
+
+**11.** According to AISHE 2023–24, released in July 2026, India's Gross Enrolment Ratio in higher education reached:\
+জুলাই ২০২৬ত প্ৰকাশিত এ.আই.এছ.এইচ.ই. ২০২৩-২৪ অনুসৰি উচ্চ শিক্ষাত ভাৰতৰ মুঠ নামভৰ্তিৰ অনুপাত কিমানলৈ উঠিছিল?\
+(A) 15.0 / ১৫.০\
+(B) 50.0 / ৫০.০\
+(C) 30.0 for the first time / প্ৰথমবাৰৰ বাবে ৩০.০\
+(D) 75.0 / ৭৫.০
+
+**12.** The IMF's World Economic Outlook Update of July 2026 projected India's GDP growth for FY27 at:\
 জুলাই ২০২৬ৰ আই.এম.এফ.ৰ বিশ্ব অৰ্থনৈতিক দৃষ্টিভংগীৰ আপডেটে ২০২৬-২৭ বিত্তীয় বৰ্ষৰ বাবে ভাৰতৰ জি.ডি.পি. বৃদ্ধি কিমান হ'ব বুলি অনুমান কৰিছিল?\
 (A) 4.2% / ৪.২%\
 (B) 6.4% / ৬.৪%\
 (C) 8.4% / ৮.৪%\
 (D) 10.1% / ১০.১%
 
-**11.** In August 2026, MoEFCC launched a conservation action plan for which animal?\
-আগষ্ট ২০২৬ত পৰিৱেশ মন্ত্ৰালয়ে কোন প্ৰাণীৰ বাবে সংৰক্ষণ কাৰ্য পৰিকল্পনা আৰম্ভ কৰে?\
-(A) Snow leopard / হিম নাহৰফুটুকী\
-(B) Red panda / ৰঙা পাণ্ডা\
-(C) Clouded leopard / ডাৱৰীয়া নাহৰফুটুকী (clouded leopard)\
-(D) Golden langur / সোণালী বান্দৰ
+**13.** In the EIU's Global Liveability Index 2026, which city ranked first among 173 cities?\
+ই.আই.ইউ.ৰ গ্ল'বেল লিভেবিলিটি সূচকাংক ২০২৬ত ১৭৩খন চহৰৰ ভিতৰত কোনখন চহৰ প্ৰথম স্থানত আছিল?\
+(A) Copenhagen / কোপেনহেগেন\
+(B) Vienna / ভিয়েনা\
+(C) Melbourne / মেলবোৰ্ণ\
+(D) Zurich / জুৰিখ
 
-**12.** In September 2026, the EPFO wage ceiling was raised from ₹15,000 to:\
-ছেপ্তেম্বৰ ২০২৬ত EPFO-ৰ দৰমহাৰ ঊৰ্ধ্বসীমা ₹১৫,০০০ৰ পৰা কিমানলৈ বৃদ্ধি কৰা হয়?\
-(A) ₹21,000 a month / মাহে ₹২১,০০০\
-(B) ₹30,000 a month / মাহে ₹৩০,০০০\
-(C) ₹25,000 a month / মাহে ₹২৫,০০০\
-(D) ₹18,000 a month / মাহে ₹১৮,০০০
+**14.** At its 49th session (CAC49) in Geneva in July 2026, the Codex Alimentarius Commission adopted seven standards developed under India's leadership. Codex sets standards for:\
+জুলাই ২০২৬ত জেনেভাত ৪৯তম অধিৱেশনত (চি.এ.চি.৪৯) কোডেক্স এলিমেণ্টেৰিয়াছ আয়োগে ভাৰতৰ নেতৃত্বত প্ৰস্তুত কৰা সাতটা মানদণ্ড গ্ৰহণ কৰিছিল। কোডেক্সে কিহৰ মানদণ্ড নিৰ্ধাৰণ কৰে?\
+(A) Aviation / বিমান চলাচল\
+(B) Shipping / জাহাজ চলাচল\
+(C) Food / খাদ্য\
+(D) Telecom / দূৰসঞ্চাৰ
 
-**13.** When Project Cheetah completed four years on 17 September 2026, India's cheetah population was:\
-১৭ ছেপ্তেম্বৰ ২০২৬ত প্ৰজেক্ট চিতাৰ চাৰি বছৰ পূৰ্ণ হওঁতে ভাৰতত চিতাৰ সংখ্যা কিমান আছিল?\
-(A) 12 / ১২\
-(B) 52 / ৫২\
-(C) 100 / ১০০\
-(D) 20 / ২০
+**15.** In July 2026, which became the first Indian state to enact a Women Farmers Empowerment Act?\
+জুলাই ২০২৬ত মহিলা কৃষক সবলীকৰণ আইন প্ৰণয়ন কৰা প্ৰথম ভাৰতীয় ৰাজ্য কোনখন?\
+(A) Kerala / কেৰেলা\
+(B) Maharashtra / মহাৰাষ্ট্ৰ\
+(C) Assam / অসম\
+(D) Punjab / পঞ্জাব
 
-**14.** In October 2026, tigress T138 was released into which reserve, starting a phased tiger reintroduction?\
-অক্টোবৰ ২০২৬ত বাঘিনী টি১৩৮ক কোন সংৰক্ষিত বনত এৰি দি পৰ্যায়ক্ৰমে বাঘ পুনৰ প্ৰৱৰ্তন আৰম্ভ কৰা হৈছিল?\
-(A) Buxa Tiger Reserve, West Bengal / বক্সা ব্যাঘ্ৰ সংৰক্ষিত বন, পশ্চিমবংগ\
-(B) Manas Tiger Reserve, Assam / মানাহ ব্যাঘ্ৰ সংৰক্ষিত বন, অসম\
-(C) Sariska Tiger Reserve, Rajasthan / চাৰিস্কা ব্যাঘ্ৰ সংৰক্ষিত বন, ৰাজস্থান\
-(D) Palamau Tiger Reserve, Jharkhand / পালামৌ ব্যাঘ্ৰ সংৰক্ষিত বন, ঝাৰখণ্ড
+**16.** In July 2026, India handed over its instrument of acceptance to join which WTO agreement?\
+জুলাই ২০২৬ত ভাৰতে বিশ্ব বাণিজ্য সংস্থাৰ কোন চুক্তিত যোগদানৰ নথি জমা দিয়ে?\
+(A) Information Technology Agreement / তথ্য প্ৰযুক্তি চুক্তি\
+(B) Agreement on Fisheries Subsidies / মৎস্য ৰাজসাহায্য চুক্তি\
+(C) Government Procurement Agreement / চৰকাৰী ক্ৰয় চুক্তি\
+(D) Agreement on Civil Aircraft / অসামৰিক বিমান চুক্তি
 
-**15.** In the Climate Change Performance Index 2027, released at COP31 in November 2026, India was ranked:\
-নৱেম্বৰ ২০২৬ত COP31-ত প্ৰকাশিত Climate Change Performance Index 2027-ত ভাৰতৰ স্থান কিমান?\
-(A) 10th / ১০ম\
-(B) 4th / ৪ৰ্থ\
-(C) 28th / ২৮তম\
-(D) 68th / ৬৮তম
+**17.** Who won the Golden Ball (best player) at the FIFA World Cup 2026?\
+ফিফা বিশ্বকাপ ২০২৬ত গ'ল্ডেন বল (শ্ৰেষ্ঠ খেলুৱৈ) কোনে লাভ কৰে?\
+(A) Lionel Messi / লিঅনেল মেছি\
+(B) Kylian Mbappé / কিলিয়ান এমবাপে\
+(C) Rodri / ৰড্ৰি\
+(D) Lamine Yamal / লামিন য়ামাল
 
-**16.** In November 2026, the Cabinet extended Stand-Up India, which supports SC/ST and women entrepreneurs, until:\
-নৱেম্বৰ ২০২৬ত কেবিনেটে অনুসূচিত জাতি/জনজাতি আৰু মহিলা উদ্যোগীক সহায় কৰা ষ্টেণ্ড-আপ ইণ্ডিয়া আঁচনিখন কিমানলৈ বৃদ্ধি কৰিছিল?\
-(A) 31 March 2027 / ৩১ মাৰ্চ ২০২৭\
-(B) 31 March 2031 / ৩১ মাৰ্চ ২০৩১\
-(C) 31 March 2028 / ৩১ মাৰ্চ ২০২৮\
-(D) 31 March 2047 / ৩১ মাৰ্চ ২০৪৭
+**18.** The Fields Medal 2026 was awarded at the International Congress of Mathematicians held in:\
+ফিল্ডছ পদক ২০২৬ ক'ত অনুষ্ঠিত আন্তৰ্জাতিক গণিতজ্ঞ সন্মিলনত প্ৰদান কৰা হয়?\
+(A) Helsinki, Finland / হেলছিংকি, ফিনলেণ্ড\
+(B) Hyderabad, India / হায়দৰাবাদ, ভাৰত\
+(C) Paris, France / পেৰিছ, ফ্ৰান্স\
+(D) Philadelphia, USA / ফিলাডেলফিয়া, আমেৰিকা
 
-**17.** On 18 November 2026, which spacecraft became the first to reach one light-day from Earth?\
-১৮ নৱেম্বৰ ২০২৬ত কোন মহাকাশযান পৃথিৱীৰ পৰা এক পোহৰ-দিনৰ দূৰত্বত উপনীত হোৱা প্ৰথম যান হৈছিল?\
-(A) Voyager 2 / ভয়েজাৰ ২\
-(B) Voyager 1 / ভয়েজাৰ ১\
-(C) New Horizons / নিউ হৰাইজনছ\
-(D) Pioneer 10 / পাইঅনিয়াৰ ১০
+**19.** On 1 July 2026, the Union Cabinet approved an additional ₹30,000 crore for which investment fund, doubling the government's commitment to ₹60,000 crore?\
+১ জুলাই ২০২৬ত কেন্দ্ৰীয় কেবিনেটে কোন বিনিয়োগ পুঁজিৰ বাবে অতিৰিক্ত ₹৩০,০০০ কোটি অনুমোদন কৰি চৰকাৰৰ প্ৰতিশ্ৰুতি দুগুণ কৰি ₹৬০,০০০ কোটি কৰিছিল?\
+(A) National Investment and Infrastructure Fund (NIIF) / ৰাষ্ট্ৰীয় বিনিয়োগ আৰু আন্তঃগাঁথনি পুঁজি (এন.আই.আই.এফ.)\
+(B) PM CARES Fund / পি.এম. কেয়াৰ্ছ ফাণ্ড\
+(C) National Disaster Response Fund / ৰাষ্ট্ৰীয় দুৰ্যোগ সঁহাৰি পুঁজি\
+(D) Startup Fund of Funds / ষ্টাৰ্টআপ ফাণ্ড অৱ ফাণ্ডছ
 
-**18.** Which entry won the Gold Award at the National Awards for e-Governance 2026, announced in June 2026?\
-জুন ২০২৬ত ঘোষিত ই-গৱৰ্নেন্সৰ ৰাষ্ট্ৰীয় বঁটা ২০২৬ত কোনে সোণৰ বঁটা লাভ কৰিছিল?\
-(A) e-Jagriti / ই-জাগৃতি\
-(B) DigiLocker / ডিজিলকাৰ\
-(C) Panchayat Advancement Index (PAI) / পঞ্চায়ত উন্নয়ন সূচকাংক (পি.এ.আই.)\
-(D) UMANG / উমাং
-
-**19.** UDISE+ 2025–26, released on 7 July 2026, covered about how many schools?\
+**20.** UDISE+ 2025–26, released on 7 July 2026, covered about how many schools?\
 ৭ জুলাই ২০২৬ত প্ৰকাশিত ইউ.ডি.আই.এছ.ই.+ ২০২৫-২৬এ প্ৰায় কিমানখন বিদ্যালয় সামৰিছিল?\
 (A) 1.4 lakh / ১.৪ লাখ\
 (B) 14.67 lakh / ১৪.৬৭ লাখ\
 (C) 46 lakh / ৪৬ লাখ\
 (D) 1 crore / ১ কোটি
 
-**20.** The Mobile Phone Manufacturing Scheme approved in July 2026 for FY2026–27 to FY2030–31 has an outlay of:\
+**21.** According to the World LNG Report 2026, released in July 2026, India became the world's ___ largest LNG regasification market.\
+জুলাই ২০২৬ত প্ৰকাশিত ৱৰ্ল্ড এল.এন.জি. প্ৰতিবেদন ২০২৬ অনুসৰি ভাৰত বিশ্বৰ কিমানতম বৃহত্তম এল.এন.জি. পুনৰ্গেছীকৰণ বজাৰ হৈছিল?\
+(A) 1st / প্ৰথম\
+(B) 4th / চতুৰ্থ\
+(C) 10th / দশম\
+(D) 2nd / দ্বিতীয়
+
+**22.** NSE Indices launched which index in July 2026, tracking 326 companies?\
+জুলাই ২০২৬ত এন.এছ.ই. ইণ্ডিচেছে ৩২৬টা কোম্পানী অনুসৰণ কৰা কোন সূচকাংক মুকলি কৰিছিল?\
+(A) Nifty Green 50 / নিফ্টি গ্ৰীণ ৫০\
+(B) Sensex Next / চেনচেক্স নেক্সট\
+(C) Nifty Assam / নিফ্টি অসম\
+(D) Nifty500 Ahimsa Index / নিফ্টি৫০০ অহিংসা সূচকাংক
+
+**23.** The Mobile Phone Manufacturing Scheme approved in July 2026 for FY2026–27 to FY2030–31 has an outlay of:\
 ২০২৬-২৭ৰ পৰা ২০৩০-৩১ বিত্তীয় বৰ্ষৰ বাবে জুলাই ২০২৬ত অনুমোদিত ম'বাইল ফোন উৎপাদন আঁচনিৰ ব্যয় কিমান?\
 (A) ₹62,500 crore / ₹৬২,৫০০ কোটি\
 (B) ₹6,250 crore / ₹৬,২৫০ কোটি\
 (C) ₹1.5 lakh crore / ₹১.৫ লাখ কোটি\
 (D) ₹10,000 crore / ₹১০,০০০ কোটি
 
-**21.** The revamped Khelo India scheme approved in July 2026 has an outlay of about:\
-জুলাই ২০২৬ত অনুমোদিত নতুন ৰূপৰ খেলো ইণ্ডিয়া আঁচনিৰ ব্যয় প্ৰায় কিমান?\
-(A) ₹3,000 crore for one year / এবছৰৰ বাবে ₹৩,০০০ কোটি\
-(B) ₹1 lakh crore for ten years / দহ বছৰৰ বাবে ₹১ লাখ কোটি\
-(C) ₹10,000 crore for 2026–27 / ২০২৬–২৭ৰ বাবে ₹১০,০০০ কোটি\
-(D) ₹36,441 crore for 2026–27 to 2030–31 / ২০২৬–২৭ৰ পৰা ২০৩০–৩১লৈ ₹৩৬,৪৪১ কোটি
+**24.** *Lestes paloti*, described in July 2026, is a new species of:\
+জুলাই ২০২৬ত বৰ্ণনা কৰা *লেষ্টেছ পালোটি* কিহৰ নতুন প্ৰজাতি?\
+(A) Frog from Assam / অসমৰ ভেকুলী\
+(B) Orchid from Sikkim / ছিকিমৰ অৰ্কিড\
+(C) Fish from the Brahmaputra / ব্ৰহ্মপুত্ৰৰ মাছ\
+(D) Damselfly, from the Western Ghats of Kerala / কেৰেলাৰ পশ্চিম ঘাটৰ ড্যামচেলফ্লাই (সৰু ফৰিং)
 
-**22.** *Gegeneophis chandgadi*, discovered in September 2026, belongs to a group of limbless amphibians called:\
-ছেপ্তেম্বৰ ২০২৬ত আৱিষ্কৃত *গেজেনিঅ'ফিছ চাণ্ডগাড়ি* কি নামৰ হাত-ভৰিবিহীন উভচৰ গোটৰ অন্তৰ্গত?\
-(A) Salamanders / চেলামেণ্ডাৰ\
-(B) Tree frogs / গছৰ ভেকুলী\
-(C) Newts / নিউট\
-(D) Caecilians / চিচিলিয়ান
-
-**23.** The Mission Rangeen Machhli 2031 action plan, on ornamental fisheries, was released on 2 September 2026 at:\
-শোভাবৰ্ধক মাছৰ ওপৰত মিছন ৰংগীন মছলী ২০৩১ কাৰ্য পৰিকল্পনা ২ ছেপ্তেম্বৰ ২০২৬ত ক'ত মুকলি কৰা হৈছিল?\
-(A) Port Blair, Andaman / প'ৰ্ট ব্লেয়াৰ, আন্দামান\
-(B) Agatti, Lakshadweep / আগাট্টি, লাক্ষাদ্বীপ\
-(C) Kochi, Kerala / কোচি, কেৰেলা\
-(D) Guwahati, Assam / গুৱাহাটী, অসম
-
-**24.** Who was appointed MD and CEO of HDFC Bank in October 2026, the bank's first external choice for the post?\
-অক্টোবৰ ২০২৬ত এইচ.ডি.এফ.চি. বেংকৰ এম.ডি. আৰু চি.ই.অ' হিচাপে কাক নিযুক্তি দিয়া হৈছিল, যিজন এই পদৰ বাবে বেংকৰ প্ৰথম বাহিৰৰ প্ৰাৰ্থী?\
-(A) Sashidhar Jagdishan / শশীধৰ জগদীশন\
-(B) Aditya Puri / আদিত্য পুৰী\
-(C) Sandeep Bakhshi / সন্দীপ বখশী\
-(D) Anup Bagchi / অনুপ বাগচী
-
-**25.** By 23 October 2026, the Digital Agriculture Mission had created about how many Farmer IDs?\
-২৩ অক্টোবৰ ২০২৬লৈ ডিজিটেল কৃষি মিছনে প্ৰায় কিমান কৃষক আই.ডি. সৃষ্টি কৰিছিল?\
-(A) 11 crore / ১১ কোটি\
-(B) 1.1 crore / ১.১ কোটি\
-(C) 50 crore / ৫০ কোটি\
-(D) 11 lakh / ১১ লাখ
+**25.** In July 2026, ONGC began drilling its first deepwater well in which offshore basin?\
+জুলাই ২০২৬ত অ'.এন.জি.চি.য়ে কোন সাগৰীয় অৱবাহিকাত ইয়াৰ প্ৰথম গভীৰ-পানীৰ কূপ খন্দা আৰম্ভ কৰিছিল?\
+(A) Cauvery / কাবেৰী\
+(B) Kutch / কচ্ছ\
+(C) Mahanadi / মহানদী\
+(D) Andaman / আন্দামান
 
 ---
 
@@ -187,19 +187,19 @@
 
 | Q | Answer / উত্তৰ | Question ID | Q | Answer / উত্তৰ | Question ID |
 | --- | --- | --- | --- | --- | --- |
-| 1 | D | B3-C08-0001 | 14 | A | B3-C11-0012 |
-| 2 | B | B3-C09-0010 | 15 | C | B3-C12-0008 |
-| 3 | C | B3-C09-0018 | 16 | B | B3-C12-0020 |
-| 4 | D | B3-C11-0004 | 17 | B | B3-C12-0023 |
-| 5 | B | B3-C12-0004 | 18 | C | B3-C07-0019 |
-| 6 | B | B3-C07-0004 | 19 | B | B3-C08-0015 |
-| 7 | B | B3-C07-0008 | 20 | A | B3-C08-0023 |
-| 8 | D | B3-C07-0013 | 21 | D | B3-C09-0006 |
-| 9 | D | B3-C08-0003 | 22 | D | B3-C10-0014 |
-| 10 | B | B3-C08-0019 | 23 | B | B3-C10-0024 |
-| 11 | C | B3-C09-0002 | 24 | D | B3-C11-0013 |
-| 12 | C | B3-C10-0004 | 25 | A | B3-C11-0019 |
-| 13 | B | B3-C10-0006 |  |  |  |
+| 1 | D | B3-C08-0001 | 14 | C | B3-C08-0021 |
+| 2 | B | B3-C08-0007 | 15 | B | B3-C08-0022 |
+| 3 | A | B3-C08-0002 | 16 | B | B3-C08-0005 |
+| 4 | D | B3-C08-0003 | 17 | C | B3-C08-0006 |
+| 5 | B | B3-C08-0004 | 18 | D | B3-C08-0009 |
+| 6 | C | B3-C08-0008 | 19 | A | B3-C08-0012 |
+| 7 | C | B3-C08-0010 | 20 | B | B3-C08-0015 |
+| 8 | D | B3-C08-0011 | 21 | B | B3-C08-0016 |
+| 9 | D | B3-C08-0013 | 22 | D | B3-C08-0018 |
+| 10 | A | B3-C08-0014 | 23 | A | B3-C08-0023 |
+| 11 | C | B3-C08-0017 | 24 | D | B3-C08-0024 |
+| 12 | B | B3-C08-0019 | 25 | C | B3-C08-0025 |
+| 13 | A | B3-C08-0020 |  |  |  |
 
 Every question in this paper is from the chapter question banks; its explanation is under the same ID there.\
 এই প্ৰশ্নকাকতৰ প্ৰতিটো প্ৰশ্ন অধ্যায়ৰ প্ৰশ্নৰ ভঁৰালৰ পৰা লোৱা হৈছে; ইয়াৰ ব্যাখ্যা তাত একে ID ৰ তলত পোৱা যাব।

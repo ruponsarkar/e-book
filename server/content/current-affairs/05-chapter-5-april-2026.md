@@ -325,7 +325,7 @@ Explanation: It was a table-top exercise held on 1 April 2026. [X1]\
 | --- | --- | --- |
 | CA1 | C4S Courses, *Current Affairs April 2026 revision sheet* (compiled from PIB, The Hindu, Indian Express and official sites) | Checked online 21 November 2026 |
 | CA2 | Free Press Journal, Scroll and Outlook India on polling in Assam, 9 April 2026 | Checked online 21 November 2026 |
-
 | X1 | C4S Courses, *Current Affairs April 2026 revision notes* (compiled from PIB, Ministry of Defence, ISRO, NITI Aayog, SIPRI and official releases) | Checked online 9 December 2026 |
+
 All 26 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

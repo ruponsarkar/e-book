@@ -711,7 +711,7 @@ Explanation: It is one of the largest Brahmanas and describes rituals in detail.
 | V3 | R.S. Sharma, *India's Ancient Past* (OUP) / old NCERT *Ancient India* (Class XI), chapters on the Rigvedic and Later Vedic phases | **Book check pending** |
 | V4 | Government of India, National Portal — State Emblem ("Satyameva Jayate", from the Mundaka Upanishad) ([india.gov.in](https://www.india.gov.in/india-glance/national-symbols)) | Check online before print |
 | V5 | Meghalaya Tourism / ASI notes on Khasi–Jaintia monoliths | **Source check pending** (affects Q39) |
-
 | X1 | NCERT *Our Pasts* I (Class 6), ch. "What Books and Burials Tell Us"; R.S. Sharma, *India's Ancient Past*; standard references on Vedic literature | Checked December 2026 |
+
 All 55 questions are **\[Practice\]**. They stay at status Fact-checked (not Verified) until the book checks above are done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। ওপৰৰ উৎসৰ সৈতে মিলাই চোৱা নোহোৱালৈকে প্ৰশ্নবোৰ "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

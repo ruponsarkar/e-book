@@ -399,7 +399,7 @@ Explanation: Tokyo 2020 was held in 2021 because of COVID-19, a rare exception. 
 | --- | --- | --- |
 | G1 | Ministry of Youth Affairs and Sports; Olympic and federation records; *Manorama Yearbook* | Standard reference facts; page check before print |
 | G2 | ICC and match reports (T20 World Cup final, 8 Mar 2026); FIFA World Cup final reports (19 Jul 2026); Commonwealth Games Glasgow 2026 and Asian Games Aichi-Nagoya 2026 final medal tables (Outlook, The Week, IANS) | Checked online, 19 Nov 2026 |
-
 | X1 | International Olympic Committee; federation rule books (FIH, FIVB, ITF); Olympic and Asian Games records | Checked December 2026 |
+
 All 32 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

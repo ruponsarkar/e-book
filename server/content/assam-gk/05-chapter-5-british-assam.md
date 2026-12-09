@@ -349,7 +349,7 @@ Explanation: Formed in 1881, the company opened railways, coal mines and later s
 | Code | Source | Status |
 | --- | --- | --- |
 | A1 | H.K. Barpujari (ed.), *Comprehensive History of Assam*, Vols. IV–V; Amalendu Guha, *Planter Raj to Swaraj*; SEBA Social Science | Standard reference facts; page check before print |
-
 | X1 | E.A. Gait, *A History of Assam*; H.K. Barpujari (ed.), *Comprehensive History of Assam*, Vols. IV–V; SEBA Social Science; Indian Oil Corporation (Digboi Refinery history) | Standard reference facts |
+
 All 28 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

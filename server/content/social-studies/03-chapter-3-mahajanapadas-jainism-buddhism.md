@@ -792,7 +792,7 @@ Explanation: The word means "beggar", as monks lived on alms. [X1]\
 | M3 | NCERT, *Our Pasts I* (Class VI), chapters "Kingdoms, Kings and an Early Republic" and "New Questions and Ideas" | **Book check pending** |
 | M4 | R.S. Sharma, *India's Ancient Past* (OUP) / old NCERT *Ancient India* (Class XI) | **Book check pending** (dynasty, council and tirthankara details) |
 | M5 | UNESCO World Heritage List: "Lumbini, the Birthplace of the Lord Buddha"; "Mahabodhi Temple Complex at Bodh Gaya" | Check online before print |
-
 | X1 | NCERT *Our Pasts* I (Class 6) and *Themes in Indian History* Part I (Class 12), Themes 2 and 4; R.S. Sharma, *India's Ancient Past* | Checked December 2026 |
+
 All 60 questions are **\[Practice\]**. They stay at status Fact-checked (not Verified) until the book checks above are done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। ওপৰৰ উৎসৰ সৈতে মিলাই চোৱা নোহোৱালৈকে প্ৰশ্নবোৰ "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

@@ -412,7 +412,7 @@ Explanation: It recognises sportspersons for their contribution during and after
 | --- | --- | --- |
 | G1 | Ministry of Home Affairs (awards); Bharatiya Jnanpith; Sahitya Akademi; Ministry of Youth Affairs and Sports; Government of Assam notifications on state awards | Standard reference facts; page check before print |
 | G2 | NobelPrize.org laureate pages (2026 prizes, announced 5–12 Oct 2026); Padma Awards 2026 press note (25 Jan 2026); Bharatiya Jnanpith announcement of the 60th award (14 Mar 2026) | Checked online, 19 Nov 2026 |
-
 | X1 | Ministry of Home Affairs (Padma and gallantry awards); Ministry of Youth Affairs & Sports (sports awards); Nobel Prize official site | Checked December 2026 |
+
 All 34 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

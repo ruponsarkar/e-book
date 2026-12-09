@@ -411,7 +411,7 @@ Explanation: It was built in Rangpur, the Ahom capital, mainly in the 18th centu
 | Code | Source | Status |
 | --- | --- | --- |
 | G1 | Sangeet Natak Akademi; Archaeological Survey of India; UNESCO World Heritage List (Moidams, 2024); Directorate of Archaeology, Assam; NCERT *An Introduction to Indian Art* | Standard reference facts; page check before print |
-
 | X1 | Sangeet Natak Akademi; Archaeological Survey of India (monuments); Assam Directorate of Archaeology | Checked December 2026 |
+
 All 33 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

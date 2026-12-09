@@ -335,7 +335,7 @@ Explanation: Tribes of the hill districts, such as Karbis and Dimasas, are ST (H
 | Code | Source | Status |
 | --- | --- | --- |
 | A1 | Assam Institute of Research for Tribals and Scheduled Castes (AIRTSC); Directorate of Cultural Affairs, Assam; Constitution (92nd Amendment) Act, 2003; SEBA Social Science | Standard reference facts; page check before print |
-
 | X1 | Census of India 2011 (Scheduled Tribes of Assam); Government of Assam, Directorate of Research (Tribals and Scheduled Castes); B.N. Bordoloi et al., *Tribes of Assam*, Parts I–III | Standard reference facts |
+
 All 27 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

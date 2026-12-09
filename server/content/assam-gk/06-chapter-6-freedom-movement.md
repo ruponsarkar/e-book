@@ -331,7 +331,7 @@ Explanation: Group C would have joined Assam with Bengal, where Assam would be o
 | Code | Source | Status |
 | --- | --- | --- |
 | A1 | Barpujari (ed.), *Comprehensive History of Assam*, Vol. V; Arun Bhuyan (ed.), *Nationalist Upsurge in Assam*; Government of Assam, *Swadhinata Sangramat Asom*; SEBA Social Science | Standard reference facts; page check before print |
-
 | X1 | H.K. Barpujari (ed.), *Comprehensive History of Assam*, Vol. V; Arun Bhuyan & Sibopada De (eds.), *Political History of Assam*, Vols. II–III; Government of Assam (martyrs of 1942) | Standard reference facts |
+
 All 27 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

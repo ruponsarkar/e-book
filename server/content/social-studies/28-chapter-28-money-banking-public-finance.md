@@ -458,7 +458,7 @@ Explanation: It covered banks with deposits above ₹200 crore. [X1]\
 | M2 | NABARD, SIDBI, SEBI and NPCI — about us; Department of Financial Services (Jan Dhan Yojana) | Standard reference facts; page check before print |
 | F1 | NCERT, *Introductory Macroeconomics* (Class XII), chapter "Government Budget and the Economy"; GST Council | Standard textbook facts; page check before print |
 | F2 | GST Council (56th meeting) — two-slab structure from 22 Sept 2025; Income-tax Act, 2025 in force from 1 April 2026 | Checked online, 19 Nov 2026 |
-
 | X1 | Reserve Bank of India; Ministry of Finance (Budget documents); IRDAI; PFRDA; DICGC; State Bank of India history | Checked December 2026 |
+
 All 36 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

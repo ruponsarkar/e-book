@@ -798,7 +798,7 @@ Explanation: Dharmapala and Devapala were Pala kings; Govinda III was a Rashtrak
 | P4 | R.S. Sharma, *India's Ancient Past* / Upinder Singh, *A History of Ancient and Early Medieval India* | **Book check pending** |
 | P5 | NCERT, *Our Pasts II* (Class VII), chapters "New Kings and Kingdoms" and "Temples and Architecture" | **Book check pending** |
 | Assam GK S6, T1 | Book 1 of this series, Chapters 1–2 (Kamarupa in the Allahabad Prashasti; Bhaskaravarman) | Cross-checked |
-
 | X1 | NCERT *Our Pasts* I–II (Classes 6–7); R.S. Sharma, *India's Ancient Past*; Archaeological Survey of India; UNESCO World Heritage List | Checked December 2026 |
+
 All 63 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

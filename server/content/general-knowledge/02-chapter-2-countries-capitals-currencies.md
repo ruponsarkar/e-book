@@ -1004,7 +1004,7 @@ Explanation: Algeria became Africa's largest country after South Sudan split fro
 | C2 | Inter-Parliamentary Union, Parline database (names of parliaments); Royal Monetary Authority of Bhutan (ngultrum peg) | **Source check pending** |
 | C3 | Land border lengths: Bangladesh 4,096.7 km, China 3,488, Pakistan 3,323, Nepal 1,751, Myanmar 1,643, Bhutan 699, Afghanistan 106 (total 15,106.7 km), as published by the MHA Department of Border Management and repeated in standard references | Checked online, 18 Nov 2026 |
 | C4 | UN *World Population Prospects* (India most populous, 2023); UN Statistics Division (areas) | **Source check pending** |
-
 | X1 | CIA *World Factbook* and UN member-state profiles (capitals, currencies, legislatures) | Checked December 2026 |
+
 All 80 questions are **\[Practice\]**. They stay at status Fact-checked (not Verified) until the checks above are done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। ওপৰৰ উৎসৰ সৈতে মিলাই চোৱা নোহোৱালৈকে প্ৰশ্নবোৰ "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

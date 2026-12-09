@@ -591,7 +591,7 @@ Explanation: Mustard fields are a common winter sight in Assam. [X1]\
 | G4 | Assam Forest Department — protected areas (Raimona and Dehing Patkai notified June 2021); UNESCO (Kaziranga and Manas, 1985); Ramsar Convention list (Deepor Beel, 2002) | Raimona and Dehing Patkai checked online, 19 Nov 2026; other facts are standard references |
 | G5 | Directorate of Agriculture and Directorate of Sericulture, Assam; GI Registry (muga silk) | Standard reference facts; page check before print |
 | G6 | Census of India 2011 — Assam Primary Census Abstract | Standard reference facts; page check before print |
-
 | X1 | SCERT Assam Social Science (Classes 9–10); Government of Assam (Environment & Forests, Industries); Indian Oil Corporation and Numaligarh Refinery Ltd; NEEPCO | Checked December 2026 |
+
 All 47 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

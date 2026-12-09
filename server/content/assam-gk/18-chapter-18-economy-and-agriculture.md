@@ -297,7 +297,7 @@ Explanation: Tezpur litchi is known for its sweetness, small seed and red colour
 | Code | Source | Status |
 | --- | --- | --- |
 | A1 | *Economic Survey, Assam* (Directorate of Economics and Statistics); Tea Board of India; Directorate of Sericulture, Assam; Directorate of Agriculture, Assam; GI Registry | Standard reference facts; page check before print |
-
 | X1 | Directorate of Agriculture, Assam; Assam Agricultural University; Tea Board of India; Tea Research Association (Tocklai); Geographical Indications Registry (Joha rice, Bhut Jolokia, Karbi Anglong ginger, Tezpur litchi, Kaji Nemu) | Checked December 2026 |
+
 All 24 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

@@ -489,7 +489,7 @@ Explanation: SHGs often link with banks to get larger loans. [X1]\
 | B4 | UNDP, *Human Development Report*; World Commission on Environment and Development, *Our Common Future* (1987) | Standard reference facts; page check before print |
 | B5 | NCERT, *Understanding Economic Development* (Class X), chapter "Money and Credit" | Standard textbook facts; page check before print |
 | B6 | NCERT, *Introductory Microeconomics* (Class XII) | Standard textbook facts; page check before print |
-
 | X1 | NCERT *Economics* (Class 9), *Understanding Economic Development* (Class 10) and *Introductory Macroeconomics* (Class 12); Office of the Economic Adviser, DPIIT (WPI) | Checked December 2026 |
+
 All 38 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

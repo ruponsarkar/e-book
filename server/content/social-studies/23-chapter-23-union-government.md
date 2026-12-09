@@ -541,7 +541,7 @@ Explanation: He or she may resign earlier by writing to the President. [X1]\
 | U1 | Text of the Constitution of India; NCERT, *Indian Constitution at Work* (Class XI); M. Laxmikanth, *Indian Polity* | Standard textbook facts; page check before print |
 | U2 | President's Secretariat — oath of Vice-President C.P. Radhakrishnan (12 Sept 2025); President Droupadi Murmu (25 July 2022); Lok Sabha — Speaker Om Birla (re-elected June 2024) | Vice-President checked online, 19 Nov 2026; others widely reported |
 | U3 | Election Commission of India — Delimitation Order for Assam (August 2023): 126 Assembly and 14 Lok Sabha seats | Standard reference fact; page check before print |
-
 | X1 | Constitution of India; Lok Sabha and Rajya Sabha Secretariat publications; NCERT *Indian Constitution at Work* (Class 11) | Checked December 2026 |
+
 All 43 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।
