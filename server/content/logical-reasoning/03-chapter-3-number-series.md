@@ -29,8 +29,8 @@ A number series follows a rule. Test the rules below **in this order**; most exa
 
 ## 3.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a step-by-step solution follow each question. All 40 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু ধাপে ধাপে সমাধান দিয়া হৈছে। আটাইকেইটা (৪০টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a step-by-step solution follow each question. All 55 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু ধাপে ধাপে সমাধান দিয়া হৈছে। আটাইকেইটা (৫৫টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** What comes next in the series? **2, 4, 6, 8, ?**\
 শৃংখলাটোৰ পিছৰ সংখ্যাটো কি? **২, ৪, ৬, ৮, ?**\
@@ -471,6 +471,174 @@ Solution: Rule: each term is the sum of the two before it: 10 + 20 = 30, 20 + 30
 Solution: Rule: multiply by 2 and add 1: 23 × 2 + 1 = 47 (and 47 × 2 + 1 = 95). Missing number = **47**.\
 সমাধান: নিয়ম: ২ ৰে পূৰণ কৰি ১ যোগ: ২৩ × ২ + ১ = ৪৭ (আৰু ৪৭ × ২ + ১ = ৯৫)। নোহোৱা সংখ্যা = **৪৭**।\
 *B10-C03-0040 · Number series (missing term) · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**41.** What comes next in the series? **5, 9, 13, 17, ?**\
+শৃংখলাটোৰ পিছৰ সংখ্যাটো কি? **৫, ৯, ১৩, ১৭, ?**\
+(A) 21 / ২১\
+(B) 20 / ২০\
+(C) 22 / ২২\
+(D) 25 / ২৫\
+**Answer / উত্তৰ: (A) 21 / ২১**\
+Solution: Add 4 each time.\
+সমাধান: প্ৰতিবাৰ ৪ যোগ হয়।\
+*B10-C03-0041 · Number series · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**42.** What comes next in the series? **4, 12, 36, 108, ?**\
+শৃংখলাটোৰ পিছৰ সংখ্যাটো কি? **৪, ১২, ৩৬, ১০৮, ?**\
+(A) 324 / ৩২৪\
+(B) 216 / ২১৬\
+(C) 312 / ৩১২\
+(D) 432 / ৪৩২\
+**Answer / উত্তৰ: (A) 324 / ৩২৪**\
+Solution: Multiply by 3 each time.\
+সমাধান: প্ৰতিবাৰ ৩ৰে পূৰণ হয়।\
+*B10-C03-0042 · Number series · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**43.** What comes next in the series? **36, 49, 64, 81, ?**\
+শৃংখলাটোৰ পিছৰ সংখ্যাটো কি? **৩৬, ৪৯, ৬৪, ৮১, ?**\
+(A) 90 / ৯০\
+(B) 100 / ১০০\
+(C) 99 / ৯৯\
+(D) 121 / ১২১\
+**Answer / উত্তৰ: (B) 100 / ১০০**\
+Solution: Squares of 6, 7, 8, 9, so next is 10² = 100.\
+সমাধান: ৬, ৭, ৮, ৯ৰ বৰ্গ, গতিকে পিছৰটো ১০² = ১০০।\
+*B10-C03-0043 · Number series · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**44.** What comes next in the series? **3, 8, 15, 24, 35, ?**\
+শৃংখলাটোৰ পিছৰ সংখ্যাটো কি? **৩, ৮, ১৫, ২৪, ৩৫, ?**\
+(A) 46 / ৪৬\
+(B) 48 / ৪৮\
+(C) 47 / ৪৭\
+(D) 49 / ৪৯\
+**Answer / উত্তৰ: (B) 48 / ৪৮**\
+Solution: n² − 1 for n = 2, 3, 4 …: next is 7² − 1 = 48.\
+সমাধান: n = ২, ৩, ৪ … ৰ বাবে n² − ১: পিছৰটো ৭² − ১ = ৪৮।\
+*B10-C03-0044 · Number series · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**45.** What comes next in the series? **2, 5, 10, 17, 26, ?**\
+শৃংখলাটোৰ পিছৰ সংখ্যাটো কি? **২, ৫, ১০, ১৭, ২৬, ?**\
+(A) 35 / ৩৫\
+(B) 36 / ৩৬\
+(C) 37 / ৩৭\
+(D) 38 / ৩৮\
+**Answer / উত্তৰ: (C) 37 / ৩৭**\
+Solution: n² + 1 for n = 1, 2, 3 …: next is 6² + 1 = 37.\
+সমাধান: n = ১, ২, ৩ … ৰ বাবে n² + ১: পিছৰটো ৬² + ১ = ৩৭।\
+*B10-C03-0045 · Number series · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**46.** What comes next in the series? **120, 60, 20, 5, ?**\
+শৃংখলাটোৰ পিছৰ সংখ্যাটো কি? **১২০, ৬০, ২০, ৫, ?**\
+(A) 2 / ২\
+(B) 2.5 / ২.৫\
+(C) 1 / ১\
+(D) 0 / ০\
+**Answer / উত্তৰ: (C) 1 / ১**\
+Solution: Divide by 2, 3, 4, then 5: 5 ÷ 5 = 1.\
+সমাধান: ক্ৰমে ২, ৩, ৪, তাৰ পিছত ৫ৰে হৰণ: ৫ ÷ ৫ = ১।\
+*B10-C03-0046 · Number series · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**47.** What comes next in the series? **1, 2, 4, 7, 11, ?**\
+শৃংখলাটোৰ পিছৰ সংখ্যাটো কি? **১, ২, ৪, ৭, ১১, ?**\
+(A) 15 / ১৫\
+(B) 17 / ১৭\
+(C) 14 / ১৪\
+(D) 16 / ১৬\
+**Answer / উত্তৰ: (D) 16 / ১৬**\
+Solution: Differences are 1, 2, 3, 4, so next difference is 5.\
+সমাধান: পাৰ্থক্য ১, ২, ৩, ৪, গতিকে পিছৰ পাৰ্থক্য ৫।\
+*B10-C03-0047 · Number series · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**48.** What comes next in the series? **7, 10, 16, 25, 37, ?**\
+শৃংখলাটোৰ পিছৰ সংখ্যাটো কি? **৭, ১০, ১৬, ২৫, ৩৭, ?**\
+(A) 49 / ৪৯\
+(B) 50 / ৫০\
+(C) 54 / ৫৪\
+(D) 52 / ৫২\
+**Answer / উত্তৰ: (D) 52 / ৫২**\
+Solution: Differences are 3, 6, 9, 12, so next difference is 15.\
+সমাধান: পাৰ্থক্য ৩, ৬, ৯, ১২, গতিকে পিছৰ পাৰ্থক্য ১৫।\
+*B10-C03-0048 · Number series · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**49.** What comes next in the series? **2, 3, 5, 9, 17, ?**\
+শৃংখলাটোৰ পিছৰ সংখ্যাটো কি? **২, ৩, ৫, ৯, ১৭, ?**\
+(A) 31 / ৩১\
+(B) 32 / ৩২\
+(C) 33 / ৩৩\
+(D) 34 / ৩৪\
+**Answer / উত্তৰ: (C) 33 / ৩৩**\
+Solution: Differences double: 1, 2, 4, 8, then 16.\
+সমাধান: পাৰ্থক্য দুগুণ হয়: ১, ২, ৪, ৮, তাৰ পিছত ১৬।\
+*B10-C03-0049 · Number series · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**50.** What comes next in the series? **4, 9, 19, 39, ?**\
+শৃংখলাটোৰ পিছৰ সংখ্যাটো কি? **৪, ৯, ১৯, ৩৯, ?**\
+(A) 78 / ৭৮\
+(B) 79 / ৭৯\
+(C) 80 / ৮০\
+(D) 59 / ৫৯\
+**Answer / উত্তৰ: (B) 79 / ৭৯**\
+Solution: Each term = previous × 2 + 1.\
+সমাধান: প্ৰতিটো পদ = আগৰ পদ × ২ + ১।\
+*B10-C03-0050 · Number series · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**51.** What comes next in the series? **3, 6, 11, 18, 27, ?**\
+শৃংখলাটোৰ পিছৰ সংখ্যাটো কি? **৩, ৬, ১১, ১৮, ২৭, ?**\
+(A) 36 / ৩৬\
+(B) 37 / ৩৭\
+(C) 40 / ৪০\
+(D) 38 / ৩৮\
+**Answer / উত্তৰ: (D) 38 / ৩৮**\
+Solution: Differences are 3, 5, 7, 9, so next difference is 11.\
+সমাধান: পাৰ্থক্য ৩, ৫, ৭, ৯, গতিকে পিছৰ পাৰ্থক্য ১১।\
+*B10-C03-0051 · Number series · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**52.** What comes next in the series? **9, 18, 21, 42, 45, ?**\
+শৃংখলাটোৰ পিছৰ সংখ্যাটো কি? **৯, ১৮, ২১, ৪২, ৪৫, ?**\
+(A) 48 / ৪৮\
+(B) 88 / ৮৮\
+(C) 135 / ১৩৫\
+(D) 90 / ৯০\
+**Answer / উত্তৰ: (D) 90 / ৯০**\
+Solution: Alternately × 2 and + 3: 45 × 2 = 90.\
+সমাধান: একান্তৰভাৱে × ২ আৰু + ৩: ৪৫ × ২ = ৯০।\
+*B10-C03-0052 · Number series · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**53.** Find the wrong number in the series: **3, 9, 27, 81, 242, 729**\
+শৃংখলাটোৰ ভুল সংখ্যাটো উলিওৱা: **৩, ৯, ২৭, ৮১, ২৪২, ৭২৯**\
+(A) 27 / ২৭\
+(B) 242 / ২৪২\
+(C) 81 / ৮১\
+(D) 729 / ৭২৯\
+**Answer / উত্তৰ: (B) 242 / ২৪২**\
+Solution: Each term is 3 times the previous; 81 × 3 = 243, not 242.\
+সমাধান: প্ৰতিটো পদ আগৰটোৰ ৩ গুণ; ৮১ × ৩ = ২৪৩, ২৪২ নহয়।\
+*B10-C03-0053 · Wrong number · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**54.** Find the wrong number in the series: **2, 5, 10, 17, 27, 37**\
+শৃংখলাটোৰ ভুল সংখ্যাটো উলিওৱা: **২, ৫, ১০, ১৭, ২৭, ৩৭**\
+(A) 27 / ২৭\
+(B) 10 / ১০\
+(C) 17 / ১৭\
+(D) 37 / ৩৭\
+**Answer / উত্তৰ: (A) 27 / ২৭**\
+Solution: The terms are n² + 1; 5² + 1 = 26, not 27.\
+সমাধান: পদবোৰ n² + ১; ৫² + ১ = ২৬, ২৭ নহয়।\
+*B10-C03-0054 · Wrong number · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**55.** Find the missing number: **7, 14, ?, 56, 112**\
+নোহোৱা সংখ্যাটো উলিওৱা: **৭, ১৪, ?, ৫৬, ১১২**\
+(A) 21 / ২১\
+(B) 28 / ২৮\
+(C) 35 / ৩৫\
+(D) 42 / ৪২\
+**Answer / উত্তৰ: (B) 28 / ২৮**\
+Solution: Each term doubles: 14 × 2 = 28.\
+সমাধান: প্ৰতিটো পদ দুগুণ হয়: ১৪ × ২ = ২৮।\
+*B10-C03-0055 · Missing number · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
 
 ## 3.3 References and verification status / উৎস আৰু সত্যাপন
 

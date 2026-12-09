@@ -25,8 +25,8 @@
 
 ## 16.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and the rule it tests follow each question. All 18 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সংশ্লিষ্ট নিয়ম দিয়া হৈছে। আটাইকেইটা (১৮টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন। প্ৰশ্ন আৰু বিকল্প পৰীক্ষাৰ দৰে ইংৰাজীত ৰখা হৈছে।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and the rule it tests follow each question. All 33 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সংশ্লিষ্ট নিয়ম দিয়া হৈছে। আটাইকেইটা (৩৩টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন। প্ৰশ্ন আৰু বিকল্প পৰীক্ষাৰ দৰে ইংৰাজীত ৰখা হৈছে।
 
 **1.** Choose the word closest in meaning (synonym) to: **Abundant**\
 তলৰ শব্দটোৰ আটাইতকৈ ওচৰৰ অৰ্থৰ (সমাৰ্থক) শব্দটো বাছি উলিওৱা:\
@@ -226,6 +226,174 @@ Explanation: 'Feeble' means lacking strength.\
 ব্যাখ্যা: 'Feeble' মানে দুৰ্বল।\
 *B11-C16-0018 · Synonyms · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
 
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**19.** Choose the word closest in meaning (synonym) to: **Brief**\
+তলৰ শব্দটোৰ আটাইতকৈ ওচৰৰ অৰ্থৰ (সমাৰ্থক) শব্দটো বাছি উলিওৱা:\
+(A) Short\
+(B) Long\
+(C) Strong\
+(D) Late\
+**Answer / উত্তৰ: (A) Short**\
+Explanation: 'Brief' means short or lasting a little time.\
+ব্যাখ্যা: 'Brief' মানে চুটি বা কম সময়ৰ।\
+*B11-C16-0019 · Synonyms · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**20.** Choose the word closest in meaning (synonym) to: **Courage**\
+তলৰ শব্দটোৰ আটাইতকৈ ওচৰৰ অৰ্থৰ (সমাৰ্থক) শব্দটো বাছি উলিওৱা:\
+(A) Fear\
+(B) Anger\
+(C) Bravery\
+(D) Doubt\
+**Answer / উত্তৰ: (C) Bravery**\
+Explanation: 'Courage' means bravery.\
+ব্যাখ্যা: 'Courage' মানে সাহস।\
+*B11-C16-0020 · Synonyms · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**21.** Choose the word closest in meaning (synonym) to: **Fragile**\
+তলৰ শব্দটোৰ আটাইতকৈ ওচৰৰ অৰ্থৰ (সমাৰ্থক) শব্দটো বাছি উলিওৱা:\
+(A) Strong\
+(B) Easily broken\
+(C) Heavy\
+(D) Flexible\
+**Answer / উত্তৰ: (B) Easily broken**\
+Explanation: 'Fragile' means easily broken or damaged.\
+ব্যাখ্যা: 'Fragile' মানে সহজে ভাঙি যোৱা।\
+*B11-C16-0021 · Synonyms · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**22.** Choose the word closest in meaning (synonym) to: **Genuine**\
+তলৰ শব্দটোৰ আটাইতকৈ ওচৰৰ অৰ্থৰ (সমাৰ্থক) শব্দটো বাছি উলিওৱা:\
+(A) False\
+(B) Cheap\
+(C) Rare\
+(D) Authentic\
+**Answer / উত্তৰ: (D) Authentic**\
+Explanation: 'Genuine' means real, not fake.\
+ব্যাখ্যা: 'Genuine' মানে প্ৰকৃত, নকল নহয়।\
+*B11-C16-0022 · Synonyms · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**23.** Choose the word closest in meaning (synonym) to: **Hazard**\
+তলৰ শব্দটোৰ আটাইতকৈ ওচৰৰ অৰ্থৰ (সমাৰ্থক) শব্দটো বাছি উলিওৱা:\
+(A) Safety\
+(B) Luck\
+(C) Danger\
+(D) Delay\
+**Answer / উত্তৰ: (C) Danger**\
+Explanation: 'Hazard' means a danger or risk.\
+ব্যাখ্যা: 'Hazard' মানে বিপদ বা আশংকা।\
+*B11-C16-0023 · Synonyms · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**24.** Choose the word closest in meaning (synonym) to: **Immense**\
+তলৰ শব্দটোৰ আটাইতকৈ ওচৰৰ অৰ্থৰ (সমাৰ্থক) শব্দটো বাছি উলিওৱা:\
+(A) Tiny\
+(B) Narrow\
+(C) Brief\
+(D) Vast\
+**Answer / উত্তৰ: (D) Vast**\
+Explanation: 'Immense' means extremely large.\
+ব্যাখ্যা: 'Immense' মানে অতি বিশাল।\
+*B11-C16-0024 · Synonyms · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** Choose the word closest in meaning (synonym) to: **Jovial**\
+তলৰ শব্দটোৰ আটাইতকৈ ওচৰৰ অৰ্থৰ (সমাৰ্থক) শব্দটো বাছি উলিওৱা:\
+(A) Cheerful\
+(B) Gloomy\
+(C) Angry\
+(D) Silent\
+**Answer / উত্তৰ: (A) Cheerful**\
+Explanation: 'Jovial' means cheerful and friendly.\
+ব্যাখ্যা: 'Jovial' মানে আনন্দমুখৰ আৰু বন্ধুত্বপূৰ্ণ।\
+*B11-C16-0025 · Synonyms · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**26.** Choose the word closest in meaning (synonym) to: **Lucid**\
+তলৰ শব্দটোৰ আটাইতকৈ ওচৰৰ অৰ্থৰ (সমাৰ্থক) শব্দটো বাছি উলিওৱা:\
+(A) Confused\
+(B) Dark\
+(C) Clear\
+(D) Long\
+**Answer / উত্তৰ: (C) Clear**\
+Explanation: 'Lucid' means clear and easy to understand.\
+ব্যাখ্যা: 'Lucid' মানে স্পষ্ট আৰু সহজবোধ্য।\
+*B11-C16-0026 · Synonyms · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**27.** Choose the word closest in meaning (synonym) to: **Mitigate**\
+তলৰ শব্দটোৰ আটাইতকৈ ওচৰৰ অৰ্থৰ (সমাৰ্থক) শব্দটো বাছি উলিওৱা:\
+(A) Increase\
+(B) Lessen\
+(C) Ignore\
+(D) Explain\
+**Answer / উত্তৰ: (B) Lessen**\
+Explanation: 'Mitigate' means to make less severe.\
+ব্যাখ্যা: 'Mitigate' মানে কম গুৰুতৰ কৰা।\
+*B11-C16-0027 · Synonyms · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**28.** Choose the word closest in meaning (synonym) to: **Pacify**\
+তলৰ শব্দটোৰ আটাইতকৈ ওচৰৰ অৰ্থৰ (সমাৰ্থক) শব্দটো বাছি উলিওৱা:\
+(A) Calm\
+(B) Provoke\
+(C) Punish\
+(D) Praise\
+**Answer / উত্তৰ: (A) Calm**\
+Explanation: 'Pacify' means to make calm.\
+ব্যাখ্যা: 'Pacify' মানে শান্ত কৰা।\
+*B11-C16-0028 · Synonyms · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** Choose the word closest in meaning (synonym) to: **Reluctant**\
+তলৰ শব্দটোৰ আটাইতকৈ ওচৰৰ অৰ্থৰ (সমাৰ্থক) শব্দটো বাছি উলিওৱা:\
+(A) Eager\
+(B) Unwilling\
+(C) Ready\
+(D) Happy\
+**Answer / উত্তৰ: (B) Unwilling**\
+Explanation: 'Reluctant' means unwilling.\
+ব্যাখ্যা: 'Reluctant' মানে অনিচ্ছুক।\
+*B11-C16-0029 · Synonyms · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**30.** Choose the word closest in meaning (synonym) to: **Scrutiny**\
+তলৰ শব্দটোৰ আটাইতকৈ ওচৰৰ অৰ্থৰ (সমাৰ্থক) শব্দটো বাছি উলিওৱা:\
+(A) Quick glance\
+(B) Praise\
+(C) Neglect\
+(D) Close examination\
+**Answer / উত্তৰ: (D) Close examination**\
+Explanation: 'Scrutiny' means close and careful examination.\
+ব্যাখ্যা: 'Scrutiny' মানে নিখুঁত আৰু সতৰ্ক পৰীক্ষা।\
+*B11-C16-0030 · Synonyms · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**31.** Choose the word closest in meaning (synonym) to: **Tranquil**\
+তলৰ শব্দটোৰ আটাইতকৈ ওচৰৰ অৰ্থৰ (সমাৰ্থক) শব্দটো বাছি উলিওৱা:\
+(A) Noisy\
+(B) Busy\
+(C) Peaceful\
+(D) Rough\
+**Answer / উত্তৰ: (C) Peaceful**\
+Explanation: 'Tranquil' means calm and peaceful.\
+ব্যাখ্যা: 'Tranquil' মানে শান্ত আৰু নিস্তব্ধ।\
+*B11-C16-0031 · Synonyms · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**32.** Choose the word closest in meaning (synonym) to: **Wrath**\
+তলৰ শব্দটোৰ আটাইতকৈ ওচৰৰ অৰ্থৰ (সমাৰ্থক) শব্দটো বাছি উলিওৱা:\
+(A) Joy\
+(B) Pity\
+(C) Anger\
+(D) Calm\
+**Answer / উত্তৰ: (C) Anger**\
+Explanation: 'Wrath' means great anger.\
+ব্যাখ্যা: 'Wrath' মানে প্ৰচণ্ড খং।\
+*B11-C16-0032 · Synonyms · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**33.** Choose the word closest in meaning (synonym) to: **Vivid**\
+তলৰ শব্দটোৰ আটাইতকৈ ওচৰৰ অৰ্থৰ (সমাৰ্থক) শব্দটো বাছি উলিওৱা:\
+(A) Dull\
+(B) Bright\
+(C) Faint\
+(D) Pale\
+**Answer / উত্তৰ: (B) Bright**\
+Explanation: 'Vivid' means bright and clear.\
+ব্যাখ্যা: 'Vivid' মানে উজ্জ্বল আৰু স্পষ্ট।\
+*B11-C16-0033 · Synonyms · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
 ## 16.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -234,5 +402,5 @@ Explanation: 'Feeble' means lacking strength.\
 | E2 | NCERT/SEBA English grammar textbooks (Classes VI–X) | **Book check pending** |
 | E3 | Cambridge / Oxford learner's dictionaries (meanings, spellings, usage) | **Check pending** |
 
-All 18 questions are **\[Practice\]** questions written for this book; none is a previous-year question. They stay at status Fact-checked (not Verified) until the checks above are done.\
-আটাইকেইটা (১৮টা) প্ৰশ্ন এই কিতাপৰ বাবে লিখা **\[অনুশীলনী\]** প্ৰশ্ন; কোনোটোৱেই পূৰ্বৰ বছৰৰ প্ৰশ্ন নহয়। ওপৰৰ পৰীক্ষাসমূহ নোহোৱালৈকে এইবোৰ "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।
+All 33 questions are **\[Practice\]** questions written for this book; none is a previous-year question. They stay at status Fact-checked (not Verified) until the checks above are done.\
+আটাইকেইটা (৩৩টা) প্ৰশ্ন এই কিতাপৰ বাবে লিখা **\[অনুশীলনী\]** প্ৰশ্ন; কোনোটোৱেই পূৰ্বৰ বছৰৰ প্ৰশ্ন নহয়। ওপৰৰ পৰীক্ষাসমূহ নোহোৱালৈকে এইবোৰ "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

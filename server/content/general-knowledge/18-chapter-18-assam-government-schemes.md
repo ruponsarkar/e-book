@@ -21,8 +21,8 @@
 
 ## 18.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 12 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১২টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 27 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২৭টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Income support / আয় সহায়
 
@@ -162,6 +162,174 @@ Explanation: It is a horizontal quota for those who complete the four-year Agnip
 ব্যাখ্যা: চাৰি বছৰীয়া অগ্নিপথ কাৰ্যকাল সম্পূৰ্ণ কৰাসকলৰ বাবে ই অনুভূমিক সংৰক্ষণ; ২৭ অক্টোবৰ ২০২৬ত নিৰ্দেশিকা জাৰি কৰা হয়।\
 *B9-C18-0012 · Recruitment · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### D. More practice / অধিক অনুশীলন
+
+**13.** The Swahid Kushal Konwar Sarbajanin Briddha Pension Achoni of Assam provides:\
+অসমৰ স্বহিদ কুশল কোঁৱৰ সৰ্বজনীন বৃদ্ধ পেঞ্চন আঁচনিয়ে কি দিয়ে?\
+(A) Scholarships to students / ছাত্ৰ-ছাত্ৰীক বৃত্তি\
+(B) Pension to elderly persons / বৃদ্ধ লোকক পেঞ্চন\
+(C) Loans to farmers / কৃষকক ঋণ\
+(D) Free textbooks / বিনামূলীয়া পাঠ্যপুথি\
+**Answer / উত্তৰ: (B) Pension to elderly persons / বৃদ্ধ লোকক পেঞ্চন**\
+Explanation: It is named after the freedom fighter Kushal Konwar, hanged in 1943. [X1]\
+ব্যাখ্যা: ১৯৪৩ চনত ফাঁচী দিয়া স্বাধীনতা সংগ্ৰামী কুশল কোঁৱৰৰ নামেৰে ইয়াৰ নামকৰণ কৰা হৈছে।\
+*B9-C18-0013 · Social welfare · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**14.** The Sneha Sparsha scheme of Assam helps:\
+অসমৰ স্নেহ স্পৰ্শ আঁচনিয়ে কাক সহায় কৰে?\
+(A) Retired teachers / অৱসৰপ্ৰাপ্ত শিক্ষক\
+(B) Tea garden owners / চাহ বাগিচাৰ মালিক\
+(C) Children needing treatment for serious illnesses / গুৰুতৰ ৰোগৰ চিকিৎসাৰ প্ৰয়োজন থকা শিশু\
+(D) Sports clubs / ক্ৰীড়া সংস্থা\
+**Answer / উত্তৰ: (C) Children needing treatment for serious illnesses / গুৰুতৰ ৰোগৰ চিকিৎসাৰ প্ৰয়োজন থকা শিশু**\
+Explanation: It meets treatment costs for conditions such as heart disease, cancer and kidney ailments in children. [X1]\
+ব্যাখ্যা: শিশুৰ হৃদৰোগ, কৰ্কট আৰু বৃক্কৰ ৰোগৰ দৰে অৱস্থাৰ চিকিৎসাৰ খৰচ ই বহন কৰে।\
+*B9-C18-0014 · Health · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**15.** Atal Amrit Abhiyan, launched in Assam in 2016, is a:\
+২০১৬ চনত অসমত আৰম্ভ কৰা অটল অমৃত অভিযান কি?\
+(A) Drinking water scheme / খোৱাপানীৰ আঁচনি\
+(B) Health assurance scheme for critical illnesses / গুৰুতৰ ৰোগৰ বাবে স্বাস্থ্য নিশ্চয়তা আঁচনি\
+(C) Road-building scheme / পথ নিৰ্মাণ আঁচনি\
+(D) Skill-training scheme / দক্ষতা প্ৰশিক্ষণ আঁচনি\
+**Answer / উত্তৰ: (B) Health assurance scheme for critical illnesses / গুৰুতৰ ৰোগৰ বাবে স্বাস্থ্য নিশ্চয়তা আঁচনি**\
+Explanation: It offers cashless treatment for listed serious diseases at empanelled hospitals. [X1]\
+ব্যাখ্যা: তালিকাভুক্ত চিকিৎসালয়ত নিৰ্দিষ্ট গুৰুতৰ ৰোগৰ নগদবিহীন চিকিৎসা ই আগবঢ়ায়।\
+*B9-C18-0015 · Health · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**16.** The Pragyan Bharati scheme of Assam supports students mainly by:\
+অসমৰ প্ৰজ্ঞান ভাৰতী আঁচনিয়ে ছাত্ৰ-ছাত্ৰীক মূলতঃ কেনেদৰে সহায় কৰে?\
+(A) Waiving admission fees in government institutions / চৰকাৰী অনুষ্ঠানত নামভৰ্তিৰ মাচুল ৰেহাই দি\
+(B) Giving free train passes / বিনামূলীয়া ৰেল পাছ দি\
+(C) Paying hostel rent abroad / বিদেশত হোষ্টেলৰ ভাড়া দি\
+(D) Providing free mobile phones / বিনামূলীয়া ম'বাইল ফোন দি\
+**Answer / উত্তৰ: (A) Waiving admission fees in government institutions / চৰকাৰী অনুষ্ঠানত নামভৰ্তিৰ মাচুল ৰেহাই দি**\
+Explanation: Eligible students from families below an income limit study without paying admission fees. [X1]\
+ব্যাখ্যা: নিৰ্দিষ্ট আয়ৰ সীমাৰ তলৰ পৰিয়ালৰ যোগ্য ছাত্ৰ-ছাত্ৰীয়ে নামভৰ্তিৰ মাচুল নিদিয়াকৈ অধ্যয়ন কৰে।\
+*B9-C18-0016 · Education · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**17.** The Anundoram Borooah Award of Assam is given to:\
+অসমৰ আনন্দৰাম বৰুৱা বঁটা কাক দিয়া হয়?\
+(A) Students who score high marks in the HSLC examination / এইচ.এছ.এল.চি. পৰীক্ষাত উচ্চ নম্বৰ পোৱা ছাত্ৰ-ছাত্ৰী\
+(B) The best Assamese film of the year / বছৰৰ শ্ৰেষ্ঠ অসমীয়া চলচ্চিত্ৰ\
+(C) Outstanding police officers / উৎকৃষ্ট আৰক্ষী বিষয়া\
+(D) The cleanest village / আটাইতকৈ পৰিষ্কাৰ গাঁও\
+**Answer / উত্তৰ: (A) Students who score high marks in the HSLC examination / এইচ.এছ.এল.চি. পৰীক্ষাত উচ্চ নম্বৰ পোৱা ছাত্ৰ-ছাত্ৰী**\
+Explanation: It is named after the 19th-century scholar and first Assamese ICS officer Anundoram Borooah. [X1]\
+ব্যাখ্যা: ঊনবিংশ শতিকাৰ পণ্ডিত আৰু প্ৰথম অসমীয়া আই.চি.এছ. বিষয়া আনন্দৰাম বৰুৱাৰ নামেৰে ইয়াৰ নামকৰণ।\
+*B9-C18-0017 · Education · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**18.** Bina Mulya Pathya Puthi in Assam refers to:\
+অসমৰ বিনামূলীয়া পাঠ্যপুথি আঁচনিয়ে কি বুজায়?\
+(A) Free bicycles / বিনামূলীয়া চাইকেল\
+(B) Free school uniforms only / কেৱল বিনামূলীয়া বিদ্যালয়ৰ পোছাক\
+(C) Free mid-day meals / বিনামূলীয়া মধ্যাহ্ন ভোজন\
+(D) Free textbooks for students / ছাত্ৰ-ছাত্ৰীৰ বাবে বিনামূলীয়া পাঠ্যপুথি\
+**Answer / উত্তৰ: (D) Free textbooks for students / ছাত্ৰ-ছাত্ৰীৰ বাবে বিনামূলীয়া পাঠ্যপুথি**\
+Explanation: The state supplies textbooks free of cost to students in government and provincialised schools and colleges. [X1]\
+ব্যাখ্যা: চৰকাৰী আৰু প্ৰাদেশীকৃত বিদ্যালয়-মহাবিদ্যালয়ৰ ছাত্ৰ-ছাত্ৰীক ৰাজ্যখনে বিনামূলীয়াকৈ পাঠ্যপুথি যোগান ধৰে।\
+*B9-C18-0018 · Education · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**19.** Sewa Setu in Assam is:\
+অসমৰ সেৱা সেতু কি?\
+(A) A bridge over the Brahmaputra / ব্ৰহ্মপুত্ৰৰ ওপৰৰ এখন দলং\
+(B) A hospital chain / এটা চিকিৎসালয় শৃংখল\
+(C) An online portal for citizen services / নাগৰিক সেৱাৰ এটা অনলাইন পৰ্টেল\
+(D) A bus service / এটা বাছ সেৱা\
+**Answer / উত্তৰ: (C) An online portal for citizen services / নাগৰিক সেৱাৰ এটা অনলাইন পৰ্টেল**\
+Explanation: Citizens can apply online for certificates and other services and track them. [X1]\
+ব্যাখ্যা: নাগৰিকে প্ৰমাণপত্ৰ আৰু আন সেৱাৰ বাবে অনলাইনত আবেদন কৰি সেইবোৰ অনুসৰণ কৰিব পাৰে।\
+*B9-C18-0019 · Governance · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**20.** Mission Bhumiputra of Assam is related to:\
+অসমৰ মিছন ভূমিপুত্ৰ কিহৰ সৈতে জড়িত?\
+(A) Distributing farm land / কৃষিভূমি বিতৰণ\
+(B) Recruiting soldiers / সৈনিক নিযুক্তি\
+(C) Building stadiums / ষ্টেডিয়াম নিৰ্মাণ\
+(D) Issuing caste certificates digitally / ডিজিটেলভাৱে জাতিৰ প্ৰমাণপত্ৰ প্ৰদান\
+**Answer / উত্তৰ: (D) Issuing caste certificates digitally / ডিজিটেলভাৱে জাতিৰ প্ৰমাণপত্ৰ প্ৰদান**\
+Explanation: Students and others apply online and receive certificates electronically. [X1]\
+ব্যাখ্যা: ছাত্ৰ-ছাত্ৰী আৰু অন্যান্যই অনলাইনত আবেদন কৰে আৰু ইলেক্ট্ৰনিকভাৱে প্ৰমাণপত্ৰ লাভ কৰে।\
+*B9-C18-0020 · Governance · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**21.** The Swanirbhar Naari initiative of Assam helps women weavers by:\
+অসমৰ স্বনিৰ্ভৰ নাৰী পদক্ষেপে মহিলা তাঁতীক কেনেদৰে সহায় কৰে?\
+(A) Giving them free tractors / বিনামূলীয়া ট্ৰেক্টৰ দি\
+(B) Training them as pilots / পাইলট হিচাপে প্ৰশিক্ষণ দি\
+(C) Buying their handloom products directly / তেওঁলোকৰ তাঁতৰ সামগ্ৰী পোনপটীয়াকৈ কিনি\
+(D) Paying their electricity bills / বিদ্যুৎ বিল পৰিশোধ কৰি\
+**Answer / উত্তৰ: (C) Buying their handloom products directly / তেওঁলোকৰ তাঁতৰ সামগ্ৰী পোনপটীয়াকৈ কিনি**\
+Explanation: Products are bought through an online portal, removing middlemen. [X1]\
+ব্যাখ্যা: মধ্যভোগী আঁতৰাই অনলাইন পৰ্টেলৰ জৰিয়তে সামগ্ৰী কিনা হয়।\
+*B9-C18-0021 · Livelihood · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**22.** Chah Bagicha Dhan Puraskar Mela was an Assam scheme that gave cash support to:\
+চাহ বাগিচা ধন পুৰস্কাৰ মেলা অসমৰ এটা আঁচনি আছিল, যিয়ে কাক নগদ সাহায্য দিছিল?\
+(A) Tea exporters / চাহ ৰপ্তানিকাৰী\
+(B) Owners of tea estates / চাহ বাগিচাৰ মালিক\
+(C) Tea garden workers with bank accounts / বেংক একাউণ্ট থকা চাহ বাগিচাৰ শ্ৰমিক\
+(D) Tea auction brokers / চাহ নিলামৰ দালাল\
+**Answer / উত্তৰ: (C) Tea garden workers with bank accounts / বেংক একাউণ্ট থকা চাহ বাগিচাৰ শ্ৰমিক**\
+Explanation: It encouraged banking among tea workers through direct transfers. [X1]\
+ব্যাখ্যা: পোনপটীয়া হস্তান্তৰৰ জৰিয়তে ই চাহ শ্ৰমিকৰ মাজত বেংকিং উৎসাহিত কৰিছিল।\
+*B9-C18-0022 · Tea communities · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**23.** The Mukhya Mantri Krishi Sa-Sajuli Yojana gives farmers money to buy:\
+মুখ্যমন্ত্ৰী কৃষি সা-সঁজুলি যোজনাই কৃষকক কি কিনিবলৈ ধন দিয়ে?\
+(A) Mobile phones / ম'বাইল ফোন\
+(B) Farm tools and implements / কৃষি সা-সঁজুলি\
+(C) Land / মাটি\
+(D) Motorcycles / মটৰচাইকেল\
+**Answer / উত্তৰ: (B) Farm tools and implements / কৃষি সা-সঁজুলি**\
+Explanation: The assistance is sent directly to farmers' bank accounts. [X1]\
+ব্যাখ্যা: সাহায্য পোনপটীয়াকৈ কৃষকৰ বেংক একাউণ্টলৈ পঠোৱা হয়।\
+*B9-C18-0023 · Agriculture · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**24.** The Atmanirbhar Asom Abhiyan mainly supports:\
+আত্মনিৰ্ভৰ অসম অভিযানে মূলতঃ কাক সহায় কৰে?\
+(A) Retired government employees / অৱসৰপ্ৰাপ্ত চৰকাৰী কৰ্মচাৰী\
+(B) Foreign tourists / বিদেশী পৰ্যটক\
+(C) Large industries / বৃহৎ উদ্যোগ\
+(D) Young entrepreneurs starting businesses / ব্যৱসায় আৰম্ভ কৰা যুৱ উদ্যোগী\
+**Answer / উত্তৰ: (D) Young entrepreneurs starting businesses / ব্যৱসায় আৰম্ভ কৰা যুৱ উদ্যোগী**\
+Explanation: It gives financial support to educated youth to become self-employed. [X1]\
+ব্যাখ্যা: শিক্ষিত যুৱক-যুৱতীক স্বনিয়োজিত হ'বলৈ ই বিত্তীয় সাহায্য আগবঢ়ায়।\
+*B9-C18-0024 · Livelihood · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**25.** Under the Asom Darshan scheme, the Assam government gives grants mainly to:\
+অসম দৰ্শন আঁচনিৰ অধীনত অসম চৰকাৰে মূলতঃ কাক অনুদান দিয়ে?\
+(A) Private hospitals / ব্যক্তিগত চিকিৎসালয়\
+(B) Namghars and other religious and heritage places / নামঘৰ আৰু আন ধৰ্মীয় তথা ঐতিহ্যপূৰ্ণ স্থান\
+(C) Football clubs / ফুটবল সংস্থা\
+(D) Fish farmers / মাছ খেতিয়ক\
+**Answer / উত্তৰ: (B) Namghars and other religious and heritage places / নামঘৰ আৰু আন ধৰ্মীয় তথা ঐতিহ্যপূৰ্ণ স্থান**\
+Explanation: The grants are meant to develop these places and promote tourism. [X1]\
+ব্যাখ্যা: এই স্থানসমূহ উন্নত কৰি পৰ্যটন প্ৰসাৰৰ বাবে অনুদান দিয়া হয়।\
+*B9-C18-0025 · Culture and tourism · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**26.** Mukhya Mantri Sishu Seva Achoni of Assam supports:\
+অসমৰ মুখ্যমন্ত্ৰী শিশু সেৱা আঁচনিয়ে কাক সহায় কৰে?\
+(A) Children who lost their parents to COVID-19 / ক'ভিড-১৯ত পিতৃ-মাতৃ হেৰুওৱা শিশু\
+(B) Children who win sports medals / ক্ৰীড়াত পদক জিকা শিশু\
+(C) Child artists in films / চলচ্চিত্ৰৰ শিশু শিল্পী\
+(D) Children of soldiers on duty / কৰ্তব্যৰত সৈনিকৰ সন্তান\
+**Answer / উত্তৰ: (A) Children who lost their parents to COVID-19 / ক'ভিড-১৯ত পিতৃ-মাতৃ হেৰুওৱা শিশু**\
+Explanation: It was launched in 2021 to provide monthly support for their care and education. [X1]\
+ব্যাখ্যা: তেওঁলোকৰ প্ৰতিপালন আৰু শিক্ষাৰ বাবে মাহেকীয়া সাহায্য দিবলৈ ২০২১ চনত ইয়াক আৰম্ভ কৰা হয়।\
+*B9-C18-0026 · Child welfare · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**27.** Assam Arogya Nidhi provides:\
+অসম আৰোগ্য নিধিয়ে কি দিয়ে?\
+(A) Free rice / বিনামূলীয়া চাউল\
+(B) Financial help to poor patients for costly treatment / ব্যয়বহুল চিকিৎসাৰ বাবে দৰিদ্ৰ ৰোগীক বিত্তীয় সাহায্য\
+(C) Scholarships for engineering / অভিযান্ত্ৰিকৰ বাবে বৃত্তি\
+(D) Pensions for artists / শিল্পীক পেঞ্চন\
+**Answer / উত্তৰ: (B) Financial help to poor patients for costly treatment / ব্যয়বহুল চিকিৎসাৰ বাবে দৰিদ্ৰ ৰোগীক বিত্তীয় সাহায্য**\
+Explanation: It helps BPL patients meet the cost of treating life-threatening diseases. [X1]\
+ব্যাখ্যা: প্ৰাণঘাতী ৰোগৰ চিকিৎসাৰ খৰচ বহন কৰাত ই দৰিদ্ৰ সীমাৰেখাৰ তলৰ ৰোগীক সহায় কৰে।\
+*B9-C18-0027 · Health · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
 ## 18.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -169,5 +337,6 @@ Explanation: It is a horizontal quota for those who complete the four-year Agnip
 | G1 | Government of Assam department pages (Finance, Higher Education, Panchayat and Rural Development, Revenue, School Education) | Standard reference facts; amounts and eligibility to be rechecked against the latest notification before print |
 | G2 | GKToday *Assam Current Affairs* (January, July and October 2026) and state press reports on Orunodoi 3.0 (launched 7 Oct 2025), Nijut Moina/Nijut Babu, udasin bhakat assistance and Cabinet decisions of 4 Oct 2026 | Checked online, 19 Nov 2026 |
 
-All 12 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | Government of Assam department portals and Assam budget speeches (scheme descriptions) | Checked December 2026 |
+All 27 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

@@ -68,7 +68,7 @@ These inscriptions are in Sanskrit. Their script developed from an eastern Gupta
 
 ## 1.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 40 questions are **\[Practice\]** questions.\
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 55 questions are **\[Practice\]** questions.\
 **নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Names, legends and literary sources / নাম, কিংবদন্তি আৰু সাহিত্যিক উৎস
@@ -546,6 +546,174 @@ Explanation: Umachal (5th century) → Nidhanpur (7th century) → Tezpur rock (
 ব্যাখ্যা: উমাচল (৫ম শতিকা) → নিধানপুৰ (৭ম শতিকা) → তেজপুৰ শিলালিপি (৮২৯–৮৩০ খ্ৰীষ্টাব্দ) → বৰগাঁও (পাল যুগ)।\
 *B1-C01-0040 · Inscriptions · Hard · ADRE-III, APSI*
 
+<!-- supplement-2026-12 -->
+### E. E. More practice: names, sources and early research / অধিক অনুশীলন: নাম, উৎস আৰু আদিম গৱেষণা
+
+**41.** One suggested origin of the name "Assam" is the Sanskrit word *Asama*, which means:\
+"অসম" নামৰ এটা সম্ভাব্য উৎস সংস্কৃত শব্দ *অসম*; ইয়াৰ অৰ্থ কি?\
+(A) Land of rivers / নদীৰ দেশ\
+(B) Eastern light / পূবৰ পোহৰ\
+(C) Unequalled or peerless / অতুলনীয় বা অপ্ৰতিম\
+(D) Blue hills / নীলা পাহাৰ\
+**Answer / উত্তৰ: (C) Unequalled or peerless / অতুলনীয় বা অপ্ৰতিম**\
+Explanation: *Asama* means "unequalled" (or "uneven", for the land); another view links the name to the Ahoms (Shan). [X2]\
+ব্যাখ্যা: *অসম* মানে "অতুলনীয়" (বা ভূমিৰ বাবে "অসমান"); আন এক মতে নামটো আহোম (শ্যান) শব্দৰ সৈতে জড়িত।\
+*B1-C01-0041 · Names of the land · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**42.** The name "Pragjyotisha" is usually explained as:\
+"প্ৰাগজ্যোতিষ" নামটোৰ সাধাৰণ ব্যাখ্যা কি?\
+(A) The land of eastern light (or eastern astronomy) / পূবৰ পোহৰৰ (বা পূবৰ জ্যোতিষৰ) দেশ\
+(B) The land of many rivers / বহু নদীৰ দেশ\
+(C) The kingdom of elephants / হাতীৰ ৰাজ্য\
+(D) The city of the goddess / দেৱীৰ নগৰ\
+**Answer / উত্তৰ: (A) The land of eastern light (or eastern astronomy) / পূবৰ পোহৰৰ (বা পূবৰ জ্যোতিষৰ) দেশ**\
+Explanation: *Prag* means "eastern" and *jyotisha* means "light" or "astronomy". [X2]\
+ব্যাখ্যা: *প্ৰাগ* মানে "পূব" আৰু *জ্যোতিষ* মানে "পোহৰ" বা "জ্যোতিষ বিদ্যা"।\
+*B1-C01-0042 · Names of the land · Moderate · ADRE-III, APC, APSI*
+
+**43.** According to legend, the name Kamarupa comes from the god who regained his form (*rupa*) there. That god is:\
+কিংবদন্তি মতে কামৰূপ নামটো এজন দেৱতাৰ পৰা আহিছে, যিয়ে ইয়াতে নিজৰ ৰূপ ঘূৰাই পাইছিল। তেওঁ কোন?\
+(A) Indra / ইন্দ্ৰ\
+(B) Surya / সূৰ্য\
+(C) Varuna / বৰুণ\
+(D) Kamadeva / কামদেৱ\
+**Answer / উত্তৰ: (D) Kamadeva / কামদেৱ**\
+Explanation: Kamadeva, burnt by Shiva's anger, is said to have regained his form here, hence "Kama-rupa". [X2]\
+ব্যাখ্যা: শিৱৰ ক্ৰোধত ভস্ম হোৱা কামদেৱে ইয়াতে ৰূপ ঘূৰাই পাইছিল বুলি কোৱা হয়; সেয়েহে "কাম-ৰূপ"।\
+*B1-C01-0043 · Legends · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**44.** Which work of Kalidasa describes Raghu's conquest reaching Pragjyotisha and Kamarupa?\
+কালিদাসৰ কোনখন গ্ৰন্থত ৰঘুৰ দিগ্বিজয় প্ৰাগজ্যোতিষ আৰু কামৰূপলৈকে বিস্তৃত হোৱাৰ বৰ্ণনা আছে?\
+(A) Meghaduta / মেঘদূত\
+(B) Raghuvamsa / ৰঘুবংশ\
+(C) Kumarasambhava / কুমাৰসম্ভৱ\
+(D) Abhijnana Shakuntalam / অভিজ্ঞান শকুন্তলম্\
+**Answer / উত্তৰ: (B) Raghuvamsa / ৰঘুবংশ**\
+Explanation: In Canto IV of the Raghuvamsa, the king of Kamarupa honours Raghu. [X2]\
+ব্যাখ্যা: ৰঘুবংশৰ চতুৰ্থ সৰ্গত কামৰূপৰ ৰজাই ৰঘুক সন্মান জনোৱাৰ বৰ্ণনা আছে।\
+*B1-C01-0044 · Literary sources · Moderate · ADRE-III, APC, APSI*
+
+**45.** According to the Yogini Tantra, ancient Kamarupa was divided into four *pithas*. The easternmost of these was:\
+যোগিনী তন্ত্ৰ মতে প্ৰাচীন কামৰূপ চাৰিটা *পীঠ*ত বিভক্ত আছিল। ইয়াৰে আটাইতকৈ পূবৰটো কি?\
+(A) Saumarapitha / সৌমাৰপীঠ\
+(B) Ratnapitha / ৰত্নপীঠ\
+(C) Kamapitha / কামপীঠ\
+(D) Swarnapitha / স্বৰ্ণপীঠ\
+**Answer / উত্তৰ: (A) Saumarapitha / সৌমাৰপীঠ**\
+Explanation: The four were Ratnapitha (west), Kamapitha, Swarnapitha and Saumarapitha (east, towards Sadiya). [X2]\
+ব্যাখ্যা: চাৰিটা পীঠ আছিল ৰত্নপীঠ (পশ্চিম), কামপীঠ, স্বৰ্ণপীঠ আৰু সৌমাৰপীঠ (পূব, শদিয়াৰ ফালে)।\
+*B1-C01-0045 · Literary sources · Hard · ADRE-III, APSI*
+
+**46.** Hiuen Tsang came to Kamarupa on the invitation of:\
+হিউৱেন চাং কাৰ নিমন্ত্ৰণত কামৰূপলৈ আহিছিল?\
+(A) Harshavardhana / হৰ্ষবৰ্ধন\
+(B) Sasanka / শশাংক\
+(C) Bhaskaravarman / ভাস্কৰবৰ্মন\
+(D) Pushyavarman / পুষ্যবৰ্মন\
+**Answer / উত্তৰ: (C) Bhaskaravarman / ভাস্কৰবৰ্মন**\
+Explanation: Bhaskaravarman invited him from Nalanda in about 643 CE; Hiuen Tsang later joined Harsha's assembly. [X2]\
+ব্যাখ্যা: ভাস্কৰবৰ্মনে প্ৰায় ৬৪৩ খ্ৰীষ্টাব্দত তেওঁক নালন্দাৰ পৰা নিমন্ত্ৰণ কৰিছিল; পিছত হিউৱেন চাং হৰ্ষৰ সভালৈ যায়।\
+*B1-C01-0046 · Foreign accounts · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**47.** Hiuen Tsang recorded the circuit of the Kamarupa country as about:\
+হিউৱেন চাঙৰ বিৱৰণ অনুসৰি কামৰূপ দেশৰ পৰিধি প্ৰায় কিমান আছিল?\
+(A) 1,000 li / ১,০০০ লি\
+(B) 5,000 li / ৫,০০০ লি\
+(C) 50,000 li / ৫০,০০০ লি\
+(D) 10,000 li / ১০,০০০ লি\
+**Answer / উত্তৰ: (D) 10,000 li / ১০,০০০ লি**\
+Explanation: He described the country as more than 10,000 li in circuit, with a low, moist climate. [X2]\
+ব্যাখ্যা: তেওঁ দেশখনৰ পৰিধি ১০,০০০ লিতকৈ অধিক আৰু জলবায়ু নিম্ন আৰু সেমেকা বুলি লিখিছিল।\
+*B1-C01-0047 · Foreign accounts · Hard · ADRE-III, APSI*
+
+**48.** Which Persian chronicle records Bakhtiyar Khalji's disastrous Tibet expedition through Kamarupa in 1206?\
+১২০৬ চনত কামৰূপৰ মাজেৰে বখতিয়াৰ খিলজীৰ বিফল তিব্বত অভিযানৰ বিৱৰণ কোনখন ফাৰ্চী বুৰঞ্জীত আছে?\
+(A) Ain-i-Akbari / আইন-ই-আকবৰী\
+(B) Baburnama / বাবৰনামা\
+(C) Tuzuk-i-Jahangiri / তুজুক-ই-জাহাংগীৰী\
+(D) Tabaqat-i-Nasiri / তবকত-ই-নাছিৰী\
+**Answer / উত্তৰ: (D) Tabaqat-i-Nasiri / তবকত-ই-নাছিৰী**\
+Explanation: It was written by Minhaj-us-Siraj; only a few of Bakhtiyar's men are said to have survived. [X2]\
+ব্যাখ্যা: ইয়াৰ লেখক মিনহাজ-উছ-ছিৰাজ; বখতিয়াৰৰ মাত্ৰ কেইজনমান সৈন্যহে জীয়াই আছিল বুলি কোৱা হয়।\
+*B1-C01-0048 · Medieval sources · Moderate · ADRE-III, APC, APSI*
+
+**49.** According to Hiuen Tsang, the king of Kamarupa (Bhaskaravarman) belonged to which caste?\
+হিউৱেন চাঙৰ মতে কামৰূপৰ ৰজা (ভাস্কৰবৰ্মন) কোন বৰ্ণৰ আছিল?\
+(A) Kshatriya / ক্ষত্ৰিয়\
+(B) Vaishya / বৈশ্য\
+(C) Brahmin / ব্ৰাহ্মণ\
+(D) Kayastha / কায়স্থ\
+**Answer / উত্তৰ: (C) Brahmin / ব্ৰাহ্মণ**\
+Explanation: He wrote that the king was a Brahmin of the old line of Narayana-deva, though not a Buddhist himself. [X2]\
+ব্যাখ্যা: তেওঁ লিখিছিল যে ৰজাজন নাৰায়ণদেৱৰ পুৰণি বংশৰ ব্ৰাহ্মণ আছিল, যদিও তেওঁ নিজে বৌদ্ধ নাছিল।\
+*B1-C01-0049 · Foreign accounts · Moderate · ADRE-III, APC, APSI*
+
+**50.** *Fathiya-i-Ibriya*, a contemporary Persian account of Mir Jumla's invasion of Assam (1662–63), was written by:\
+মীৰজুমলাৰ অসম আক্ৰমণৰ (১৬৬২–৬৩) সমসাময়িক ফাৰ্চী বিৱৰণ *ফাথিয়া-ই-ইব্ৰিয়া* কোনে লিখিছিল?\
+(A) Shihabuddin Talish / শ্বিহাবুদ্দিন তালিচ\
+(B) Abul Fazl / আবুল ফজল\
+(C) Minhaj-us-Siraj / মিনহাজ-উছ-ছিৰাজ\
+(D) Ziauddin Barani / জিয়াউদ্দিন বাৰাণী\
+**Answer / উত্তৰ: (A) Shihabuddin Talish / শ্বিহাবুদ্দিন তালিচ**\
+Explanation: Talish accompanied Mir Jumla and also praised the Assamese people's courage and skills. [X2]\
+ব্যাখ্যা: তালিচ মীৰজুমলাৰ লগত আহিছিল আৰু অসমীয়া মানুহৰ সাহস আৰু দক্ষতাৰো প্ৰশংসা কৰিছিল।\
+*B1-C01-0050 · Medieval sources · Moderate · ADRE-III, APC, APSI*
+
+**51.** The earliest Buranjis of the Ahom court were written in which language?\
+আহোম ৰাজসভাৰ আটাইতকৈ পুৰণি বুৰঞ্জীবোৰ কোন ভাষাত লিখা হৈছিল?\
+(A) Sanskrit / সংস্কৃত\
+(B) Tai-Ahom / টাই-আহোম\
+(C) Persian / ফাৰ্চী\
+(D) Bengali / বাংলা\
+**Answer / উত্তৰ: (B) Tai-Ahom / টাই-আহোম**\
+Explanation: Buranjis were first written in Tai-Ahom; from the 17th century they were also written in Assamese. [X2]\
+ব্যাখ্যা: বুৰঞ্জী প্ৰথমে টাই-আহোম ভাষাত লিখা হৈছিল; সপ্তদশ শতিকাৰ পৰা অসমীয়াতো লিখা হয়।\
+*B1-C01-0051 · Buranjis · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**52.** Old Assamese manuscripts, including many Buranjis, were written on *sanchi-pat*, which is:\
+বহু বুৰঞ্জীকে ধৰি পুৰণি অসমীয়া পুথি *সাঁচিপাত*ত লিখা হৈছিল। সাঁচিপাত কি?\
+(A) Palm leaves / তালপাত\
+(B) Bamboo strips / বাঁহৰ চটা\
+(C) Copper sheets / তামৰ পাত\
+(D) Prepared bark of the agar (sanchi) tree / আগৰ (সাঁচি) গছৰ প্ৰস্তুত কৰা বাকলি\
+**Answer / উত্তৰ: (D) Prepared bark of the agar (sanchi) tree / আগৰ (সাঁচি) গছৰ প্ৰস্তুত কৰা বাকলি**\
+Explanation: Strips of sanchi (Aquilaria) bark were dried, rubbed and polished before writing with home-made ink (*mahi*). [X2]\
+ব্যাখ্যা: সাঁচি গছৰ বাকলি শুকুৱাই, ঘঁহি আৰু মসৃণ কৰি ঘৰুৱা মহীৰে লিখা হৈছিল।\
+*B1-C01-0052 · Buranjis · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**53.** The Kamarupa Anusandhan Samiti (Assam Research Society) was formed in:\
+কামৰূপ অনুসন্ধান সমিতি (অসম গৱেষণা সমিতি) কেতিয়া গঠন হয়?\
+(A) 1912 / ১৯১২\
+(B) 1857 / ১৮৫৭\
+(C) 1926 / ১৯২৬\
+(D) 1947 / ১৯৪৭\
+**Answer / উত্তৰ: (A) 1912 / ১৯১২**\
+Explanation: It was formed at Kamakhya in April 1912; its collections led to the Assam State Museum (1940). [X1]\
+ব্যাখ্যা: ১৯১২ চনৰ এপ্ৰিলত কামাখ্যাত ইয়াক গঠন কৰা হয়; ইয়াৰ সংগ্ৰহৰ পৰাই অসম ৰাজ্যিক সংগ্ৰহালয় (১৯৪০) গঢ় লয়।\
+*B1-C01-0053 · Modern research · Moderate · ADRE-III, APC, APSI*
+
+**54.** Who was the founder President of the Kamarupa Anusandhan Samiti?\
+কামৰূপ অনুসন্ধান সমিতিৰ প্ৰতিষ্ঠাপক সভাপতি কোন আছিল?\
+(A) Padmanath Gohainbaruah / পদ্মনাথ গোহাঞিবৰুৱা\
+(B) Gunabhiram Barua / গুণাভিৰাম বৰুৱা\
+(C) Kanak Lal Barua / কনকলাল বৰুৱা\
+(D) Suryya Kumar Bhuyan / সূৰ্যকুমাৰ ভূঞা\
+**Answer / উত্তৰ: (C) Kanak Lal Barua / কনকলাল বৰুৱা**\
+Explanation: Kanak Lal Barua, author of *Early History of Kamarupa* (1933), was its founder President. [X1]\
+ব্যাখ্যা: *আৰ্লি হিষ্ট্ৰি অৱ কামৰূপ* (১৯৩৩)ৰ লেখক কনকলাল বৰুৱা ইয়াৰ প্ৰতিষ্ঠাপক সভাপতি আছিল।\
+*B1-C01-0054 · Modern research · Hard · ADRE-III, APSI*
+
+**55.** Edward Gait's *A History of Assam*, a standard early work on the state's history, was first published in:\
+ৰাজ্যখনৰ ইতিহাসৰ এখন আদিম মানক গ্ৰন্থ এডৱাৰ্ড গেইটৰ *আ হিষ্ট্ৰি অৱ আছাম* প্ৰথম কেতিয়া প্ৰকাশ পায়?\
+(A) 1826 / ১৮২৬\
+(B) 1906 / ১৯০৬\
+(C) 1874 / ১৮৭৪\
+(D) 1950 / ১৯৫০\
+**Answer / উত্তৰ: (B) 1906 / ১৯০৬**\
+Explanation: Gait, an ICS officer, published it in 1906; it drew heavily on the Buranjis. [X2]\
+ব্যাখ্যা: আই.চি.এছ. বিষয়া গেইটে ১৯০৬ চনত ইয়াক প্ৰকাশ কৰে; ইয়াত বুৰঞ্জীৰ পৰা বহু তথ্য লোৱা হৈছিল।\
+*B1-C01-0055 · Modern research · Moderate · ADRE-III, APC, APSI*
+
 ## 1.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -559,4 +727,6 @@ Explanation: Umachal (5th century) → Nidhanpur (7th century) → Tezpur rock (
 | S7 | Bhaskaravarman ([article](https://kiwix.lema.org/wikipedia_en_all_mini_2024-02/A/Bhaskaravarman)); Lower Assam ([archived](https://webcf.waybackmachine.org/web/20220416194426/https://en.wikipedia.org/wiki/Lower_Assam)) | Checked; confirm against Barpujari Vol. I |
 | S8 | E.A. Gait, *A History of Assam*; SEBA Class IX–X Social Science | **Book check pending** for Q01, 04–06, 10–11, 13 |
 
+| X1 | Kamarupa Anusandhan Samiti (Assam Research Society), history of the Samiti; Assam State Museum | Checked December 2026 |
+| X2 | S. Beal (tr.), *Si-Yu-Ki*; E.A. Gait, *A History of Assam* (1906); Minhaj-us-Siraj, *Tabaqat-i-Nasiri*; Shihabuddin Talish, *Fathiya-i-Ibriya* | Standard reference facts |
 Questions relying on S8 stay at status Fact-checked (not Verified) until the book check is done.

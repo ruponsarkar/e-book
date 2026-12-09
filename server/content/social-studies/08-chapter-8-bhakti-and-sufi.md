@@ -37,8 +37,8 @@
 
 ## 8.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 30 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৩০টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 45 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৪৫টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. South Indian bhakti and philosophers / দক্ষিণ ভাৰতৰ ভক্তি আৰু দাৰ্শনিক
 
@@ -404,6 +404,174 @@ Explanation: Disciples came from many communities (for example Chandsai, a Musli
 ব্যাখ্যা: বহু সম্প্ৰদায়ৰ পৰা শিষ্য আহিছিল (যেনে মুছলমান চান্দসাই আৰু গাৰো গোবিন্দ), আৰু জনসাধাৰণৰ ভাষা ব্যৱহাৰে ধৰ্ম বিস্তাৰত সহায় কৰিছিল।\
 *B8-C08-0030 · Sankardeva · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
 
+<!-- supplement-2026-12 -->
+### F. More practice / অধিক অনুশীলন
+
+**31.** The Nayanars of Tamil Nadu were devotees of:\
+তামিলনাডুৰ নায়নাৰসকল কাৰ ভক্ত আছিল?\
+(A) Vishnu / বিষ্ণু\
+(B) Shiva / শিৱ\
+(C) Krishna only / কেৱল কৃষ্ণ\
+(D) The Buddha / বুদ্ধ\
+**Answer / উত্তৰ: (B) Shiva / শিৱ**\
+Explanation: Their hymns are collected in the *Tevaram*. [X1]\
+ব্যাখ্যা: তেওঁলোকৰ স্তোত্ৰবোৰ *তেৱাৰম*ত সংকলিত।\
+*B8-C08-0031 · Bhakti in the south · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**32.** Tradition counts how many Nayanar saints?\
+পৰম্পৰা অনুসৰি নায়নাৰ সন্ত কেইগৰাকী?\
+(A) 12 / ১২\
+(B) 24 / ২৪\
+(C) 63 / ৬৩\
+(D) 108 / ১০৮\
+**Answer / উত্তৰ: (C) 63 / ৬৩**\
+Explanation: Tradition counts twelve Alvars. [X1]\
+ব্যাখ্যা: পৰম্পৰা অনুসৰি আলৱাৰ বাৰগৰাকী।\
+*B8-C08-0032 · Bhakti in the south · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**33.** Madhvacharya taught the philosophy of:\
+মাধ্বাচাৰ্যই কি দৰ্শনৰ শিক্ষা দিছিল?\
+(A) Dvaita (dualism) / দ্বৈত\
+(B) Advaita (non-dualism) / অদ্বৈত\
+(C) Vishishtadvaita / বিশিষ্টাদ্বৈত\
+(D) Shuddhadvaita / শুদ্ধাদ্বৈত\
+**Answer / উত্তৰ: (A) Dvaita (dualism) / দ্বৈত**\
+Explanation: He held that God and the individual soul are eternally distinct. [X1]\
+ব্যাখ্যা: তেওঁৰ মতে ঈশ্বৰ আৰু জীৱাত্মা চিৰকাল পৃথক।\
+*B8-C08-0033 · Philosophy · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**34.** Kabir is traditionally said to have been a disciple of:\
+পৰম্পৰা অনুসৰি কবীৰ কাৰ শিষ্য আছিল?\
+(A) Ramanuja / ৰামানুজ\
+(B) Ramananda / ৰামানন্দ\
+(C) Chaitanya / চৈতন্য\
+(D) Vallabhacharya / বল্লভাচাৰ্য\
+**Answer / উত্তৰ: (B) Ramananda / ৰামানন্দ**\
+Explanation: Ramananda welcomed followers from all castes. [X1]\
+ব্যাখ্যা: ৰামানন্দই সকলো জাতিৰ অনুগামীক আদৰি লৈছিল।\
+*B8-C08-0034 · North Indian bhakti · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**35.** The saint Ravidas (Raidas), whose verses are in the Guru Granth Sahib, was by occupation a:\
+গুৰু গ্ৰন্থ চাহিবত পদ থকা সন্ত ৰবিদাস (ৰৈদাস) বৃত্তিত কি আছিল?\
+(A) Leather worker / চামৰাৰ কাম কৰা শিল্পী\
+(B) Weaver / তাঁতী\
+(C) Tailor / দৰ্জী\
+(D) Barber / নাপিত\
+**Answer / উত্তৰ: (A) Leather worker / চামৰাৰ কাম কৰা শিল্পী**\
+Explanation: His poems reject caste distinctions. [X1]\
+ব্যাখ্যা: তেওঁৰ কবিতাই জাতিভেদ অস্বীকাৰ কৰে।\
+*B8-C08-0035 · North Indian bhakti · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**36.** Guru Nanak was born in 1469 at:\
+১৪৬৯ চনত গুৰু নানক ক'ত জন্মগ্ৰহণ কৰিছিল?\
+(A) Amritsar / অমৃতসৰ\
+(B) Anandpur Sahib / আনন্দপুৰ চাহিব\
+(C) Talwandi (Nankana Sahib), now in Pakistan / তালৱাণ্ডী (নানকানা চাহিব), বৰ্তমান পাকিস্তানত\
+(D) Patna / পাটনা\
+**Answer / উত্তৰ: (C) Talwandi (Nankana Sahib), now in Pakistan / তালৱাণ্ডী (নানকানা চাহিব), বৰ্তমান পাকিস্তানত**\
+Explanation: Nankana Sahib is one of the holiest Sikh shrines. [X1]\
+ব্যাখ্যা: নানকানা চাহিব শিখসকলৰ অন্যতম পবিত্ৰ তীৰ্থস্থান।\
+*B8-C08-0036 · Sikhism · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**37.** Vallabhacharya founded the devotional path known as:\
+বল্লভাচাৰ্যই কি নামৰ ভক্তি পথ প্ৰতিষ্ঠা কৰিছিল?\
+(A) Ekasarana / একশৰণ\
+(B) Virashaivism / বীৰশৈৱবাদ\
+(C) Varkari / বাৰকৰী\
+(D) Pushtimarg / পুষ্টিমাৰ্গ\
+**Answer / উত্তৰ: (D) Pushtimarg / পুষ্টিমাৰ্গ**\
+Explanation: It centres on loving devotion to Krishna as Shrinathji. [X1]\
+ব্যাখ্যা: ই শ্ৰীনাথজী ৰূপত কৃষ্ণৰ প্ৰতি প্ৰেমময় ভক্তিক কেন্দ্ৰ কৰি গঢ় লৈছে।\
+*B8-C08-0037 · North Indian bhakti · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**38.** Lal Ded (Lalleshwari), a woman mystic poet, belonged to:\
+মহিলা ৰহস্যবাদী কবি লাল দেদ (লালেশ্বৰী) ক'ৰ আছিল?\
+(A) Rajasthan / ৰাজস্থান\
+(B) Bengal / বংগ\
+(C) Karnataka / কৰ্ণাটক\
+(D) Kashmir / কাশ্মীৰ\
+**Answer / উত্তৰ: (D) Kashmir / কাশ্মীৰ**\
+Explanation: She wrote *vakhs* (sayings) in Kashmiri in the 14th century. [X1]\
+ব্যাখ্যা: চতুৰ্দশ শতিকাত তেওঁ কাশ্মীৰী ভাষাত *বাখ* (বাণী) লিখিছিল।\
+*B8-C08-0038 · Women saints · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**39.** The Suhrawardi Sufi order in India became important under Shaikh Bahauddin Zakariya at:\
+ভাৰতত ছুহৰাৱৰ্দী চুফী সম্প্ৰদায় শ্বেখ বাহাউদ্দিন জাকাৰিয়াৰ অধীনত ক'ত গুৰুত্বপূৰ্ণ হৈ উঠিছিল?\
+(A) Ajmer / আজমেৰ\
+(B) Fatehpur Sikri / ফতেহপুৰ চিক্ৰী\
+(C) Multan / মুলতান\
+(D) Gulbarga / গুলবৰ্গা\
+**Answer / উত্তৰ: (C) Multan / মুলতান**\
+Explanation: Unlike the Chishtis, the Suhrawardis accepted state grants. [X1]\
+ব্যাখ্যা: চিশ্তীসকলৰ বিপৰীতে ছুহৰাৱৰ্দীসকলে ৰাজ্যিক অনুদান গ্ৰহণ কৰিছিল।\
+*B8-C08-0039 · Sufism · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**40.** In Sufism, the spiritual guide is called the *pir* and the disciple the:\
+চুফী মতত আধ্যাত্মিক গুৰুক *পীৰ* আৰু শিষ্যক কি বোলা হয়?\
+(A) Qazi / কাজী\
+(B) Murid / মুৰীদ\
+(C) Ulema / উলেমা\
+(D) Sultan / চুলতান\
+**Answer / উত্তৰ: (B) Murid / মুৰীদ**\
+Explanation: The chain of succession of masters is called the *silsila*. [X1]\
+ব্যাখ্যা: গুৰুসকলৰ উত্তৰাধিকাৰৰ শৃংখলক *ছিলছিলা* বোলা হয়।\
+*B8-C08-0040 · Sufism · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**41.** The chief disciple and successor of Srimanta Sankardeva was:\
+শ্ৰীমন্ত শংকৰদেৱৰ প্ৰধান শিষ্য আৰু উত্তৰাধিকাৰী কোন আছিল?\
+(A) Damodardeva / দামোদৰদেৱ\
+(B) Ajan Fakir / আজান ফকীৰ\
+(C) Madhavdeva / মাধৱদেৱ\
+(D) Harideva / হৰিদেৱ\
+**Answer / উত্তৰ: (C) Madhavdeva / মাধৱদেৱ**\
+Explanation: Madhavdeva wrote the *Namghosa* and many Bargeets. [X1]\
+ব্যাখ্যা: মাধৱদেৱে *নামঘোষা* আৰু বহুতো বৰগীত ৰচনা কৰিছিল।\
+*B8-C08-0041 · Assam · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**42.** A *sattra* in Assam is:\
+অসমৰ *সত্ৰ* কি?\
+(A) A royal fort / এক ৰাজকীয় দুৰ্গ\
+(B) A Sufi shrine / এক চুফী দৰগাহ\
+(C) A market / এখন বজাৰ\
+(D) A Vaishnava monastic institution / এক বৈষ্ণৱ ধৰ্মীয় প্ৰতিষ্ঠান (মঠ)\
+**Answer / উত্তৰ: (D) A Vaishnava monastic institution / এক বৈষ্ণৱ ধৰ্মীয় প্ৰতিষ্ঠান (মঠ)**\
+Explanation: Majuli is famous for its many sattras. [X1]\
+ব্যাখ্যা: মাজুলী বহুতো সত্ৰৰ বাবে বিখ্যাত।\
+*B8-C08-0042 · Assam · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**43.** The devotional songs composed by Sankardeva and Madhavdeva are called:\
+শংকৰদেৱ আৰু মাধৱদেৱে ৰচনা কৰা ভক্তিমূলক গীতবোৰক কি বোলা হয়?\
+(A) Zikir / জিকিৰ\
+(B) Abhang / অভংগ\
+(C) Qawwali / কাৱালী\
+(D) Bargeet / বৰগীত\
+**Answer / উত্তৰ: (D) Bargeet / বৰগীত**\
+Explanation: They are set to classical ragas. [X1]\
+ব্যাখ্যা: এইবোৰ শাস্ত্ৰীয় ৰাগত গোৱা হয়।\
+*B8-C08-0043 · Assam · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**44.** The *Jnaneshwari*, a Marathi commentary on the Bhagavad Gita, was written by:\
+ভগৱদগীতাৰ মাৰাঠী ভাষ্য *জ্ঞানেশ্বৰী* কোনে লিখিছিল?\
+(A) Tukaram / তুকাৰাম\
+(B) Jnaneshwar / জ্ঞানেশ্বৰ\
+(C) Eknath / একনাথ\
+(D) Ramdas / ৰামদাস\
+**Answer / উত্তৰ: (B) Jnaneshwar / জ্ঞানেশ্বৰ**\
+Explanation: He wrote it in the 13th century, making Gita teachings available in the people's language. [X1]\
+ব্যাখ্যা: ত্ৰয়োদশ শতিকাত তেওঁ ইয়াক লিখি জনসাধাৰণৰ ভাষাত গীতাৰ শিক্ষা উপলব্ধ কৰে।\
+*B8-C08-0044 · Maharashtra · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**45.** Purandara Dasa, a Kannada saint-poet, is often called the father of:\
+কন্নড় সন্ত-কবি পুৰন্দৰ দাসক প্ৰায়ে কিহৰ জনক বোলা হয়?\
+(A) Carnatic music / কৰ্ণাটকী সংগীত\
+(B) Hindustani music / হিন্দুস্তানী সংগীত\
+(C) Kathakali / কথাকলি\
+(D) Tamil grammar / তামিল ব্যাকৰণ\
+**Answer / উত্তৰ: (A) Carnatic music / কৰ্ণাটকী সংগীত**\
+Explanation: He devised graded lessons still used to teach Carnatic music. [X1]\
+ব্যাখ্যা: তেওঁ এতিয়াও কৰ্ণাটকী সংগীত শিকাবলৈ ব্যৱহৃত স্তৰবদ্ধ পাঠ প্ৰস্তুত কৰিছিল।\
+*B8-C08-0045 · South Indian bhakti · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
 ## 8.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -412,5 +580,6 @@ Explanation: Disciples came from many communities (for example Chandsai, a Musli
 | B2 | NCERT, *Themes in Indian History Part II* (Class XII), Theme 6 "Bhakti–Sufi Traditions" | **Book check pending** |
 | B3 | Assam GK (Book 1), Chapter 16; Maheswar Neog, *Sankaradeva and His Times* | **Book check pending** |
 
-All 30 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | NCERT *Our Pasts* II (Class 7), ch. "Devotional Paths to the Divine"; *Themes in Indian History* Part II (Class 12), Theme 6; standard references on the Neo-Vaishnavite movement of Assam | Checked December 2026 |
+All 45 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

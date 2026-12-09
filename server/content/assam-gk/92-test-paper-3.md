@@ -4,182 +4,205 @@
 **পাঠ্যক্ৰম:** অধ্যায় ১–২ (উৎস, আদিম আৰু প্ৰাচীন অসম) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
 
 **Instructions:** Each question carries 1 mark. Choose the one correct option. For ADRE-style practice, deduct 0.25 mark for each wrong answer. The answer key is at the end.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ মূল্য ১ নম্বৰ। এটা শুদ্ধ বিকল্প বাছি উলিওৱা। ADRE ধৰণৰ অনুশীলনৰ বাবে প্ৰতিটো ভুল উত্তৰৰ বাবে ০.২৫ নম্বৰ কাটক কৰক। উত্তৰমালা শেষত দিয়া আছে।
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ মূল্য ১ নম্বৰ। এটা শুদ্ধ বিকল্প বাছি উলিওৱা। ADRE ধৰণৰ অনুশীলনৰ বাবে প্ৰতিটো ভুল উত্তৰৰ বাবে ০.২৫ নম্বৰ কাটি লওক। উত্তৰমালা শেষত দিয়া আছে।
 
-**1.** Which king is named in the Umachal rock inscription?\
-উমাচল শিলালিপিত কোনজন ৰজাৰ নাম আছে?\
-(A) Pushyavarman / পুষ্যবৰ্মন\
-(B) Bhutivarman / ভূতিবৰ্মন\
-(C) Surendravarman / সুৰেন্দ্ৰবৰ্মন\
-(D) Harjaravarman / হৰ্জৰবৰ্মন
+**1.** In the Mahabharata and the Ramayana, the region of ancient Assam is called:\
+মহাভাৰত আৰু ৰামায়ণত প্ৰাচীন অসমৰ অঞ্চলটোক কি বুলি কোৱা হৈছে?\
+(A) Kalinga / কলিংগ\
+(B) Pragjyotisha / প্ৰাগজ্যোতিষ\
+(C) Magadha / মগধ\
+(D) Vanga / বংগ
 
-**2.** The Nagajari-Khanikargaon rock inscription was found in which district?\
-নগাজৰী-খনিকৰগাঁও শিলালিপি কোনখন জিলাত পোৱা গৈছিল?\
-(A) Golaghat / গোলাঘাট\
-(B) Kamrup / কামৰূপ\
-(C) Sonitpur / শোণিতপুৰ\
-(D) Dhubri / ধুবুৰী
+**2.** Who is the legendary founder of the Bhauma (Naraka) line of Pragjyotisha?\
+প্ৰাগজ্যোতিষৰ ভৌম (নৰক) বংশৰ কিংবদন্তিমূলক প্ৰতিষ্ঠাপক কোন?\
+(A) Bhagadatta / ভগদত্ত\
+(B) Banasura / বাণাসুৰ\
+(C) Vajradatta / বজ্ৰদত্ত\
+(D) Narakasura / নৰকাসুৰ
 
-**3.** The Barganga rock inscription belongs to the reign of:\
-বৰগংগা শিলালিপি কোনজন ৰজাৰ ৰাজত্বকালৰ?\
-(A) Bhaskaravarman / ভাস্কৰবৰ্মন\
-(B) Bhutivarman / ভূতিবৰ্মন\
-(C) Ratnapala / ৰত্নপাল\
-(D) Vanamalavarman / বনমালবৰ্মন
+**3.** Which Chinese pilgrim visited Kamarupa in the 7th century CE?\
+খ্ৰীষ্টীয় সপ্তম শতিকাত কোনজন চীনা পৰিব্ৰাজকে কামৰূপ ভ্ৰমণ কৰিছিল?\
+(A) Fa-Hien / ফা-হিয়েন\
+(B) I-Tsing / ই-চিং\
+(C) Sung Yun / ছুং য়ুন\
+(D) Hiuen Tsang / হিউৱেন চাং
 
-**4.** Which is the earliest copper-plate grant of a Kamarupa king discovered so far?\
+**4.** The Kamakhya temple is situated on which hill?\
+কামাখ্যা মন্দিৰ কোনটো পাহাৰত অৱস্থিত?\
+(A) Agnigarh / অগ্নিগড়\
+(B) Nilachal / নীলাচল\
+(C) Sukreswar / শুক্ৰেশ্বৰ\
+(D) Navagraha / নৱগ্ৰহ
+
+**5.** The chronicles of the Ahom court are called:\
+আহোম ৰাজসভাৰ ইতিহাস-গ্ৰন্থসমূহক কি বোলা হয়?\
+(A) Charitputhi / চৰিতপুথি\
+(B) Vamsavali / বংশাৱলী\
+(C) Buranji / বুৰঞ্জী\
+(D) Bakhar / বখৰ
+
+**6.** In which language are the Kamarupa inscriptions mainly written?\
+কামৰূপৰ অভিলেখসমূহ মূলতঃ কোন ভাষাত লিখা?\
+(A) Prakrit / প্ৰাকৃত\
+(B) Pali / পালি\
+(C) Sanskrit / সংস্কৃত\
+(D) Tai / টাই
+
+**7.** Daojali Hading is located in which district of Assam?\
+দাওজালি হাডিং অসমৰ কোনখন জিলাত অৱস্থিত?\
+(A) Karbi Anglong / কাৰ্বি আংলং\
+(B) Dima Hasao / ডিমা হাছাও\
+(C) Cachar / কাছাৰ\
+(D) Tinsukia / তিনিচুকীয়া
+
+**8.** Which inscription lists the ruler of Kamarupa among the frontier rulers of the Gupta empire?\
+কোনখন অভিলেখত কামৰূপৰ ৰজাক গুপ্ত সাম্ৰাজ্যৰ সীমান্তৰ ৰজাসকলৰ মাজত উল্লেখ কৰা হৈছে?\
+(A) Junagadh inscription of Rudradaman / ৰুদ্ৰদামনৰ জুনাগড় অভিলেখ\
+(B) Hathigumpha inscription of Kharavela / খাৰৱেলৰ হাথীগুম্ফা অভিলেখ\
+(C) Allahabad Pillar inscription of Samudragupta / সমুদ্ৰগুপ্তৰ এলাহাবাদ স্তম্ভ অভিলেখ\
+(D) Aihole inscription of Pulakeshin II / দ্বিতীয় পুলকেশীৰ আইহোল অভিলেখ
+
+**9.** The Usha–Aniruddha legend is associated with which hill in Tezpur?\
+ঊষা–অনিৰুদ্ধৰ কাহিনী তেজপুৰৰ কোনটো পাহাৰৰ সৈতে জড়িত?\
+(A) Agnigarh / অগ্নিগড়\
+(B) Nilachal / নীলাচল\
+(C) Chitrachal / চিত্ৰাচল\
+(D) Umananda / উমানন্দ
+
+**10.** Which is regarded as the earliest inscription so far found in Assam?\
+অসমত এতিয়ালৈকে পোৱা আটাইতকৈ পুৰণি অভিলেখ কোনখন বুলি গণ্য কৰা হয়?\
+(A) Umachal rock inscription / উমাচল শিলালিপি\
+(B) Tezpur rock inscription / তেজপুৰ শিলালিপি\
+(C) Nidhanpur copper plate / নিধানপুৰ তাম্ৰফলক\
+(D) Bargaon copper plate / বৰগাঁও তাম্ৰফলক
+
+**11.** Which is the earliest copper-plate grant of a Kamarupa king discovered so far?\
 এতিয়ালৈকে আৱিষ্কৃত কামৰূপৰ ৰজাৰ আটাইতকৈ পুৰণি তাম্ৰফলক দান-পত্ৰ কোনখন?\
 (A) Nidhanpur / নিধানপুৰ\
 (B) Bargaon / বৰগাঁও\
 (C) Hayunthal / হায়ুংথল\
 (D) Dubi / ডুবি
 
-**5.** The Dubi copper plates were discovered near which railway station?\
+**12.** The Dubi copper plates were discovered near which railway station?\
 ডুবি তাম্ৰফলকসমূহ কোনটো ৰেলৱে ষ্টেচনৰ ওচৰত আৱিষ্কাৰ হৈছিল?\
 (A) Pathsala / পাঠশালা\
 (B) Rangiya / ৰঙিয়া\
 (C) Lumding / লামডিং\
 (D) Furkating / ফৰকাটিং
 
-**6.** Where are the Dubi copper plates now preserved?\
-ডুবি তাম্ৰফলকসমূহ বৰ্তমান ক'ত সংৰক্ষিত আছে?\
-(A) Indian Museum, Kolkata / ভাৰতীয় সংগ্ৰহালয়, কলকাতা\
-(B) National Museum, New Delhi / ৰাষ্ট্ৰীয় সংগ্ৰহালয়, নতুন দিল্লী\
-(C) Assam State Museum, Guwahati / অসম ৰাজ্যিক সংগ্ৰহালয়, গুৱাহাটী\
-(D) Ahom Museum, Sivasagar / আহোম সংগ্ৰহালয়, শিৱসাগৰ
-
-**7.** The Nidhanpur copper plates of Bhaskaravarman were found in present-day:\
+**13.** The Nidhanpur copper plates of Bhaskaravarman were found in present-day:\
 ভাস্কৰবৰ্মনৰ নিধানপুৰ তাম্ৰফলক বৰ্তমানৰ ক'ত পোৱা গৈছিল?\
 (A) Tripura / ত্ৰিপুৰা\
 (B) Bangladesh / বাংলাদেশ\
 (C) Meghalaya / মেঘালয়\
 (D) West Bengal / পশ্চিমবংগ
 
-**8.** The Nidhanpur grant was issued from Bhaskaravarman's victory camp at:\
-নিধানপুৰ দান-পত্ৰ ভাস্কৰবৰ্মনৰ কোনখন বিজয়-শিবিৰৰ পৰা জাৰি কৰা হৈছিল?\
-(A) Pataliputra / পাটলিপুত্ৰ\
-(B) Kannauj / কনৌজ\
-(C) Karnasuvarna / কৰ্ণসুৱৰ্ণ\
-(D) Tamralipti / তাম্ৰলিপ্ত
+**14.** Which is the first stratified Neolithic site discovered in Northeast India?\
+উত্তৰ-পূব ভাৰতত আৱিষ্কৃত প্ৰথম স্তৰীভূত নৱ্যপ্ৰস্তৰ যুগৰ স্থান কোনটো?\
+(A) Sarutaru / সৰুতৰু\
+(B) Ambari / আম্বাৰী\
+(C) Daojali Hading / দাওজালি হাডিং\
+(D) Bhismaknagar / ভীষ্মকনগৰ
 
-**9.** Haruppeshvara is identified with a site near present-day:\
-হাৰুপ্পেশ্বৰক বৰ্তমানৰ কোনখন ঠাইৰ ওচৰৰ এটা স্থানৰ সৈতে চিনাক্ত কৰা হয়?\
-(A) Guwahati / গুৱাহাটী\
-(B) Tezpur / তেজপুৰ\
-(C) Sivasagar / শিৱসাগৰ\
-(D) Goalpara / গোৱালপাৰা
+**15.** Which finds are typical of Daojali Hading?\
+দাওজালি হাডিঙৰ বিশেষ প্ৰত্নতাত্ত্বিক সামগ্ৰী কোনবোৰ?\
+(A) Painted grey ware and iron tools / চিত্ৰিত ধূসৰ মৃৎপাত্ৰ আৰু লোৰ সঁজুলি\
+(B) Shouldered celts and cord-marked pottery / কান্ধযুক্ত শিলৰ কুঠাৰ আৰু ৰছীৰ দাগযুক্ত মৃৎপাত্ৰ\
+(C) Black-and-red ware and megaliths / ক'লা-ৰঙা মৃৎপাত্ৰ আৰু বৃহৎ শিলাস্তম্ভ\
+(D) Microliths and rock paintings / ক্ষুদ্ৰ শিলাস্ত্ৰ আৰু শিলাচিত্ৰ
 
-**10.** According to tradition, Haruppeshvara was named after the dynasty's deity:\
-পৰম্পৰা অনুসৰি হাৰুপ্পেশ্বৰৰ নাম বংশটোৰ কোন আৰাধ্য দেৱতাৰ নামেৰে ৰখা হৈছিল?\
-(A) Kamakhya / কামাখ্যা\
-(B) Hatakasulin / হাটকশূলী\
-(C) Balabhadra / বলভদ্ৰ\
-(D) Surya / সূৰ্য
+**16.** Consider the following statements:\
+তলৰ উক্তিসমূহ বিবেচনা কৰা:\
+1\. Bhaskaravarman's copper plates trace his descent from Naraka, Bhagadatta and Vajradatta.\
+১. ভাস্কৰবৰ্মনৰ তাম্ৰফলকত তেওঁক নৰক, ভগদত্ত আৰু বজ্ৰদত্তৰ বংশধৰ বুলি উল্লেখ কৰা হৈছে।\
+2\. The Nidhanpur copper plates were found in the Sylhet region.\
+২. নিধানপুৰ তাম্ৰফলক ছিলেট অঞ্চলত পোৱা গৈছিল।\
+3\. Hiuen Tsang visited Kamarupa during the reign of Pushyavarman.\
+৩. পুষ্যবৰ্মনৰ ৰাজত্বকালত হিউৱেন চাঙে কামৰূপ ভ্ৰমণ কৰিছিল।\
+Which of the statements given above is/are correct?\
+ওপৰত দিয়া কোনটো/কেইটা উক্তি শুদ্ধ?\
+(A) 1 and 2 only / কেৱল ১ আৰু ২\
+(B) 2 and 3 only / কেৱল ২ আৰু ৩\
+(C) 1 and 3 only / কেৱল ১ আৰু ৩\
+(D) 1, 2 and 3 / ১, ২ আৰু ৩
 
-**11.** According to the Parbatiya plates, how many kings ruled in the line of Salastambha?\
-পৰ্বতীয়া তাম্ৰফলক অনুসৰি শালস্তম্ভৰ বংশত কিমানজন ৰজাই শাসন কৰিছিল?\
-(A) 12 / ১২\
-(B) 15 / ১৫\
-(C) 21 / ২১\
-(D) 30 / ৩০
+**17.** Match List-I with List-II and select the correct answer using the codes given below:\
+তালিকা-I ৰ সৈতে তালিকা-II মিলোৱা আৰু তলত দিয়া সংকেতৰ সহায়ত শুদ্ধ উত্তৰটো বাছি উলিওৱা:
 
-**12.** The last ruler of the Salastambha dynasty was:\
-শালস্তম্ভ ৰাজবংশৰ শেষ ৰজা কোন আছিল?\
-(A) Tyagasimha / ত্যাগসিংহ\
-(B) Vanamalavarman / বনমালবৰ্মন\
-(C) Harjaravarman / হৰ্জৰবৰ্মন\
-(D) Balavarman III / তৃতীয় বলবৰ্মন
+| List-I (Inscription) / তালিকা-I (অভিলেখ) | List-II (King) / তালিকা-II (ৰজা) |
+| --- | --- |
+| P. Umachal / উমাচল | 1. Harjaravarman / হৰ্জৰবৰ্মন |
+| Q. Barganga / বৰগংগা | 2. Bhaskaravarman / ভাস্কৰবৰ্মন |
+| R. Nidhanpur / নিধানপুৰ | 3. Surendravarman / সুৰেন্দ্ৰবৰ্মন |
+| S. Tezpur rock / তেজপুৰ শিলালিপি | 4. Bhutivarman / ভূতিবৰ্মন |
 
-**13.** The Hayunthal copper plate was issued by:\
-হায়ুংথল তাম্ৰফলক কোনে জাৰি কৰিছিল?\
-(A) Bhaskaravarman / ভাস্কৰবৰ্মন\
-(B) Harjaravarman / হৰ্জৰবৰ্মন\
-(C) Ratnapala / ৰত্নপাল\
-(D) Indrapala / ইন্দ্ৰপাল
+Codes / সংকেত:\
+(A) P-3, Q-4, R-2, S-1\
+(B) P-4, Q-3, R-1, S-2\
+(C) P-3, Q-2, R-4, S-1\
+(D) P-2, Q-4, R-3, S-1
 
-**14.** Vanamalavarman was the son of:\
-বনমালবৰ্মন কাৰ পুত্ৰ আছিল?\
-(A) Salastambha / শালস্তম্ভ\
-(B) Tyagasimha / ত্যাগসিংহ\
-(C) Harjaravarman / হৰ্জৰবৰ্মন\
-(D) Brahmapala / ব্ৰহ্মপাল
+**18.** The name "Pragjyotisha" is usually explained as:\
+"প্ৰাগজ্যোতিষ" নামটোৰ সাধাৰণ ব্যাখ্যা কি?\
+(A) The land of eastern light (or eastern astronomy) / পূবৰ পোহৰৰ (বা পূবৰ জ্যোতিষৰ) দেশ\
+(B) The land of many rivers / বহু নদীৰ দেশ\
+(C) The kingdom of elephants / হাতীৰ ৰাজ্য\
+(D) The city of the goddess / দেৱীৰ নগৰ
 
-**15.** The Parbatiya copper plates belong to:\
-পৰ্বতীয়া তাম্ৰফলক কাৰ?\
-(A) Vanamalavarman / বনমালবৰ্মন\
-(B) Bhaskaravarman / ভাস্কৰবৰ্মন\
-(C) Indrapala / ইন্দ্ৰপাল\
-(D) Dharmapala / ধৰ্মপাল
+**19.** Which work of Kalidasa describes Raghu's conquest reaching Pragjyotisha and Kamarupa?\
+কালিদাসৰ কোনখন গ্ৰন্থত ৰঘুৰ দিগ্বিজয় প্ৰাগজ্যোতিষ আৰু কামৰূপলৈকে বিস্তৃত হোৱাৰ বৰ্ণনা আছে?\
+(A) Meghaduta / মেঘদূত\
+(B) Raghuvamsa / ৰঘুবংশ\
+(C) Kumarasambhava / কুমাৰসম্ভৱ\
+(D) Abhijnana Shakuntalam / অভিজ্ঞান শকুন্তলম্
 
-**16.** The Ulubari and Nagaon (Sutargaon) copper plates were issued by:\
-উলুবাৰী আৰু নগাঁও (সূতাৰগাঁও) তাম্ৰফলক কোনে জাৰি কৰিছিল?\
-(A) Ratnapala / ৰত্নপাল\
-(B) Balavarman III / তৃতীয় বলবৰ্মন\
-(C) Bhutivarman / ভূতিবৰ্মন\
-(D) Jayapala / জয়পাল
+**20.** *Fathiya-i-Ibriya*, a contemporary Persian account of Mir Jumla's invasion of Assam (1662–63), was written by:\
+মীৰজুমলাৰ অসম আক্ৰমণৰ (১৬৬২–৬৩) সমসাময়িক ফাৰ্চী বিৱৰণ *ফাথিয়া-ই-ইব্ৰিয়া* কোনে লিখিছিল?\
+(A) Shihabuddin Talish / শ্বিহাবুদ্দিন তালিচ\
+(B) Abul Fazl / আবুল ফজল\
+(C) Minhaj-us-Siraj / মিনহাজ-উছ-ছিৰাজ\
+(D) Ziauddin Barani / জিয়াউদ্দিন বাৰাণী
 
-**17.** The Ulubari copper plates were found in which district?\
-উলুবাৰী তাম্ৰফলক কোনখন জিলাত পোৱা গৈছিল?\
-(A) Kamrup / কামৰূপ\
-(B) Golaghat / গোলাঘাট\
-(C) Cachar / কাছাৰ\
-(D) Darrang / দৰং
+**21.** The Kamarupa Anusandhan Samiti (Assam Research Society) was formed in:\
+কামৰূপ অনুসন্ধান সমিতি (অসম গৱেষণা সমিতি) কেতিয়া গঠন হয়?\
+(A) 1912 / ১৯১২\
+(B) 1857 / ১৮৫৭\
+(C) 1926 / ১৯২৬\
+(D) 1947 / ১৯৪৭
 
-**18.** Which scholars proposed that Salastambha was a chief of the Mech (Bodo-Kachari) people?\
-কোনসকল পণ্ডিতে শালস্তম্ভক মেচ (বড়ো-কছাৰী) জনগোষ্ঠীৰ মুখিয়াল বুলি মত দিছিল?\
-(A) E.A. Gait and S.K. Bhuyan / ই. এ. গেইট আৰু এছ. কে. ভূঞা\
-(B) S.K. Chatterji and D.C. Sircar / এছ. কে. চেটাৰ্জী আৰু ডি. চি. চৰকাৰ\
-(C) R.C. Majumdar and K.L. Barua / আৰ. চি. মজুমদাৰ আৰু কে. এল. বৰুৱা\
-(D) T.C. Sharma and M.C. Goswami / টি. চি. শৰ্মা আৰু এম. চি. গোস্বামী
+**22.** Edward Gait's *A History of Assam*, a standard early work on the state's history, was first published in:\
+ৰাজ্যখনৰ ইতিহাসৰ এখন আদিম মানক গ্ৰন্থ এডৱাৰ্ড গেইটৰ *আ হিষ্ট্ৰি অৱ আছাম* প্ৰথম কেতিয়া প্ৰকাশ পায়?\
+(A) 1826 / ১৮২৬\
+(B) 1906 / ১৯০৬\
+(C) 1874 / ১৮৭৪\
+(D) 1950 / ১৯৫০
 
-**19.** Who founded the Pala dynasty of Kamarupa?\
-কামৰূপৰ পাল ৰাজবংশৰ প্ৰতিষ্ঠাপক কোন?\
-(A) Ratnapala / ৰত্নপাল\
-(B) Dharmapala / ধৰ্মপাল\
-(C) Brahmapala / ব্ৰহ্মপাল\
-(D) Gopala / গোপাল
+**23.** The Nagajari-Khanikargaon rock inscription was found in which district?\
+নগাজৰী-খনিকৰগাঁও শিলালিপি কোনখন জিলাত পোৱা গৈছিল?\
+(A) Golaghat / গোলাঘাট\
+(B) Kamrup / কামৰূপ\
+(C) Sonitpur / শোণিতপুৰ\
+(D) Dhubri / ধুবুৰী
 
-**20.** The Guwakuchi copper plate of Indrapala was found in which district?\
-ইন্দ্ৰপালৰ গুৱাকুছি তাম্ৰফলক কোনখন জিলাত পোৱা গৈছিল?\
-(A) Sonitpur / শোণিতপুৰ\
-(B) Nalbari / নলবাৰী\
-(C) Dhubri / ধুবুৰী\
-(D) Jorhat / যোৰহাট
+**24.** Arrange the following inscriptions in chronological order (earliest first):\
+তলৰ অভিলেখসমূহ কালানুক্ৰমিকভাৱে সজোৱা (আটাইতকৈ পুৰণিটো প্ৰথমে):\
+1\. Tezpur rock inscription / তেজপুৰ শিলালিপি\
+2\. Umachal rock inscription / উমাচল শিলালিপি\
+3\. Bargaon copper plate / বৰগাঁও তাম্ৰফলক\
+4\. Nidhanpur copper plate / নিধানপুৰ তাম্ৰফলক\
+Select the correct answer using the codes given below:\
+তলৰ সংকেতৰ সহায়ত শুদ্ধ উত্তৰটো বাছি উলিওৱা:\
+(A) 2, 4, 1, 3\
+(B) 4, 2, 1, 3\
+(C) 2, 1, 4, 3\
+(D) 2, 4, 3, 1
 
-**21.** The Sualkuchi copper plate of Ratnapala was found in which district?\
-ৰত্নপালৰ চুৱালকুছি তাম্ৰফলক কোনখন জিলাত পোৱা গৈছিল?\
-(A) Nagaon / নগাঁও\
-(B) Golaghat / গোলাঘাট\
-(C) Kamrup / কামৰূপ\
-(D) Sivasagar / শিৱসাগৰ
-
-**22.** Who was the father of Ratnapala?\
-ৰত্নপালৰ পিতৃ কোন আছিল?\
-(A) Indrapala / ইন্দ্ৰপাল\
-(B) Tyagasimha / ত্যাগসিংহ\
-(C) Dharmapala / ধৰ্মপাল\
-(D) Brahmapala / ব্ৰহ্মপাল
-
-**23.** The Bargaon plates were issued in Ratnapala's 25th regnal year. What do they suggest about Brahmapala?\
-ৰত্নপালৰ ৰাজত্বৰ ২৫সংখ্যক বছৰত বৰগাঁও তাম্ৰফলক জাৰি কৰা হৈছিল। ইয়াৰ পৰা ব্ৰহ্মপালৰ বিষয়ে কি অনুমান কৰা হয়?\
-(A) He died in battle / তেওঁ যুদ্ধত নিহত হৈছিল\
-(B) He abdicated in favour of his son / তেওঁ পুত্ৰৰ হাতত সিংহাসন এৰি দিছিল\
-(C) He was deposed by the Bengal Palas / বংগৰ পালসকলে তেওঁক সিংহাসনচ্যুত কৰিছিল\
-(D) He converted to Buddhism / তেওঁ বৌদ্ধ ধৰ্ম গ্ৰহণ কৰিছিল
-
-**24.** Dharmapala of Kamarupa was the son of:\
-কামৰূপৰ ধৰ্মপাল কাৰ পুত্ৰ আছিল?\
-(A) Harshapala / হৰ্ষপাল\
-(B) Jayapala / জয়পাল\
-(C) Ratnapala / ৰত্নপাল\
-(D) Brahmapala / ব্ৰহ্মপাল
-
-**25.** What was the name of Ratnapala's mother?\
-ৰত্নপালৰ মাতৃৰ নাম কি আছিল?\
-(A) Durlabha / দুৰ্লভা\
-(B) Mangala / মংগলা\
-(C) Kuladevi / কুলদেৱী\
-(D) Dattadevi / দত্তদেৱী
+**25.** Hiuen Tsang recorded the circuit of the Kamarupa country as about:\
+হিউৱেন চাঙৰ বিৱৰণ অনুসৰি কামৰূপ দেশৰ পৰিধি প্ৰায় কিমান আছিল?\
+(A) 1,000 li / ১,০০০ লি\
+(B) 5,000 li / ৫,০০০ লি\
+(C) 50,000 li / ৫০,০০০ লি\
+(D) 10,000 li / ১০,০০০ লি
 
 ---
 
@@ -187,19 +210,19 @@
 
 | Q | Answer / উত্তৰ | Question ID | Q | Answer / উত্তৰ | Question ID |
 | --- | --- | --- | --- | --- | --- |
-| 1 | C | B1-C01-0017 | 14 | C | B1-C02-0025 |
-| 2 | A | B1-C01-0018 | 15 | A | B1-C02-0026 |
-| 3 | B | B1-C01-0019 | 16 | B | B1-C02-0027 |
-| 4 | D | B1-C01-0020 | 17 | D | B1-C02-0052 (new) |
-| 5 | A | B1-C01-0021 | 18 | B | B1-C02-0028 |
-| 6 | C | B1-C01-0022 | 19 | C | B1-C02-0029 |
-| 7 | B | B1-C01-0023 | 20 | B | B1-C02-0053 (new) |
-| 8 | C | B1-C01-0024 | 21 | C | B1-C02-0054 (new) |
-| 9 | B | B1-C02-0020 | 22 | D | B1-C02-0055 (new) |
-| 10 | B | B1-C02-0021 | 23 | B | B1-C02-0056 (new) |
-| 11 | C | B1-C02-0022 | 24 | A | B1-C02-0057 (new) |
-| 12 | A | B1-C02-0023 | 25 | C | B1-C02-0058 (new) |
-| 13 | B | B1-C02-0024 |  |  |  |
+| 1 | B | B1-C01-0001 | 14 | C | B1-C01-0031 |
+| 2 | D | B1-C01-0003 | 15 | B | B1-C01-0034 |
+| 3 | D | B1-C01-0007 | 16 | A | B1-C01-0037 |
+| 4 | B | B1-C01-0012 | 17 | A | B1-C01-0038 |
+| 5 | C | B1-C01-0013 | 18 | A | B1-C01-0042 |
+| 6 | C | B1-C01-0029 | 19 | B | B1-C01-0044 |
+| 7 | B | B1-C01-0032 | 20 | A | B1-C01-0050 |
+| 8 | C | B1-C01-0002 | 21 | A | B1-C01-0053 |
+| 9 | A | B1-C01-0011 | 22 | B | B1-C01-0055 |
+| 10 | A | B1-C01-0014 | 23 | A | B1-C01-0018 |
+| 11 | D | B1-C01-0020 | 24 | A | B1-C01-0040 |
+| 12 | A | B1-C01-0021 | 25 | D | B1-C01-0047 |
+| 13 | B | B1-C01-0023 |  |  |  |
 
-Explanations for questions already in the chapter banks are under the same ID there. **Sources for the new questions:** Q17, Q20, Q21 — find-spot list of Kamarupa inscriptions (Ch 2 ref. T6); Q22–Q25 — Pala dynasty, Ratna Pala and Dharma Pala entries (Ch 2 ref. T7). Q25 rests on one source only and should be confirmed against Barpujari Vol. I before print.\
-অধ্যায়ৰ প্ৰশ্নৰ ভঁৰালত থকা প্ৰশ্নৰ ব্যাখ্যা একে ID ৰ তলত পোৱা যাব।
+Every question in this paper is from the chapter question banks; its explanation is under the same ID there.\
+এই প্ৰশ্নকাকতৰ প্ৰতিটো প্ৰশ্ন অধ্যায়ৰ প্ৰশ্নৰ ভঁৰালৰ পৰা লোৱা হৈছে; ইয়াৰ ব্যাখ্যা তাত একে ID ৰ তলত পোৱা যাব।

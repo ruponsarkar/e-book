@@ -33,8 +33,8 @@
 
 ## 16.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 50 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৫০টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 65 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৬৫টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Earth's movements and the globe / পৃথিৱীৰ গতি আৰু গোলক
 
@@ -638,6 +638,174 @@ Explanation: 23½° N is the Tropic of Cancer and 90° N is the North Pole. [P1]
 ব্যাখ্যা: ২৩½° উত্তৰ কৰ্কটক্ৰান্তি আৰু ৯০° উত্তৰ উত্তৰ মেৰু।\
 *B8-C16-0050 · Latitudes · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
 
+<!-- supplement-2026-12 -->
+### F. More practice / অধিক অনুশীলন
+
+**51.** A leap year has 366 days because the Earth takes about how long to go round the Sun?\
+পৃথিৱীয়ে সূৰ্যৰ চাৰিওফালে এপাক ঘূৰিবলৈ প্ৰায় কিমান সময় লয় বাবে অধিবৰ্ষত ৩৬৬ দিন থাকে?\
+(A) 365 days exactly / ঠিক ৩৬৫ দিন\
+(B) 360 days / ৩৬০ দিন\
+(C) 366 days exactly / ঠিক ৩৬৬ দিন\
+(D) 365¼ days / ৩৬৫¼ দিন\
+**Answer / উত্তৰ: (D) 365¼ days / ৩৬৫¼ দিন**\
+Explanation: The extra quarter-day adds up to one day every four years. [X1]\
+ব্যাখ্যা: অতিৰিক্ত এক-চতুৰ্থাংশ দিন চাৰি বছৰত এদিন হয়।\
+*B8-C16-0051 · Earth's motion · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**52.** The longest line of latitude is the:\
+আটাইতকৈ দীঘল অক্ষাংশ ৰেখা কোনটো?\
+(A) Tropic of Cancer / কৰ্কটক্ৰান্তি\
+(B) Arctic Circle / সুমেৰুবৃত্ত\
+(C) Equator / বিষুৱ ৰেখা\
+(D) Prime Meridian / মূল মধ্যৰেখা\
+**Answer / উত্তৰ: (C) Equator / বিষুৱ ৰেখা**\
+Explanation: Lines of latitude get shorter towards the poles. [X1]\
+ব্যাখ্যা: মেৰুৰ ফালে অক্ষাংশ ৰেখাবোৰ চুটি হৈ যায়।\
+*B8-C16-0052 · Latitude and longitude · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**53.** The Prime Meridian (0° longitude) passes through:\
+মূল মধ্যৰেখা (০° দ্ৰাঘিমা) ক'ৰ মাজেৰে গৈছে?\
+(A) Paris / পেৰিছ\
+(B) Greenwich, near London / লণ্ডনৰ ওচৰৰ গ্ৰীণউইচ\
+(C) New York / নিউয়ৰ্ক\
+(D) Ujjain / উজ্জয়িনী\
+**Answer / উত্তৰ: (B) Greenwich, near London / লণ্ডনৰ ওচৰৰ গ্ৰীণউইচ**\
+Explanation: It was fixed internationally in 1884. [X1]\
+ব্যাখ্যা: ১৮৮৪ চনত আন্তঃৰাষ্ট্ৰীয়ভাৱে ইয়াক নিৰ্ধাৰণ কৰা হয়।\
+*B8-C16-0053 · Latitude and longitude · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**54.** The magnitude of an earthquake is commonly expressed on the:\
+ভূমিকম্পৰ মাত্ৰা সাধাৰণতে কিহত প্ৰকাশ কৰা হয়?\
+(A) Beaufort scale / বিউফ'ৰ্ট স্কেল\
+(B) Celsius scale / চেলছিয়াছ স্কেল\
+(C) Mohs scale / মোহছ স্কেল\
+(D) Richter (or moment magnitude) scale / ৰিখটাৰ (বা মোমেণ্ট মেগনিচুড) স্কেল\
+**Answer / উত্তৰ: (D) Richter (or moment magnitude) scale / ৰিখটাৰ (বা মোমেণ্ট মেগনিচুড) স্কেল**\
+Explanation: The Beaufort scale measures wind speed; the Mohs scale measures hardness of minerals. [X1]\
+ব্যাখ্যা: বিউফ'ৰ্ট স্কেলে বতাহৰ বেগ আৰু মোহছ স্কেলে খনিজৰ কঠিনতা জোখে।\
+*B8-C16-0054 · Earthquakes · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**55.** The point on the Earth's surface directly above where an earthquake begins is the:\
+ভূমিকম্প আৰম্ভ হোৱা ঠাইৰ পোনে পোনে ওপৰত পৃথিৱীৰ পৃষ্ঠৰ বিন্দুটোক কি বোলা হয়?\
+(A) Core / কেন্দ্ৰমণ্ডল\
+(B) Crater / জ্বালামুখ\
+(C) Epicentre / উপকেন্দ্ৰ\
+(D) Fault / চ্যুতি\
+**Answer / উত্তৰ: (C) Epicentre / উপকেন্দ্ৰ**\
+Explanation: Damage is usually greatest near the epicentre. [X1]\
+ব্যাখ্যা: সাধাৰণতে উপকেন্দ্ৰৰ ওচৰত ক্ষতি আটাইতকৈ বেছি হয়।\
+*B8-C16-0055 · Earthquakes · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**56.** Huge sea waves caused mainly by undersea earthquakes are called:\
+মূলতঃ সাগৰৰ তলৰ ভূমিকম্পৰ ফলত হোৱা বিশাল সাগৰীয় ঢৌক কি বোলা হয়?\
+(A) Tides / জোৱাৰ-ভাটা\
+(B) Tsunamis / চুনামী\
+(C) Cyclones / ঘূৰ্ণীবতাহ\
+(D) Currents / সোঁত\
+**Answer / উত্তৰ: (B) Tsunamis / চুনামী**\
+Explanation: The 2004 Indian Ocean tsunami struck coasts from Indonesia to India. [X1]\
+ব্যাখ্যা: ২০০৪ চনৰ ভাৰত মহাসাগৰৰ চুনামীয়ে ইণ্ডোনেছিয়াৰ পৰা ভাৰতলৈকে উপকূলত আঘাত হানিছিল।\
+*B8-C16-0056 · Natural hazards · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**57.** Humidity in the air is measured with a:\
+বায়ুৰ আৰ্দ্ৰতা কিহেৰে জোখা হয়?\
+(A) Hygrometer / হাইগ্ৰ'মিটাৰ\
+(B) Barometer / বেৰ'মিটাৰ\
+(C) Anemometer / এনিম'মিটাৰ\
+(D) Rain gauge / বৰষুণ মাপক\
+**Answer / উত্তৰ: (A) Hygrometer / হাইগ্ৰ'মিটাৰ**\
+Explanation: A barometer measures air pressure and an anemometer wind speed. [X1]\
+ব্যাখ্যা: বেৰ'মিটাৰে বায়ুৰ চাপ আৰু এনিম'মিটাৰে বতাহৰ বেগ জোখে।\
+*B8-C16-0057 · Weather instruments · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**58.** Lines on a map joining places of equal air pressure are called:\
+মানচিত্ৰত সমান বায়ুচাপৰ ঠাইবোৰ সংযোগ কৰা ৰেখাক কি বোলা হয়?\
+(A) Isotherms / সমোষ্ণ ৰেখা\
+(B) Isohyets / সমবৃষ্টি ৰেখা\
+(C) Contours / সমোন্নতি ৰেখা\
+(D) Isobars / সমচাপ ৰেখা (আইছ'বাৰ)\
+**Answer / উত্তৰ: (D) Isobars / সমচাপ ৰেখা (আইছ'বাৰ)**\
+Explanation: Isotherms join equal temperature and isohyets equal rainfall. [X1]\
+ব্যাখ্যা: সমোষ্ণ ৰেখাই সমান উষ্ণতা আৰু সমবৃষ্টি ৰেখাই সমান বৰষুণ সংযোগ কৰে।\
+*B8-C16-0058 · Maps · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**59.** The strong westerly winds of the Southern Hemisphere around 40°S are called the:\
+দক্ষিণ গোলাৰ্ধত প্ৰায় ৪০° দক্ষিণত বোৱা শক্তিশালী পছোৱা বতাহক কি বোলা হয়?\
+(A) Roaring Forties / গৰ্জনশীল চল্লিছা (ৰ'ৰিং ফৰ্টিজ)\
+(B) Trade winds / বাণিজ্য বায়ু\
+(C) Doldrums / নিৰক্ষীয় শান্ত বলয়\
+(D) Monsoons / মৌচুমী বায়ু\
+**Answer / উত্তৰ: (A) Roaring Forties / গৰ্জনশীল চল্লিছা (ৰ'ৰিং ফৰ্টিজ)**\
+Explanation: With little land to slow them, they blow very strongly. [X1]\
+ব্যাখ্যা: গতি কমাবলৈ মাটি কম থকাৰ বাবে ই অতি জোৰেৰে বয়।\
+*B8-C16-0059 · Winds · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**60.** A tropical cyclone over the western Pacific Ocean is called a:\
+পশ্চিম প্ৰশান্ত মহাসাগৰৰ ক্ৰান্তীয় ঘূৰ্ণীবতাহক কি বোলা হয়?\
+(A) Typhoon / টাইফুন\
+(B) Hurricane / হাৰিকেন\
+(C) Tornado / টৰ্নেডো\
+(D) Willy-willy / উইলি-উইলি\
+**Answer / উত্তৰ: (A) Typhoon / টাইফুন**\
+Explanation: Similar storms are called hurricanes over the Atlantic. [X1]\
+ব্যাখ্যা: আটলাণ্টিকত একে ধৰণৰ ধুমুহাক হাৰিকেন বোলা হয়।\
+*B8-C16-0060 · Cyclones · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**61.** The average salinity of ocean water is about:\
+সাগৰৰ পানীৰ গড় লৱণতা প্ৰায় কিমান?\
+(A) 5 parts per thousand / প্ৰতি হাজাৰত ৫ ভাগ\
+(B) 100 parts per thousand / প্ৰতি হাজাৰত ১০০ ভাগ\
+(C) 350 parts per thousand / প্ৰতি হাজাৰত ৩৫০ ভাগ\
+(D) 35 parts per thousand / প্ৰতি হাজাৰত ৩৫ ভাগ\
+**Answer / উত্তৰ: (D) 35 parts per thousand / প্ৰতি হাজাৰত ৩৫ ভাগ**\
+Explanation: That is about 35 grams of salt in a kilogram of seawater. [X1]\
+ব্যাখ্যা: অৰ্থাৎ এক কিলোগ্ৰাম সাগৰৰ পানীত প্ৰায় ৩৫ গ্ৰাম লৱণ।\
+*B8-C16-0061 · Oceans · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**62.** A delta is formed at a river's mouth mainly by:\
+নদীৰ মোহনাত ব-দ্বীপ মূলতঃ কিহৰ দ্বাৰা গঠন হয়?\
+(A) Wind erosion / বতাহৰ ক্ষয়\
+(B) Glacial erosion / হিমবাহৰ ক্ষয়\
+(C) Deposition of sediment / পলস জমা হৈ\
+(D) Volcanic activity / আগ্নেয়গিৰিৰ ক্ৰিয়া\
+**Answer / উত্তৰ: (C) Deposition of sediment / পলস জমা হৈ**\
+Explanation: The Ganga–Brahmaputra delta is the world's largest. [X1]\
+ব্যাখ্যা: গংগা-ব্ৰহ্মপুত্ৰ ব-দ্বীপ পৃথিৱীৰ আটাইতকৈ ডাঙৰ।\
+*B8-C16-0062 · Landforms · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**63.** Crescent-shaped sand dunes in deserts are called:\
+মৰুভূমিৰ অৰ্ধচন্দ্ৰাকাৰ বালিৰ স্তূপক কি বোলা হয়?\
+(A) Moraines / হিমগ্ৰাৱ (মৰেইন)\
+(B) Barchans / বাৰখান\
+(C) Stalagmites / ষ্টেলেগমাইট\
+(D) Meanders / নদীৰ বাক (মিয়েণ্ডাৰ)\
+**Answer / উত্তৰ: (B) Barchans / বাৰখান**\
+Explanation: They form where wind blows mostly from one direction. [X1]\
+ব্যাখ্যা: য'ত বতাহ বেছিভাগ এটা দিশৰ পৰা বয়, তাত এইবোৰ গঠন হয়।\
+*B8-C16-0063 · Landforms · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**64.** The largest island in the world is:\
+পৃথিৱীৰ আটাইতকৈ ডাঙৰ দ্বীপ কোনখন?\
+(A) Greenland / গ্ৰীণলেণ্ড\
+(B) Borneo / বৰ্ণিঅ'\
+(C) Madagascar / মাদাগাস্কাৰ\
+(D) New Guinea / নিউ গিনি\
+**Answer / উত্তৰ: (A) Greenland / গ্ৰীণলেণ্ড**\
+Explanation: Australia is treated as a continent, not an island. [X1]\
+ব্যাখ্যা: অষ্ট্ৰেলিয়াক দ্বীপ নহয়, মহাদেশ হিচাপে গণ্য কৰা হয়।\
+*B8-C16-0064 · World geography · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**65.** The longest river in the world is generally taken to be the:\
+সাধাৰণতে পৃথিৱীৰ আটাইতকৈ দীঘল নদী কোনখনক ধৰা হয়?\
+(A) Nile / নীল\
+(B) Amazon / আমাজন\
+(C) Yangtze / য়াংচী\
+(D) Mississippi / মিছিছিপি\
+**Answer / উত্তৰ: (A) Nile / নীল**\
+Explanation: Some measurements argue that the Amazon is longer, but textbooks list the Nile. [X1]\
+ব্যাখ্যা: কিছুমান জোখ-মাখে আমাজন দীঘল বুলি যুক্তি দিয়ে, কিন্তু পাঠ্যপুথিত নীলক উল্লেখ কৰা হয়।\
+*B8-C16-0065 · World geography · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
 ## 16.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -647,5 +815,6 @@ Explanation: 23½° N is the Tropic of Cancer and 90° N is the North Pole. [P1]
 | P3 | NCERT, *Contemporary India I* (Class IX), chapters "Physical Features of India" and "Climate"; Geological Survey of India on Barren Island | Standard textbook facts; page check before print |
 | P4 | Survey Department, Nepal and the Chinese authorities — joint announcement of Everest's height, 8,848.86 m (8 December 2020) | Widely reported official figure; link to be added before print |
 
-All 50 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | NCERT *The Earth Our Habitat* (Class 6), *Our Environment* (Class 7) and *Fundamentals of Physical Geography* (Class 11) | Checked December 2026 |
+All 65 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

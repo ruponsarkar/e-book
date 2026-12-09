@@ -18,8 +18,8 @@
 
 ## 22.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 16 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (১৬টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 31 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (৩১টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** Find the distance between the points (1, 2) and (4, 6).\
 (১, ২) আৰু (৪, ৬) বিন্দু দুটাৰ মাজৰ দূৰত্ব নিৰ্ণয় কৰা।\
@@ -196,6 +196,174 @@ Solution: (11 − 5)/(4 − 1) = 2.\
 Solution: (-1 − 7)/(2 − -2) = -2.\
 সমাধান: (-১ − ৭)/(২ − -২) = -২।\
 *B12-C22-0016 · Slope · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**17.** Find the distance between the points (2, 3) and (7, 15).\
+(২, ৩) আৰু (৭, ১৫) বিন্দু দুটাৰ মাজৰ দূৰত্ব উলিওৱা।\
+(A) 13 / ১৩\
+(B) 12 / ১২\
+(C) 17 / ১৭\
+(D) 15 / ১৫\
+**Answer / উত্তৰ: (A) 13 / ১৩**\
+Solution: √(5² + 12²) = √169 = 13.\
+সমাধান: √(৫² + ১২²) = √১৬৯ = ১৩।\
+*B12-C22-0017 · Distance formula · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**18.** Find the distance between the points (−3, −1) and (3, 7).\
+(−৩, −১) আৰু (৩, ৭) বিন্দু দুটাৰ মাজৰ দূৰত্ব উলিওৱা।\
+(A) 8 / ৮\
+(B) 14 / ১৪\
+(C) 10 / ১০\
+(D) 6 / ৬\
+**Answer / উত্তৰ: (C) 10 / ১০**\
+Solution: √(6² + 8²) = √100 = 10.\
+সমাধান: √(৬² + ৮²) = √১০০ = ১০।\
+*B12-C22-0018 · Distance formula · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**19.** What is the midpoint of the line segment joining (−4, 6) and (8, 2)?\
+(−৪, ৬) আৰু (৮, ২) সংযোগী ৰেখাখণ্ডৰ মধ্যবিন্দু কি?\
+(A) (6, 2) / (৬, ২)\
+(B) (2, 4) / (২, ৪)\
+(C) (4, 8) / (৪, ৮)\
+(D) (2, −4) / (২, −৪)\
+**Answer / উত্তৰ: (B) (2, 4) / (২, ৪)**\
+Solution: ((−4 + 8)/2, (6 + 2)/2) = (2, 4).\
+সমাধান: ((−৪ + ৮)/২, (৬ + ২)/২) = (২, ৪)।\
+*B12-C22-0019 · Midpoint · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**20.** Find the point that divides the segment from (2, 1) to (8, 7) internally in the ratio 2 : 1.\
+(২, ১)ৰ পৰা (৮, ৭)লৈ ৰেখাখণ্ডক ২ : ১ অনুপাতত অন্তঃবিভাজন কৰা বিন্দুটো উলিওৱা।\
+(A) (4, 3) / (৪, ৩)\
+(B) (5, 4) / (৫, ৪)\
+(C) (6, 3) / (৬, ৩)\
+(D) (6, 5) / (৬, ৫)\
+**Answer / উত্তৰ: (D) (6, 5) / (৬, ৫)**\
+Solution: ((2 × 8 + 1 × 2)/3, (2 × 7 + 1 × 1)/3) = (6, 5).\
+সমাধান: ((২ × ৮ + ১ × ২)/৩, (২ × ৭ + ১ × ১)/৩) = (৬, ৫)।\
+*B12-C22-0020 · Section formula · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**21.** What is the slope of the line through (−1, 4) and (3, −4)?\
+(−১, ৪) আৰু (৩, −৪)ৰ মাজেৰে যোৱা ৰেখাৰ নতি কিমান?\
+(A) -2 / -২\
+(B) 2 / ২\
+(C) −1/2 / −১/২\
+(D) 1/2 / ১/২\
+**Answer / উত্তৰ: (A) -2 / -২**\
+Solution: (−4 − 4)/(3 − (−1)) = −8/4 = −2.\
+সমাধান: (−৪ − ৪)/(৩ − (−১)) = −৮/৪ = −২।\
+*B12-C22-0021 · Slope · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**22.** In which quadrant does the point (4, −7) lie?\
+(৪, −৭) বিন্দুটো কোনটো চোকত থাকে?\
+(A) First / প্ৰথম\
+(B) Second / দ্বিতীয়\
+(C) Third / তৃতীয়\
+(D) Fourth / চতুৰ্থ\
+**Answer / উত্তৰ: (D) Fourth / চতুৰ্থ**\
+Solution: x is positive and y is negative: fourth quadrant.\
+সমাধান: x ধনাত্মক আৰু y ঋণাত্মক: চতুৰ্থ চোক।\
+*B12-C22-0022 · Quadrants · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**23.** Find the area of the triangle with vertices (1, 1), (5, 1) and (3, 6).\
+(১, ১), (৫, ১) আৰু (৩, ৬) শীৰ্ষবিন্দু থকা ত্ৰিভুজৰ কালি উলিওৱা।\
+(A) 20 sq units / ২০ sq units\
+(B) 12 sq units / ১২ sq units\
+(C) 10 sq units / ১০ sq units\
+(D) 15 sq units / ১৫ sq units\
+**Answer / উত্তৰ: (C) 10 sq units / ১০ sq units**\
+Solution: Base = 4 (along y = 1), height = 5; area = ½ × 4 × 5 = 10.\
+সমাধান: ভূমি = ৪ (y = ১ ৰেখাত), উচ্চতা = ৫; কালি = ½ × ৪ × ৫ = ১০।\
+*B12-C22-0023 · Area of triangle · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**24.** What is the x-intercept of the line 3x − 4y = 12?\
+৩x − ৪y = ১২ ৰেখাৰ x-অন্তঃখণ্ড কিমান?\
+(A) -3 / -৩\
+(B) 3 / ৩\
+(C) 4 / ৪\
+(D) 12 / ১২\
+**Answer / উত্তৰ: (C) 4 / ৪**\
+Solution: Put y = 0: 3x = 12, so x = 4.\
+সমাধান: y = ০ বহুৱাই: ৩x = ১২, গতিকে x = ৪।\
+*B12-C22-0024 · Intercepts · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** What is the slope of a line perpendicular to y = 2x + 1?\
+y = ২x + ১ৰ লম্ব ৰেখাৰ নতি কিমান?\
+(A) 2 / ২\
+(B) −1/2 / −১/২\
+(C) -2 / -২\
+(D) 1/2 / ১/২\
+**Answer / উত্তৰ: (B) −1/2 / −১/২**\
+Solution: Perpendicular slopes multiply to −1: −1/2.\
+সমাধান: লম্ব ৰেখাৰ নতিৰ পূৰণফল −১: −১/২।\
+*B12-C22-0025 · Slope · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**26.** What is the distance of the point (−8, 6) from the origin?\
+(−৮, ৬) বিন্দুটোৰ মূলবিন্দুৰ পৰা দূৰত্ব কিমান?\
+(A) 14 / ১৪\
+(B) 2 / ২\
+(C) 10 / ১০\
+(D) 100 / ১০০\
+**Answer / উত্তৰ: (C) 10 / ১০**\
+Solution: √(64 + 36) = 10.\
+সমাধান: √(৬৪ + ৩৬) = ১০।\
+*B12-C22-0026 · Distance formula · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**27.** If the points (2, 3), (4, k) and (6, 11) lie on a straight line, find k.\
+(২, ৩), (৪, k) আৰু (৬, ১১) বিন্দু তিনিটা এডাল সৰল ৰেখাত থাকিলে k উলিওৱা।\
+(A) 7 / ৭\
+(B) 5 / ৫\
+(C) 6 / ৬\
+(D) 8 / ৮\
+**Answer / উত্তৰ: (A) 7 / ৭**\
+Solution: (4, k) is the midpoint of the other two: k = (3 + 11)/2 = 7.\
+সমাধান: (৪, k) আন দুটাৰ মধ্যবিন্দু: k = (৩ + ১১)/২ = ৭।\
+*B12-C22-0027 · Collinearity · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** What is the equation of the line with slope 3 and y-intercept −2?\
+নতি ৩ আৰু y-অন্তঃখণ্ড −২ থকা ৰেখাৰ সমীকৰণ কি?\
+(A) y = −2x + 3 / y = −২x + ৩\
+(B) y = 3x − 2 / y = ৩x − ২\
+(C) y = 3x + 2 / y = ৩x + ২\
+(D) y = 2x − 3 / y = ২x − ৩\
+**Answer / উত্তৰ: (B) y = 3x − 2 / y = ৩x − ২**\
+Solution: y = mx + c with m = 3 and c = −2.\
+সমাধান: y = mx + c, য'ত m = ৩ আৰু c = −২।\
+*B12-C22-0028 · Equation of a line · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**29.** What is the centroid of the triangle with vertices (1, 2), (3, 5) and (5, 8)?\
+(১, ২), (৩, ৫) আৰু (৫, ৮) শীৰ্ষবিন্দু থকা ত্ৰিভুজৰ ভৰকেন্দ্ৰ কি?\
+(A) (3, 5) / (৩, ৫)\
+(B) (9, 15) / (৯, ১৫)\
+(C) (3, 4) / (৩, ৪)\
+(D) (4, 5) / (৪, ৫)\
+**Answer / উত্তৰ: (A) (3, 5) / (৩, ৫)**\
+Solution: ((1 + 3 + 5)/3, (2 + 5 + 8)/3) = (3, 5).\
+সমাধান: ((১ + ৩ + ৫)/৩, (২ + ৫ + ৮)/৩) = (৩, ৫)।\
+*B12-C22-0029 · Centroid · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**30.** Find the point on the x-axis that is equidistant from (2, 3) and (6, 1).\
+(২, ৩) আৰু (৬, ১)ৰ পৰা সমদূৰৱৰ্তী x-অক্ষৰ বিন্দুটো উলিওৱা।\
+(A) (4, 0) / (৪, ০)\
+(B) (3, 0) / (৩, ০)\
+(C) (2, 0) / (২, ০)\
+(D) (0, 3) / (০, ৩)\
+**Answer / উত্তৰ: (B) (3, 0) / (৩, ০)**\
+Solution: (x − 2)² + 9 = (x − 6)² + 1 gives 8x = 24, so x = 3.\
+সমাধান: (x − ২)² + ৯ = (x − ৬)² + ১ ৰ পৰা ৮x = ২৪, গতিকে x = ৩।\
+*B12-C22-0030 · Distance formula · Hard · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**31.** What is the slope of the line 4x + 2y = 9?\
+৪x + ২y = ৯ ৰেখাৰ নতি কিমান?\
+(A) 2 / ২\
+(B) −1/2 / −১/২\
+(C) 4 / ৪\
+(D) -2 / -২\
+**Answer / উত্তৰ: (D) -2 / -২**\
+Solution: y = −2x + 9/2, so the slope is −2.\
+সমাধান: y = −২x + ৯/২, গতিকে নতি −২।\
+*B12-C22-0031 · Slope · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
 ## 22.3 References and verification status / উৎস আৰু সত্যাপন
 

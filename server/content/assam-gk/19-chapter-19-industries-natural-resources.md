@@ -21,8 +21,8 @@
 
 ## 19.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 9 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৯টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 24 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২৪টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Oil and gas / তেল আৰু গেছ
 
@@ -127,6 +127,174 @@ Explanation: It is built by NHPC; the Kopili project is at Umrangso in Dima Hasa
 ব্যাখ্যা: এনএইচপিচিয়ে নিৰ্মাণ কৰা; কপিলী প্ৰকল্প ডিমা হাছাওৰ উমৰাংছুত।\
 *B1-C19-0009 · Power · Hard · ADRE-III, APSI*
 
+<!-- supplement-2026-12 -->
+### C. B. More practice / অধিক অনুশীলন
+
+**10.** The headquarters of Oil India Limited is at:\
+অইল ইণ্ডিয়া লিমিটেডৰ মুখ্য কাৰ্যালয় ক'ত?\
+(A) Digboi / ডিগবৈ\
+(B) Duliajan / দুলীয়াজান\
+(C) Nazira / নাজিৰা\
+(D) Numaligarh / নুমলীগড়\
+**Answer / উত্তৰ: (B) Duliajan / দুলীয়াজান**\
+Explanation: Oil India, formed in 1959, is headquartered at Duliajan in Dibrugarh district. [X1]\
+ব্যাখ্যা: ১৯৫৯ চনত গঠিত অইল ইণ্ডিয়াৰ মুখ্য কাৰ্যালয় ডিব্ৰুগড় জিলাৰ দুলীয়াজানত।\
+*B1-C19-0010 · Petroleum · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**11.** ONGC's Assam Asset is headquartered at:\
+অ.এন.জি.চি.ৰ অসম এছেটৰ মুখ্য কাৰ্যালয় ক'ত?\
+(A) Duliajan, Dibrugarh district / দুলীয়াজান, ডিব্ৰুগড় জিলা\
+(B) Noonmati, Guwahati / নুনমাটি, গুৱাহাটী\
+(C) Lakwa, Charaideo district / লাকুৱা, চৰাইদেউ জিলা\
+(D) Nazira, Sivasagar district / নাজিৰা, শিৱসাগৰ জিলা\
+**Answer / উত্তৰ: (D) Nazira, Sivasagar district / নাজিৰা, শিৱসাগৰ জিলা**\
+Explanation: ONGC runs its Assam oil and gas operations from Nazira. [X1]\
+ব্যাখ্যা: অ.এন.জি.চি.য়ে নাজিৰাৰ পৰা অসমৰ তেল আৰু গেছৰ কাম-কাজ চলায়।\
+*B1-C19-0011 · Petroleum · Moderate · ADRE-III, APC, APSI*
+
+**12.** The Guwahati (Noonmati) refinery, India's first public-sector refinery, was commissioned in:\
+ভাৰতৰ প্ৰথম ৰাজহুৱা খণ্ডৰ শোধনাগাৰ গুৱাহাটী (নুনমাটি) শোধনাগাৰ কেতিয়া চালু হয়?\
+(A) 1901 / ১৯০১\
+(B) 1962 / ১৯৬২\
+(C) 1979 / ১৯৭৯\
+(D) 1999 / ১৯৯৯\
+**Answer / উত্তৰ: (B) 1962 / ১৯৬২**\
+Explanation: It was built after the refinery movement and was inaugurated in January 1962. [X1]\
+ব্যাখ্যা: শোধনাগাৰ আন্দোলনৰ পিছত ইয়াক নিৰ্মাণ কৰা হয় আৰু ১৯৬২ চনৰ জানুৱাৰীত উদ্বোধন কৰা হয়।\
+*B1-C19-0012 · Refineries · Moderate · ADRE-III, APC, APSI*
+
+**13.** The Bongaigaon refinery, now part of Indian Oil, was commissioned in:\
+এতিয়া ইণ্ডিয়ান অইলৰ অংশ বঙাইগাঁও শোধনাগাৰ কেতিয়া চালু হয়?\
+(A) 1979 / ১৯৭৯\
+(B) 1962 / ১৯৬২\
+(C) 1999 / ১৯৯৯\
+(D) 1953 / ১৯৫৩\
+**Answer / উত্তৰ: (A) 1979 / ১৯৭৯**\
+Explanation: Bongaigaon Refinery and Petrochemicals Ltd began in 1979 and merged with IOC in 2009. [X1]\
+ব্যাখ্যা: বঙাইগাঁও ৰিফাইনাৰী এণ্ড পেট্ৰ'কেমিকেলছ লিমিটেড ১৯৭৯ চনত আৰম্ভ হয় আৰু ২০০৯ চনত আই.অ'.চি.ৰ সৈতে একত্ৰিত হয়।\
+*B1-C19-0013 · Refineries · Moderate · ADRE-III, APC, APSI*
+
+**14.** The Numaligarh refinery began production in:\
+নুমলীগড় শোধনাগাৰে কেতিয়া উৎপাদন আৰম্ভ কৰে?\
+(A) 1985 / ১৯৮৫\
+(B) 1962 / ১৯৬২\
+(C) 2010 / ২০১০\
+(D) 1999 / ১৯৯৯\
+**Answer / উত্তৰ: (D) 1999 / ১৯৯৯**\
+Explanation: Promised in the Assam Accord (1985), it was commissioned in 1999 and is being expanded from 3 to 9 million tonnes a year. [X1]\
+ব্যাখ্যা: অসম চুক্তিত (১৯৮৫) প্ৰতিশ্ৰুতি দিয়া এই শোধনাগাৰ ১৯৯৯ চনত চালু হয়; ইয়াৰ ক্ষমতা বছৰি ৩ৰ পৰা ৯ নিযুত টনলৈ বৃদ্ধি কৰা হৈছে।\
+*B1-C19-0014 · Refineries · Moderate · ADRE-III, APC, APSI*
+
+**15.** The first oil well in India was drilled in 1867 at:\
+১৮৬৭ চনত ভাৰতৰ প্ৰথম তেলকূপ ক'ত খন্দা হৈছিল?\
+(A) Nahorpung near Makum, Assam / অসমৰ মাকুমৰ ওচৰৰ নাহৰপুং\
+(B) Digboi / ডিগবৈ\
+(C) Bombay High / বম্বে হাই\
+(D) Ankleshwar / অংকলেশ্বৰ\
+**Answer / উত্তৰ: (A) Nahorpung near Makum, Assam / অসমৰ মাকুমৰ ওচৰৰ নাহৰপুং**\
+Explanation: Goodenough of McKillop, Stewart and Co. drilled near Makum in 1867, before oil was struck at Digboi (1889). [X1]\
+ব্যাখ্যা: মেকিলপ, ষ্টুৱাৰ্ট এণ্ড কোম্পানীৰ গুডেনাফে ১৮৬৭ চনত মাকুমৰ ওচৰত কূপ খান্দিছিল; ডিগবৈত তেল ওলায় ১৮৮৯ চনত।\
+*B1-C19-0015 · Petroleum · Hard · ADRE-III, APSI*
+
+**16.** According to a popular story, the name Digboi comes from:\
+এটা জনপ্ৰিয় কাহিনী মতে ডিগবৈ নামটো কিহৰ পৰা আহিছে?\
+(A) A Tai word for "river" / "নদী"ৰ টাই শব্দ\
+(B) An Ahom officer named Digbor / ডিগবৰ নামৰ এজন আহোম বিষয়া\
+(C) The call "Dig, boy, dig!" when oil was found / তেল পোৱাৰ সময়ত দিয়া চিঞৰ "ডিগ, বয়, ডিগ!"\
+(D) A local hill / এটা স্থানীয় পাহাৰ\
+**Answer / উত্তৰ: (C) The call "Dig, boy, dig!" when oil was found / তেল পোৱাৰ সময়ত দিয়া চিঞৰ "ডিগ, বয়, ডিগ!"**\
+Explanation: The story says an engineer shouted "Dig, boy, dig" on seeing oil; historians treat it as folklore. [X1]\
+ব্যাখ্যা: কাহিনী মতে তেল দেখি এজন অভিযন্তাই "ডিগ, বয়, ডিগ" বুলি চিঞৰিছিল; ইতিহাসবিদে ইয়াক লোককথা বুলিহে ধৰে।\
+*B1-C19-0016 · Petroleum · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**17.** Coal mined in the Makum–Ledo area of Assam is mostly:\
+অসমৰ মাকুম-লিডু অঞ্চলত খন্দা কয়লা বেছিভাগেই কেনেকুৱা?\
+(A) Tertiary coal with a high sulphur content / উচ্চ গন্ধকযুক্ত টাৰ্চিয়াৰী কয়লা\
+(B) Gondwana coal with low ash / কম ছাইৰ গণ্ডোৱানা কয়লা\
+(C) Anthracite of very high quality / অতি উন্নত মানৰ এন্থ্ৰাছাইট\
+(D) Peat / পিট\
+**Answer / উত্তৰ: (A) Tertiary coal with a high sulphur content / উচ্চ গন্ধকযুক্ত টাৰ্চিয়াৰী কয়লা**\
+Explanation: North-eastern coal is younger Tertiary coal; it burns well but has high sulphur. [X1]\
+ব্যাখ্যা: উত্তৰ-পূবৰ কয়লা নবীন টাৰ্চিয়াৰী কয়লা; ই ভালদৰে জ্বলে কিন্তু ইয়াত গন্ধক বেছি।\
+*B1-C19-0017 · Minerals · Moderate · ADRE-III, APC, APSI*
+
+**18.** The Bokajan cement factory of the Cement Corporation of India is in:\
+চিমেণ্ট কৰ্পোৰেচন অৱ ইণ্ডিয়াৰ বকাজান চিমেণ্ট কাৰখানা ক'ত অৱস্থিত?\
+(A) Dima Hasao / ডিমা হাছাও\
+(B) Goalpara / গোৱালপাৰা\
+(C) Karbi Anglong / কাৰ্বি আংলং\
+(D) Tinsukia / তিনিচুকীয়া\
+**Answer / উত্তৰ: (C) Karbi Anglong / কাৰ্বি আংলং**\
+Explanation: It uses limestone deposits of the Karbi Anglong hills. [X1]\
+ব্যাখ্যা: ই কাৰ্বি আংলং পাহাৰৰ চূণশিলৰ ভাণ্ডাৰ ব্যৱহাৰ কৰে।\
+*B1-C19-0018 · Minerals · Moderate · ADRE-III, APC, APSI*
+
+**19.** The NTPC Bongaigaon thermal power station is located at:\
+এন.টি.পি.চি.ৰ বঙাইগাঁও তাপবিদ্যুৎ কেন্দ্ৰ ক'ত অৱস্থিত?\
+(A) Namrup, Dibrugarh district / নামৰূপ, ডিব্ৰুগড় জিলা\
+(B) Salakati, Kokrajhar district / চালাকাটি, কোকৰাঝাৰ জিলা\
+(C) Jagiroad, Morigaon district / জাগীৰোড, মৰিগাঁও জিলা\
+(D) Lakwa, Sivasagar district / লাকুৱা, শিৱসাগৰ জিলা\
+**Answer / উত্তৰ: (B) Salakati, Kokrajhar district / চালাকাটি, কোকৰাঝাৰ জিলা**\
+Explanation: The coal-based plant at Salakati has three units of 250 MW each. [X1]\
+ব্যাখ্যা: চালাকাটিৰ কয়লা-ভিত্তিক কেন্দ্ৰটোত ২৫০ মেগাৱাটৰ তিনিটা গোট আছে।\
+*B1-C19-0019 · Power · Hard · ADRE-III, APSI*
+
+**20.** The Kopili hydroelectric project of NEEPCO is in:\
+নিপকোৰ কপিলী জলবিদ্যুৎ প্ৰকল্প ক'ত অৱস্থিত?\
+(A) Sonitpur district / শোণিতপুৰ জিলা\
+(B) Bajali district / বজালী জিলা\
+(C) Dima Hasao district (Umrangso) / ডিমা হাছাও জিলা (উমৰাংছ')\
+(D) Majuli district / মাজুলী জিলা\
+**Answer / উত্তৰ: (C) Dima Hasao district (Umrangso) / ডিমা হাছাও জিলা (উমৰাংছ')**\
+Explanation: The Kopili project near Umrangso uses the Kopili river flowing from the Meghalaya plateau. [X1]\
+ব্যাখ্যা: উমৰাংছ'ৰ ওচৰৰ কপিলী প্ৰকল্পই মেঘালয় মালভূমিৰ পৰা বৈ অহা কপিলী নদী ব্যৱহাৰ কৰে।\
+*B1-C19-0020 · Power · Moderate · ADRE-III, APC, APSI*
+
+**21.** Assam's largest organised industry, employing lakhs of workers, is the:\
+লাখ লাখ শ্ৰমিক নিয়োজিত অসমৰ আটাইতকৈ ডাঙৰ সংগঠিত উদ্যোগ কোনটো?\
+(A) Tea industry / চাহ উদ্যোগ\
+(B) Paper industry / কাগজ উদ্যোগ\
+(C) Jute industry / মৰাপাট উদ্যোগ\
+(D) Cement industry / চিমেণ্ট উদ্যোগ\
+**Answer / উত্তৰ: (A) Tea industry / চাহ উদ্যোগ**\
+Explanation: Tea gardens employ the largest organised workforce in the state. [X1]\
+ব্যাখ্যা: চাহ বাগিচাসমূহত ৰাজ্যৰ আটাইতকৈ ডাঙৰ সংগঠিত শ্ৰমশক্তি নিয়োজিত।\
+*B1-C19-0021 · Industries · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**22.** The total investment in Tata's semiconductor assembly and test unit at Jagiroad is about:\
+জাগীৰোডত টাটাৰ ছেমিকণ্ডাক্টৰ এছেম্বলী আৰু পৰীক্ষণ গোটত মুঠ বিনিয়োগ প্ৰায় কিমান?\
+(A) ₹2,700 crore / ₹২,৭০০ কোটি\
+(B) ₹2,70,000 crore / ₹২,৭০,০০০ কোটি\
+(C) ₹27,000 crore / ₹২৭,০০০ কোটি\
+(D) ₹700 crore / ₹৭০০ কোটি\
+**Answer / উত্তৰ: (C) ₹27,000 crore / ₹২৭,০০০ কোটি**\
+Explanation: The unit, approved in 2024, is one of the largest private investments in the North-East. [X1]\
+ব্যাখ্যা: ২০২৪ চনত অনুমোদিত এই গোট উত্তৰ-পূবৰ অন্যতম বৃহৎ ব্যক্তিগত বিনিয়োগ।\
+*B1-C19-0022 · New industries · Hard · ADRE-III, APSI*
+
+**23.** Assam Gas Company Limited, a state public-sector company, is headquartered at:\
+ৰাজ্যিক ৰাজহুৱা খণ্ডৰ প্ৰতিষ্ঠান আছাম গেছ কোম্পানী লিমিটেডৰ মুখ্য কাৰ্যালয় ক'ত?\
+(A) Guwahati / গুৱাহাটী\
+(B) Duliajan / দুলীয়াজান\
+(C) Silchar / শিলচৰ\
+(D) Tezpur / তেজপুৰ\
+**Answer / উত্তৰ: (B) Duliajan / দুলীয়াজান**\
+Explanation: Formed in 1962, it supplies natural gas by pipeline to industries and homes in Upper Assam. [X1]\
+ব্যাখ্যা: ১৯৬২ চনত গঠিত এই কোম্পানীয়ে পাইপলাইনেৰে উজনি অসমৰ উদ্যোগ আৰু ঘৰলৈ প্ৰাকৃতিক গেছ যোগান ধৰে।\
+*B1-C19-0023 · Petroleum · Hard · ADRE-III, APSI*
+
+**24.** Which of these is a petroleum product that the Numaligarh refinery has added in its expansion and green projects?\
+নুমলীগড় শোধনাগাৰে সম্প্ৰসাৰণ আৰু সেউজ প্ৰকল্পত কোনটো সামগ্ৰী যোগ কৰিছে?\
+(A) Uranium fuel rods / ইউৰেনিয়াম ইন্ধন দণ্ড\
+(B) Coal briquettes / কয়লাৰ ইটা\
+(C) Jet engines / জেট ইঞ্জিন\
+(D) Bio-ethanol from bamboo / বাঁহৰ পৰা জৈৱ-ইথানল\
+**Answer / উত্তৰ: (D) Bio-ethanol from bamboo / বাঁহৰ পৰা জৈৱ-ইথানল**\
+Explanation: Assam Bio-Ethanol, a joint venture led by NRL at Numaligarh, makes ethanol from bamboo. [X1]\
+ব্যাখ্যা: নুমলীগড়ত এন.আৰ.এল.ৰ নেতৃত্বাধীন যুটীয়া উদ্যোগ আছাম বায়'-ইথানলে বাঁহৰ পৰা ইথানল উৎপাদন কৰে।\
+*B1-C19-0024 · New industries · Moderate · ADRE-III, APC, APSI*
+
 ## 19.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -134,5 +302,6 @@ Explanation: It is built by NHPC; the Kopili project is at Umrangso in Dima Hasa
 | A1 | Oil India Ltd; Indian Oil Corporation (Digboi, Guwahati, Bongaigaon refineries); Numaligarh Refinery Ltd; BCPL; BVFCL; NHPC; *Economic Survey, Assam* | Standard reference facts; page check before print |
 | A2 | Ministry of Electronics and IT and Tata Electronics (Jagiroad unit); Government of Assam, Advantage Assam 2.0 (25–26 Feb 2025) | Checked online, 18 Nov 2026 |
 
-All 9 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | Oil India Ltd, ONGC, Indian Oil (Guwahati and Bongaigaon refineries), Numaligarh Refinery Ltd, NTPC Bongaigaon — company histories; Government of Assam, Industries and Commerce Department | Checked December 2026 |
+All 24 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

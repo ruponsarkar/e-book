@@ -32,8 +32,8 @@
 
 ## 3.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and the rule it tests follow each question. All 40 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সংশ্লিষ্ট নিয়ম দিয়া হৈছে। আটাইকেইটা (৪০টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন। প্ৰশ্ন আৰু বিকল্প পৰীক্ষাৰ দৰে ইংৰাজীত ৰখা হৈছে।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and the rule it tests follow each question. All 55 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সংশ্লিষ্ট নিয়ম দিয়া হৈছে। আটাইকেইটা (৫৫টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন। প্ৰশ্ন আৰু বিকল্প পৰীক্ষাৰ দৰে ইংৰাজীত ৰখা হৈছে।
 
 **1.** Choose the correct option to fill in the blank: **She ___ to school every day.**\
 খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
@@ -473,6 +473,174 @@ Explanation: Rule: 'Is' helps the main verb 'singing' form the present continuou
 ব্যাখ্যা: নিয়ম: 'Is'-এ মূল ক্ৰিয়া 'singing'-ক চলিত বৰ্তমান কাল গঠনত সহায় কৰে; ই সহায়ক ক্ৰিয়া।\
 *B11-C03-0040 · Kinds of verbs · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**41.** Choose the correct option to fill in the blank: **By next year, she ___ her degree.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) completes\
+(B) has completed\
+(C) will have completed\
+(D) completed\
+**Answer / উত্তৰ: (C) will have completed**\
+Explanation: Rule: 'By + a future time' calls for the future perfect: will have + past participle.\
+ব্যাখ্যা: নিয়ম: 'By + ভৱিষ্যতৰ সময়'ৰ সৈতে পুৰা ভৱিষ্যৎ (will have + past participle) বহে।\
+*B11-C03-0041 · Tenses · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**42.** Choose the correct option to fill in the blank: **While I ___ to the market, I met an old friend.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) am going\
+(B) go\
+(C) was going\
+(D) have gone\
+**Answer / উত্তৰ: (C) was going**\
+Explanation: Rule: A longer action in progress in the past, interrupted by a short one, takes the past continuous.\
+ব্যাখ্যা: নিয়ম: অতীতত চলি থকা দীঘলীয়া কামৰ মাজত চুটি কাম ঘটিলে দীঘলীয়াটোত অতীত চলিত কাল বহে।\
+*B11-C03-0042 · Tenses · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**43.** Choose the correct option to fill in the blank: **They ___ in Tezpur for five years before they moved to Guwahati.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) have lived\
+(B) live\
+(C) will live\
+(D) had lived\
+**Answer / উত্তৰ: (D) had lived**\
+Explanation: Rule: Of two past actions, the earlier one takes the past perfect.\
+ব্যাখ্যা: নিয়ম: অতীতৰ দুটা কামৰ আগৰটোত পুৰা অতীত কাল বহে।\
+*B11-C03-0043 · Tenses · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**44.** Choose the correct option to fill in the blank: **The earth ___ round the sun.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) moves\
+(B) moved\
+(C) is moved\
+(D) has moving\
+**Answer / উত্তৰ: (A) moves**\
+Explanation: Rule: Universal truths take the simple present.\
+ব্যাখ্যা: নিয়ম: চিৰন্তন সত্যত সাধাৰণ বৰ্তমান কাল বহে।\
+*B11-C03-0044 · Tenses · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**45.** Choose the correct option to fill in the blank: **Next month, we ___ in this office for ten years.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) are working\
+(B) had been working\
+(C) worked\
+(D) will have been working\
+**Answer / উত্তৰ: (D) will have been working**\
+Explanation: Rule: An action continuing up to a future point, with its duration given, takes the future perfect continuous.\
+ব্যাখ্যা: নিয়ম: ভৱিষ্যতৰ কোনো সময়লৈকে চলি থকা কামৰ সময়সীমা দিলে পুৰা ঘটমান ভৱিষ্যৎ কাল বহে।\
+*B11-C03-0045 · Tenses · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**46.** Choose the correct verb form: **Past participle of 'shake':**\
+ক্ৰিয়াৰ শুদ্ধ ৰূপটো বাছি উলিওৱা:\
+(A) shaken\
+(B) shook\
+(C) shaked\
+(D) shooken\
+**Answer / উত্তৰ: (A) shaken**\
+Explanation: Rule: shake – shook – shaken.\
+ব্যাখ্যা: নিয়ম: shake – shook – shaken।\
+*B11-C03-0046 · Verb forms · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**47.** Choose the correct verb form: **Past tense of 'lay' (meaning 'to put down'):**\
+ক্ৰিয়াৰ শুদ্ধ ৰূপটো বাছি উলিওৱা:\
+(A) lay\
+(B) laid\
+(C) lain\
+(D) layed\
+**Answer / উত্তৰ: (B) laid**\
+Explanation: Rule: lay – laid – laid (to put something down). Do not confuse it with 'lie', whose past tense is 'lay'.\
+ব্যাখ্যা: নিয়ম: lay – laid – laid (কিবা থোৱা)। 'Lie'ৰ সৈতে খেলিমেলি নকৰিব, যাৰ অতীত ৰূপ 'lay'।\
+*B11-C03-0047 · Verb forms · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**48.** Choose the correct verb form: **Past participle of 'freeze':**\
+ক্ৰিয়াৰ শুদ্ধ ৰূপটো বাছি উলিওৱা:\
+(A) froze\
+(B) freezed\
+(C) frozed\
+(D) frozen\
+**Answer / উত্তৰ: (D) frozen**\
+Explanation: Rule: freeze – froze – frozen.\
+ব্যাখ্যা: নিয়ম: freeze – froze – frozen।\
+*B11-C03-0048 · Verb forms · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**49.** Choose the correct verb form: **Past tense of 'bind':**\
+ক্ৰিয়াৰ শুদ্ধ ৰূপটো বাছি উলিওৱা:\
+(A) binded\
+(B) bound\
+(C) bond\
+(D) bounded\
+**Answer / উত্তৰ: (B) bound**\
+Explanation: Rule: bind – bound – bound.\
+ব্যাখ্যা: নিয়ম: bind – bound – bound।\
+*B11-C03-0049 · Verb forms · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**50.** Choose the correct verb form: **Past participle of 'tear':**\
+ক্ৰিয়াৰ শুদ্ধ ৰূপটো বাছি উলিওৱা:\
+(A) tore\
+(B) teared\
+(C) tear\
+(D) torn\
+**Answer / উত্তৰ: (D) torn**\
+Explanation: Rule: tear – tore – torn.\
+ব্যাখ্যা: নিয়ম: tear – tore – torn।\
+*B11-C03-0050 · Verb forms · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**51.** Identify the tense of the sentence: **The bus leaves at 6 p.m. tomorrow.**\
+বাক্যটোৰ কাল চিনাক্ত কৰা:\
+(A) Simple future\
+(B) Simple present\
+(C) Present continuous\
+(D) Future continuous\
+**Answer / উত্তৰ: (B) Simple present**\
+Explanation: Rule: The simple present is used for fixed timetables, even when they refer to the future.\
+ব্যাখ্যা: নিয়ম: নিৰ্দিষ্ট সময়সূচীৰ বাবে ভৱিষ্যতৰ কথা হ'লেও সাধাৰণ বৰ্তমান কাল ব্যৱহাৰ হয়।\
+*B11-C03-0051 · Tenses · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**52.** Identify the tense of the sentence: **She had been working there for years.**\
+বাক্যটোৰ কাল চিনাক্ত কৰা:\
+(A) Past perfect\
+(B) Past perfect continuous\
+(C) Present perfect continuous\
+(D) Past continuous\
+**Answer / উত্তৰ: (B) Past perfect continuous**\
+Explanation: Rule: had been + -ing form = past perfect continuous.\
+ব্যাখ্যা: নিয়ম: had been + -ing ৰূপ = পুৰা ঘটমান অতীত।\
+*B11-C03-0052 · Tenses · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**53.** Identify the tense of the sentence: **They will be playing at noon.**\
+বাক্যটোৰ কাল চিনাক্ত কৰা:\
+(A) Future continuous\
+(B) Future perfect\
+(C) Simple future\
+(D) Present continuous\
+**Answer / উত্তৰ: (A) Future continuous**\
+Explanation: Rule: will be + -ing form = future continuous.\
+ব্যাখ্যা: নিয়ম: will be + -ing ৰূপ = ঘটমান ভৱিষ্যৎ।\
+*B11-C03-0053 · Tenses · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**54.** Choose the grammatically correct sentence:\
+ব্যাকৰণগতভাৱে শুদ্ধ বাক্যটো বাছি উলিওৱা:\
+(A) He has been working here since 2019.\
+(B) He is working here since 2019.\
+(C) He works here since 2019.\
+(D) He was working here since 2019.\
+**Answer / উত্তৰ: (A) He has been working here since 2019.**\
+Explanation: Rule: An action that began in the past and is still going on, with 'since' or 'for', takes the present perfect (continuous).\
+ব্যাখ্যা: নিয়ম: অতীতত আৰম্ভ হৈ এতিয়াও চলি থকা কামত 'since' বা 'for' থাকিলে পুৰা (ঘটমান) বৰ্তমান কাল বহে।\
+*B11-C03-0054 · Tenses · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**55.** In the sentence 'She wrote a letter', the verb 'wrote' is:\
+'She wrote a letter' বাক্যত 'wrote' ক্ৰিয়াটো কি?\
+(A) Intransitive\
+(B) Auxiliary\
+(C) Transitive\
+(D) Modal\
+**Answer / উত্তৰ: (C) Transitive**\
+Explanation: Rule: A transitive verb has an object; here the object is 'a letter'.\
+ব্যাখ্যা: নিয়ম: সকৰ্মক ক্ৰিয়াৰ কৰ্ম থাকে; ইয়াত কৰ্ম হ'ল 'a letter'।\
+*B11-C03-0055 · Verbs · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
 ## 3.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -481,4 +649,4 @@ Explanation: Rule: 'Is' helps the main verb 'singing' form the present continuou
 | E2 | NCERT/SEBA English grammar textbooks (Classes VI–X) | **Book check pending** |
 | E3 | Cambridge / Oxford learner's dictionaries (plurals, irregular verb forms, uncountable nouns) | **Check pending** |
 
-All 40 questions are **\[Practice\]**. They stay at status Fact-checked (not Verified) until the checks above are done.
+All 55 questions are **\[Practice\]**. They stay at status Fact-checked (not Verified) until the checks above are done.

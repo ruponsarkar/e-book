@@ -27,8 +27,8 @@
 
 ## 3.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 16 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১৬টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 31 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৩১টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** CPU stands for:\
 CPU-ৰ সম্পূৰ্ণ ৰূপ কি?\
@@ -206,6 +206,174 @@ Explanation: In binary, 1 + 1 = 0 with a carry of 1, written 10 (which is 2 in d
 ব্যাখ্যা: বাইনেৰীত ১ + ১ = ০, ১ কেৰী; লিখা হয় 10 (দশমিকত ২)।\
 *B7-C03-0016 · Binary arithmetic · Hard · ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
 
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**17.** The octal number system has base:\
+অষ্টক সংখ্যা পদ্ধতিৰ ভিত্তি কিমান?\
+(A) 8 / ৮\
+(B) 2 / ২\
+(C) 10 / ১০\
+(D) 16 / ১৬\
+**Answer / উত্তৰ: (A) 8 / ৮**\
+Explanation: It uses the digits 0 to 7. [X1]\
+ব্যাখ্যা: ইয়াত ০ৰ পৰা ৭লৈ অংক ব্যৱহাৰ হয়।\
+*B7-C03-0017 · Number systems · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**18.** The hexadecimal number system has base:\
+ষোড়শিক সংখ্যা পদ্ধতিৰ ভিত্তি কিমান?\
+(A) 8 / ৮\
+(B) 16 / ১৬\
+(C) 12 / ১২\
+(D) 2 / ২\
+**Answer / উত্তৰ: (B) 16 / ১৬**\
+Explanation: It uses 0–9 and A–F. [X1]\
+ব্যাখ্যা: ইয়াত ০-৯ আৰু A-F ব্যৱহাৰ হয়।\
+*B7-C03-0018 · Number systems · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**19.** The binary form of decimal 7 is:\
+দশমিক ৭ৰ দ্বিমিক ৰূপ কি?\
+(A) 101 / ১০১\
+(B) 110 / ১১০\
+(C) 1001 / ১০০১\
+(D) 111 / ১১১\
+**Answer / উত্তৰ: (D) 111 / ১১১**\
+Explanation: 4 + 2 + 1 = 7. [X1]\
+ব্যাখ্যা: ৪ + ২ + ১ = ৭।\
+*B7-C03-0019 · Conversions · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**20.** The decimal value of binary 1111 is:\
+দ্বিমিক ১১১১ৰ দশমিক মান কিমান?\
+(A) 16 / ১৬\
+(B) 14 / ১৪\
+(C) 15 / ১৫\
+(D) 11 / ১১\
+**Answer / উত্তৰ: (C) 15 / ১৫**\
+Explanation: 8 + 4 + 2 + 1 = 15. [X1]\
+ব্যাখ্যা: ৮ + ৪ + ২ + ১ = ১৫।\
+*B7-C03-0020 · Conversions · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**21.** In hexadecimal, the letter A stands for decimal:\
+ষোড়শিকত A আখৰে দশমিক কিমান বুজায়?\
+(A) 1 / ১\
+(B) 10 / ১০\
+(C) 11 / ১১\
+(D) 16 / ১৬\
+**Answer / উত্তৰ: (B) 10 / ১০**\
+Explanation: A = 10, B = 11, and so on. [X1]\
+ব্যাখ্যা: A = ১০, B = ১১, ইত্যাদি।\
+*B7-C03-0021 · Number systems · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**22.** Octal 17 equals decimal:\
+অষ্টক ১৭ দশমিকত কিমান?\
+(A) 17 / ১৭\
+(B) 15 / ১৫\
+(C) 9 / ৯\
+(D) 23 / ২৩\
+**Answer / উত্তৰ: (B) 15 / ১৫**\
+Explanation: 1 × 8 + 7 = 15. [X1]\
+ব্যাখ্যা: ১ × ৮ + ৭ = ১৫।\
+*B7-C03-0022 · Conversions · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**23.** One byte consists of:\
+এক বাইটত কিমান বিট থাকে?\
+(A) 8 bits / ৮ বিট\
+(B) 4 bits / ৪ বিট\
+(C) 16 bits / ১৬ বিট\
+(D) 2 bits / ২ বিট\
+**Answer / উত্তৰ: (A) 8 bits / ৮ বিট**\
+Explanation: A byte usually stores one character in ASCII. [X1]\
+ব্যাখ্যা: এক বাইটে সাধাৰণতে ASCIIত এটা আখৰ সঞ্চয় কৰে।\
+*B7-C03-0023 · Units · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**24.** Standard ASCII uses 7 bits and can represent how many characters?\
+মানক ASCIIয়ে ৭ বিট ব্যৱহাৰ কৰে আৰু কিমান আখৰ প্ৰকাশ কৰিব পাৰে?\
+(A) 256 / ২৫৬\
+(B) 64 / ৬৪\
+(C) 128 / ১২৮\
+(D) 1,024 / ১,০২৪\
+**Answer / উত্তৰ: (C) 128 / ১২৮**\
+Explanation: 2⁷ = 128. Extended ASCII uses 8 bits for 256. [X1]\
+ব্যাখ্যা: ২⁷ = ১২৮। সম্প্ৰসাৰিত ASCIIয়ে ২৫৬ৰ বাবে ৮ বিট ব্যৱহাৰ কৰে।\
+*B7-C03-0024 · Encoding · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**25.** The encoding standard that can represent the scripts of almost all languages, including Assamese, is:\
+অসমীয়াকে ধৰি প্ৰায় সকলো ভাষাৰ লিপি প্ৰকাশ কৰিব পৰা এনক'ডিং মানদণ্ড কোনটো?\
+(A) ASCII / এছকি\
+(B) BCD / বি.চি.ডি.\
+(C) Unicode / ইউনিক'ড\
+(D) EBCDIC / ই.বি.চি.ডি.আই.চি.\
+**Answer / উত্তৰ: (C) Unicode / ইউনিক'ড**\
+Explanation: UTF-8 is the most common Unicode format on the web. [X1]\
+ব্যাখ্যা: ৱেবত UTF-8 আটাইতকৈ প্ৰচলিত ইউনিক'ড ৰূপ।\
+*B7-C03-0025 · Encoding · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**26.** The set of wires that carries data, addresses and control signals between computer parts is called a:\
+কম্পিউটাৰৰ অংশবোৰৰ মাজত তথ্য, ঠিকনা আৰু নিয়ন্ত্ৰণ সংকেত কঢ়িওৱা তাঁৰৰ গোটক কি বোলা হয়?\
+(A) Port / প'ৰ্ট\
+(B) Cache / কেশ্ব\
+(C) Socket / চকেট\
+(D) Bus / বাছ\
+**Answer / উত্তৰ: (D) Bus / বাছ**\
+Explanation: The three types are the data bus, address bus and control bus. [X1]\
+ব্যাখ্যা: তিনি প্ৰকাৰ হ'ল ডাটা বাছ, এড্ৰেছ বাছ আৰু কণ্ট্ৰ'ল বাছ।\
+*B7-C03-0026 · Organisation · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**27.** The CPU register that holds the address of the next instruction is the:\
+পৰৱৰ্তী নিৰ্দেশনাৰ ঠিকনা ৰখা চি.পি.ইউ.ৰ ৰেজিষ্টাৰটো কোনটো?\
+(A) Program Counter / প্ৰ'গ্ৰাম কাউণ্টাৰ\
+(B) Accumulator / একুমুলেটৰ\
+(C) Instruction Register / ইনষ্ট্ৰাকচন ৰেজিষ্টাৰ\
+(D) Memory Buffer Register / মেমৰি বাফাৰ ৰেজিষ্টাৰ\
+**Answer / উত্তৰ: (A) Program Counter / প্ৰ'গ্ৰাম কাউণ্টাৰ**\
+Explanation: The accumulator holds intermediate results of calculations. [X1]\
+ব্যাখ্যা: একুমুলেটৰে গণনাৰ মধ্যৱৰ্তী ফলাফল ৰাখে।\
+*B7-C03-0027 · Organisation · Hard · ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**28.** The order of the machine (instruction) cycle is:\
+মেচিন (নিৰ্দেশনা) চক্ৰৰ ক্ৰম কি?\
+(A) Execute → Fetch → Decode / এক্সিকিউট → ফেচ → ডিক'ড\
+(B) Decode → Execute → Fetch / ডিক'ড → এক্সিকিউট → ফেচ\
+(C) Store → Print → Fetch / ষ্ট'ৰ → প্ৰিণ্ট → ফেচ\
+(D) Fetch → Decode → Execute / ফেচ → ডিক'ড → এক্সিকিউট\
+**Answer / উত্তৰ: (D) Fetch → Decode → Execute / ফেচ → ডিক'ড → এক্সিকিউট**\
+Explanation: The result may then be stored back in memory. [X1]\
+ব্যাখ্যা: তাৰ পিছত ফলাফল মেমৰিত পুনৰ সঞ্চয় কৰিব পাৰি।\
+*B7-C03-0028 · Organisation · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**29.** In BCD (Binary Coded Decimal), each decimal digit is written using:\
+বি.চি.ডি.ত (দ্বিমিক সংকেতযুক্ত দশমিক) প্ৰতিটো দশমিক অংক কিহৰ সহায়ত লিখা হয়?\
+(A) 2 bits / ২ বিট\
+(B) 4 bits / ৪ বিট\
+(C) 8 bits / ৮ বিট\
+(D) 3 bits / ৩ বিট\
+**Answer / উত্তৰ: (B) 4 bits / ৪ বিট**\
+Explanation: For example, 25 is written as 0010 0101. [X1]\
+ব্যাখ্যা: উদাহৰণস্বৰূপে, ২৫ক ০০১০ ০১০১ হিচাপে লিখা হয়।\
+*B7-C03-0029 · Encoding · Hard · ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**30.** The 1's complement of binary 1010 is:\
+দ্বিমিক ১০১০ৰ ১'ছ কমপ্লিমেণ্ট কি?\
+(A) 0101 / ০১০১\
+(B) 1010 / ১০১০\
+(C) 1011 / ১০১১\
+(D) 0110 / ০১১০\
+**Answer / উত্তৰ: (A) 0101 / ০১০১**\
+Explanation: Each 0 becomes 1 and each 1 becomes 0. [X1]\
+ব্যাখ্যা: প্ৰতিটো ০ ১ হয় আৰু প্ৰতিটো ১ ০ হয়।\
+*B7-C03-0030 · Binary arithmetic · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**31.** The binary product 11 × 10 equals:\
+দ্বিমিক গুণফল ১১ × ১০ কিমান?\
+(A) 101 / ১০১\
+(B) 110 / ১১০\
+(C) 111 / ১১১\
+(D) 1001 / ১০০১\
+**Answer / উত্তৰ: (B) 110 / ১১০**\
+Explanation: In decimal this is 3 × 2 = 6, which is 110 in binary. [X1]\
+ব্যাখ্যা: দশমিকত ই ৩ × ২ = ৬, যিটো দ্বিমিকত ১১০।\
+*B7-C03-0031 · Binary arithmetic · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
 ## 3.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -214,5 +382,6 @@ Explanation: In binary, 1 + 1 = 0 with a carry of 1, written 10 (which is 2 in d
 | C2 | Vendor documentation (Microsoft Support for Office and Windows) and standards bodies (IETF, W3C) | **Page check pending** |
 | C3 | Government sources: MeitY, CERT-In, NPCI, UIDAI, Digital India and Sewa Setu portals | Checked online 19 November 2026 where marked |
 
-All 16 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | NCERT Computer Science (Class 11), "Computer System" and "Encoding Schemes and Number System" | Checked December 2026 |
+All 31 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

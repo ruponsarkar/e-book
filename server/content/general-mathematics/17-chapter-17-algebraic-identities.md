@@ -23,8 +23,8 @@
 
 ## 17.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 22 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (২২টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 37 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (৩৭টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** If a + b = 7 and ab = 12, find a² + b².\
 যদি a + b = ৭ আৰু ab = ১২, তেন্তে a² + b² নিৰ্ণয় কৰা।\
@@ -267,6 +267,174 @@ Solution: (a + b)³ − 3ab(a + b) = 729 − 540 = 189.\
 Solution: (a + b)³ − 3ab(a + b) = 216 − 144 = 72.\
 সমাধান: (a + b)³ − ৩ab(a + b) = ২১৬ − ১৪৪ = ৭২।\
 *B12-C17-0022 · Cubic identity · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**23.** If a + b = 8 and ab = 15, find a² + b².\
+a + b = ৮ আৰু ab = ১৫ হ'লে a² + b² উলিওৱা।\
+(A) 34 / ৩৪\
+(B) 49 / ৪৯\
+(C) 79 / ৭৯\
+(D) 30 / ৩০\
+**Answer / উত্তৰ: (A) 34 / ৩৪**\
+Solution: a² + b² = (a + b)² − 2ab = 64 − 30 = 34.\
+সমাধান: a² + b² = (a + b)² − ২ab = ৬৪ − ৩০ = ৩৪।\
+*B12-C17-0023 · Identities · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**24.** If a − b = 4 and ab = 21, find a² + b².\
+a − b = ৪ আৰু ab = ২১ হ'লে a² + b² উলিওৱা।\
+(A) 37 / ৩৭\
+(B) 25 / ২৫\
+(C) 50 / ৫০\
+(D) 58 / ৫৮\
+**Answer / উত্তৰ: (D) 58 / ৫৮**\
+Solution: a² + b² = (a − b)² + 2ab = 16 + 42 = 58.\
+সমাধান: a² + b² = (a − b)² + ২ab = ১৬ + ৪২ = ৫৮।\
+*B12-C17-0024 · Identities · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** If x + 1/x = 5, find x² + 1/x².\
+x + ১/x = ৫ হ'লে x² + ১/x² উলিওৱা।\
+(A) 25 / ২৫\
+(B) 23 / ২৩\
+(C) 27 / ২৭\
+(D) 21 / ২১\
+**Answer / উত্তৰ: (B) 23 / ২৩**\
+Solution: x² + 1/x² = (x + 1/x)² − 2 = 25 − 2 = 23.\
+সমাধান: x² + ১/x² = (x + ১/x)² − ২ = ২৫ − ২ = ২৩।\
+*B12-C17-0025 · x + 1/x · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**26.** If x + 1/x = 5, find x³ + 1/x³.\
+x + ১/x = ৫ হ'লে x³ + ১/x³ উলিওৱা।\
+(A) 110 / ১১০\
+(B) 125 / ১২৫\
+(C) 140 / ১৪০\
+(D) 115 / ১১৫\
+**Answer / উত্তৰ: (A) 110 / ১১০**\
+Solution: x³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x) = 125 − 15 = 110.\
+সমাধান: x³ + ১/x³ = (x + ১/x)³ − ৩(x + ১/x) = ১২৫ − ১৫ = ১১০।\
+*B12-C17-0026 · x + 1/x · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**27.** If x − 1/x = 4, find x² + 1/x².\
+x − ১/x = ৪ হ'লে x² + ১/x² উলিওৱা।\
+(A) 16 / ১৬\
+(B) 18 / ১৮\
+(C) 14 / ১৪\
+(D) 20 / ২০\
+**Answer / উত্তৰ: (B) 18 / ১৮**\
+Solution: x² + 1/x² = (x − 1/x)² + 2 = 16 + 2 = 18.\
+সমাধান: x² + ১/x² = (x − ১/x)² + ২ = ১৬ + ২ = ১৮।\
+*B12-C17-0027 · x − 1/x · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** If a + b + c = 10 and ab + bc + ca = 31, find a² + b² + c².\
+a + b + c = ১০ আৰু ab + bc + ca = ৩১ হ'লে a² + b² + c² উলিওৱা।\
+(A) 69 / ৬৯\
+(B) 41 / ৪১\
+(C) 38 / ৩৮\
+(D) 31 / ৩১\
+**Answer / উত্তৰ: (C) 38 / ৩৮**\
+Solution: a² + b² + c² = (a + b + c)² − 2(ab + bc + ca) = 100 − 62 = 38.\
+সমাধান: a² + b² + c² = (a + b + c)² − ২(ab + bc + ca) = ১০০ − ৬২ = ৩৮।\
+*B12-C17-0028 · Three variables · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** Find the value of 57² − 43².\
+৫৭² − ৪৩²ৰ মান উলিওৱা।\
+(A) 196 / ১৯৬\
+(B) 1600 / ১৬০০\
+(C) 1400 / ১৪০০\
+(D) 1440 / ১৪৪০\
+**Answer / উত্তৰ: (C) 1400 / ১৪০০**\
+Solution: (57 + 43)(57 − 43) = 100 × 14 = 1400.\
+সমাধান: (৫৭ + ৪৩)(৫৭ − ৪৩) = ১০০ × ১৪ = ১৪০০।\
+*B12-C17-0029 · Difference of squares · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**30.** What is the value of 104 × 96?\
+১০৪ × ৯৬ৰ মান কিমান?\
+(A) 9984 / ৯৯৮৪\
+(B) 9996 / ৯৯৯৬\
+(C) 10016 / ১০০১৬\
+(D) 9964 / ৯৯৬৪\
+**Answer / উত্তৰ: (A) 9984 / ৯৯৮৪**\
+Solution: (100 + 4)(100 − 4) = 10000 − 16 = 9984.\
+সমাধান: (১০০ + ৪)(১০০ − ৪) = ১০০০০ − ১৬ = ৯৯৮৪।\
+*B12-C17-0030 · Difference of squares · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**31.** Factorise: x² − 7x + 12\
+উৎপাদকত বিশ্লেষণ কৰা: x² − ৭x + ১২\
+(A) (x + 3)(x + 4) / (x + ৩)(x + ৪)\
+(B) (x − 3)(x − 4) / (x − ৩)(x − ৪)\
+(C) (x − 2)(x − 6) / (x − ২)(x − ৬)\
+(D) (x − 12)(x + 1) / (x − ১২)(x + ১)\
+**Answer / উত্তৰ: (B) (x − 3)(x − 4) / (x − ৩)(x − ৪)**\
+Solution: Find two numbers with sum −7 and product 12: −3 and −4.\
+সমাধান: যোগফল −৭ আৰু পূৰণফল ১২ হোৱা দুটা সংখ্যা: −৩ আৰু −৪।\
+*B12-C17-0031 · Factorisation · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**32.** What is the remainder when x³ + 3x² − 5x + 4 is divided by (x − 1)?\
+x³ + ৩x² − ৫x + ৪ক (x − ১)ৰে হৰণ কৰিলে ভাগশেষ কিমান হ'ব?\
+(A) 1 / ১\
+(B) 5 / ৫\
+(C) 3 / ৩\
+(D) 13 / ১৩\
+**Answer / উত্তৰ: (C) 3 / ৩**\
+Solution: Remainder theorem: put x = 1: 1 + 3 − 5 + 4 = 3.\
+সমাধান: ভাগশেষ উপপাদ্য: x = ১ বহুৱাই: ১ + ৩ − ৫ + ৪ = ৩।\
+*B12-C17-0032 · Remainder theorem · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**33.** If (x + 2) is a factor of x² + kx − 10, find k.\
+(x + ২), x² + kx − ১০ৰ এটা উৎপাদক হ'লে k উলিওৱা।\
+(A) 3 / ৩\
+(B) -7 / -৭\
+(C) 7 / ৭\
+(D) -3 / -৩\
+**Answer / উত্তৰ: (D) -3 / -৩**\
+Solution: Put x = −2: 4 − 2k − 10 = 0, so k = −3.\
+সমাধান: x = −২ বহুৱাই: ৪ − ২k − ১০ = ০, গতিকে k = −৩।\
+*B12-C17-0033 · Factor theorem · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**34.** If a + b = 7 and a − b = 3, find ab.\
+a + b = ৭ আৰু a − b = ৩ হ'লে ab উলিওৱা।\
+(A) 21 / ২১\
+(B) 10 / ১০\
+(C) 12 / ১২\
+(D) 40 / ৪০\
+**Answer / উত্তৰ: (B) 10 / ১০**\
+Solution: 4ab = (a + b)² − (a − b)² = 49 − 9 = 40, so ab = 10.\
+সমাধান: ৪ab = (a + b)² − (a − b)² = ৪৯ − ৯ = ৪০, গতিকে ab = ১০।\
+*B12-C17-0034 · Identities · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**35.** If a + b = 4 and ab = 3, find a³ + b³.\
+a + b = ৪ আৰু ab = ৩ হ'লে a³ + b³ উলিওৱা।\
+(A) 52 / ৫২\
+(B) 16 / ১৬\
+(C) 28 / ২৮\
+(D) 37 / ৩৭\
+**Answer / উত্তৰ: (C) 28 / ২৮**\
+Solution: a³ + b³ = (a + b)³ − 3ab(a + b) = 64 − 36 = 28.\
+সমাধান: a³ + b³ = (a + b)³ − ৩ab(a + b) = ৬৪ − ৩৬ = ২৮।\
+*B12-C17-0035 · Identities · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**36.** If x = 3 + √8, find x² + 1/x².\
+x = ৩ + √৮ হ'লে x² + ১/x² উলিওৱা।\
+(A) 34 / ৩৪\
+(B) 36 / ৩৬\
+(C) 32 / ৩২\
+(D) 38 / ৩৮\
+**Answer / উত্তৰ: (A) 34 / ৩৪**\
+Solution: 1/x = 3 − √8, so x + 1/x = 6 and x² + 1/x² = 36 − 2 = 34.\
+সমাধান: ১/x = ৩ − √৮, গতিকে x + ১/x = ৬ আৰু x² + ১/x² = ৩৬ − ২ = ৩৪।\
+*B12-C17-0036 · Surds and identities · Hard · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**37.** Simplify: (a + b)² + (a − b)²\
+সৰল কৰা: (a + b)² + (a − b)²\
+(A) 4ab / ৪ab\
+(B) 2a² / ২a²\
+(C) a² + b²\
+(D) 2(a² + b²) / ২(a² + b²)\
+**Answer / উত্তৰ: (D) 2(a² + b²) / ২(a² + b²)**\
+Solution: The 2ab terms cancel: a² + 2ab + b² + a² − 2ab + b² = 2(a² + b²).\
+সমাধান: ২ab পদ কাটি যায়: a² + ২ab + b² + a² − ২ab + b² = ২(a² + b²)।\
+*B12-C17-0037 · Identities · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
 
 ## 17.3 References and verification status / উৎস আৰু সত্যাপন
 

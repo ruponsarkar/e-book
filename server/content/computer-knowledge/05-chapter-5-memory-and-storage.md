@@ -23,8 +23,8 @@
 
 ## 5.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 14 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১৪টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 29 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২৯টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** RAM stands for:\
 RAM-ৰ সম্পূৰ্ণ ৰূপ কি?\
@@ -180,6 +180,174 @@ Explanation: CD ≈ 700 MB; single-layer DVD 4.7 GB; single-layer Blu-ray 25 GB;
 ব্যাখ্যা: চিডি ≈ ৭০০ MB; ডিভিডি ৪.৭ GB; ব্লু-ৰে ২৫ GB; ফ্লপি ১.৪৪ MB।\
 *B7-C05-0014 · Storage capacity · Hard · ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
 
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**15.** A ROM chip that can be written only once by the user is a:\
+ব্যৱহাৰকাৰীয়ে কেৱল এবাৰহে লিখিব পৰা ৰম চিপক কি বোলা হয়?\
+(A) EPROM / ইপ্ৰম (EPROM)\
+(B) PROM / প্ৰম (PROM)\
+(C) EEPROM / ইইপ্ৰম (EEPROM)\
+(D) DRAM / ডিৰেম (DRAM)\
+**Answer / উত্তৰ: (B) PROM / প্ৰম (PROM)**\
+Explanation: PROM stands for Programmable Read-Only Memory. [X1]\
+ব্যাখ্যা: প্ৰমৰ সম্পূৰ্ণ ৰূপ প্ৰ'গ্ৰামেবল ৰিড-অনলি মেমৰি।\
+*B7-C05-0015 · ROM types · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**16.** A ROM that can be erased and rewritten using electricity is:\
+বিদ্যুৎ ব্যৱহাৰ কৰি মচি পুনৰ লিখিব পৰা ৰমটো কোনটো?\
+(A) EEPROM / ইইপ্ৰম (EEPROM)\
+(B) PROM / প্ৰম (PROM)\
+(C) Mask ROM / মাস্ক ৰম\
+(D) SRAM / এছৰেম (SRAM)\
+**Answer / উত্তৰ: (A) EEPROM / ইইপ্ৰম (EEPROM)**\
+Explanation: Flash memory is a type of EEPROM. [X1]\
+ব্যাখ্যা: ফ্লেছ মেমৰি এবিধ ইইপ্ৰম।\
+*B7-C05-0016 · ROM types · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**17.** Which type of RAM must be refreshed thousands of times a second?\
+কোনবিধ ৰেমক প্ৰতি ছেকেণ্ডত হাজাৰবাৰ ৰিফ্ৰেশ্ব কৰিব লাগে?\
+(A) SRAM (Static RAM) / এছৰেম (ষ্টেটিক ৰেম)\
+(B) PROM / প্ৰম\
+(C) Mask ROM / মাস্ক ৰম\
+(D) DRAM (Dynamic RAM) / ডিৰেম (ডাইনামিক ৰেম)\
+**Answer / উত্তৰ: (D) DRAM (Dynamic RAM) / ডিৰেম (ডাইনামিক ৰেম)**\
+Explanation: DRAM is cheaper and used for main memory. [X1]\
+ব্যাখ্যা: ডিৰেম সস্তা আৰু মূল মেমৰিৰ বাবে ব্যৱহাৰ হয়।\
+*B7-C05-0017 · RAM types · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**18.** When RAM is full, the operating system uses part of the hard disk as:\
+ৰেম ভৰ্তি হ'লে অপাৰেটিং চিষ্টেমে হাৰ্ড ডিস্কৰ অংশ কি হিচাপে ব্যৱহাৰ কৰে?\
+(A) Cache memory / কেশ্ব মেমৰি\
+(B) Virtual memory / ভাৰ্চুৱেল মেমৰি\
+(C) ROM / ৰম\
+(D) Register / ৰেজিষ্টাৰ\
+**Answer / উত্তৰ: (B) Virtual memory / ভাৰ্চুৱেল মেমৰি**\
+Explanation: Virtual memory is slower than real RAM. [X1]\
+ব্যাখ্যা: ভাৰ্চুৱেল মেমৰি প্ৰকৃত ৰেমতকৈ লেহেমীয়া।\
+*B7-C05-0018 · Memory · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**19.** A single-layer Blu-ray disc holds about:\
+এক স্তৰৰ ব্লু-ৰে ডিস্কে প্ৰায় কিমান তথ্য ধৰে?\
+(A) 25 GB / ২৫ জি.বি.\
+(B) 700 MB / ৭০০ এম.বি.\
+(C) 4.7 GB / ৪.৭ জি.বি.\
+(D) 1.44 MB / ১.৪৪ এম.বি.\
+**Answer / উত্তৰ: (A) 25 GB / ২৫ জি.বি.**\
+Explanation: It uses a blue-violet laser with a shorter wavelength than a DVD's red laser. [X1]\
+ব্যাখ্যা: ই ডিভিডিৰ ৰঙা লেজাৰতকৈ চুটি তৰংগদৈৰ্ঘ্যৰ নীলা-বেঙুনীয়া লেজাৰ ব্যৱহাৰ কৰে।\
+*B7-C05-0019 · Optical storage · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**20.** A standard CD holds about:\
+এখন সাধাৰণ চিডিয়ে প্ৰায় কিমান তথ্য ধৰে?\
+(A) 4.7 GB / ৪.৭ জি.বি.\
+(B) 25 GB / ২৫ জি.বি.\
+(C) 1 TB / ১ টি.বি.\
+(D) 700 MB / ৭০০ এম.বি.\
+**Answer / উত্তৰ: (D) 700 MB / ৭০০ এম.বি.**\
+Explanation: CD stands for Compact Disc. [X1]\
+ব্যাখ্যা: চিডিৰ সম্পূৰ্ণ ৰূপ কম্পেক্ট ডিস্ক।\
+*B7-C05-0020 · Optical storage · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**21.** The common 3.5-inch floppy disk held:\
+সাধাৰণ ৩.৫ ইঞ্চিৰ ফ্লপী ডিস্কে কিমান তথ্য ধৰিছিল?\
+(A) 700 MB / ৭০০ এম.বি.\
+(B) 14.4 GB / ১৪.৪ জি.বি.\
+(C) 1.44 MB / ১.৪৪ এম.বি.\
+(D) 144 KB / ১৪৪ কে.বি.\
+**Answer / উত্তৰ: (C) 1.44 MB / ১.৪৪ এম.বি.**\
+Explanation: Floppies are now obsolete. [X1]\
+ব্যাখ্যা: ফ্লপী এতিয়া অপ্ৰচলিত।\
+*B7-C05-0021 · Magnetic storage · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**22.** Magnetic tape, used for backups, allows only:\
+বেকআপৰ বাবে ব্যৱহৃত মেগনেটিক টেপে কেৱল কি ধৰণৰ এক্সেছৰ অনুমতি দিয়ে?\
+(A) Random access / যাদৃচ্ছিক এক্সেছ\
+(B) Direct cache access / পোনপটীয়া কেশ্ব এক্সেছ\
+(C) Wireless access / বেতাঁৰ এক্সেছ\
+(D) Sequential access / ক্ৰমিক এক্সেছ\
+**Answer / উত্তৰ: (D) Sequential access / ক্ৰমিক এক্সেছ**\
+Explanation: Data must be read in order from the start. [X1]\
+ব্যাখ্যা: তথ্য আৰম্ভণিৰ পৰা ক্ৰমান্বয়ে পঢ়িব লাগে।\
+*B7-C05-0022 · Magnetic storage · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**23.** The surface of a hard disk is divided into concentric circles called:\
+হাৰ্ড ডিস্কৰ পৃষ্ঠক এককেন্দ্ৰিক বৃত্তত ভগোৱা হয়, সেইবোৰক কি বোলা হয়?\
+(A) Tracks / ট্ৰেক\
+(B) Pixels / পিক্সেল\
+(C) Cells / চেল\
+(D) Bytes / বাইট\
+**Answer / উত্তৰ: (A) Tracks / ট্ৰেক**\
+Explanation: Each track is further divided into sectors. [X1]\
+ব্যাখ্যা: প্ৰতিটো ট্ৰেকক আকৌ চেক্টৰত ভগোৱা হয়।\
+*B7-C05-0023 · Magnetic storage · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**24.** Preparing a disk for use by creating a file system on it is called:\
+এখন ডিস্কত ফাইল চিষ্টেম সৃষ্টি কৰি ব্যৱহাৰৰ উপযোগী কৰাক কি বোলা হয়?\
+(A) Booting / বুটিং\
+(B) Compiling / কম্পাইলিং\
+(C) Formatting / ফৰমেটিং\
+(D) Scanning / স্কেনিং\
+**Answer / উত্তৰ: (C) Formatting / ফৰমেটিং**\
+Explanation: Formatting erases the existing data. [X1]\
+ব্যাখ্যা: ফৰমেটিঙে থকা তথ্য মচি পেলায়।\
+*B7-C05-0024 · Storage management · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**25.** Rearranging scattered file pieces on a hard disk to speed it up is called:\
+হাৰ্ড ডিস্কৰ সিঁচৰতি থকা ফাইলৰ অংশবোৰ গতি বঢ়াবলৈ পুনৰ সজোৱাক কি বোলা হয়?\
+(A) Formatting / ফৰমেটিং\
+(B) Compression / সংকোচন\
+(C) Encryption / এনক্ৰিপচন\
+(D) Defragmentation / ডিফ্ৰেগমেণ্টেচন\
+**Answer / উত্তৰ: (D) Defragmentation / ডিফ্ৰেগমেণ্টেচন**\
+Explanation: SSDs do not need regular defragmentation. [X1]\
+ব্যাখ্যা: এছ.এছ.ডি.ৰ বাবে নিয়মীয়া ডিফ্ৰেগমেণ্টেচনৰ প্ৰয়োজন নহয়।\
+*B7-C05-0025 · Storage management · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**26.** The speed of a hard disk's platters is measured in:\
+হাৰ্ড ডিস্কৰ প্লেটাৰৰ গতি কিহেৰে জোখা হয়?\
+(A) DPI / ডি.পি.আই.\
+(B) RPM (revolutions per minute) / আৰ.পি.এম. (প্ৰতি মিনিটত ঘূৰ্ণন)\
+(C) FLOPS / ফ্লপছ\
+(D) MIPS / এম.আই.পি.এছ.\
+**Answer / উত্তৰ: (B) RPM (revolutions per minute) / আৰ.পি.এম. (প্ৰতি মিনিটত ঘূৰ্ণন)**\
+Explanation: Common speeds are 5,400 and 7,200 RPM. [X1]\
+ব্যাখ্যা: সাধাৰণ গতি ৫,৪০০ আৰু ৭,২০০ আৰ.পি.এম.।\
+*B7-C05-0026 · Magnetic storage · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**27.** Secondary memory such as a hard disk is:\
+হাৰ্ড ডিস্কৰ দৰে গৌণ মেমৰি কেনেকুৱা?\
+(A) Volatile and very small / অস্থায়ী আৰু অতি সৰু\
+(B) Faster than cache / কেশ্বতকৈ দ্ৰুত\
+(C) Non-volatile and large, but slower than RAM / স্থায়ী আৰু ডাঙৰ, কিন্তু ৰেমতকৈ লেহেমীয়া\
+(D) Part of the CPU / চি.পি.ইউ.ৰ অংশ\
+**Answer / উত্তৰ: (C) Non-volatile and large, but slower than RAM / স্থায়ী আৰু ডাঙৰ, কিন্তু ৰেমতকৈ লেহেমীয়া**\
+Explanation: It keeps data after the power is switched off. [X1]\
+ব্যাখ্যা: বিদ্যুৎ বন্ধ হোৱাৰ পিছতো ই তথ্য ৰাখে।\
+*B7-C05-0027 · Memory · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**28.** Among the levels of cache memory, the fastest and smallest is:\
+কেশ্ব মেমৰিৰ স্তৰসমূহৰ ভিতৰত আটাইতকৈ দ্ৰুত আৰু সৰু কোনটো?\
+(A) L2 cache / এল২ কেশ্ব\
+(B) L1 cache / এল১ কেশ্ব\
+(C) L3 cache / এল৩ কেশ্ব\
+(D) Virtual memory / ভাৰ্চুৱেল মেমৰি\
+**Answer / উত্তৰ: (B) L1 cache / এল১ কেশ্ব**\
+Explanation: L1 sits closest to the processor core. [X1]\
+ব্যাখ্যা: এল১ প্ৰচেছৰৰ ক'ৰৰ আটাইতকৈ ওচৰত থাকে।\
+*B7-C05-0028 · Cache · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**29.** Memory that loses its contents when the power is switched off is called:\
+বিদ্যুৎ বন্ধ হ'লে তথ্য হেৰুওৱা মেমৰিক কি বোলা হয়?\
+(A) Non-volatile memory / স্থায়ী মেমৰি\
+(B) Optical memory / অপটিকেল মেমৰি\
+(C) Magnetic memory / চুম্বকীয় মেমৰি\
+(D) Volatile memory / অস্থায়ী (ভলাটাইল) মেমৰি\
+**Answer / উত্তৰ: (D) Volatile memory / অস্থায়ী (ভলাটাইল) মেমৰি**\
+Explanation: Save your work often so it is not lost in a power cut. [X1]\
+ব্যাখ্যা: বিদ্যুৎ বিভ্ৰাটত কাম হেৰাই নাযাবলৈ সঘনাই ছেভ কৰক।\
+*B7-C05-0029 · Memory · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
 ## 5.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -188,5 +356,6 @@ Explanation: CD ≈ 700 MB; single-layer DVD 4.7 GB; single-layer Blu-ray 25 GB;
 | C2 | Vendor documentation (Microsoft Support for Office and Windows) and standards bodies (IETF, W3C) | **Page check pending** |
 | C3 | Government sources: MeitY, CERT-In, NPCI, UIDAI, Digital India and Sewa Setu portals | Checked online 19 November 2026 where marked |
 
-All 14 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | NIELIT CCC study material; NCERT Computer Science (Class 11) | Checked December 2026 |
+All 29 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

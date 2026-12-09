@@ -21,8 +21,8 @@
 
 ## 20.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 15 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১৫টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 30 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৩০টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Government and politics / চৰকাৰ আৰু ৰাজনীতি
 
@@ -195,11 +195,190 @@ Explanation: Counting was on 6 October 2026. [G2]\
 ব্যাখ্যা: ৬ অক্টোবৰ ২০২৬ত ভোট গণনা হয়।\
 *B9-C20-0015 · Local bodies · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### D. More practice / অধিক অনুশীলন
+
+**16.** On 20 December 2025, the Prime Minister inaugurated the new terminal building of which airport?\
+২০ ডিচেম্বৰ ২০২৫ত প্ৰধানমন্ত্ৰীয়ে কোনখন বিমানবন্দৰৰ নতুন টাৰ্মিনেল ভৱন উদ্বোধন কৰিছিল?\
+(A) Lokapriya Gopinath Bardoloi International Airport, Guwahati / লোকপ্ৰিয় গোপীনাথ বৰদলৈ আন্তৰ্জাতিক বিমানবন্দৰ, গুৱাহাটী\
+(B) Dibrugarh Airport, Mohanbari / ডিব্ৰুগড় বিমানবন্দৰ, মোহনবাৰী\
+(C) Jorhat Airport, Rowriah / যোৰহাট বিমানবন্দৰ, ৰৌৰিয়া\
+(D) Silchar Airport, Kumbhirgram / শিলচৰ বিমানবন্দৰ, কুম্ভীৰগ্ৰাম\
+**Answer / উত্তৰ: (A) Lokapriya Gopinath Bardoloi International Airport, Guwahati / লোকপ্ৰিয় গোপীনাথ বৰদলৈ আন্তৰ্জাতিক বিমানবন্দৰ, গুৱাহাটী**\
+Explanation: He also unveiled an 80-foot statue of Gopinath Bardoloi, Assam's first Chief Minister, outside the new terminal. [X1]\
+ব্যাখ্যা: নতুন টাৰ্মিনেলৰ বাহিৰত অসমৰ প্ৰথম মুখ্যমন্ত্ৰী গোপীনাথ বৰদলৈৰ ৮০ ফুট ওখ মূৰ্তিও উন্মোচন কৰে।\
+*B9-C20-0016 · Assam infrastructure · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**17.** The theme of the design of Guwahati airport's new terminal, opened in December 2025, is:\
+ডিচেম্বৰ ২০২৫ত মুকলি কৰা গুৱাহাটী বিমানবন্দৰৰ নতুন টাৰ্মিনেলৰ নক্সাৰ বিষয়বস্তু কি?\
+(A) Brahmaputra Waves / ব্ৰহ্মপুত্ৰৰ ঢৌ\
+(B) Rhino Land / গঁড়ৰ দেশ\
+(C) Bamboo Orchids / বাঁহ আৰু কপৌফুল (Bamboo Orchids)\
+(D) Tea Gardens / চাহ বাগিচা\
+**Answer / উত্তৰ: (C) Bamboo Orchids / বাঁহ আৰু কপৌফুল (Bamboo Orchids)**\
+Explanation: The terminal draws on Assam's biodiversity and heritage under the theme "Bamboo Orchids" and is designed for about 1.3 crore passengers a year. [X1]\
+ব্যাখ্যা: "Bamboo Orchids" বিষয়বস্তুৰে অসমৰ জৈৱবৈচিত্ৰ্য আৰু ঐতিহ্য ফুটাই তোলা হৈছে; বছৰি প্ৰায় ১.৩ কোটি যাত্ৰীৰ বাবে নিৰ্মিত।\
+*B9-C20-0017 · Assam infrastructure · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**18.** On 21 December 2025, the Prime Minister laid the foundation stone of a brownfield ammonia-urea fertiliser plant at:\
+২১ ডিচেম্বৰ ২০২৫ত প্ৰধানমন্ত্ৰীয়ে ক'ত এটা এমোনিয়া-ইউৰিয়া সাৰ কাৰখানাৰ আধাৰশিলা স্থাপন কৰিছিল?\
+(A) Bongaigaon / বঙাইগাঁও\
+(B) Numaligarh, Golaghat / নুমলীগড়, গোলাঘাট\
+(C) Jagiroad, Morigaon / জাগীৰোড, মৰিগাঁও\
+(D) Namrup, Dibrugarh district / নামৰূপ, ডিব্ৰুগড় জিলা\
+**Answer / উত্তৰ: (D) Namrup, Dibrugarh district / নামৰূপ, ডিব্ৰুগড় জিলা**\
+Explanation: The ₹10,601-crore Assam Valley Fertiliser and Chemical Company project will produce 12.7 lakh tonnes of urea a year inside the existing BVFCL campus. [X2]\
+ব্যাখ্যা: ₹১০,৬০১ কোটিৰ প্ৰকল্পটোৱে বছৰি ১২.৭ লাখ টন ইউৰিয়া উৎপাদন কৰিব; ই BVFCL-ৰ চৌহদতে স্থাপিত হ'ব।\
+*B9-C20-0018 · Assam economy · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**19.** India's first Vande Bharat Sleeper train, flagged off on 17 January 2026, runs between:\
+১৭ জানুৱাৰী ২০২৬ত যাত্ৰা আৰম্ভ কৰা ভাৰতৰ প্ৰথম বন্দে ভাৰত স্লীপাৰ ৰেল কোন দুখন ঠাইৰ মাজত চলে?\
+(A) New Delhi and Guwahati / নতুন দিল্লী আৰু গুৱাহাটী\
+(B) Guwahati and Dibrugarh / গুৱাহাটী আৰু ডিব্ৰুগড়\
+(C) Kolkata and Agartala / কলকাতা আৰু আগৰতলা\
+(D) Howrah and Guwahati (Kamakhya) / হাওৰা আৰু গুৱাহাটী (কামাখ্যা)\
+**Answer / উত্তৰ: (D) Howrah and Guwahati (Kamakhya) / হাওৰা আৰু গুৱাহাটী (কামাখ্যা)**\
+Explanation: The PM flagged it off from Malda Town station in West Bengal and virtually flagged off the return train from Kamakhya. [X3]\
+ব্যাখ্যা: প্ৰধানমন্ত্ৰীয়ে পশ্চিমবংগৰ মালদহ টাউন ষ্টেচনৰ পৰা ইয়াৰ যাত্ৰা আৰম্ভ কৰে।\
+*B9-C20-0019 · Assam infrastructure · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**20.** The National Textiles Ministers' Conference 2026, held on 8–9 January 2026, took place in:\
+৮–৯ জানুৱাৰী ২০২৬ত অনুষ্ঠিত ৰাষ্ট্ৰীয় বস্ত্ৰমন্ত্ৰী সন্মিলন ২০২৬ ক'ত হৈছিল?\
+(A) Varanasi / বাৰাণসী\
+(B) Guwahati / গুৱাহাটী\
+(C) Surat / সুৰাট\
+(D) Coimbatore / কোয়েম্বাটোৰ\
+**Answer / উত্তৰ: (B) Guwahati / গুৱাহাটী**\
+Explanation: The Ministry of Textiles organised it with the Government of Assam; MoUs under Tex-RAMPS were signed with 15 states there. [X4]\
+ব্যাখ্যা: বস্ত্ৰ মন্ত্ৰালয় আৰু অসম চৰকাৰে যুটীয়াভাৱে আয়োজন কৰে; Tex-RAMPS আঁচনিৰ অধীনত ১৫খন ৰাজ্যৰ সৈতে বুজাবুজি চুক্তি হয়।\
+*B9-C20-0020 · Assam events · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**21.** The Kumar Bhaskar Varma Setu, opened on 14 February 2026, connects Guwahati with:\
+১৪ ফেব্ৰুৱাৰী ২০২৬ত মুকলি কৰা কুমাৰ ভাস্কৰ বৰ্মা সেতুৱে গুৱাহাটীক কোন ঠাইৰ সৈতে সংযোগ কৰে?\
+(A) North Guwahati / উত্তৰ গুৱাহাটী\
+(B) Majuli / মাজুলী\
+(C) Tezpur / তেজপুৰ\
+(D) Palasbari / পলাশবাৰী\
+**Answer / উত্তৰ: (A) North Guwahati / উত্তৰ গুৱাহাটী**\
+Explanation: The six-lane extradosed bridge over the Brahmaputra cut the crossing to about seven minutes. [X5]\
+ব্যাখ্যা: ব্ৰহ্মপুত্ৰৰ ওপৰৰ ছয় লেনৰ এক্সট্ৰাডোজড দলংখনে পাৰ হোৱা সময় প্ৰায় সাত মিনিটলৈ কমায়।\
+*B9-C20-0021 · Assam infrastructure · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**22.** The Northeast's first Emergency Landing Facility on a highway, inaugurated on 14 February 2026, is in:\
+১৪ ফেব্ৰুৱাৰী ২০২৬ত উদ্বোধন কৰা উত্তৰ-পূবৰ প্ৰথম জৰুৰীকালীন অৱতৰণ সুবিধা (ELF) ক'ত অৱস্থিত?\
+(A) Tawang, Arunachal Pradesh / তাৱাং, অৰুণাচল প্ৰদেশ\
+(B) Shillong, Meghalaya / শ্বিলং, মেঘালয়\
+(C) Kohima, Nagaland / কহিমা, নাগালেণ্ড\
+(D) Dibrugarh district, Assam / ডিব্ৰুগড় জিলা, অসম\
+**Answer / উত্তৰ: (D) Dibrugarh district, Assam / ডিব্ৰুগড় জিলা, অসম**\
+Explanation: An ELF lets aircraft land on a highway stretch for rescue and defence needs. [X5]\
+ব্যাখ্যা: ELF-ত উদ্ধাৰ আৰু প্ৰতিৰক্ষাৰ প্ৰয়োজনত ঘাইপথত বিমান অৱতৰণ কৰিব পাৰি।\
+*B9-C20-0022 · Assam infrastructure · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**23.** Who presented Assam's interim budget for 2026–27?\
+অসমৰ ২০২৬–২৭ বৰ্ষৰ অন্তৰ্বৰ্তী বাজেট কোনে দাখিল কৰিছিল?\
+(A) Himanta Biswa Sarma / হিমন্ত বিশ্ব শৰ্মা\
+(B) Ajanta Neog / অজন্তা নেওগ\
+(C) Chandra Mohan Patowary / চন্দ্ৰমোহন পাটোৱাৰী\
+(D) Keshab Mahanta / কেশৱ মহন্ত\
+**Answer / উত্তৰ: (B) Ajanta Neog / অজন্তা নেওগ**\
+Explanation: Ajanta Neog was Assam's Finance Minister. [X6]\
+ব্যাখ্যা: অজন্তা নেওগ আছিল অসমৰ বিত্তমন্ত্ৰী।\
+*B9-C20-0023 · Assam polity · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**24.** In February 2026, Amit Shah launched Vibrant Villages Programme-II in which district of Assam?\
+ফেব্ৰুৱাৰী ২০২৬ত অমিত শ্বাহে অসমৰ কোন জিলাত Vibrant Villages Programme-II আৰম্ভ কৰে?\
+(A) Cachar / কাছাৰ\
+(B) Dhubri / ধুবুৰী\
+(C) Tinsukia / তিনিচুকীয়া\
+(D) Karbi Anglong / কাৰ্বি আংলং\
+**Answer / উত্তৰ: (A) Cachar / কাছাৰ**\
+Explanation: The programme develops villages along India's international borders. [X7]\
+ব্যাখ্যা: এই কাৰ্যসূচীয়ে আন্তৰ্জাতিক সীমান্তৰ গাঁওসমূহ উন্নত কৰে।\
+*B9-C20-0024 · Schemes · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** Assam's 2026 Assembly election was held on:\
+অসমৰ ২০২৬ৰ বিধানসভা নিৰ্বাচন কেতিয়া অনুষ্ঠিত হৈছিল?\
+(A) 23 April 2026 / ২৩ এপ্ৰিল ২০২৬\
+(B) 4 May 2026 / ৪ মে' ২০২৬\
+(C) 9 April 2026 / ৯ এপ্ৰিল ২০২৬\
+(D) 27 March 2026 / ২৭ মাৰ্চ ২০২৬\
+**Answer / উত্তৰ: (C) 9 April 2026 / ৯ এপ্ৰিল ২০২৬**\
+Explanation: Polling was in a single phase for all 126 seats; 4 May was counting day. [X8]\
+ব্যাখ্যা: ১২৬খন আসনত এক পৰ্যায়ত ভোটগ্ৰহণ হয়; ৪ মে' আছিল গণনাৰ দিন।\
+*B9-C20-0025 · Assam elections · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**26.** Roughly what voter turnout did Assam record in the 9 April 2026 Assembly poll?\
+৯ এপ্ৰিল ২০২৬ৰ বিধানসভা নিৰ্বাচনত অসমত প্ৰায় কিমান শতাংশ ভোটদান হৈছিল?\
+(A) About 62% / প্ৰায় ৬২%\
+(B) About 72% / প্ৰায় ৭২%\
+(C) About 85% / প্ৰায় ৮৫%\
+(D) About 95% / প্ৰায় ৯৫%\
+**Answer / উত্তৰ: (C) About 85% / প্ৰায় ৮৫%**\
+Explanation: Reports put it at about 85% (85.51% in one count), higher than 82.04% in 2021. [X8]\
+ব্যাখ্যা: প্ৰতিবেদন অনুসৰি প্ৰায় ৮৫% (এটা হিচাপত ৮৫.৫১%), যি ২০২১ৰ ৮২.০৪%তকৈ বেছি।\
+*B9-C20-0026 · Assam elections · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**27.** In September 2026, which historic group of monuments in Assam was added to India's UNESCO Tentative List?\
+ছেপ্তেম্বৰ ২০২৬ত অসমৰ কোন ঐতিহাসিক স্মাৰকৰ গোট ইউনেস্ক'ৰ সম্ভাৱ্য তালিকাত (Tentative List) অন্তৰ্ভুক্ত হয়?\
+(A) Rangpur–Sivasagar Historic Ensemble / ৰংপুৰ–শিৱসাগৰ ঐতিহাসিক সমষ্টি\
+(B) Moidams of Charaideo / চৰাইদেউৰ মৈদাম\
+(C) Madan Kamdev temples / মদন কামদেৱৰ মন্দিৰ\
+(D) Hajo temple complex / হাজোৰ মন্দিৰ চৌহদ\
+**Answer / উত্তৰ: (A) Rangpur–Sivasagar Historic Ensemble / ৰংপুৰ–শিৱসাগৰ ঐতিহাসিক সমষ্টি**\
+Explanation: It is only on the Tentative List, not yet inscribed; the Moidams of Charaideo were inscribed in 2024. [X9]\
+ব্যাখ্যা: ই কেৱল সম্ভাৱ্য তালিকাত আছে, এতিয়াও অন্তৰ্ভুক্ত হোৱা নাই; চৰাইদেউৰ মৈদাম ২০২৪ত অন্তৰ্ভুক্ত হৈছিল।\
+*B9-C20-0027 · Assam heritage · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** Khel Maharan 3.0, approved by the Assam Cabinet in September 2026, is also called:\
+ছেপ্তেম্বৰ ২০২৬ত অসম কেবিনেটে অনুমোদন জনোৱা খেল মহাৰণ ৩.০ক আন কি নামেৰে জনা যায়?\
+(A) Yuva Utsav / যুৱ উৎসৱ\
+(B) Asom Darshan / অসম দৰ্শন\
+(C) Sishu Krida Samaroh / শিশু ক্ৰীড়া সমাৰোহ\
+(D) Gunotsav / গুণোৎসৱ\
+**Answer / উত্তৰ: (C) Sishu Krida Samaroh / শিশু ক্ৰীড়া সমাৰোহ**\
+Explanation: It is aimed at spotting under-12 sporting talent in all 35 districts from 1 November 2026. [X10]\
+ব্যাখ্যা: ১ নৱেম্বৰ ২০২৬ৰ পৰা ৩৫খন জিলাত ১২ বছৰৰ তলৰ ক্ৰীড়া প্ৰতিভা বিচাৰি উলিওৱা ইয়াৰ লক্ষ্য।\
+*B9-C20-0028 · Assam sports · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** On 3 November 2026, the Assam Cabinet approved a Defence Park of what size to attract defence-equipment industries?\
+৩ নৱেম্বৰ ২০২৬ত অসম কেবিনেটে প্ৰতিৰক্ষা সামগ্ৰী উদ্যোগ আকৰ্ষণৰ বাবে কিমান বিঘাৰ প্ৰতিৰক্ষা উদ্যান অনুমোদন কৰে?\
+(A) 600 bighas / ৬০০ বিঘা\
+(B) 6,000 bighas / ৬,০০০ বিঘা\
+(C) 60,000 bighas / ৬০,০০০ বিঘা\
+(D) 1,000 bighas / ১,০০০ বিঘা\
+**Answer / উত্তৰ: (B) 6,000 bighas / ৬,০০০ বিঘা**\
+Explanation: Chief Minister Himanta Biswa Sarma said the park would help set up a defence manufacturing industry in Assam. [X11]\
+ব্যাখ্যা: মুখ্যমন্ত্ৰী হিমন্ত বিশ্ব শৰ্মাই কয় যে উদ্যানখনে অসমত প্ৰতিৰক্ষা উৎপাদন উদ্যোগ গঢ়াত সহায় কৰিব।\
+*B9-C20-0029 · Assam economy · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**30.** In November 2026, the Assam Cabinet cleared ₹200 crore for which health scheme?\
+নৱেম্বৰ ২০২৬ত অসম কেবিনেটে কোন স্বাস্থ্য আঁচনিৰ বাবে ₹২০০ কোটি অনুমোদন কৰে?\
+(A) Atal Amrit Abhiyan only / কেৱল অটল অমৃত অভিযান\
+(B) Sneha Sparsha / স্নেহ স্পৰ্শ\
+(C) Mission Basundhara / মিছন বসুন্ধৰা\
+(D) Ayushman Asom / আয়ুষ্মান অসম\
+**Answer / উত্তৰ: (D) Ayushman Asom / আয়ুষ্মান অসম**\
+Explanation: The decision was announced on 10 November 2026. [X11]\
+ব্যাখ্যা: ১০ নৱেম্বৰ ২০২৬ত এই সিদ্ধান্ত ঘোষণা কৰা হয়।\
+*B9-C20-0030 · Assam schemes · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
 ## 20.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
 | --- | --- | --- |
 | G2 | GKToday *Assam Current Affairs*, January–October 2026; PIB and All India Radio (oath-taking, 12 May 2026); PTI report on Nameri CA\|TS approval (8 Oct 2026); Drishti IAS state PCS notes (Oct 2026) | Checked online, 19 Nov 2026 |
 
-All 15 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | PIB / All India Radio News (newsonair.gov.in) and PM India releases on the Prime Minister's Assam visit, 20–21 December 2025 | Checked online 21 November 2026 |
+| X2 | Outlook India, India Today NE and The Siasat Daily reports on the Namrup ammonia-urea project, 21 December 2025 | Checked online 21 November 2026 |
+| X3 | PM India and All India Radio News releases on the Vande Bharat Sleeper flag-off, 17 January 2026; ThePrint/PTI on commercial runs, 22 January 2026 | Checked online 21 November 2026 |
+| X4 | C4S Courses, *Current Affairs January 2026 revision sheet* (compiled from PIB, The Hindu, Indian Express and official sites) | Checked online 21 November 2026 |
+| X5 | PM India, All India Radio News and NDB releases on the Kumar Bhaskar Varma Setu, 14 February 2026 | Checked online 21 November 2026 |
+| X6 | The Assam Tribune, Deccan Herald and Drishti IAS on the Assam interim budget, 17–18 February 2026 | Checked online 21 November 2026 |
+| X7 | Oswaal360 *Current Affairs February 2026* monthly PDF | Checked online 21 November 2026 |
+| X8 | Free Press Journal, Scroll and Outlook India on polling in Assam, 9 April 2026 | Checked online 21 November 2026 |
+| X9 | C4S Courses, *Current Affairs September 2026 revision sheet* (compiled from PIB, The Hindu, Indian Express and official sites) | Checked online 21 November 2026 |
+| X10 | NewKerala / IANS report on the Assam Cabinet decisions on Khel Maharan 3.0, 8 September 2026 | Checked online 21 November 2026 |
+| X11 | Swarajya, NewKerala/IANS and Asianet Newsable on Assam Cabinet decisions and the Assembly session, 3–13 November 2026 | Checked online 21 November 2026 |
+All 30 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

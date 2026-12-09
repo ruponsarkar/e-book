@@ -16,8 +16,8 @@
 
 ## 16.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a step-by-step solution follow each question. All 24 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু ধাপে ধাপে সমাধান দিয়া হৈছে। আটাইকেইটা (২৪টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a step-by-step solution follow each question. All 39 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু ধাপে ধাপে সমাধান দিয়া হৈছে। আটাইকেইটা (৩৯টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** Five friends P, Q, R, S and T sit in a row facing North. R sits immediately to the right of P. Exactly 1 person sits between P and S. Exactly 1 person sits between Q and S. Who sits immediately to the left of S?\
 ৫জন বন্ধু P, Q, R, S আৰু T উত্তৰমুৱা হৈ এটা শাৰীত বহি আছে। R, Pৰ ঠিক সোঁফালে বহি আছে। P আৰু Sৰ মাজত ঠিক ১জন বহি আছে। Q আৰু Sৰ মাজত ঠিক ১জন বহি আছে। Sৰ ঠিক বাওঁফালে কোন বহি আছে?\
@@ -282,6 +282,174 @@ Solution: The only seating that fits all the clues, going clockwise from A, is: 
 Solution: The only seating that fits all the clues, going clockwise from A, is: **A → D → G → C → E → B → F → H** (each person's right-hand neighbour is the one before them in this clockwise list).\
 সমাধান: সকলো সূত্ৰ মিলা একমাত্ৰ বহা ক্ৰম, Aৰ পৰা ঘড়ীৰ কাঁটাৰ দিশত: **A → D → G → C → E → B → F → H** (প্ৰতিজনৰ সোঁফালৰ কাষৰজন এই তালিকাত তেওঁৰ আগৰজন)।\
 *B10-C16-0024 · Circular arrangement · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**25.** Five friends A, B, C, D and E sit in a row facing North. A sits in the middle. D sits immediately to the left of A. C sits at the extreme right end. B does not sit next to A. Who sits at the extreme left end?\
+৫জন বন্ধু A, B, C, D আৰু E উত্তৰমুৱা হৈ এটা শাৰীত বহি আছে। A মাজত বহি আছে। D, Aৰ ঠিক বাওঁফালে বহি আছে। C সোঁফালৰ একেবাৰে মূৰত বহি আছে। B, Aৰ কাষত বহা নাই। বাওঁফালৰ একেবাৰে মূৰত কোন বহি আছে?\
+(A) D\
+(B) A\
+(C) B\
+(D) E\
+**Answer / উত্তৰ: (C) B**\
+Solution: The clues give only one order (left to right): **B D A E C**.\
+সমাধান: সূত্ৰবোৰে একমাত্ৰ ক্ৰম দিয়ে (বাওঁৰ পৰা সোঁলৈ): **B D A E C**।\
+*B10-C16-0025 · Linear arrangement · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**26.** Five friends A, B, C, D and E sit in a row facing North. A sits in the middle. D sits immediately to the left of A. C sits at the extreme right end. B does not sit next to A. Who sits between A and C?\
+৫জন বন্ধু A, B, C, D আৰু E উত্তৰমুৱা হৈ এটা শাৰীত বহি আছে। A মাজত বহি আছে। D, Aৰ ঠিক বাওঁফালে বহি আছে। C সোঁফালৰ একেবাৰে মূৰত বহি আছে। B, Aৰ কাষত বহা নাই। A আৰু Cৰ মাজত কোন বহি আছে?\
+(A) E\
+(B) B\
+(C) D\
+(D) A\
+**Answer / উত্তৰ: (A) E**\
+Solution: The clues give only one order (left to right): **B D A E C**.\
+সমাধান: সূত্ৰবোৰে একমাত্ৰ ক্ৰম দিয়ে (বাওঁৰ পৰা সোঁলৈ): **B D A E C**।\
+*B10-C16-0026 · Linear arrangement · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**27.** Five friends A, B, C, D and E sit in a row facing North. A sits in the middle. D sits immediately to the left of A. C sits at the extreme right end. B does not sit next to A. How many people sit between B and C?\
+৫জন বন্ধু A, B, C, D আৰু E উত্তৰমুৱা হৈ এটা শাৰীত বহি আছে। A মাজত বহি আছে। D, Aৰ ঠিক বাওঁফালে বহি আছে। C সোঁফালৰ একেবাৰে মূৰত বহি আছে। B, Aৰ কাষত বহা নাই। B আৰু Cৰ মাজত কিমানজন বহি আছে?\
+(A) 3 / ৩\
+(B) 2 / ২\
+(C) 4 / ৪\
+(D) 1 / ১\
+**Answer / উত্তৰ: (A) 3 / ৩**\
+Solution: The clues give only one order (left to right): **B D A E C**.\
+সমাধান: সূত্ৰবোৰে একমাত্ৰ ক্ৰম দিয়ে (বাওঁৰ পৰা সোঁলৈ): **B D A E C**।\
+*B10-C16-0027 · Linear arrangement · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** Six friends P, Q, R, S, T and U sit in a row facing North. T sits at the extreme right end. P sits third from the left. Exactly 2 people sit between Q and U. S sits immediately to the right of Q. R sits immediately to the left of T. Who sits immediately to the right of P?\
+৬জন বন্ধু P, Q, R, S, T আৰু U উত্তৰমুৱা হৈ এটা শাৰীত বহি আছে। T সোঁফালৰ একেবাৰে মূৰত বহি আছে। P বাওঁফালৰ পৰা ৩ নম্বৰ স্থানত বহি আছে। Q আৰু Uৰ মাজত ঠিক ২জন বহি আছে। S, Qৰ ঠিক সোঁফালে বহি আছে। R, Tৰ ঠিক বাওঁফালে বহি আছে। Pৰ ঠিক সোঁফালে কোন বহি আছে?\
+(A) Q\
+(B) S\
+(C) P\
+(D) U\
+**Answer / উত্তৰ: (D) U**\
+Solution: The clues give only one order (left to right): **Q S P U R T**.\
+সমাধান: সূত্ৰবোৰে একমাত্ৰ ক্ৰম দিয়ে (বাওঁৰ পৰা সোঁলৈ): **Q S P U R T**।\
+*B10-C16-0028 · Linear arrangement · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**29.** Six friends P, Q, R, S, T and U sit in a row facing North. T sits at the extreme right end. P sits third from the left. Exactly 2 people sit between Q and U. S sits immediately to the right of Q. R sits immediately to the left of T. Who sits second from the left?\
+৬জন বন্ধু P, Q, R, S, T আৰু U উত্তৰমুৱা হৈ এটা শাৰীত বহি আছে। T সোঁফালৰ একেবাৰে মূৰত বহি আছে। P বাওঁফালৰ পৰা ৩ নম্বৰ স্থানত বহি আছে। Q আৰু Uৰ মাজত ঠিক ২জন বহি আছে। S, Qৰ ঠিক সোঁফালে বহি আছে। R, Tৰ ঠিক বাওঁফালে বহি আছে। বাওঁফালৰ পৰা দ্বিতীয় স্থানত কোন বহি আছে?\
+(A) Q\
+(B) P\
+(C) U\
+(D) S\
+**Answer / উত্তৰ: (D) S**\
+Solution: The clues give only one order (left to right): **Q S P U R T**.\
+সমাধান: সূত্ৰবোৰে একমাত্ৰ ক্ৰম দিয়ে (বাওঁৰ পৰা সোঁলৈ): **Q S P U R T**।\
+*B10-C16-0029 · Linear arrangement · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**30.** Six friends P, Q, R, S, T and U sit in a row facing North. T sits at the extreme right end. P sits third from the left. Exactly 2 people sit between Q and U. S sits immediately to the right of Q. R sits immediately to the left of T. Who sits at the extreme left end?\
+৬জন বন্ধু P, Q, R, S, T আৰু U উত্তৰমুৱা হৈ এটা শাৰীত বহি আছে। T সোঁফালৰ একেবাৰে মূৰত বহি আছে। P বাওঁফালৰ পৰা ৩ নম্বৰ স্থানত বহি আছে। Q আৰু Uৰ মাজত ঠিক ২জন বহি আছে। S, Qৰ ঠিক সোঁফালে বহি আছে। R, Tৰ ঠিক বাওঁফালে বহি আছে। বাওঁফালৰ একেবাৰে মূৰত কোন বহি আছে?\
+(A) P\
+(B) U\
+(C) Q\
+(D) R\
+**Answer / উত্তৰ: (C) Q**\
+Solution: The clues give only one order (left to right): **Q S P U R T**.\
+সমাধান: সূত্ৰবোৰে একমাত্ৰ ক্ৰম দিয়ে (বাওঁৰ পৰা সোঁলৈ): **Q S P U R T**।\
+*B10-C16-0030 · Linear arrangement · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**31.** Five friends J, K, L, M and N sit in a row facing North. K sits at one of the ends. N sits second to the right of L. J sits immediately to the right of N. L does not sit at either end. Who sits in the middle?\
+৫জন বন্ধু J, K, L, M আৰু N উত্তৰমুৱা হৈ এটা শাৰীত বহি আছে। K এটা মূৰত বহি আছে। N, Lৰ সোঁফালৰ দ্বিতীয় স্থানত বহি আছে। J, Nৰ ঠিক সোঁফালে বহি আছে। L কোনো মূৰত বহা নাই। মাজত কোন বহি আছে?\
+(A) K\
+(B) M\
+(C) L\
+(D) N\
+**Answer / উত্তৰ: (B) M**\
+Solution: The clues give only one order (left to right): **K L M N J**.\
+সমাধান: সূত্ৰবোৰে একমাত্ৰ ক্ৰম দিয়ে (বাওঁৰ পৰা সোঁলৈ): **K L M N J**।\
+*B10-C16-0031 · Linear arrangement · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**32.** Five friends J, K, L, M and N sit in a row facing North. K sits at one of the ends. N sits second to the right of L. J sits immediately to the right of N. L does not sit at either end. Who sits at the extreme right end?\
+৫জন বন্ধু J, K, L, M আৰু N উত্তৰমুৱা হৈ এটা শাৰীত বহি আছে। K এটা মূৰত বহি আছে। N, Lৰ সোঁফালৰ দ্বিতীয় স্থানত বহি আছে। J, Nৰ ঠিক সোঁফালে বহি আছে। L কোনো মূৰত বহা নাই। সোঁফালৰ একেবাৰে মূৰত কোন বহি আছে?\
+(A) J\
+(B) K\
+(C) L\
+(D) M\
+**Answer / উত্তৰ: (A) J**\
+Solution: The clues give only one order (left to right): **K L M N J**.\
+সমাধান: সূত্ৰবোৰে একমাত্ৰ ক্ৰম দিয়ে (বাওঁৰ পৰা সোঁলৈ): **K L M N J**।\
+*B10-C16-0032 · Linear arrangement · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**33.** Five friends J, K, L, M and N sit in a row facing North. K sits at one of the ends. N sits second to the right of L. J sits immediately to the right of N. L does not sit at either end. Who sits immediately to the right of K?\
+৫জন বন্ধু J, K, L, M আৰু N উত্তৰমুৱা হৈ এটা শাৰীত বহি আছে। K এটা মূৰত বহি আছে। N, Lৰ সোঁফালৰ দ্বিতীয় স্থানত বহি আছে। J, Nৰ ঠিক সোঁফালে বহি আছে। L কোনো মূৰত বহা নাই। Kৰ ঠিক সোঁফালে কোন বহি আছে?\
+(A) K\
+(B) L\
+(C) M\
+(D) N\
+**Answer / উত্তৰ: (B) L**\
+Solution: The clues give only one order (left to right): **K L M N J**.\
+সমাধান: সূত্ৰবোৰে একমাত্ৰ ক্ৰম দিয়ে (বাওঁৰ পৰা সোঁলৈ): **K L M N J**।\
+*B10-C16-0033 · Linear arrangement · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**34.** Six people A, B, C, D, E and F sit around a round table at equal distances, facing the centre. A sits opposite D. B sits next to A. C sits next to A. B sits opposite E. F sits next to D. Who sits opposite C?\
+৬জন মানুহ A, B, C, D, E আৰু F কেন্দ্ৰমুৱা হৈ সমান দূৰত্বত এখন ঘূৰণীয়া মেজৰ চাৰিওফালে বহি আছে। A, Dৰ বিপৰীতে বহি আছে। B, Aৰ কাষত বহি আছে। C, Aৰ কাষত বহি আছে। B, Eৰ বিপৰীতে বহি আছে। F, Dৰ কাষত বহি আছে। Cৰ বিপৰীতে কোন বহি আছে?\
+(A) F\
+(B) A\
+(C) B\
+(D) E\
+**Answer / উত্তৰ: (A) F**\
+Solution: Placing the clues around the table, every possible arrangement gives the same answer: F.\
+সমাধান: সূত্ৰবোৰ মেজৰ চাৰিওফালে বহুৱালে সকলো সম্ভাৱ্য বিন্যাসতে একে উত্তৰ পোৱা যায়: F।\
+*B10-C16-0034 · Circular arrangement · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**35.** Six people A, B, C, D, E and F sit around a round table at equal distances, facing the centre. A sits opposite D. B sits next to A. C sits next to A. B sits opposite E. F sits next to D. Who sits opposite B?\
+৬জন মানুহ A, B, C, D, E আৰু F কেন্দ্ৰমুৱা হৈ সমান দূৰত্বত এখন ঘূৰণীয়া মেজৰ চাৰিওফালে বহি আছে। A, Dৰ বিপৰীতে বহি আছে। B, Aৰ কাষত বহি আছে। C, Aৰ কাষত বহি আছে। B, Eৰ বিপৰীতে বহি আছে। F, Dৰ কাষত বহি আছে। Bৰ বিপৰীতে কোন বহি আছে?\
+(A) F\
+(B) D\
+(C) E\
+(D) C\
+**Answer / উত্তৰ: (C) E**\
+Solution: Placing the clues around the table, every possible arrangement gives the same answer: E.\
+সমাধান: সূত্ৰবোৰ মেজৰ চাৰিওফালে বহুৱালে সকলো সম্ভাৱ্য বিন্যাসতে একে উত্তৰ পোৱা যায়: E।\
+*B10-C16-0035 · Circular arrangement · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**36.** Six people A, B, C, D, E and F sit around a round table at equal distances, facing the centre. A sits opposite D. B sits next to A. C sits next to A. B sits opposite E. F sits next to D. Which pair sits on either side of D?\
+৬জন মানুহ A, B, C, D, E আৰু F কেন্দ্ৰমুৱা হৈ সমান দূৰত্বত এখন ঘূৰণীয়া মেজৰ চাৰিওফালে বহি আছে। A, Dৰ বিপৰীতে বহি আছে। B, Aৰ কাষত বহি আছে। C, Aৰ কাষত বহি আছে। B, Eৰ বিপৰীতে বহি আছে। F, Dৰ কাষত বহি আছে। Dৰ দুয়োফালে কোন দুজন বহি আছে?\
+(A) B and F\
+(B) C and F\
+(C) E and F\
+(D) A and E\
+**Answer / উত্তৰ: (C) E and F**\
+Solution: Placing the clues around the table, every possible arrangement gives the same answer: E and F.\
+সমাধান: সূত্ৰবোৰ মেজৰ চাৰিওফালে বহুৱালে সকলো সম্ভাৱ্য বিন্যাসতে একে উত্তৰ পোৱা যায়: E and F।\
+*B10-C16-0036 · Circular arrangement · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**37.** Six people P, Q, R, S, T and U sit around a round table at equal distances, facing the centre. P sits opposite S. Q sits next to P. Q sits opposite T. R sits next to S. R does not sit next to T. Who sits opposite U?\
+৬জন মানুহ P, Q, R, S, T আৰু U কেন্দ্ৰমুৱা হৈ সমান দূৰত্বত এখন ঘূৰণীয়া মেজৰ চাৰিওফালে বহি আছে। P, Sৰ বিপৰীতে বহি আছে। Q, Pৰ কাষত বহি আছে। Q, Tৰ বিপৰীতে বহি আছে। R, Sৰ কাষত বহি আছে। R, Tৰ কাষত বহা নাই। Uৰ বিপৰীতে কোন বহি আছে?\
+(A) P\
+(B) R\
+(C) Q\
+(D) S\
+**Answer / উত্তৰ: (B) R**\
+Solution: Placing the clues around the table, every possible arrangement gives the same answer: R.\
+সমাধান: সূত্ৰবোৰ মেজৰ চাৰিওফালে বহুৱালে সকলো সম্ভাৱ্য বিন্যাসতে একে উত্তৰ পোৱা যায়: R।\
+*B10-C16-0037 · Circular arrangement · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**38.** Six people P, Q, R, S, T and U sit around a round table at equal distances, facing the centre. P sits opposite S. Q sits next to P. Q sits opposite T. R sits next to S. R does not sit next to T. Who sits opposite R?\
+৬জন মানুহ P, Q, R, S, T আৰু U কেন্দ্ৰমুৱা হৈ সমান দূৰত্বত এখন ঘূৰণীয়া মেজৰ চাৰিওফালে বহি আছে। P, Sৰ বিপৰীতে বহি আছে। Q, Pৰ কাষত বহি আছে। Q, Tৰ বিপৰীতে বহি আছে। R, Sৰ কাষত বহি আছে। R, Tৰ কাষত বহা নাই। Rৰ বিপৰীতে কোন বহি আছে?\
+(A) T\
+(B) S\
+(C) Q\
+(D) U\
+**Answer / উত্তৰ: (D) U**\
+Solution: Placing the clues around the table, every possible arrangement gives the same answer: U.\
+সমাধান: সূত্ৰবোৰ মেজৰ চাৰিওফালে বহুৱালে সকলো সম্ভাৱ্য বিন্যাসতে একে উত্তৰ পোৱা যায়: U।\
+*B10-C16-0038 · Circular arrangement · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**39.** Six people P, Q, R, S, T and U sit around a round table at equal distances, facing the centre. P sits opposite S. Q sits next to P. Q sits opposite T. R sits next to S. R does not sit next to T. Which pair sits on either side of S?\
+৬জন মানুহ P, Q, R, S, T আৰু U কেন্দ্ৰমুৱা হৈ সমান দূৰত্বত এখন ঘূৰণীয়া মেজৰ চাৰিওফালে বহি আছে। P, Sৰ বিপৰীতে বহি আছে। Q, Pৰ কাষত বহি আছে। Q, Tৰ বিপৰীতে বহি আছে। R, Sৰ কাষত বহি আছে। R, Tৰ কাষত বহা নাই। Sৰ দুয়োফালে কোন দুজন বহি আছে?\
+(A) R and U\
+(B) Q and T\
+(C) R and T\
+(D) P and U\
+**Answer / উত্তৰ: (C) R and T**\
+Solution: Placing the clues around the table, every possible arrangement gives the same answer: R and T.\
+সমাধান: সূত্ৰবোৰ মেজৰ চাৰিওফালে বহুৱালে সকলো সম্ভাৱ্য বিন্যাসতে একে উত্তৰ পোৱা যায়: R and T।\
+*B10-C16-0039 · Circular arrangement · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
 
 ## 16.3 References and verification status / উৎস আৰু সত্যাপন
 

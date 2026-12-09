@@ -17,8 +17,8 @@
 
 ## 8.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a step-by-step solution follow each question. All 15 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু ধাপে ধাপে সমাধান দিয়া হৈছে। আটাইকেইটা (১৫টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a step-by-step solution follow each question. All 30 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু ধাপে ধাপে সমাধান দিয়া হৈছে। আটাইকেইটা (৩০টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** In a class, Ravi is 12th from the top and 18th from the bottom. How many students are in the class?\
 এটা শ্ৰেণীত ৰবি ওপৰৰ পৰা ১২তম আৰু তলৰ পৰা ১৮তম। শ্ৰেণীটোত কিমানজন ছাত্ৰ আছে?\
@@ -184,6 +184,174 @@ Sয়ে P আৰু Tতকৈ বেছি নম্বৰ পালে। T
 Solution: Arrange from the facts: S is first in every possible order. **S** is the highest scorer.\
 সমাধান: তথ্য অনুসৰি সজালে: S প্ৰতিটো সম্ভাৱ্য ক্ৰমত প্ৰথম। **S** আটাইতকৈ বেছি নম্বৰ পোৱা।\
 *B10-C08-0015 · Comparison · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**16.** In a class, Ravi is 9th from the top and 26th from the bottom. How many students are in the class?\
+এটা শ্ৰেণীত ৰবি ওপৰৰ পৰা ৯ম আৰু তলৰ পৰা ২৬তম। শ্ৰেণীটোত কিমানজন ছাত্ৰ-ছাত্ৰী আছে?\
+(A) 35 / ৩৫\
+(B) 33 / ৩৩\
+(C) 34 / ৩৪\
+(D) 36 / ৩৬\
+**Answer / উত্তৰ: (C) 34 / ৩৪**\
+Solution: Total = 9 + 26 − 1 = 34.\
+সমাধান: মুঠ = ৯ + ২৬ − ১ = ৩৪।\
+*B10-C08-0016 · Position in a row · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**17.** In a row of 60 children, Neha is 23rd from the left. What is her position from the right?\
+৬০ টা শিশুৰ এটা শাৰীত নেহা বাওঁফালৰ পৰা ২৩তম। সোঁফালৰ পৰা তাইৰ স্থান কিমান?\
+(A) 37th / ৩৭th\
+(B) 39th / ৩৯th\
+(C) 38th / ৩৮th\
+(D) 36th / ৩৬th\
+**Answer / উত্তৰ: (C) 38th / ৩৮th**\
+Solution: 60 − 23 + 1 = 38.\
+সমাধান: ৬০ − ২৩ + ১ = ৩৮।\
+*B10-C08-0017 · Position in a row · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**18.** In a row, Amit is 14th from the left and 20th from the right. How many people are in the row?\
+এটা শাৰীত অমিত বাওঁফালৰ পৰা ১৪তম আৰু সোঁফালৰ পৰা ২০তম। শাৰীটোত কিমানজন আছে?\
+(A) 33 / ৩৩\
+(B) 34 / ৩৪\
+(C) 32 / ৩২\
+(D) 35 / ৩৫\
+**Answer / উত্তৰ: (A) 33 / ৩৩**\
+Solution: 14 + 20 − 1 = 33.\
+সমাধান: ১৪ + ২০ − ১ = ৩৩।\
+*B10-C08-0018 · Position in a row · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**19.** In a row of 50 people, A is 15th from the left and B is 20th from the right. How many people are between A and B?\
+৫০ জনৰ এটা শাৰীত A বাওঁফালৰ পৰা ১৫তম আৰু B সোঁফালৰ পৰা ২০তম। A আৰু B-ৰ মাজত কিমানজন আছে?\
+(A) 14 / ১৪\
+(B) 16 / ১৬\
+(C) 13 / ১৩\
+(D) 15 / ১৫\
+**Answer / উত্তৰ: (D) 15 / ১৫**\
+Solution: B is 31st from the left, so between them: 31 − 15 − 1 = 15.\
+সমাধান: B বাওঁফালৰ পৰা ৩১তম, গতিকে মাজত: ৩১ − ১৫ − ১ = ১৫।\
+*B10-C08-0019 · People between · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**20.** In a row of 40 people, A is 12th from the left and B is 12th from the right. How many people are between A and B?\
+৪০ জনৰ এটা শাৰীত A বাওঁফালৰ পৰা ১২তম আৰু B সোঁফালৰ পৰা ১২তম। A আৰু B-ৰ মাজত কিমানজন আছে?\
+(A) 14 / ১৪\
+(B) 18 / ১৮\
+(C) 15 / ১৫\
+(D) 16 / ১৬\
+**Answer / উত্তৰ: (D) 16 / ১৬**\
+Solution: B is 29th from the left; between them: 29 − 12 − 1 = 16.\
+সমাধান: B বাওঁফালৰ পৰা ২৯তম; মাজত: ২৯ − ১২ − ১ = ১৬।\
+*B10-C08-0020 · People between · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**21.** P is taller than Q, Q is taller than R, S is taller than P, and T is shorter than R. Who is the tallest?\
+P, Q-তকৈ ওখ, Q, R-তকৈ ওখ, S, P-তকৈ ওখ, আৰু T, R-তকৈ চাপৰ। আটাইতকৈ ওখ কোন?\
+(A) S\
+(B) P\
+(C) Q\
+(D) T\
+**Answer / উত্তৰ: (A) S**\
+Solution: Order: S > P > Q > R > T.\
+সমাধান: ক্ৰম: S > P > Q > R > T।\
+*B10-C08-0021 · Comparison · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**22.** A is heavier than B but lighter than C. D is lighter than B. E is heavier than C. Who is the heaviest?\
+A, B-তকৈ গধুৰ কিন্তু C-তকৈ পাতল। D, B-তকৈ পাতল। E, C-তকৈ গধুৰ। আটাইতকৈ গধুৰ কোন?\
+(A) C\
+(B) E\
+(C) A\
+(D) D\
+**Answer / উত্তৰ: (B) E**\
+Solution: Order: E > C > A > B > D.\
+সমাধান: ক্ৰম: E > C > A > B > D।\
+*B10-C08-0022 · Comparison · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**23.** A is heavier than B but lighter than C. D is lighter than B. E is heavier than C. Who is the third heaviest?\
+A, B-তকৈ গধুৰ কিন্তু C-তকৈ পাতল। D, B-তকৈ পাতল। E, C-তকৈ গধুৰ। তৃতীয় গধুৰ কোন?\
+(A) A\
+(B) B\
+(C) C\
+(D) E\
+**Answer / উত্তৰ: (A) A**\
+Solution: Order: E > C > A > B > D, so A is third.\
+সমাধান: ক্ৰম: E > C > A > B > D, গতিকে A তৃতীয়।\
+*B10-C08-0023 · Comparison · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**24.** In a class of 45 students, Riya ranks 10th from the top. What is her rank from the bottom?\
+৪৫ জনৰ এটা শ্ৰেণীত ৰিয়া ওপৰৰ পৰা ১০ম। তলৰ পৰা তাইৰ স্থান কিমান?\
+(A) 35th / ৩৫th\
+(B) 34th / ৩৪th\
+(C) 37th / ৩৭th\
+(D) 36th / ৩৬th\
+**Answer / উত্তৰ: (D) 36th / ৩৬th**\
+Solution: 45 − 10 + 1 = 36.\
+সমাধান: ৪৫ − ১০ + ১ = ৩৬।\
+*B10-C08-0024 · Position in a row · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**25.** Mohan is 17th from the left in a row, and there are 8 people to his right. How many people are in the row?\
+এটা শাৰীত মোহন বাওঁফালৰ পৰা ১৭তম, আৰু তেওঁৰ সোঁফালে ৮ জন আছে। শাৰীটোত কিমানজন আছে?\
+(A) 24 / ২৪\
+(B) 25 / ২৫\
+(C) 26 / ২৬\
+(D) 23 / ২৩\
+**Answer / উত্তৰ: (B) 25 / ২৫**\
+Solution: 17 (up to and including Mohan) + 8 = 25.\
+সমাধান: ১৭ (মোহনকে ধৰি) + ৮ = ২৫।\
+*B10-C08-0025 · Position in a row · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**26.** In a row, A is 12th from the left and B is 15th from the right. When they interchange places, A becomes 20th from the left. How many people are in the row?\
+এটা শাৰীত A বাওঁফালৰ পৰা ১২তম আৰু B সোঁফালৰ পৰা ১৫তম। দুয়ো স্থান সলনি কৰিলে A বাওঁফালৰ পৰা ২০তম হয়। শাৰীটোত কিমানজন আছে?\
+(A) 35 / ৩৫\
+(B) 32 / ৩২\
+(C) 34 / ৩৪\
+(D) 47 / ৪৭\
+**Answer / উত্তৰ: (C) 34 / ৩৪**\
+Solution: A's new place is B's old place: 20th from left and 15th from right, so 20 + 15 − 1 = 34.\
+সমাধান: A-ৰ নতুন স্থান B-ৰ পুৰণি স্থান: বাওঁফালৰ পৰা ২০তম আৰু সোঁফালৰ পৰা ১৫তম, গতিকে ২০ + ১৫ − ১ = ৩৪।\
+*B10-C08-0026 · Interchange · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**27.** W scored more than X. Y scored more than W. Z scored less than X. Who scored the least?\
+W-এ X-তকৈ বেছি নম্বৰ পালে। Y-এ W-তকৈ বেছি পালে। Z-এ X-তকৈ কম পালে। আটাইতকৈ কম কোনে পালে?\
+(A) X\
+(B) W\
+(C) Y\
+(D) Z\
+**Answer / উত্তৰ: (D) Z**\
+Solution: Order: Y > W > X > Z.\
+সমাধান: ক্ৰম: Y > W > X > Z।\
+*B10-C08-0027 · Comparison · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**28.** K is older than L. M is younger than L. N is older than K. Who is the youngest?\
+K, L-তকৈ ডাঙৰ। M, L-তকৈ সৰু। N, K-তকৈ ডাঙৰ। আটাইতকৈ সৰু কোন?\
+(A) M\
+(B) L\
+(C) K\
+(D) N\
+**Answer / উত্তৰ: (A) M**\
+Solution: Order of age: N > K > L > M.\
+সমাধান: বয়সৰ ক্ৰম: N > K > L > M।\
+*B10-C08-0028 · Comparison · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**29.** In a queue, Sunil is 7th from the front, and Asha is 5th behind Sunil. What is Asha's position from the front?\
+এটা শাৰীত সুনীল আগৰ পৰা ৭ম, আৰু আশা সুনীলৰ পিছত ৫ম। আগৰ পৰা আশাৰ স্থান কিমান?\
+(A) 11th / ১১th\
+(B) 12th / ১২th\
+(C) 13th / ১৩th\
+(D) 2nd / ২nd\
+**Answer / উত্তৰ: (B) 12th / ১২th**\
+Solution: 7 + 5 = 12th from the front.\
+সমাধান: ৭ + ৫ = আগৰ পৰা ১২তম।\
+*B10-C08-0029 · Position in a row · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**30.** In a row of 30 people, how many people are between the 8th person from the left and the 8th person from the right?\
+৩০ জনৰ এটা শাৰীত বাওঁফালৰ পৰা ৮ম আৰু সোঁফালৰ পৰা ৮ম জনৰ মাজত কিমানজন আছে?\
+(A) 15 / ১৫\
+(B) 16 / ১৬\
+(C) 13 / ১৩\
+(D) 14 / ১৪\
+**Answer / উত্তৰ: (D) 14 / ১৪**\
+Solution: The 8th from the right is 23rd from the left; between them: 23 − 8 − 1 = 14.\
+সমাধান: সোঁফালৰ পৰা ৮ম বাওঁফালৰ পৰা ২৩তম; মাজত: ২৩ − ৮ − ১ = ১৪।\
+*B10-C08-0030 · People between · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
 ## 8.3 References and verification status / উৎস আৰু সত্যাপন
 

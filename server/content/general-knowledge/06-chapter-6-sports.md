@@ -27,8 +27,8 @@
 
 ## 6.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 17 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১৭টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 32 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৩২টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Trophies and terms / ট্ৰফী আৰু শব্দ
 
@@ -225,6 +225,174 @@ Explanation: India finished fourth (21 gold, 27 silver, 37 bronze). The record o
 ব্যাখ্যা: ভাৰত চতুৰ্থ (২১টা সোণ, ২৭টা ৰূপ, ৩৭টা ব্ৰঞ্জ)। ১০৬টা পদকৰ (২৮টা সোণ) অভিলেখ হাংঝৌ ২০২২ত।\
 *B9-C06-0017 · 2026 events · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### E. More practice / অধিক অনুশীলন
+
+**18.** How many rings are there in the Olympic symbol?\
+অলিম্পিক প্ৰতীকত কেইটা আঙঠি আছে?\
+(A) Four / চাৰিটা\
+(B) Five / পাঁচটা\
+(C) Six / ছটা\
+(D) Seven / সাতটা\
+**Answer / উত্তৰ: (B) Five / পাঁচটা**\
+Explanation: The five interlinked rings stand for the union of the continents. [X1]\
+ব্যাখ্যা: পাঁচটা সংযুক্ত আঙঠিয়ে মহাদেশসমূহৰ একতা সূচায়।\
+*B9-C06-0018 · Olympics · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**19.** The first modern Olympic Games were held in 1896 at:\
+১৮৯৬ চনত প্ৰথম আধুনিক অলিম্পিক খেল ক'ত অনুষ্ঠিত হৈছিল?\
+(A) Paris / পেৰিছ\
+(B) Athens / এথেন্স\
+(C) London / লণ্ডন\
+(D) Rome / ৰোম\
+**Answer / উত্তৰ: (B) Athens / এথেন্স**\
+Explanation: They were revived by Pierre de Coubertin in Greece, home of the ancient Games. [X1]\
+ব্যাখ্যা: প্ৰাচীন খেলৰ জন্মভূমি গ্ৰীচত পিয়েৰ ডি কুবাৰ্টিনে ইয়াক পুনৰুজ্জীৱিত কৰে।\
+*B9-C06-0019 · Olympics · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**20.** How many players does each side have on the field in a hockey match?\
+হকী খেলত প্ৰতিটো দলৰ কেইজন খেলুৱৈ পথাৰত থাকে?\
+(A) 9 / ৯\
+(B) 7 / ৭\
+(C) 12 / ১২\
+(D) 11 / ১১\
+**Answer / উত্তৰ: (D) 11 / ১১**\
+Explanation: Each team has 10 outfield players and a goalkeeper. [X1]\
+ব্যাখ্যা: প্ৰতিটো দলত ১০ জন খেলুৱৈ আৰু এজন গোলৰক্ষক থাকে।\
+*B9-C06-0020 · Rules · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**21.** A volleyball team has how many players on the court?\
+ভলীবল খেলত এটা দলৰ কেইজন খেলুৱৈ কোৰ্টত থাকে?\
+(A) 6 / ৬\
+(B) 5 / ৫\
+(C) 7 / ৭\
+(D) 11 / ১১\
+**Answer / উত্তৰ: (A) 6 / ৬**\
+Explanation: Six players per side take part, rotating positions after winning service. [X1]\
+ব্যাখ্যা: প্ৰতিফালে ছজন খেলুৱৈ থাকে আৰু চাৰ্ভিচ জিকাৰ পিছত স্থান সলনি কৰে।\
+*B9-C06-0021 · Rules · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**22.** Wimbledon, the oldest tennis tournament, is played on:\
+আটাইতকৈ পুৰণি টেনিছ প্ৰতিযোগিতা উইম্বলডন কেনেকুৱা কোৰ্টত খেলা হয়?\
+(A) Clay courts / মাটিৰ (ক্লে) কোৰ্ট\
+(B) Hard courts / কঠিন কোৰ্ট\
+(C) Carpet courts / কাৰ্পেট কোৰ্ট\
+(D) Grass courts / ঘাঁহনিৰ কোৰ্ট\
+**Answer / উত্তৰ: (D) Grass courts / ঘাঁহনিৰ কোৰ্ট**\
+Explanation: The French Open is played on clay, while the US and Australian Opens use hard courts. [X1]\
+ব্যাখ্যা: ফ্ৰেঞ্চ অ'পেন ক্লে কোৰ্টত আৰু ইউ.এছ. আৰু অষ্ট্ৰেলিয়ান অ'পেন কঠিন কোৰ্টত খেলা হয়।\
+*B9-C06-0022 · Tennis · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**23.** The Santosh Trophy is the national championship of India in:\
+ছন্তোষ ট্ৰফী ভাৰতৰ কোন খেলৰ ৰাষ্ট্ৰীয় চেম্পিয়নশ্বিপ?\
+(A) Football / ফুটবল\
+(B) Hockey / হকী\
+(C) Volleyball / ভলীবল\
+(D) Kabaddi / কাবাডী\
+**Answer / উত্তৰ: (A) Football / ফুটবল**\
+Explanation: State teams compete in it; the Subroto Cup is a football tournament for schools. [X1]\
+ব্যাখ্যা: ইয়াত ৰাজ্যিক দলসমূহে প্ৰতিযোগিতা কৰে; চুব্ৰত' কাপ বিদ্যালয়সমূহৰ ফুটবল প্ৰতিযোগিতা।\
+*B9-C06-0023 · Trophies · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**24.** The Uber Cup is a world team championship for:\
+উবেৰ কাপ কিহৰ বিশ্ব দলীয় চেম্পিয়নশ্বিপ?\
+(A) Women's tennis / মহিলা টেনিছ\
+(B) Women's hockey / মহিলা হকী\
+(C) Women's badminton / মহিলা বেডমিণ্টন\
+(D) Women's table tennis / মহিলা টেবুল টেনিছ\
+**Answer / উত্তৰ: (C) Women's badminton / মহিলা বেডমিণ্টন**\
+Explanation: It is the women's counterpart of a men's badminton team event. [X1]\
+ব্যাখ্যা: ই পুৰুষৰ বেডমিণ্টন দলীয় প্ৰতিযোগিতাৰ মহিলা সংস্কৰণ।\
+*B9-C06-0024 · Trophies · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** The Ryder Cup is associated with:\
+ৰাইডাৰ কাপ কোন খেলৰ সৈতে জড়িত?\
+(A) Golf / গল্ফ\
+(B) Polo / প'ল'\
+(C) Tennis / টেনিছ\
+(D) Rowing / নাওখেল (ৰোয়িং)\
+**Answer / উত্তৰ: (A) Golf / গল্ফ**\
+Explanation: It is a team contest between Europe and the USA. [X1]\
+ব্যাখ্যা: ই ইউৰোপ আৰু আমেৰিকাৰ মাজৰ দলীয় প্ৰতিযোগিতা।\
+*B9-C06-0025 · Trophies · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**26.** P.V. Sindhu won Olympic medals in 2016 and 2020 in:\
+পি.ভি. সিন্ধুৱে ২০১৬ আৰু ২০২০ চনত কোন খেলত অলিম্পিক পদক জিকিছিল?\
+(A) Tennis / টেনিছ\
+(B) Badminton / বেডমিণ্টন\
+(C) Wrestling / মল্লযুঁজ\
+(D) Shooting / গুলীচালনা\
+**Answer / উত্তৰ: (B) Badminton / বেডমিণ্টন**\
+Explanation: She won silver at Rio 2016 and bronze at Tokyo 2020, the first Indian woman with two individual Olympic medals. [X1]\
+ব্যাখ্যা: তেওঁ ৰিঅ' ২০১৬ত ৰূপ আৰু টোকিঅ' ২০২০ত ব্ৰঞ্জ জিকে; দুটা ব্যক্তিগত অলিম্পিক পদক পোৱা তেওঁ প্ৰথম ভাৰতীয় মহিলা।\
+*B9-C06-0026 · Indian athletes · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**27.** M.C. Mary Kom, a six-time world champion, is a boxer from:\
+ছবাৰৰ বিশ্ব চেম্পিয়ন মুষ্টিযোদ্ধা এম.চি. মেৰী কম কোন ৰাজ্যৰ?\
+(A) Mizoram / মিজোৰাম\
+(B) Assam / অসম\
+(C) Haryana / হাৰিয়ানা\
+(D) Manipur / মণিপুৰ\
+**Answer / উত্তৰ: (D) Manipur / মণিপুৰ**\
+Explanation: She also won a bronze medal at the London 2012 Olympics. [X1]\
+ব্যাখ্যা: তেওঁ লণ্ডন ২০১২ অলিম্পিকত ব্ৰঞ্জ পদকো জিকিছিল।\
+*B9-C06-0027 · Indian athletes · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**28.** The first Asian Games were held in 1951 at:\
+১৯৫১ চনত প্ৰথম এছিয়ান গেমছ ক'ত অনুষ্ঠিত হৈছিল?\
+(A) Tokyo / টোকিঅ'\
+(B) Manila / মানিলা\
+(C) New Delhi / নতুন দিল্লী\
+(D) Bangkok / বেংকক\
+**Answer / উত্তৰ: (C) New Delhi / নতুন দিল্লী**\
+Explanation: India hosted the first edition and hosted again in 1982. [X1]\
+ব্যাখ্যা: ভাৰতে প্ৰথম সংস্কৰণ আয়োজন কৰে আৰু ১৯৮২ চনত পুনৰ আয়োজন কৰে।\
+*B9-C06-0028 · Asian Games · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** India hosted the Commonwealth Games in 2010 in:\
+ভাৰতে ২০১০ চনত কমনৱেলথ গেমছ ক'ত আয়োজন কৰিছিল?\
+(A) Mumbai / মুম্বাই\
+(B) Kolkata / কলকাতা\
+(C) Hyderabad / হায়দৰাবাদ\
+(D) Delhi / দিল্লী\
+**Answer / উত্তৰ: (D) Delhi / দিল্লী**\
+Explanation: It was the first time India hosted the Commonwealth Games. [X1]\
+ব্যাখ্যা: ভাৰতে প্ৰথমবাৰৰ বাবে কমনৱেলথ গেমছ আয়োজন কৰিছিল।\
+*B9-C06-0029 · Commonwealth Games · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**30.** The Khelo India programme for grassroots sport was launched in:\
+তৃণমূল পৰ্যায়ৰ খেলৰ বাবে খেলো ইণ্ডিয়া কাৰ্যসূচী কেতিয়া আৰম্ভ হয়?\
+(A) 2018 / ২০১৮\
+(B) 2010 / ২০১০\
+(C) 2014 / ২০১৪\
+(D) 2022 / ২০২২\
+**Answer / উত্তৰ: (A) 2018 / ২০১৮**\
+Explanation: The first Khelo India School Games were held in Delhi in January–February 2018. [X1]\
+ব্যাখ্যা: ২০১৮ চনৰ জানুৱাৰী-ফেব্ৰুৱাৰীত দিল্লীত প্ৰথম খেলো ইণ্ডিয়া বিদ্যালয় খেল অনুষ্ঠিত হয়।\
+*B9-C06-0030 · Sports policy · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**31.** In tennis, a score of zero is called:\
+টেনিছত শূন্য স্ক'ৰক কি বোলা হয়?\
+(A) Deuce / ডিউচ\
+(B) Love / লাভ\
+(C) Nil / নিল\
+(D) Duck / ডাক\
+**Answer / উত্তৰ: (B) Love / লাভ**\
+Explanation: "Deuce" is 40–40; "duck" is a batter out for zero in cricket. [X1]\
+ব্যাখ্যা: "ডিউচ" মানে ৪০-৪০; ক্ৰিকেটত শূন্য ৰানত আউট হোৱাক "ডাক" বোলে।\
+*B9-C06-0031 · Terms · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**32.** The Summer Olympics are normally held once every:\
+গ্ৰীষ্মকালীন অলিম্পিক সাধাৰণতে কিমান বছৰৰ মূৰে মূৰে অনুষ্ঠিত হয়?\
+(A) Two years / দুই বছৰ\
+(B) Three years / তিনি বছৰ\
+(C) Four years / চাৰি বছৰ\
+(D) Five years / পাঁচ বছৰ\
+**Answer / উত্তৰ: (C) Four years / চাৰি বছৰ**\
+Explanation: Tokyo 2020 was held in 2021 because of COVID-19, a rare exception. [X1]\
+ব্যাখ্যা: ক'ভিড-১৯ৰ বাবে টোকিঅ' ২০২০ খেল ২০২১ চনত অনুষ্ঠিত হৈছিল, যিটো এক বিৰল ব্যতিক্ৰম।\
+*B9-C06-0032 · Olympics · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
 ## 6.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -232,5 +400,6 @@ Explanation: India finished fourth (21 gold, 27 silver, 37 bronze). The record o
 | G1 | Ministry of Youth Affairs and Sports; Olympic and federation records; *Manorama Yearbook* | Standard reference facts; page check before print |
 | G2 | ICC and match reports (T20 World Cup final, 8 Mar 2026); FIFA World Cup final reports (19 Jul 2026); Commonwealth Games Glasgow 2026 and Asian Games Aichi-Nagoya 2026 final medal tables (Outlook, The Week, IANS) | Checked online, 19 Nov 2026 |
 
-All 17 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | International Olympic Committee; federation rule books (FIH, FIVB, ITF); Olympic and Asian Games records | Checked December 2026 |
+All 32 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

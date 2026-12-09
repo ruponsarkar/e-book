@@ -21,8 +21,8 @@
 
 ## 15.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 14 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১৪টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 29 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২৯টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Space / মহাকাশ
 
@@ -184,11 +184,180 @@ Explanation: Aadhaar is a 12-digit identity number. [G1]\
 ব্যাখ্যা: আধাৰ ১২টা অংকৰ পৰিচয় নম্বৰ।\
 *B9-C15-0014 · Technology · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
 
+<!-- supplement-2026-12 -->
+### D. More practice / অধিক অনুশীলন
+
+**15.** India's Mars Orbiter Mission (Mangalyaan) was launched in:\
+ভাৰতৰ মংগল কক্ষপথ অভিযান (মংগলযান) কেতিয়া উৎক্ষেপণ কৰা হয়?\
+(A) October 2008 / অক্টোবৰ ২০০৮\
+(B) July 2019 / জুলাই ২০১৯\
+(C) September 2023 / ছেপ্তেম্বৰ ২০২৩\
+(D) November 2013 / নৱেম্বৰ ২০১৩\
+**Answer / উত্তৰ: (D) November 2013 / নৱেম্বৰ ২০১৩**\
+Explanation: It reached Mars orbit in September 2014, making India the first to do so on its first attempt. [X1]\
+ব্যাখ্যা: ২০১৪ চনৰ ছেপ্তেম্বৰত ই মংগলৰ কক্ষপথত উপনীত হয়; প্ৰথম প্ৰচেষ্টাতে এনে কৰা প্ৰথম দেশ ভাৰত।\
+*B9-C15-0015 · Space missions · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**16.** Chandrayaan-1 (2008) is best known for:\
+চন্দ্ৰযান-১ (২০০৮) কিহৰ বাবে আটাইতকৈ বেছি জনাজাত?\
+(A) Landing a rover near the south pole / দক্ষিণ মেৰুৰ ওচৰত ৰ'ভাৰ নমোৱা\
+(B) Bringing back lunar soil / চন্দ্ৰৰ মাটি ঘূৰাই অনা\
+(C) Finding evidence of water molecules on the Moon / চন্দ্ৰত পানীৰ অণুৰ প্ৰমাণ বিচাৰি পোৱা\
+(D) Carrying an astronaut / মহাকাশচাৰী কঢ়িয়াই নিয়া\
+**Answer / উত্তৰ: (C) Finding evidence of water molecules on the Moon / চন্দ্ৰত পানীৰ অণুৰ প্ৰমাণ বিচাৰি পোৱা**\
+Explanation: Its Moon Impact Probe and a NASA instrument on board detected water. [X1]\
+ব্যাখ্যা: ইয়াৰ মুন ইম্পেক্ট প্ৰ'ব আৰু নাছাৰ এটা যন্ত্ৰই পানী ধৰা পেলায়।\
+*B9-C15-0016 · Space missions · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**17.** In ISRO's PSLV, the letters stand for:\
+ইছৰোৰ পি.এছ.এল.ভি.ৰ সম্পূৰ্ণ ৰূপ কি?\
+(A) Primary Space Launch Vehicle / প্ৰাইমাৰী স্পেচ লঞ্চ ভেহিকল\
+(B) Powered Satellite Landing Vehicle / পাৱাৰ্ড চেটেলাইট লেণ্ডিং ভেহিকল\
+(C) Polar Space Lunar Vehicle / প'লাৰ স্পেচ লুনাৰ ভেহিকল\
+(D) Polar Satellite Launch Vehicle / প'লাৰ চেটেলাইট লঞ্চ ভেহিকল\
+**Answer / উত্তৰ: (D) Polar Satellite Launch Vehicle / প'লাৰ চেটেলাইট লঞ্চ ভেহিকল**\
+Explanation: PSLV is ISRO's workhorse rocket and launched Chandrayaan-1 and the Mars Orbiter. [X1]\
+ব্যাখ্যা: পি.এছ.এল.ভি. ইছৰোৰ নিৰ্ভৰযোগ্য ৰকেট; ই চন্দ্ৰযান-১ আৰু মংগল কক্ষপথ যান উৎক্ষেপণ কৰিছিল।\
+*B9-C15-0017 · Launch vehicles · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**18.** Gaganyaan is India's programme for:\
+গগনযান ভাৰতৰ কি কাৰ্যসূচী?\
+(A) Mars sample return / মংগলৰ নমুনা ঘূৰাই অনা\
+(B) A space telescope / এটা মহাকাশ দূৰবীক্ষণ\
+(C) Human spaceflight / মানুহক মহাকাশলৈ পঠোৱা\
+(D) Missile defence / ক্ষেপণাস্ত্ৰ প্ৰতিৰক্ষা\
+**Answer / উত্তৰ: (C) Human spaceflight / মানুহক মহাকাশলৈ পঠোৱা**\
+Explanation: It aims to send Indian astronauts to low Earth orbit on an Indian rocket. [X1]\
+ব্যাখ্যা: ভাৰতীয় ৰকেটেৰে ভাৰতীয় মহাকাশচাৰীক পৃথিৱীৰ নিম্ন কক্ষপথলৈ পঠোৱা ইয়াৰ লক্ষ্য।\
+*B9-C15-0018 · Space missions · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**19.** NavIC is India's own:\
+নাভিক (NavIC) ভাৰতৰ নিজা কি?\
+(A) Regional satellite navigation system / আঞ্চলিক উপগ্ৰহ দিকনিৰ্ণয় ব্যৱস্থা\
+(B) Weather satellite / বতৰ উপগ্ৰহ\
+(C) Space station / মহাকাশ ষ্টেচন\
+(D) Fighter aircraft / যুদ্ধবিমান\
+**Answer / উত্তৰ: (A) Regional satellite navigation system / আঞ্চলিক উপগ্ৰহ দিকনিৰ্ণয় ব্যৱস্থা**\
+Explanation: It was earlier called IRNSS and covers India and about 1,500 km around it. [X1]\
+ব্যাখ্যা: পূৰ্বতে ইয়াক আই.আৰ.এন.এছ.এছ. বোলা হৈছিল আৰু ই ভাৰত আৰু ইয়াৰ চাৰিওফালে প্ৰায় ১,৫০০ কিলোমিটাৰ সামৰে।\
+*B9-C15-0019 · Satellites · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**20.** AstroSat, launched in 2015, is India's first:\
+২০১৫ চনত উৎক্ষেপণ কৰা এষ্ট্ৰ'চেট ভাৰতৰ প্ৰথম কি?\
+(A) Navigation satellite / দিকনিৰ্ণয় উপগ্ৰহ\
+(B) Multi-wavelength space observatory / বহু-তৰংগদৈৰ্ঘ্যৰ মহাকাশ বেধশালা\
+(C) Moon lander / চন্দ্ৰ অৱতৰণকাৰী\
+(D) Communication satellite / যোগাযোগ উপগ্ৰহ\
+**Answer / উত্তৰ: (B) Multi-wavelength space observatory / বহু-তৰংগদৈৰ্ঘ্যৰ মহাকাশ বেধশালা**\
+Explanation: It studies celestial sources in X-ray, ultraviolet and visible light. [X1]\
+ব্যাখ্যা: ই এক্স-ৰে, অতিবেঙুনীয়া আৰু দৃশ্যমান পোহৰত মহাকাশৰ উৎসসমূহ অধ্যয়ন কৰে।\
+*B9-C15-0020 · Satellites · Hard · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**21.** NewSpace India Limited (NSIL), set up in 2019, is:\
+২০১৯ চনত গঠিত নিউস্পেচ ইণ্ডিয়া লিমিটেড (এন.এছ.আই.এল.) কি?\
+(A) A private rocket start-up / এটা ব্যক্তিগত ৰকেট ষ্টাৰ্ট-আপ\
+(B) A defence shipyard / এটা প্ৰতিৰক্ষা জাহাজ নিৰ্মাণ কেন্দ্ৰ\
+(C) The commercial arm of ISRO / ইছৰোৰ বাণিজ্যিক শাখা\
+(D) A telecom company / এটা টেলিকম কোম্পানী\
+**Answer / উত্তৰ: (C) The commercial arm of ISRO / ইছৰোৰ বাণিজ্যিক শাখা**\
+Explanation: It is a public sector company under the Department of Space. [X1]\
+ব্যাখ্যা: ই মহাকাশ বিভাগৰ অধীনৰ এটা ৰাজহুৱা খণ্ডৰ কোম্পানী।\
+*B9-C15-0021 · Space agencies · Hard · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**22.** Agni is a series of Indian:\
+অগ্নি কি প্ৰকাৰৰ ভাৰতীয় অস্ত্ৰৰ শৃংখলা?\
+(A) Battle tanks / যুদ্ধ টেংক\
+(B) Surface-to-surface ballistic missiles / ভূমিৰ পৰা ভূমিলৈ বেলিষ্টিক ক্ষেপণাস্ত্ৰ\
+(C) Fighter jets / যুদ্ধ বিমান\
+(D) Submarines / ডুবজাহাজ\
+**Answer / উত্তৰ: (B) Surface-to-surface ballistic missiles / ভূমিৰ পৰা ভূমিলৈ বেলিষ্টিক ক্ষেপণাস্ত্ৰ**\
+Explanation: Agni missiles were developed by DRDO under the Integrated Guided Missile Development Programme. [X1]\
+ব্যাখ্যা: সমন্বিত নিৰ্দেশিত ক্ষেপণাস্ত্ৰ উন্নয়ন কাৰ্যসূচীৰ অধীনত ডি.আৰ.ডি.অ'য়ে অগ্নি ক্ষেপণাস্ত্ৰ বিকশিত কৰে।\
+*B9-C15-0022 · Missiles · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**23.** Akash is an Indian:\
+আকাশ এটা ভাৰতীয় কি?\
+(A) Satellite / উপগ্ৰহ\
+(B) Surface-to-air missile / ভূমিৰ পৰা আকাশলৈ ক্ষেপণাস্ত্ৰ\
+(C) Helicopter / হেলিকপ্টাৰ\
+(D) Aircraft carrier / বিমানবাহী জাহাজ\
+**Answer / উত্তৰ: (B) Surface-to-air missile / ভূমিৰ পৰা আকাশলৈ ক্ষেপণাস্ত্ৰ**\
+Explanation: It defends against enemy aircraft and is in service with the Army and Air Force. [X1]\
+ব্যাখ্যা: ই শত্ৰুৰ বিমানৰ পৰা সুৰক্ষা দিয়ে আৰু সেনা আৰু বায়ুসেনাত ব্যৱহৃত।\
+*B9-C15-0023 · Missiles · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**24.** The Integrated Guided Missile Development Programme began in:\
+সমন্বিত নিৰ্দেশিত ক্ষেপণাস্ত্ৰ উন্নয়ন কাৰ্যসূচী কেতিয়া আৰম্ভ হয়?\
+(A) 1983 / ১৯৮৩\
+(B) 1974 / ১৯৭৪\
+(C) 1991 / ১৯৯১\
+(D) 1998 / ১৯৯৮\
+**Answer / উত্তৰ: (A) 1983 / ১৯৮৩**\
+Explanation: A.P.J. Abdul Kalam led it, earning the title "Missile Man of India". [X1]\
+ব্যাখ্যা: এ.পি.জে. আব্দুল কালামে ইয়াৰ নেতৃত্ব দিয়ে আৰু "ভাৰতৰ মিছাইল মেন" উপাধি লাভ কৰে।\
+*B9-C15-0024 · Missiles · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** INS Arihant is India's first indigenous:\
+আই.এন.এছ. অৰিহন্ত ভাৰতৰ প্ৰথম থলুৱা কি?\
+(A) Aircraft carrier / বিমানবাহী জাহাজ\
+(B) Nuclear-powered ballistic missile submarine / পাৰমাণৱিক শক্তিচালিত বেলিষ্টিক ক্ষেপণাস্ত্ৰ ডুবজাহাজ\
+(C) Stealth frigate / ষ্টেলথ ফ্ৰিগেট\
+(D) Coast guard vessel / উপকূল ৰক্ষী জাহাজ\
+**Answer / উত্তৰ: (B) Nuclear-powered ballistic missile submarine / পাৰমাণৱিক শক্তিচালিত বেলিষ্টিক ক্ষেপণাস্ত্ৰ ডুবজাহাজ**\
+Explanation: It completed India's nuclear triad of land, air and sea. [X1]\
+ব্যাখ্যা: ই ভূমি, আকাশ আৰু সাগৰৰ ভাৰতৰ পাৰমাণৱিক ত্ৰয়ী সম্পূৰ্ণ কৰে।\
+*B9-C15-0025 · Navy · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**26.** India bought Rafale fighter jets from:\
+ভাৰতে ৰাফাল যুদ্ধবিমান ক'ৰ পৰা কিনিছিল?\
+(A) Russia / ৰাছিয়া\
+(B) USA / আমেৰিকা\
+(C) Sweden / চুইডেন\
+(D) France / ফ্ৰান্স\
+**Answer / উত্তৰ: (D) France / ফ্ৰান্স**\
+Explanation: They are made by Dassault Aviation. [X1]\
+ব্যাখ্যা: এইবোৰ ডাছ' এভিয়েচনে নিৰ্মাণ কৰে।\
+*B9-C15-0026 · Air Force · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**27.** Mission Shakti (March 2019) demonstrated India's:\
+মিছন শক্তি (মাৰ্চ ২০১৯)য়ে ভাৰতৰ কি সামৰ্থ্য প্ৰদৰ্শন কৰিছিল?\
+(A) Anti-satellite (ASAT) missile capability / উপগ্ৰহ-বিৰোধী (এ.এছ.এ.টি.) ক্ষেপণাস্ত্ৰ সামৰ্থ্য\
+(B) First nuclear test / প্ৰথম পাৰমাণৱিক পৰীক্ষা\
+(C) Moon landing / চন্দ্ৰত অৱতৰণ\
+(D) First aircraft carrier / প্ৰথম বিমানবাহী জাহাজ\
+**Answer / উত্তৰ: (A) Anti-satellite (ASAT) missile capability / উপগ্ৰহ-বিৰোধী (এ.এছ.এ.টি.) ক্ষেপণাস্ত্ৰ সামৰ্থ্য**\
+Explanation: A DRDO missile destroyed a live Indian satellite in low Earth orbit. [X1]\
+ব্যাখ্যা: ডি.আৰ.ডি.অ'ৰ এটা ক্ষেপণাস্ত্ৰই নিম্ন কক্ষপথত থকা এটা সক্ৰিয় ভাৰতীয় উপগ্ৰহ ধ্বংস কৰে।\
+*B9-C15-0027 · Defence technology · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** 5G mobile services were launched in India on:\
+ভাৰতত ৫জি ম'বাইল সেৱা কেতিয়া আৰম্ভ হয়?\
+(A) 15 August 2020 / ১৫ আগষ্ট ২০২০\
+(B) 26 January 2021 / ২৬ জানুৱাৰী ২০২১\
+(C) 1 October 2022 / ১ অক্টোবৰ ২০২২\
+(D) 1 July 2023 / ১ জুলাই ২০২৩\
+**Answer / উত্তৰ: (C) 1 October 2022 / ১ অক্টোবৰ ২০২২**\
+Explanation: The Prime Minister launched them at the India Mobile Congress in New Delhi. [X1]\
+ব্যাখ্যা: নতুন দিল্লীৰ ইণ্ডিয়া ম'বাইল কংগ্ৰেছত প্ৰধানমন্ত্ৰীয়ে ইয়াক আৰম্ভ কৰে।\
+*B9-C15-0028 · Telecom · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** Which ISRO vehicle uses an indigenous cryogenic upper stage to place heavy satellites in geostationary transfer orbit?\
+গধুৰ উপগ্ৰহক ভূস্থিৰ স্থানান্তৰ কক্ষপথত স্থাপন কৰিবলৈ ইছৰোৰ কোনখন যানে থলুৱা ক্ৰায়'জেনিক ঊৰ্ধ্ব স্তৰ ব্যৱহাৰ কৰে?\
+(A) GSLV / জি.এছ.এল.ভি.\
+(B) SLV-3 / এছ.এল.ভি.-৩\
+(C) ASLV / এ.এছ.এল.ভি.\
+(D) Rohini sounding rocket / ৰোহিণী চাউণ্ডিং ৰকেট\
+**Answer / উত্তৰ: (A) GSLV / জি.এছ.এল.ভি.**\
+Explanation: The cryogenic stage uses liquid hydrogen and liquid oxygen. [X1]\
+ব্যাখ্যা: ক্ৰায়'জেনিক স্তৰত তৰল হাইড্ৰ'জেন আৰু তৰল অক্সিজেন ব্যৱহাৰ কৰা হয়।\
+*B9-C15-0029 · Launch vehicles · Hard · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
 ## 15.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
 | --- | --- | --- |
 | G1 | ISRO mission pages; Ministry of Defence and PIB releases (INS Vikrant, Operation Sindoor); DRDO; NPCI; UIDAI | Standard reference facts; page check before print |
 
-All 14 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | ISRO mission pages (isro.gov.in); DRDO; PIB releases on defence and telecom | Checked December 2026 |
+All 29 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

@@ -22,8 +22,8 @@
 
 ## 2.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 12 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১২টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 27 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২৭টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Assam / অসম
 
@@ -163,6 +163,174 @@ Explanation: Singapore ranked first among 154 countries. [CA1]\
 ব্যাখ্যা: ১৫৪খন দেশৰ ভিতৰত ছিংগাপুৰ প্ৰথম।\
 *B3-C02-0012 · Reports and indexes · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### D. More practice / অধিক অনুশীলন
+
+**13.** The National IED Data Management System (NIDMS), inaugurated by Amit Shah on 10 January 2026, is based at:\
+১০ জানুৱাৰী ২০২৬ত অমিত শ্বাহে উদ্বোধন কৰা ৰাষ্ট্ৰীয় আই.ই.ডি. ডাটা মেনেজমেণ্ট চিষ্টেম (এন.আই.ডি.এম.এছ.) ক'ত আধাৰিত?\
+(A) CRPF, Guwahati / চি.আৰ.পি.এফ., গুৱাহাটী\
+(B) NIA, Hyderabad / এন.আই.এ., হায়দৰাবাদ\
+(C) NSG, Manesar (Haryana) / এন.এছ.জি., মানেছাৰ (হাৰিয়ানা)\
+(D) BSF, Jodhpur / বি.এছ.এফ., যোধপুৰ\
+**Answer / উত্তৰ: (C) NSG, Manesar (Haryana) / এন.এছ.জি., মানেছাৰ (হাৰিয়ানা)**\
+Explanation: It is a national database on improvised explosive devices to help investigations. [X1]\
+ব্যাখ্যা: তদন্তত সহায় কৰিবলৈ ই ইম্প্ৰ'ভাইজড বিস্ফোৰক সঁজুলিৰ এক ৰাষ্ট্ৰীয় তথ্যভঁৰাল।\
+*B3-C02-0013 · Internal security · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**14.** In the Asia Manufacturing Index 2026, released on 20 January 2026, India was ranked:\
+২০ জানুৱাৰী ২০২৬ত প্ৰকাশিত এছিয়া মেনুফেকচাৰিং সূচকাংক ২০২৬ত ভাৰতৰ স্থান কিমান আছিল?\
+(A) 1st / প্ৰথম\
+(B) 4th / চতুৰ্থ\
+(C) 9th / নৱম\
+(D) 6th of 11 Asian countries / ১১খন এছীয় দেশৰ ভিতৰত ষষ্ঠ\
+**Answer / উত্তৰ: (D) 6th of 11 Asian countries / ১১খন এছীয় দেশৰ ভিতৰত ষষ্ঠ**\
+Explanation: India had been 4th in 2024. [X1]\
+ব্যাখ্যা: ২০২৪ চনত ভাৰত চতুৰ্থ আছিল।\
+*B3-C02-0014 · Reports · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**15.** "Sanjha Shakti", held on 8–9 January 2026, was the Indian Army's first:\
+৮-৯ জানুৱাৰী ২০২৬ত অনুষ্ঠিত "সাঞ্ঝা শক্তি" ভাৰতীয় সেনাৰ প্ৰথম কি আছিল?\
+(A) Joint exercise with Japan / জাপানৰ সৈতে যৌথ অনুশীলন\
+(B) Space exercise / মহাকাশ অনুশীলন\
+(C) Cyber-security hackathon / চাইবাৰ সুৰক্ষা হেকাথন\
+(D) Military–civil fusion exercise / সামৰিক-অসামৰিক সমন্বয় অনুশীলন\
+**Answer / উত্তৰ: (D) Military–civil fusion exercise / সামৰিক-অসামৰিক সমন্বয় অনুশীলন**\
+Explanation: It was held at Diggi Range near Pune. [X1]\
+ব্যাখ্যা: পুণেৰ ওচৰৰ ডিগি ৰেঞ্জত ই অনুষ্ঠিত হৈছিল।\
+*B3-C02-0015 · Defence · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**16.** The Military Quantum Mission Policy Framework was released in January 2026 by:\
+সামৰিক কোৱাণ্টাম মিছন নীতি কাঠামো জানুৱাৰী ২০২৬ত কোনে মুকলি কৰিছিল?\
+(A) ISRO Chairman / ইছৰোৰ অধ্যক্ষ\
+(B) NITI Aayog / নীতি আয়োগ\
+(C) CDS General Anil Chauhan / চি.ডি.এছ. জেনেৰেল অনিল চৌহান\
+(D) RBI Governor / আৰ.বি.আই.ৰ গৱৰ্ণৰ\
+**Answer / উত্তৰ: (C) CDS General Anil Chauhan / চি.ডি.এছ. জেনেৰেল অনিল চৌহান**\
+Explanation: It sets out how the armed forces will adopt quantum technologies. [X1]\
+ব্যাখ্যা: সশস্ত্ৰ বাহিনীয়ে কেনেকৈ কোৱাণ্টাম প্ৰযুক্তি গ্ৰহণ কৰিব, ই তাক নিৰ্ধাৰণ কৰে।\
+*B3-C02-0016 · Defence · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**17.** On 1–2 January 2026, DRDO carried out a salvo launch of which missile?\
+১-২ জানুৱাৰী ২০২৬ত ডি.আৰ.ডি.অ'য়ে কোন ক্ষেপণাস্ত্ৰৰ একেলগে কেইবাটাও উৎক্ষেপণ (চেলভো) কৰিছিল?\
+(A) Agni-V / অগ্নি-৫\
+(B) Pralay / প্ৰলয়\
+(C) Nag / নাগ\
+(D) Astra / অস্ত্ৰ\
+**Answer / উত্তৰ: (B) Pralay / প্ৰলয়**\
+Explanation: The launches were tracked by ITR Chandipur, Odisha. [X1]\
+ব্যাখ্যা: ওড়িশাৰ আই.টি.আৰ. চান্দিপুৰে উৎক্ষেপণবোৰ অনুসৰণ কৰিছিল।\
+*B3-C02-0017 · Defence · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**18.** ASC ARJUN, deployed in January 2026 at Visakhapatnam railway station, is:\
+জানুৱাৰী ২০২৬ত বিশাখাপট্টনম ৰেলৱে ষ্টেচনত নিয়োজিত এ.এছ.চি. অৰ্জুন কি?\
+(A) Indian Railways' first humanoid robot / ভাৰতীয় ৰেলৱেৰ প্ৰথম হিউমেনইড ৰবট\
+(B) A new superfast train / এখন নতুন অতিদ্ৰুত ৰেল\
+(C) A ticketing app / টিকট এপ\
+(D) A drone squadron / ড্ৰ'ন বাহিনী\
+**Answer / উত্তৰ: (A) Indian Railways' first humanoid robot / ভাৰতীয় ৰেলৱেৰ প্ৰথম হিউমেনইড ৰবট**\
+Explanation: It assists with security and passenger help on the platform. [X1]\
+ব্যাখ্যা: ই প্লেটফৰ্মত সুৰক্ষা আৰু যাত্ৰীৰ সহায়ত সহযোগ কৰে।\
+*B3-C02-0018 · Science and technology · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**19.** In January 2026, India became the first country to commercially produce bio-bitumen. A 100-metre trial stretch was laid on NH-40 in:\
+জানুৱাৰী ২০২৬ত ভাৰত বাণিজ্যিকভাৱে বায়'-বিটুমিন উৎপাদন কৰা প্ৰথম দেশ হয়। এন.এইচ.-৪০ত ১০০ মিটাৰৰ পৰীক্ষামূলক অংশ ক'ত নিৰ্মাণ কৰা হৈছিল?\
+(A) Meghalaya / মেঘালয়\
+(B) Assam / অসম\
+(C) Gujarat / গুজৰাট\
+(D) Kerala / কেৰেলা\
+**Answer / উত্তৰ: (A) Meghalaya / মেঘালয়**\
+Explanation: Bio-bitumen is made from biomass and reduces dependence on crude-oil bitumen. [X1]\
+ব্যাখ্যা: বায়'-বিটুমিন জৈৱ সামগ্ৰীৰ পৰা তৈয়াৰ হয় আৰু খাৰুৱা তেলৰ বিটুমিনৰ ওপৰত নিৰ্ভৰতা কমায়।\
+*B3-C02-0019 · Infrastructure · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**20.** Which European country joined the Indo-Pacific Oceans Initiative (IPOI) on 22 January 2026?\
+২২ জানুৱাৰী ২০২৬ত কোন ইউৰোপীয় দেশে ইণ্ডো-পেচিফিক মহাসাগৰ পদক্ষেপ (আই.পি.অ'.আই.)ত যোগ দিছিল?\
+(A) Spain / স্পেইন\
+(B) Germany / জাৰ্মানী\
+(C) Norway / নৰৱে\
+(D) Poland / পোলেণ্ড\
+**Answer / উত্তৰ: (A) Spain / স্পেইন**\
+Explanation: It handed its accession declaration to EAM S. Jaishankar. [X1]\
+ব্যাখ্যা: ই বিদেশ মন্ত্ৰী এছ. জয়শংকৰক যোগদানৰ ঘোষণাপত্ৰ প্ৰদান কৰে।\
+*B3-C02-0020 · International relations · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**21.** During India–UAE talks in January 2026, ADNOC Gas agreed to supply LNG to which Indian company for 10 years?\
+জানুৱাৰী ২০২৬ত ভাৰত-সংযুক্ত আৰব আমিৰশ্বাহীৰ আলোচনাৰ সময়ত এ.ডি.এন.অ'.চি. গেছে ১০ বছৰৰ বাবে কোন ভাৰতীয় কোম্পানীক এল.এন.জি. যোগান ধৰিবলৈ সন্মত হৈছিল?\
+(A) ONGC / অ'.এন.জি.চি.\
+(B) Oil India / অইল ইণ্ডিয়া\
+(C) Reliance / ৰিলায়েন্স\
+(D) HPCL / এইচ.পি.চি.এল.\
+**Answer / উত্তৰ: (D) HPCL / এইচ.পি.চি.এল.**\
+Explanation: The deal is worth about USD 3 billion. [X1]\
+ব্যাখ্যা: চুক্তিখনৰ মূল্য প্ৰায় ৩০০ কোটি আমেৰিকান ডলাৰ।\
+*B3-C02-0021 · Energy · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**22.** The ILO's *World Employment and Social Outlook: Trends 2026* projected global unemployment in 2026 at about:\
+আই.এল.অ'ৰ *ৱৰ্ল্ড এমপ্লয়মেণ্ট এণ্ড ছ'চিয়েল আউটলুক: ট্ৰেণ্ডছ ২০২৬*এ ২০২৬ চনত বিশ্বব্যাপী নিবনুৱা হাৰ প্ৰায় কিমান হ'ব বুলি অনুমান কৰিছিল?\
+(A) 2.1% / ২.১%\
+(B) 4.9% / ৪.৯%\
+(C) 8.5% / ৮.৫%\
+(D) 12% / ১২%\
+**Answer / উত্তৰ: (B) 4.9% / ৪.৯%**\
+Explanation: That is about 186 million people. [X1]\
+ব্যাখ্যা: ই প্ৰায় ১৮.৬ কোটি লোক।\
+*B3-C02-0022 · Reports · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**23.** The WEF's Global Risks Report 2026 ranked which risk first over a two-year horizon?\
+বিশ্ব অৰ্থনৈতিক ফ'ৰামৰ গ্ল'বেল ৰিস্কছ প্ৰতিবেদন ২০২৬এ দুবছৰৰ সময়সীমাত কোন বিপদক প্ৰথম স্থান দিছিল?\
+(A) Pandemics / মহামাৰী\
+(B) Geo-economic confrontation / ভূ-অৰ্থনৈতিক সংঘাত\
+(C) Earthquakes / ভূমিকম্প\
+(D) Asteroid impact / গ্ৰহাণুৰ সংঘাত\
+**Answer / উত্তৰ: (B) Geo-economic confrontation / ভূ-অৰ্থনৈতিক সংঘাত**\
+Explanation: The report is released before the WEF meeting at Davos. [X1]\
+ব্যাখ্যা: দাভোছত বিশ্ব অৰ্থনৈতিক ফ'ৰামৰ সভাৰ আগতে প্ৰতিবেদনখন প্ৰকাশ কৰা হয়।\
+*B3-C02-0023 · Reports · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**24.** Who took oath as a Vigilance Commissioner in the Central Vigilance Commission on 16 January 2026?\
+১৬ জানুৱাৰী ২০২৬ত কেন্দ্ৰীয় সতৰ্কতা আয়োগত সতৰ্কতা আয়ুক্ত হিচাপে কোনে শপত লৈছিল?\
+(A) Sanjay Malhotra / সঞ্জয় মালহোত্ৰা\
+(B) Gyanesh Kumar / জ্ঞানেশ কুমাৰ\
+(C) Praveen Vashista / প্ৰবীণ ৱশিষ্ঠ\
+(D) Ajit Doval / অজিত দোভাল\
+**Answer / উত্তৰ: (C) Praveen Vashista / প্ৰবীণ ৱশিষ্ঠ**\
+Explanation: He is a 1991-batch IPS officer of the Bihar cadre. [X1]\
+ব্যাখ্যা: তেওঁ বিহাৰ কেডাৰৰ ১৯৯১ বেচৰ আই.পি.এছ. বিষয়া।\
+*B3-C02-0024 · Appointments · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**25.** In the ICJS 2.0 implementation rankings reported in early 2026, which state ranked first?\
+২০২৬ চনৰ আৰম্ভণিতে প্ৰকাশিত আই.চি.জে.এছ. ২.০ ৰূপায়ণৰ ক্ৰমাংকনত কোন ৰাজ্য প্ৰথম স্থানত আছিল?\
+(A) Assam / অসম\
+(B) Kerala / কেৰেলা\
+(C) Uttarakhand / উত্তৰাখণ্ড\
+(D) Delhi / দিল্লী\
+**Answer / উত্তৰ: (C) Uttarakhand / উত্তৰাখণ্ড**\
+Explanation: ICJS is the Inter-operable Criminal Justice System linking police, courts and prisons. [X1]\
+ব্যাখ্যা: আই.চি.জে.এছ. হ'ল আৰক্ষী, ন্যায়ালয় আৰু কাৰাগাৰক সংযোগ কৰা আন্তঃক্ৰিয়াশীল ফৌজদাৰী ন্যায় ব্যৱস্থা।\
+*B3-C02-0025 · Governance · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**26.** Which wildlife sanctuary of Rajasthan was notified as an Eco-Sensitive Zone of about 610.5 sq km on 21 January 2026?\
+২১ জানুৱাৰী ২০২৬ত ৰাজস্থানৰ কোন বন্যপ্ৰাণী অভয়াৰণ্যক প্ৰায় ৬১০.৫ বৰ্গ কি.মি.ৰ পৰিৱেশ-সংবেদনশীল অঞ্চল হিচাপে জাননী দিয়া হৈছিল?\
+(A) Ranthambore / ৰণথম্ভোৰ\
+(B) Sariska / চাৰিস্কা\
+(C) Kumbhalgarh / কুম্ভলগড়\
+(D) Keoladeo / কেওলাদেও\
+**Answer / উত্তৰ: (C) Kumbhalgarh / কুম্ভলগড়**\
+Explanation: Eco-Sensitive Zones act as buffers around protected areas. [X1]\
+ব্যাখ্যা: পৰিৱেশ-সংবেদনশীল অঞ্চলে সুৰক্ষিত এলেকাৰ চাৰিওফালে বাফাৰ হিচাপে কাম কৰে।\
+*B3-C02-0026 · Environment · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**27.** In January 2026, the Indian Army signed an emergency procurement contract worth about ₹293 crore for which rocket system?\
+জানুৱাৰী ২০২৬ত ভাৰতীয় সেনাই প্ৰায় ₹২৯৩ কোটিৰ জৰুৰীকালীন ক্ৰয় চুক্তি কোন ৰকেট ব্যৱস্থাৰ বাবে স্বাক্ষৰ কৰিছিল?\
+(A) Pinaka Mk-III / পিনাকা মাৰ্ক-৩\
+(B) Suryastra / সূৰ্যাস্ত্ৰ\
+(C) BrahMos-NG / ব্ৰহ্মোছ-এন.জি.\
+(D) Nirbhay / নিৰ্ভয়\
+**Answer / উত্তৰ: (B) Suryastra / সূৰ্যাস্ত্ৰ**\
+Explanation: The contract was with NIBE Ltd. [X1]\
+ব্যাখ্যা: চুক্তিখন নিবে লিমিটেডৰ সৈতে হৈছিল।\
+*B3-C02-0027 · Defence · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
 ## 2.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -171,5 +339,6 @@ Explanation: Singapore ranked first among 154 countries. [CA1]\
 | CA2 | PM India and All India Radio News releases on the Vande Bharat Sleeper flag-off, 17 January 2026; ThePrint/PTI on commercial runs, 22 January 2026 | Checked online 21 November 2026 |
 | CA3 | Australian Open official site (ausopen.com) and Tennis Australia, *AO26 By the Numbers*, 5 February 2026 | Checked online 21 November 2026 |
 
-All 12 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | C4S Courses, *Current Affairs January 2026 revision sheet* (compiled from PIB, Ministry of Defence, DRDO, MEA, ILO, WEF and official releases) | Checked online 9 December 2026 |
+All 27 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

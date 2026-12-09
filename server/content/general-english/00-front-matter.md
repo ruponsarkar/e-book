@@ -47,44 +47,44 @@ Labels, exam tags and difficulty levels follow the same scheme as the other book
 | Ch | Chapter / অধ্যায় | Target Qs | Status |
 | --- | --- | --- | --- |
 |  | **Part A — Grammar / ব্যাকৰণ** |  |  |
-| 1 | Parts of Speech / শব্দৰ শ্ৰেণী | 40 | Drafted (40) |
-| 2 | Nouns and Pronouns / বিশেষ্য আৰু সৰ্বনাম | 50 | Drafted (46) |
-| 3 | Verbs and Tenses / ক্ৰিয়া আৰু কাল | 70 | Drafted (40) |
-| 4 | Subject–Verb Agreement / কৰ্তা–ক্ৰিয়াৰ সংগতি | 50 | Drafted (19) |
-| 5 | Articles and Determiners / আৰ্টিকেল আৰু নিৰ্ধাৰক | 40 | Drafted (16) |
-| 6 | Adjectives and Adverbs / বিশেষণ আৰু ক্ৰিয়া-বিশেষণ | 40 | Drafted (15) |
-| 7 | Prepositions / প্ৰিপজিচন | 50 | Drafted (20) |
-| 8 | Conjunctions and Clauses / সংযোজক আৰু উপবাক্য | 40 | Drafted (17) |
-| 9 | Active and Passive Voice / কৰ্তৃবাচ্য আৰু কৰ্মবাচ্য | 50 | Drafted (15) |
-| 10 | Direct and Indirect Speech / প্ৰত্যক্ষ আৰু পৰোক্ষ উক্তি | 50 | Drafted (14) |
-| 11 | Question Tags, Modals and Conditionals / প্ৰশ্ন-টেগ, মডেল আৰু চৰ্তসাপেক্ষ বাক্য | 40 | Drafted (17) |
+| 1 | Parts of Speech / শব্দৰ শ্ৰেণী | 40 | Drafted (55) |
+| 2 | Nouns and Pronouns / বিশেষ্য আৰু সৰ্বনাম | 50 | Drafted (61) |
+| 3 | Verbs and Tenses / ক্ৰিয়া আৰু কাল | 70 | Drafted (55) |
+| 4 | Subject–Verb Agreement / কৰ্তা–ক্ৰিয়াৰ সংগতি | 50 | Drafted (34) |
+| 5 | Articles and Determiners / আৰ্টিকেল আৰু নিৰ্ধাৰক | 40 | Drafted (31) |
+| 6 | Adjectives and Adverbs / বিশেষণ আৰু ক্ৰিয়া-বিশেষণ | 40 | Drafted (30) |
+| 7 | Prepositions / প্ৰিপজিচন | 50 | Drafted (35) |
+| 8 | Conjunctions and Clauses / সংযোজক আৰু উপবাক্য | 40 | Drafted (32) |
+| 9 | Active and Passive Voice / কৰ্তৃবাচ্য আৰু কৰ্মবাচ্য | 50 | Drafted (30) |
+| 10 | Direct and Indirect Speech / প্ৰত্যক্ষ আৰু পৰোক্ষ উক্তি | 50 | Drafted (29) |
+| 11 | Question Tags, Modals and Conditionals / প্ৰশ্ন-টেগ, মডেল আৰু চৰ্তসাপেক্ষ বাক্য | 40 | Drafted (32) |
 |  | **Part B — Error Detection and Sentence Skills / ভুল চিনাক্তকৰণ আৰু বাক্য গঠন** |  |  |
-| 12 | Spot the Error / ভুল বাছক | 70 | Drafted (20) |
-| 13 | Sentence Improvement and Correction / বাক্য শুধৰণি | 60 | Drafted (15) |
-| 14 | Fill in the Blanks / খালী ঠাই পূৰণ | 60 | Drafted (16) |
-| 15 | Para Jumbles and Sentence Arrangement / বাক্য সজোৱা | 40 | Drafted (12) |
+| 12 | Spot the Error / ভুল বাছক | 70 | Drafted (35) |
+| 13 | Sentence Improvement and Correction / বাক্য শুধৰণি | 60 | Drafted (30) |
+| 14 | Fill in the Blanks / খালী ঠাই পূৰণ | 60 | Drafted (31) |
+| 15 | Para Jumbles and Sentence Arrangement / বাক্য সজোৱা | 40 | Drafted (27) |
 |  | **Part C — Vocabulary / শব্দভাণ্ডাৰ** |  |  |
-| 16 | Synonyms / সমাৰ্থক শব্দ | 60 | Drafted (18) |
-| 17 | Antonyms / বিপৰীতাৰ্থক শব্দ | 60 | Drafted (17) |
-| 18 | Idioms and Phrases / খণ্ডবাক্য আৰু জতুৱা ঠাঁচ | 60 | Drafted (17) |
-| 19 | One-Word Substitution / এটা শব্দত প্ৰকাশ | 50 | Drafted (18) |
-| 20 | Spelling and Misspelt Words / বানান | 40 | Drafted (16) |
-| 21 | Phrasal Verbs and Words Often Confused / ফ্ৰেজেল ভাৰ্ব আৰু বিভ্ৰান্তিকৰ শব্দ | 40 | Drafted (16) |
+| 16 | Synonyms / সমাৰ্থক শব্দ | 60 | Drafted (33) |
+| 17 | Antonyms / বিপৰীতাৰ্থক শব্দ | 60 | Drafted (32) |
+| 18 | Idioms and Phrases / খণ্ডবাক্য আৰু জতুৱা ঠাঁচ | 60 | Drafted (32) |
+| 19 | One-Word Substitution / এটা শব্দত প্ৰকাশ | 50 | Drafted (33) |
+| 20 | Spelling and Misspelt Words / বানান | 40 | Drafted (31) |
+| 21 | Phrasal Verbs and Words Often Confused / ফ্ৰেজেল ভাৰ্ব আৰু বিভ্ৰান্তিকৰ শব্দ | 40 | Drafted (31) |
 |  | **Part D — Reading / পঠন** |  |  |
-| 22 | Cloze Test / ক্ল'জ টেষ্ট | 60 | Drafted (15) |
-| 23 | Reading Comprehension: Short Passages (Grade IV, Paper 3) / চমু অনুচ্ছেদ | 60 | Drafted (14) |
-| 24 | Reading Comprehension: Long Passages (Paper 4, 2-mark pattern) / দীঘল অনুচ্ছেদ | 80 | Drafted (13) |
-|  | **Back matter:** 5 test papers per Part (25 Qs each), 3 full ADRE-pattern English sections incl. a Paper 4 RC set | — | Planned |
-|  | **Total** | **1,250** |  |
+| 22 | Cloze Test / ক্ল'জ টেষ্ট | 60 | Drafted (30) |
+| 23 | Reading Comprehension: Short Passages (Grade IV, Paper 3) / চমু অনুচ্ছেদ | 60 | Drafted (29) |
+| 24 | Reading Comprehension: Long Passages (Paper 4, 2-mark pattern) / দীঘল অনুচ্ছেদ | 80 | Drafted (28) |
+|  | **Back matter:** 30 Test Papers (25 Qs each): 6 on Ch 1–3, 5 on Ch 4–7, 4 on Ch 8–11, 4 on Ch 12–15, 5 on Ch 16–19, 3 on Ch 20–22, 3 full mixed | — | Drafted |
+|  | **Total** | **1,250** | **Drafted: 826** |
 
-**Test Papers 1–5** (25 questions each, drawn from Chapters 1–3, answer key at the end of each) — drafted.\
-**আৰ্হি প্ৰশ্নকাকত ১–৫** (প্ৰতিখনত ২৫টা প্ৰশ্ন, অধ্যায় ১–৩ৰ পৰা, প্ৰতিখনৰ শেষত উত্তৰমালা) — প্ৰস্তুত।
+**Test Papers 1–6** (25 questions each, drawn from Chapters 1–3, answer key at the end of each) — drafted.\
+**আৰ্হি প্ৰশ্নকাকত ১–৬** (প্ৰতিখনত ২৫টা প্ৰশ্ন, অধ্যায় ১–৩ৰ পৰা, প্ৰতিখনৰ শেষত উত্তৰমালা) — প্ৰস্তুত।
 
-**Test Papers 6–10** (25 questions each, one per section: Ch 4–7, 8–11, 12–15, 16–19 and 20–22; reading chapters 23–24 are practised with their passages) — drafted.\
-**আৰ্হি প্ৰশ্নকাকত ৬–১০** (প্ৰতিখনত ২৫টা প্ৰশ্ন, অধ্যায় ৪–৭, ৮–১১, ১২–১৫, ১৬–১৯ আৰু ২০–২২ৰ পৰা; পঠনৰ অধ্যায় ২৩–২৪ নিজৰ অনুচ্ছেদৰ সৈতে অনুশীলন কৰিব লাগে) — প্ৰস্তুত।
+**Test Papers 7–27** (25 questions each, by section: Papers 7–11 Ch 4–7, 12–15 Ch 8–11, 16–19 Ch 12–15, 20–24 Ch 16–19, 25–27 Ch 20–22) and **Test Papers 28–30** (full mixed practice, Ch 1–22). No question repeats within a paper or across papers; reading chapters 23–24 are practised with their passages — drafted.\
+**আৰ্হি প্ৰশ্নকাকত ৭–২৭** (প্ৰতিখনত ২৫টা প্ৰশ্ন, খণ্ড অনুসৰি: ৭–১১ অধ্যায় ৪–৭, ১২–১৫ অধ্যায় ৮–১১, ১৬–১৯ অধ্যায় ১২–১৫, ২০–২৪ অধ্যায় ১৬–১৯, ২৫–২৭ অধ্যায় ২০–২২) আৰু **আৰ্হি প্ৰশ্নকাকত ২৮–৩০** (সম্পূৰ্ণ মিশ্ৰিত অনুশীলন, অধ্যায় ১–২২)। কোনো প্ৰশ্ন এখন প্ৰশ্নকাকতত বা বেলেগ প্ৰশ্নকাকতত দুবাৰ নাই; পঠনৰ অধ্যায় ২৩–২৪ নিজৰ অনুচ্ছেদৰ সৈতে অনুশীলন কৰিব লাগে — প্ৰস্তুত।
 
-All 24 chapters are now drafted with 466 questions in total; every chapter is still below its target count.\
-২৪টা অধ্যায়েই এতিয়া খচৰা হিচাপে প্ৰস্তুত, মুঠ ৪৬৬টা প্ৰশ্ন; প্ৰতিটো অধ্যায় এতিয়াও লক্ষ্যতকৈ কম।
+All 24 chapters are now drafted with 826 questions in total; Chapters 1 and 2 have passed their targets, and the others are still below theirs.\
+২৪টা অধ্যায়েই এতিয়া খচৰা হিচাপে প্ৰস্তুত, মুঠ ৮২৬টা প্ৰশ্ন; অধ্যায় ১ আৰু ২-এ লক্ষ্য অতিক্ৰম কৰিছে, বাকী অধ্যায় এতিয়াও লক্ষ্যতকৈ কম।
 
 ## Exam syllabus map / পৰীক্ষাৰ পাঠ্যক্ৰম মানচিত্ৰ
 

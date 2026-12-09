@@ -25,8 +25,8 @@ Write the alphabet with positions and the reverse positions; most questions redu
 
 ## 4.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a step-by-step solution follow each question. All 26 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু ধাপে ধাপে সমাধান দিয়া হৈছে। আটাইকেইটা (২৬টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a step-by-step solution follow each question. All 41 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু ধাপে ধাপে সমাধান দিয়া হৈছে। আটাইকেইটা (৪১টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** Find the next letter in the series: **B, D, F, H, ?**\
 শৃংখলাটোৰ পিছৰ বৰ্ণটো উলিওৱা: **B, D, F, H, ?**\
@@ -313,6 +313,174 @@ Solution: Checking every pair, the pairs are IE, IN, GH, so the count is **3**.\
 Solution: Checking every pair, the pairs are ON, so the count is **1**.\
 সমাধান: প্ৰতিযোৰ পৰীক্ষা কৰিলে যোৰবোৰ হ'ল ON, সেয়ে **১**যোৰ।\
 *B10-C04-0026 · Letter pairs in a word · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**27.** Find the next letter in the series: **A, D, G, J, ?**\
+শৃংখলাটোৰ পিছৰ আখৰটো উলিওৱা: **A, D, G, J, ?**\
+(A) L\
+(B) N\
+(C) M\
+(D) K\
+**Answer / উত্তৰ: (C) M**\
+Solution: Each letter moves 3 steps forward: J + 3 = M.\
+সমাধান: প্ৰতিটো আখৰ ৩ খোজ আগবাঢ়ে: J + ৩ = M।\
+*B10-C04-0027 · Letter series · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**28.** Find the next letter in the series: **W, U, S, Q, ?**\
+শৃংখলাটোৰ পিছৰ আখৰটো উলিওৱা: **W, U, S, Q, ?**\
+(A) P\
+(B) N\
+(C) M\
+(D) O\
+**Answer / উত্তৰ: (D) O**\
+Solution: Each letter moves 2 steps back: Q − 2 = O.\
+সমাধান: প্ৰতিটো আখৰ ২ খোজ পিছুৱাই: Q − ২ = O।\
+*B10-C04-0028 · Letter series · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**29.** Find the next letter in the series: **B, E, I, N, ?**\
+শৃংখলাটোৰ পিছৰ আখৰটো উলিওৱা: **B, E, I, N, ?**\
+(A) T\
+(B) S\
+(C) U\
+(D) R\
+**Answer / উত্তৰ: (A) T**\
+Solution: The gaps grow: +3, +4, +5, so next +6: N + 6 = T.\
+সমাধান: ব্যৱধান বাঢ়ে: +৩, +৪, +৫, গতিকে পিছত +৬: N + ৬ = T।\
+*B10-C04-0029 · Letter series · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**30.** Find the next term: **AB, DE, GH, ?**\
+পিছৰ পদটো উলিওৱা: **AB, DE, GH, ?**\
+(A) IJ\
+(B) KL\
+(C) HI\
+(D) JK\
+**Answer / উত্তৰ: (D) JK**\
+Solution: Each pair starts 3 letters after the previous pair: G + 3 = J.\
+সমাধান: প্ৰতিটো যোৰ আগৰ যোৰতকৈ ৩ আখৰ পিছত আৰম্ভ হয়: G + ৩ = J।\
+*B10-C04-0030 · Letter groups · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**31.** Find the next term: **ACE, GIK, MOQ, ?**\
+পিছৰ পদটো উলিওৱা: **ACE, GIK, MOQ, ?**\
+(A) SUW\
+(B) RTV\
+(C) STU\
+(D) TVX\
+**Answer / উত্তৰ: (A) SUW**\
+Solution: The letters run in steps of 2 throughout: …, M, O, Q, S, U, W.\
+সমাধান: আখৰবোৰ গোটেইতে ২ খোজকৈ আগবাঢ়ে: …, M, O, Q, S, U, W।\
+*B10-C04-0031 · Letter groups · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**32.** Find the next term: **ZY, XW, VU, ?**\
+পিছৰ পদটো উলিওৱা: **ZY, XW, VU, ?**\
+(A) ST\
+(B) TS\
+(C) UT\
+(D) RQ\
+**Answer / উত্তৰ: (B) TS**\
+Solution: The alphabet is written backwards in pairs: after VU comes TS.\
+সমাধান: বৰ্ণমালা উলটাকৈ যোৰে যোৰে লিখা হৈছে: VUৰ পিছত TS।\
+*B10-C04-0032 · Letter groups · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**33.** In the English alphabet, which letter is 4th to the right of the 15th letter from the left?\
+ইংৰাজী বৰ্ণমালাত বাওঁফালৰ পৰা ১৫তম আখৰটোৰ সোঁফালে ৪ৰ্থ আখৰটো কি?\
+(A) R\
+(B) T\
+(C) K\
+(D) S\
+**Answer / উত্তৰ: (D) S**\
+Solution: 15th letter = O; 4 to the right = 19th letter = S.\
+সমাধান: ১৫তম আখৰ = O; সোঁফালে ৪টা = ১৯তম আখৰ = S।\
+*B10-C04-0033 · Alphabet positions · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**34.** In the English alphabet, which letter is 6th to the left of the 20th letter from the left?\
+ইংৰাজী বৰ্ণমালাত বাওঁফালৰ পৰা ২০তম আখৰটোৰ বাওঁফালে ৬ষ্ঠ আখৰটো কি?\
+(A) M\
+(B) O\
+(C) N\
+(D) Z\
+**Answer / উত্তৰ: (C) N**\
+Solution: 20th letter = T; 6 to the left = 14th letter = N.\
+সমাধান: ২০তম আখৰ = T; বাওঁফালে ৬টা = ১৪তম আখৰ = N।\
+*B10-C04-0034 · Alphabet positions · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**35.** If the English alphabet is written in reverse order (Z to A), which letter will be 10th from the left?\
+ইংৰাজী বৰ্ণমালা উলটাকৈ (Zৰ পৰা A) লিখিলে বাওঁফালৰ পৰা ১০ম আখৰটো কি হ'ব?\
+(A) J\
+(B) P\
+(C) Q\
+(D) R\
+**Answer / উত্তৰ: (C) Q**\
+Solution: 10th from the left in Z→A = 17th from the left in A→Z = Q.\
+সমাধান: Z→A ক্ৰমত বাওঁফালৰ পৰা ১০ম = A→Z ক্ৰমত ১৭তম = Q।\
+*B10-C04-0035 · Alphabet positions · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**36.** How many letters are there between C and P in the English alphabet?\
+ইংৰাজী বৰ্ণমালাত C আৰু Pৰ মাজত কেইটা আখৰ আছে?\
+(A) 12 / ১২\
+(B) 13 / ১৩\
+(C) 11 / ১১\
+(D) 14 / ১৪\
+**Answer / উত্তৰ: (A) 12 / ১২**\
+Solution: C is 3rd and P is 16th: 16 − 3 − 1 = 12 letters between them.\
+সমাধান: C ৩য় আৰু P ১৬তম: ১৬ − ৩ − ১ = ১২টা আখৰ মাজত আছে।\
+*B10-C04-0036 · Alphabet positions · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**37.** If the first half of the English alphabet (A to M) is written in reverse order, which letter will be 5th from the left?\
+ইংৰাজী বৰ্ণমালাৰ প্ৰথম আধা (Aৰ পৰা M) উলটাকৈ লিখিলে বাওঁফালৰ পৰা ৫ম আখৰটো কি হ'ব?\
+(A) E\
+(B) I\
+(C) H\
+(D) J\
+**Answer / উত্তৰ: (B) I**\
+Solution: Reversed first half: M, L, K, J, I … — the 5th is I.\
+সমাধান: উলটা প্ৰথম আধা: M, L, K, J, I … — ৫ম আখৰ I।\
+*B10-C04-0037 · Alphabet positions · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**38.** Which letter is exactly midway between E and Q in the English alphabet?\
+ইংৰাজী বৰ্ণমালাত E আৰু Qৰ ঠিক মাজত কোন আখৰ আছে?\
+(A) J\
+(B) L\
+(C) M\
+(D) K\
+**Answer / উত্তৰ: (D) K**\
+Solution: E = 5 and Q = 17; the middle position is 11 = K.\
+সমাধান: E = ৫ আৰু Q = ১৭; মাজৰ স্থান ১১ = K।\
+*B10-C04-0038 · Alphabet positions · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**39.** How many pairs of letters in the word **GARDEN** have as many letters between them in the word as in the English alphabet?\
+**GARDEN** শব্দটোৰ কেইযোৰ আখৰৰ মাজত শব্দটোত যিমান আখৰ আছে, ইংৰাজী বৰ্ণমালাতো সিমান আখৰ আছে?\
+(A) 0 / ০\
+(B) 2 / ২\
+(C) 1 / ১\
+(D) 3 / ৩\
+**Answer / উত্তৰ: (B) 2 / ২**\
+Solution: Two pairs match: G and D (two letters between them in both) and D and E (adjacent in both).\
+সমাধান: দুযোৰ মিলে: G আৰু D (দুয়োটাতে মাজত দুটা আখৰ) আৰু D আৰু E (দুয়োটাতে কাষাকাষি)।\
+*B10-C04-0039 · Letter pairs · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**40.** Find the next term: **KM, LN, MO, ?**\
+পিছৰ পদটো উলিওৱা: **KM, LN, MO, ?**\
+(A) NO\
+(B) NP\
+(C) OP\
+(D) OQ\
+**Answer / উত্তৰ: (B) NP**\
+Solution: Both letters move one step forward each time: M → N, O → P.\
+সমাধান: দুয়োটা আখৰ প্ৰতিবাৰ এখোজ আগবাঢ়ে: M → N, O → P।\
+*B10-C04-0040 · Letter groups · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**41.** If A is paired with Z, B with Y, C with X and so on, which letter is paired with H?\
+A-ক Z-ৰ সৈতে, B-ক Y-ৰ সৈতে, C-ক X-ৰ সৈতে আদি যোৰ পতা হ'লে H-ৰ সৈতে কোন আখৰ যোৰ হ'ব?\
+(A) S\
+(B) R\
+(C) T\
+(D) U\
+**Answer / উত্তৰ: (A) S**\
+Solution: Opposite letters add up to 27: H = 8, so 27 − 8 = 19 = S.\
+সমাধান: বিপৰীত আখৰৰ স্থানৰ যোগফল ২৭: H = ৮, গতিকে ২৭ − ৮ = ১৯ = S।\
+*B10-C04-0041 · Opposite letters · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
 ## 4.3 References and verification status / উৎস আৰু সত্যাপন
 

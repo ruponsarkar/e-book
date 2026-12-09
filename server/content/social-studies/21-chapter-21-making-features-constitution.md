@@ -42,8 +42,8 @@
 
 ## 21.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 32 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৩২টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 47 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৪৭টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. The Constituent Assembly / সংবিধান সভা
 
@@ -439,6 +439,174 @@ Explanation: The pages were decorated by artists of Santiniketan led by Nandalal
 ব্যাখ্যা: পৃষ্ঠাবোৰ নন্দলাল বসুৰ নেতৃত্বত শান্তিনিকেতনৰ শিল্পীসকলে সজাইছিল।\
 *B8-C21-0032 · Constitution · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### F. More practice / অধিক অনুশীলন
+
+**33.** When first set up in 1946, the Constituent Assembly was to have a total strength of about:\
+১৯৪৬ চনত প্ৰথম গঠনৰ সময়ত সংবিধান সভাৰ মুঠ সদস্যসংখ্যা প্ৰায় কিমান হোৱাৰ কথা আছিল?\
+(A) 299 / ২৯৯\
+(B) 545 / ৫৪৫\
+(C) 250 / ২৫০\
+(D) 389 / ৩৮৯\
+**Answer / উত্তৰ: (D) 389 / ৩৮৯**\
+Explanation: After Partition, the number fell to 299. [X1]\
+ব্যাখ্যা: দেশ বিভাজনৰ পিছত সংখ্যাটো ২৯৯লৈ কমে।\
+*B8-C21-0033 · Constituent Assembly · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**34.** The temporary (oldest-member) president of the Constituent Assembly at its first meeting was:\
+প্ৰথম অধিৱেশনত সংবিধান সভাৰ অস্থায়ী (জ্যেষ্ঠতম সদস্য) সভাপতি কোন আছিল?\
+(A) Rajendra Prasad / ৰাজেন্দ্ৰ প্ৰসাদ\
+(B) B.R. Ambedkar / বি.আৰ. আম্বেদকৰ\
+(C) Sachchidananda Sinha / সচ্চিদানন্দ সিনহা\
+(D) Jawaharlal Nehru / জৱাহৰলাল নেহৰু\
+**Answer / উত্তৰ: (C) Sachchidananda Sinha / সচ্চিদানন্দ সিনহা**\
+Explanation: A permanent president was elected two days later. [X1]\
+ব্যাখ্যা: দুদিন পিছত এজন স্থায়ী সভাপতি নিৰ্বাচিত কৰা হয়।\
+*B8-C21-0034 · Constituent Assembly · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**35.** The constitutional adviser to the Constituent Assembly, who prepared the first draft, was:\
+সংবিধান সভাৰ সাংবিধানিক উপদেষ্টা, যি প্ৰথম খচৰা প্ৰস্তুত কৰিছিল, কোন আছিল?\
+(A) B.N. Rau / বি.এন. ৰাও\
+(B) K.M. Munshi / কে.এম. মুন্সী\
+(C) Alladi Krishnaswamy Ayyar / আল্লাদি কৃষ্ণস্বামী আয়াৰ\
+(D) N. Gopalaswami Ayyangar / এন. গোপালস্বামী আয়েংগাৰ\
+**Answer / উত্তৰ: (A) B.N. Rau / বি.এন. ৰাও**\
+Explanation: He later served as a judge of the International Court of Justice. [X1]\
+ব্যাখ্যা: পিছত তেওঁ আন্তঃৰাষ্ট্ৰীয় ন্যায়ালয়ৰ ন্যায়াধীশ হিচাপে কাম কৰিছিল।\
+*B8-C21-0035 · Constituent Assembly · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**36.** The Constituent Assembly adopted the National Flag on:\
+সংবিধান সভাই কেতিয়া ৰাষ্ট্ৰীয় পতাকা গ্ৰহণ কৰিছিল?\
+(A) 15 August 1947 / ১৫ আগষ্ট ১৯৪৭\
+(B) 22 July 1947 / ২২ জুলাই ১৯৪৭\
+(C) 26 November 1949 / ২৬ নৱেম্বৰ ১৯৪৯\
+(D) 24 January 1950 / ২৪ জানুৱাৰী ১৯৫০\
+**Answer / উত্তৰ: (B) 22 July 1947 / ২২ জুলাই ১৯৪৭**\
+Explanation: The flag was adopted shortly before independence. [X1]\
+ব্যাখ্যা: স্বাধীনতাৰ অলপ আগতে পতাকাখন গ্ৰহণ কৰা হৈছিল।\
+*B8-C21-0036 · National symbols · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**37.** The Constituent Assembly adopted *Jana Gana Mana* as the National Anthem on:\
+সংবিধান সভাই *জন গণ মন*ক ৰাষ্ট্ৰীয় সংগীত হিচাপে কেতিয়া গ্ৰহণ কৰিছিল?\
+(A) 26 January 1950 / ২৬ জানুৱাৰী ১৯৫০\
+(B) 22 July 1947 / ২২ জুলাই ১৯৪৭\
+(C) 15 August 1947 / ১৫ আগষ্ট ১৯৪৭\
+(D) 24 January 1950 / ২৪ জানুৱাৰী ১৯৫০\
+**Answer / উত্তৰ: (D) 24 January 1950 / ২৪ জানুৱাৰী ১৯৫০**\
+Explanation: On the same day, members signed the Constitution. [X1]\
+ব্যাখ্যা: একেদিনাই সদস্যসকলে সংবিধানত স্বাক্ষৰ কৰিছিল।\
+*B8-C21-0037 · National symbols · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**38.** How many Schedules does the Constitution of India have at present?\
+বৰ্তমান ভাৰতৰ সংবিধানত কেইটা অনুসূচী আছে?\
+(A) 8 / ৮\
+(B) 12 / ১২\
+(C) 10 / ১০\
+(D) 14 / ১৪\
+**Answer / উত্তৰ: (B) 12 / ১২**\
+Explanation: The original Constitution had eight; four were added by amendments. [X1]\
+ব্যাখ্যা: মূল সংবিধানত আঠটা আছিল; সংশোধনীৰ দ্বাৰা চাৰিটা যোগ কৰা হয়।\
+*B8-C21-0038 · Features · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**39.** The Ninth Schedule, which protects certain laws from court challenge, was added by the:\
+কিছুমান আইনক ন্যায়ালয়ৰ প্ৰত্যাহ্বানৰ পৰা সুৰক্ষা দিয়া নৱম অনুসূচী কিহৰ দ্বাৰা যোগ কৰা হৈছিল?\
+(A) 42nd Amendment (1976) / ৪২তম সংশোধনী (১৯৭৬)\
+(B) 24th Amendment (1971) / ২৪তম সংশোধনী (১৯৭১)\
+(C) 73rd Amendment (1992) / ৭৩তম সংশোধনী (১৯৯২)\
+(D) First Amendment (1951) / প্ৰথম সংশোধনী (১৯৫১)\
+**Answer / উত্তৰ: (D) First Amendment (1951) / প্ৰথম সংশোধনী (১৯৫১)**\
+Explanation: It was meant mainly to protect land reform laws. [X1]\
+ব্যাখ্যা: মূলতঃ ভূমি সংস্কাৰ আইন সুৰক্ষিত কৰিবলৈ ইয়াক যোগ কৰা হৈছিল।\
+*B8-C21-0039 · Amendments · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**40.** Which amendment is often called the "mini-constitution" because of its many changes?\
+বহুতো সলনিৰ বাবে কোন সংশোধনীক প্ৰায়ে "সৰু সংবিধান" বোলা হয়?\
+(A) 44th Amendment (1978) / ৪৪তম সংশোধনী (১৯৭৮)\
+(B) 42nd Amendment (1976) / ৪২তম সংশোধনী (১৯৭৬)\
+(C) 7th Amendment (1956) / ৭ম সংশোধনী (১৯৫৬)\
+(D) 86th Amendment (2002) / ৮৬তম সংশোধনী (২০০২)\
+**Answer / উত্তৰ: (B) 42nd Amendment (1976) / ৪২তম সংশোধনী (১৯৭৬)**\
+Explanation: It was passed during the Emergency. [X1]\
+ব্যাখ্যা: জৰুৰীকালীন অৱস্থাৰ সময়ত ইয়াক গৃহীত কৰা হৈছিল।\
+*B8-C21-0040 · Amendments · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**41.** The seal (symbol) of the Constituent Assembly was the:\
+সংবিধান সভাৰ মোহৰ (প্ৰতীক) কি আছিল?\
+(A) Lion / সিংহ\
+(B) Lotus / পদুম\
+(C) Elephant / হাতী\
+(D) Peacock / ময়ূৰ\
+**Answer / উত্তৰ: (C) Elephant / হাতী**\
+Explanation: It is a lesser-known fact often asked in competitive examinations. [X1]\
+ব্যাখ্যা: এইটো কম জনাজাত তথ্য আৰু প্ৰায়ে প্ৰতিযোগিতামূলক পৰীক্ষাত সোধা হয়।\
+*B8-C21-0041 · Constituent Assembly · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**42.** The pages of the original Constitution were decorated by artists of Santiniketan led by:\
+মূল সংবিধানৰ পৃষ্ঠাবোৰ শান্তিনিকেতনৰ কাৰ নেতৃত্বত শিল্পীসকলে সজাইছিল?\
+(A) Nandalal Bose / নন্দলাল বসু\
+(B) Raja Ravi Varma / ৰাজা ৰবি বৰ্মা\
+(C) Amrita Sher-Gil / অমৃতা শ্বেৰ-গিল\
+(D) M.F. Husain / এম.এফ. হুছেইন\
+**Answer / উত্তৰ: (A) Nandalal Bose / নন্দলাল বসু**\
+Explanation: Each part opens with an illustration from India's history and culture. [X1]\
+ব্যাখ্যা: প্ৰতিটো ভাগৰ আৰম্ভণিতে ভাৰতৰ ইতিহাস আৰু সংস্কৃতিৰ পৰা এখন চিত্ৰ আছে।\
+*B8-C21-0042 · Constituent Assembly · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**43.** The Drafting Committee of the Constitution had how many members, including its chairman?\
+সভাপতিসহ সংবিধানৰ খচৰা সমিতিত কেইজন সদস্য আছিল?\
+(A) 5 / ৫\
+(B) 11 / ১১\
+(C) 15 / ১৫\
+(D) 7 / ৭\
+**Answer / উত্তৰ: (D) 7 / ৭**\
+Explanation: It was set up on 29 August 1947. [X1]\
+ব্যাখ্যা: ১৯৪৭ চনৰ ২৯ আগষ্টত ইয়াক গঠন কৰা হৈছিল।\
+*B8-C21-0043 · Constituent Assembly · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**44.** Members of the Constituent Assembly signed the final copies of the Constitution on:\
+সংবিধান সভাৰ সদস্যসকলে সংবিধানৰ চূড়ান্ত প্ৰতিলিপিত কেতিয়া স্বাক্ষৰ কৰিছিল?\
+(A) 24 January 1950 / ২৪ জানুৱাৰী ১৯৫০\
+(B) 26 November 1949 / ২৬ নৱেম্বৰ ১৯৪৯\
+(C) 15 August 1947 / ১৫ আগষ্ট ১৯৪৭\
+(D) 30 January 1948 / ৩০ জানুৱাৰী ১৯৪৮\
+**Answer / উত্তৰ: (A) 24 January 1950 / ২৪ জানুৱাৰী ১৯৫০**\
+Explanation: This was the Assembly's last session. [X1]\
+ব্যাখ্যা: এইটোৱেই আছিল সভাৰ শেষ অধিৱেশন।\
+*B8-C21-0044 · Constituent Assembly · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**45.** Article 343 of the Constitution declares the official language of the Union to be:\
+সংবিধানৰ অনুচ্ছেদ ৩৪৩ এ সংঘৰ চৰকাৰী ভাষা কি বুলি ঘোষণা কৰিছে?\
+(A) English only / কেৱল ইংৰাজী\
+(B) Hindi in Devanagari script / দেৱনাগৰী লিপিত হিন্দী\
+(C) Sanskrit / সংস্কৃত\
+(D) All 22 scheduled languages / সকলো ২২টা অনুসূচীভুক্ত ভাষা\
+**Answer / উত্তৰ: (B) Hindi in Devanagari script / দেৱনাগৰী লিপিত হিন্দী**\
+Explanation: English continues to be used for official purposes under the Official Languages Act, 1963. [X1]\
+ব্যাখ্যা: চৰকাৰী ভাষা আইন, ১৯৬৩ৰ অধীনত চৰকাৰী কামত ইংৰাজী ব্যৱহাৰ অব্যাহত আছে।\
+*B8-C21-0045 · Languages · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**46.** A financial emergency can be declared under Article:\
+কোন অনুচ্ছেদৰ অধীনত বিত্তীয় জৰুৰীকালীন অৱস্থা ঘোষণা কৰিব পাৰি?\
+(A) 360 / ৩৬০\
+(B) 352 / ৩৫২\
+(C) 368 / ৩৬৮\
+(D) 370 / ৩৭০\
+**Answer / উত্তৰ: (A) 360 / ৩৬০**\
+Explanation: It has never been declared so far. [X1]\
+ব্যাখ্যা: এতিয়ালৈকে ইয়াক কেতিয়াও ঘোষণা কৰা হোৱা নাই।\
+*B8-C21-0046 · Emergency provisions · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**47.** The scholar who described the Indian Constitution as "quasi-federal" was:\
+ভাৰতীয় সংবিধানক "অৰ্ধ-যুক্তৰাষ্ট্ৰীয়" বুলি বৰ্ণনা কৰা পণ্ডিতজন কোন?\
+(A) Ivor Jennings / আইভৰ জেনিংছ\
+(B) Granville Austin / গ্ৰেনভিল অষ্টিন\
+(C) K.C. Wheare / কে.চি. হুইয়েৰ\
+(D) A.V. Dicey / এ.ভি. ডাইচি\
+**Answer / উত্তৰ: (C) K.C. Wheare / কে.চি. হুইয়েৰ**\
+Explanation: Granville Austin called it a "cooperative federation". [X1]\
+ব্যাখ্যা: গ্ৰেনভিল অষ্টিনে ইয়াক "সহযোগী যুক্তৰাষ্ট্ৰ" বুলিছিল।\
+*B8-C21-0047 · Features · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
 ## 21.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -449,5 +617,6 @@ Explanation: The pages were decorated by artists of Santiniketan led by Nandalal
 | C4 | Constitution of India, Sixth Schedule; Government of Assam — autonomous councils | Standard reference facts; page check before print |
 | C5 | Supreme Court of India, *In re: Section 6A of the Citizenship Act, 1955* (Constitution Bench, 17 October 2024, 4:1) | Widely reported judgment; link to be added before print |
 
-All 32 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | NCERT *Indian Constitution at Work* (Class 11); Constituent Assembly Debates (Lok Sabha Secretariat); M. Laxmikanth, *Indian Polity* | Checked December 2026 |
+All 47 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

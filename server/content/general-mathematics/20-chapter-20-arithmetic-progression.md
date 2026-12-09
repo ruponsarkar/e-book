@@ -18,8 +18,8 @@
 
 ## 20.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 17 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (১৭টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 32 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (৩২টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** Find the 20th term of the AP 3, 7, 11, …\
 সমান্তৰ প্ৰগতি ৩, ৭, ১১, …ৰ ২০তম পদ নিৰ্ণয় কৰা।\
@@ -207,6 +207,174 @@ Solution: Sₙ = 25/2 × [2 × 1 + 24 × 2] = 625.\
 Solution: Sₙ = 12/2 × [2 × 10 + 11 × 5] = 450.\
 সমাধান: Sₙ = ১২/২ × [২ × ১০ + ১১ × ৫] = ৪৫০।\
 *B12-C20-0017 · Sum of n terms · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**18.** Find the 25th term of the AP 5, 9, 13, …\
+৫, ৯, ১৩, … সমান্তৰ প্ৰগতিৰ ২৫তম পদ উলিওৱা।\
+(A) 101 / ১০১\
+(B) 97 / ৯৭\
+(C) 105 / ১০৫\
+(D) 100 / ১০০\
+**Answer / উত্তৰ: (A) 101 / ১০১**\
+Solution: a + 24d = 5 + 24 × 4 = 101.\
+সমাধান: a + ২৪d = ৫ + ২৪ × ৪ = ১০১।\
+*B12-C20-0018 · nth term · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**19.** Find the sum of the first 15 terms of the AP 2, 7, 12, …\
+২, ৭, ১২, … সমান্তৰ প্ৰগতিৰ প্ৰথম ১৫টা পদৰ যোগফল উলিওৱা।\
+(A) 525 / ৫২৫\
+(B) 570 / ৫৭০\
+(C) 545 / ৫৪৫\
+(D) 555 / ৫৫৫\
+**Answer / উত্তৰ: (D) 555 / ৫৫৫**\
+Solution: S = 15/2 × (2 × 2 + 14 × 5) = 15/2 × 74 = 555.\
+সমাধান: S = ১৫/২ × (২ × ২ + ১৪ × ৫) = ১৫/২ × ৭৪ = ৫৫৫।\
+*B12-C20-0019 · Sum of terms · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**20.** How many three-digit numbers are divisible by 9?\
+কেইটা তিনি অংকৰ সংখ্যা ৯ৰে বিভাজ্য?\
+(A) 100 / ১০০\
+(B) 99 / ৯৯\
+(C) 101 / ১০১\
+(D) 111 / ১১১\
+**Answer / উত্তৰ: (A) 100 / ১০০**\
+Solution: From 108 to 999: (999 − 108)/9 + 1 = 100.\
+সমাধান: ১০৮ৰ পৰা ৯৯৯লৈ: (৯৯৯ − ১০৮)/৯ + ১ = ১০০।\
+*B12-C20-0020 · Counting terms · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**21.** What is the sum of the first 30 natural numbers?\
+প্ৰথম ৩০টা স্বাভাৱিক সংখ্যাৰ যোগফল কিমান?\
+(A) 435 / ৪৩৫\
+(B) 465 / ৪৬৫\
+(C) 450 / ৪৫০\
+(D) 930 / ৯৩০\
+**Answer / উত্তৰ: (B) 465 / ৪৬৫**\
+Solution: 30 × 31 / 2 = 465.\
+সমাধান: ৩০ × ৩১ / ২ = ৪৬৫।\
+*B12-C20-0021 · Sum of terms · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**22.** Which term of the AP 7, 11, 15, … is 87?\
+৭, ১১, ১৫, … সমান্তৰ প্ৰগতিৰ কোনটো পদ ৮৭?\
+(A) 20th / ২০th\
+(B) 21st / ২১st\
+(C) 22nd / ২২nd\
+(D) 19th / ১৯th\
+**Answer / উত্তৰ: (B) 21st / ২১st**\
+Solution: 7 + (n − 1)4 = 87, so n − 1 = 20 and n = 21.\
+সমাধান: ৭ + (n − ১)৪ = ৮৭, গতিকে n − ১ = ২০ আৰু n = ২১।\
+*B12-C20-0022 · nth term · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**23.** The 4th term of an AP is 14 and the 9th term is 29. What is the 15th term?\
+এটা সমান্তৰ প্ৰগতিৰ ৪ৰ্থ পদ ১৪ আৰু ৯ম পদ ২৯। ১৫তম পদটো কি?\
+(A) 44 / ৪৪\
+(B) 50 / ৫০\
+(C) 45 / ৪৫\
+(D) 47 / ৪৭\
+**Answer / উত্তৰ: (D) 47 / ৪৭**\
+Solution: 5d = 15, so d = 3 and a = 5; 15th term = 5 + 14 × 3 = 47.\
+সমাধান: ৫d = ১৫, গতিকে d = ৩ আৰু a = ৫; ১৫তম পদ = ৫ + ১৪ × ৩ = ৪৭।\
+*B12-C20-0023 · nth term · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**24.** What is the sum of all odd numbers between 0 and 50?\
+০ আৰু ৫০ৰ মাজৰ সকলো অযুগ্ম সংখ্যাৰ যোগফল কিমান?\
+(A) 650 / ৬৫০\
+(B) 600 / ৬০০\
+(C) 625 / ৬২৫\
+(D) 576 / ৫৭৬\
+**Answer / উত্তৰ: (C) 625 / ৬২৫**\
+Solution: 1 + 3 + … + 49 has 25 terms; sum = 25² = 625.\
+সমাধান: ১ + ৩ + … + ৪৯ ত ২৫টা পদ; যোগফল = ২৫² = ৬২৫।\
+*B12-C20-0024 · Sum of terms · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** Three numbers in AP have sum 21 and product 231. What is the largest of them?\
+সমান্তৰ প্ৰগতিত থকা তিনিটা সংখ্যাৰ যোগফল ২১ আৰু পূৰণফল ২৩১। আটাইতকৈ ডাঙৰটো কি?\
+(A) 9 / ৯\
+(B) 13 / ১৩\
+(C) 10 / ১০\
+(D) 11 / ১১\
+**Answer / উত্তৰ: (D) 11 / ১১**\
+Solution: Middle term = 7; (7 − d)(7)(7 + d) = 231 gives 49 − d² = 33, d = 4: 3, 7, 11.\
+সমাধান: মাজৰ পদ = ৭; (৭ − d)(৭)(৭ + d) = ২৩১ ৰ পৰা ৪৯ − d² = ৩৩, d = ৪: ৩, ৭, ১১।\
+*B12-C20-0025 · Three terms · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**26.** Find the sum of all multiples of 5 from 5 to 100.\
+৫ৰ পৰা ১০০লৈ ৫ৰ সকলো গুণিতকৰ যোগফল উলিওৱা।\
+(A) 1000 / ১০০০\
+(B) 1050 / ১০৫০\
+(C) 1100 / ১১০০\
+(D) 950 / ৯৫০\
+**Answer / উত্তৰ: (B) 1050 / ১০৫০**\
+Solution: 20 terms: 20/2 × (5 + 100) = 1050.\
+সমাধান: ২০টা পদ: ২০/২ × (৫ + ১০০) = ১০৫০।\
+*B12-C20-0026 · Sum of terms · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**27.** If the sum of the first n terms of an AP is Sₙ = 2n² + n, what is its 6th term?\
+এটা সমান্তৰ প্ৰগতিৰ প্ৰথম n-টা পদৰ যোগফল Sₙ = ২n² + n হ'লে ইয়াৰ ৬ষ্ঠ পদ কি?\
+(A) 23 / ২৩\
+(B) 21 / ২১\
+(C) 25 / ২৫\
+(D) 78 / ৭৮\
+**Answer / উত্তৰ: (A) 23 / ২৩**\
+Solution: 6th term = S₆ − S₅ = 78 − 55 = 23.\
+সমাধান: ৬ষ্ঠ পদ = S₆ − S₅ = ৭৮ − ৫৫ = ২৩।\
+*B12-C20-0027 · Sum of terms · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**28.** What is the arithmetic mean of 15 and 37?\
+১৫ আৰু ৩৭ৰ সমান্তৰ মধ্যক কিমান?\
+(A) 22 / ২২\
+(B) 24 / ২৪\
+(C) 26 / ২৬\
+(D) 52 / ৫২\
+**Answer / উত্তৰ: (C) 26 / ২৬**\
+Solution: (15 + 37)/2 = 26.\
+সমাধান: (১৫ + ৩৭)/২ = ২৬।\
+*B12-C20-0028 · Arithmetic mean · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**29.** How many terms are there in the AP 3, 8, 13, …, 98?\
+৩, ৮, ১৩, …, ৯৮ সমান্তৰ প্ৰগতিত কেইটা পদ আছে?\
+(A) 19 / ১৯\
+(B) 21 / ২১\
+(C) 20 / ২০\
+(D) 25 / ২৫\
+**Answer / উত্তৰ: (C) 20 / ২০**\
+Solution: (98 − 3)/5 + 1 = 20.\
+সমাধান: (৯৮ − ৩)/৫ + ১ = ২০।\
+*B12-C20-0029 · Counting terms · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**30.** What is the 10th term from the end of the AP 4, 9, 14, …, 254?\
+৪, ৯, ১৪, …, ২৫৪ সমান্তৰ প্ৰগতিৰ শেষৰ পৰা ১০ম পদটো কি?\
+(A) 204 / ২০৪\
+(B) 209 / ২০৯\
+(C) 214 / ২১৪\
+(D) 49 / ৪৯\
+**Answer / উত্তৰ: (B) 209 / ২০৯**\
+Solution: From the end the common difference is −5: 254 − 9 × 5 = 209.\
+সমাধান: শেষৰ পৰা সাধাৰণ অন্তৰ −৫: ২৫৪ − ৯ × ৫ = ২০৯।\
+*B12-C20-0030 · nth term · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**31.** What is the common difference of the AP whose nth term is 7 − 3n?\
+যাৰ n-তম পদ ৭ − ৩n, সেই সমান্তৰ প্ৰগতিৰ সাধাৰণ অন্তৰ কিমান?\
+(A) 3 / ৩\
+(B) 7 / ৭\
+(C) 4 / ৪\
+(D) -3 / -৩\
+**Answer / উত্তৰ: (D) -3 / -৩**\
+Solution: Tₙ₊₁ − Tₙ = (7 − 3n − 3) − (7 − 3n) = −3.\
+সমাধান: Tₙ₊₁ − Tₙ = (৭ − ৩n − ৩) − (৭ − ৩n) = −৩।\
+*B12-C20-0031 · Common difference · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**32.** A man saves ₹200 in the first month and increases his saving by ₹50 every month. How much does he save in 12 months?\
+এজন মানুহে প্ৰথম মাহত ₹২০০ সঞ্চয় কৰে আৰু প্ৰতি মাহে সঞ্চয় ₹৫০কৈ বঢ়ায়। ১২ মাহত তেওঁ কিমান সঞ্চয় কৰে?\
+(A) ₹5,400 / ₹৫,৪০০\
+(B) ₹5,700 / ₹৫,৭০০\
+(C) ₹6,000 / ₹৬,০০০\
+(D) ₹5,850 / ₹৫,৮৫০\
+**Answer / উত্তৰ: (B) ₹5,700 / ₹৫,৭০০**\
+Solution: S = 12/2 × (2 × 200 + 11 × 50) = 6 × 950 = ₹5,700.\
+সমাধান: S = ১২/২ × (২ × ২০০ + ১১ × ৫০) = ৬ × ৯৫০ = ₹৫,৭০০।\
+*B12-C20-0032 · Applications · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
 ## 20.3 References and verification status / উৎস আৰু সত্যাপন
 

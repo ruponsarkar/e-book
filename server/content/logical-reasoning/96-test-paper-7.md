@@ -6,180 +6,180 @@
 **Instructions:** Each question carries 1 mark. Choose the one correct option. For ADRE-style practice, deduct 0.25 mark for each wrong answer. The answer key is at the end.\
 **নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ মূল্য ১ নম্বৰ। এটা শুদ্ধ বিকল্প বাছি উলিওৱা। ADRE ধৰণৰ অনুশীলনৰ বাবে প্ৰতিটো ভুল উত্তৰৰ বাবে ০.২৫ নম্বৰ কাটি লওক। উত্তৰমালা শেষত দিয়া আছে।
 
-**1.** In a certain code, **MANGO** is written as **LZMFN**. How is **APPLE** written in that code?\
-এটা সংকেতত **MANGO** ক **LZMFN** বুলি লিখা হয়। সেই সংকেতত **APPLE** কেনেকৈ লিখা হ'ব?\
-(A) APPLE\
-(B) BQQMF\
-(C) ZOOKD\
-(D) DKOOZ
+**1.** Find the next term: **AZ, BY, CX, ?**\
+পিছৰ পদটো উলিওৱা: **AZ, BY, CX, ?**\
+(A) EX\
+(B) CV\
+(C) WD\
+(D) DW
 
-**2.** If A = 1, B = 2, …, Z = 26 and **CAT** = 24, what is the value of **DOG**?\
-যদি A = ১, B = ২, …, Z = ২৬ আৰু **CAT** = ২৪, তেন্তে **DOG**ৰ মান কিমান?\
-(A) 26 / ২৬\
-(B) 24 / ২৪\
+**2.** Find the next letter in the series: **W, U, S, Q, ?**\
+শৃংখলাটোৰ পিছৰ আখৰটো উলিওৱা: **W, U, S, Q, ?**\
+(A) P\
+(B) N\
+(C) M\
+(D) O
+
+**3.** X is the husband of Y. Z is the daughter of Y. W is the brother of X. How is W related to Z?\
+X, Yৰ স্বামী। Z, Yৰ কন্যা। W, Xৰ ভাতৃ। W, Zৰ কি হয়?\
+(A) Maternal uncle / মামা (মাতৃৰ ভাতৃ)\
+(B) Brother / ভাতৃ\
+(C) Paternal uncle / খুৰা বা দদাই (পিতৃৰ ভাতৃ)\
+(D) Father / পিতৃ
+
+**4.** A is B's sister. C is B's mother. D is C's father. How is A related to D?\
+A, Bৰ ভগ্নী। C, Bৰ মাতৃ। D, Cৰ পিতৃ। A, Dৰ কি হয়?\
+(A) Daughter / কন্যা\
+(B) Granddaughter / নাতিনী\
+(C) Sister / ভগ্নী\
+(D) Grandson / নাতি
+
+**5.** P is taller than Q but shorter than R. S is shorter than Q. Who is the tallest?\
+P, Qতকৈ ওখ কিন্তু Rতকৈ চাপৰ। S, Qতকৈ চাপৰ। কোন আটাইতকৈ ওখ?\
+(A) R\
+(B) Q\
+(C) S\
+(D) P
+
+**6.** P is taller than Q, Q is taller than R, S is taller than P, and T is shorter than R. Who is the tallest?\
+P, Q-তকৈ ওখ, Q, R-তকৈ ওখ, S, P-তকৈ ওখ, আৰু T, R-তকৈ চাপৰ। আটাইতকৈ ওখ কোন?\
+(A) S\
+(B) P\
+(C) Q\
+(D) T
+
+**7.** A is heavier than B but lighter than C. D is lighter than B. E is heavier than C. Who is the heaviest?\
+A, B-তকৈ গধুৰ কিন্তু C-তকৈ পাতল। D, B-তকৈ পাতল। E, C-তকৈ গধুৰ। আটাইতকৈ গধুৰ কোন?\
+(A) C\
+(B) E\
+(C) A\
+(D) D
+
+**8.** How many odd days are there in a leap year?\
+এটা অধিবৰ্ষত কেইটা অতিৰিক্ত দিন থাকে?\
+(A) 1 / ১\
+(B) 0 / ০\
+(C) 3 / ৩\
+(D) 2 / ২
+
+**9.** What is the angle between the hour and minute hands of a clock at 5:30?\
+৫:৩০ বজাত ঘড়ীৰ ঘণ্টা আৰু মিনিটৰ কাঁটাৰ মাজৰ কোণ কিমান?\
+(A) 5° / ৫°\
+(B) 15° / ১৫°\
+(C) 30° / ৩০°\
+(D) 45° / ৪৫°
+
+**10.** What is the angle between the hour and minute hands of a clock at 8:00?\
+৮:০০ বজাত ঘড়ীৰ ঘণ্টা আৰু মিনিটৰ কাঁটাৰ মাজৰ কোণ কিমান?\
+(A) 120° / ১২০°\
+(B) 110° / ১১০°\
+(C) 135° / ১৩৫°\
+(D) 150° / ১৫০°
+
+**11.** If the English alphabet is written in reverse order (Z to A), which letter will be 21th from the left?\
+ইংৰাজী বৰ্ণমালা ওলোটাকৈ (Z ৰ পৰা A) লিখিলে বাওঁফালৰ পৰা ২১তম বৰ্ণ কোনটো হ'ব?\
+(A) U\
+(B) E\
+(C) G\
+(D) F
+
+**12.** Find the next term: **ACE, GIK, MOQ, ?**\
+পিছৰ পদটো উলিওৱা: **ACE, GIK, MOQ, ?**\
+(A) SUW\
+(B) RTV\
+(C) STU\
+(D) TVX
+
+**13.** If 'pen' is called 'pencil', 'pencil' is called 'book', 'book' is called 'bag' and 'bag' is called 'eraser', what is used for writing?\
+যদি 'pen'ক 'pencil', 'pencil'ক 'book', 'book'ক 'bag' আৰু 'bag'ক 'eraser' বোলা হয়, তেন্তে লিখিবলৈ কি ব্যৱহাৰ হয়?\
+(A) pencil\
+(B) pen\
+(C) book\
+(D) bag
+
+**14.** Sita is the daughter-in-law of Ram's father. Ram has no brother. How is Sita related to Ram?\
+সীতা ৰামৰ পিতৃৰ বোৱাৰী। ৰামৰ কোনো ভাতৃ নাই। সীতা ৰামৰ কি হয়?\
+(A) Sister / ভগ্নী\
+(B) Mother / মাতৃ\
+(C) Wife / পত্নী\
+(D) Cousin / সম্পৰ্কীয় ভাই বা ভনী (cousin)
+
+**15.** P is Q's father. Q is R's sister. R is the son of S, a woman. How is P related to S?\
+P, Q-ৰ দেউতাক। Q, R-ৰ ভনী/বাই। R, S নামৰ এগৰাকী মহিলাৰ পুত্ৰ। P, S-ৰ কি হয়?\
+(A) Brother / ভাতৃ\
+(B) Father / পিতৃ\
+(C) Husband / স্বামী\
+(D) Son / পুত্ৰ
+
+**16.** P is the father of Q and R. S is Q's wife, and T is their son. R is a woman. How is R related to T?\
+P, Q আৰু R-ৰ দেউতাক। S, Q-ৰ পত্নী, আৰু T তেওঁলোকৰ পুত্ৰ। R এগৰাকী মহিলা। R, T-ৰ কি হয়?\
+(A) Mother / মাতৃ\
+(B) Sister / ভগ্নী\
+(C) Grandmother / আইতা\
+(D) Paternal aunt / পেহী (পিতৃৰ ভগ্নী)
+
+**17.** Among five friends, T is heavier than Q, Q is heavier than P, R is heavier than S, and P is heavier than R. Who is the lightest?\
+পাঁচজন বন্ধুৰ ভিতৰত T, Qতকৈ গধুৰ, Q, Pতকৈ গধুৰ, R, Sতকৈ গধুৰ, আৰু P, Rতকৈ গধুৰ। কোন আটাইতকৈ পাতল?\
+(A) P\
+(B) S\
+(C) Q\
+(D) R
+
+**18.** In a row of 30 people, how many people are between the 8th person from the left and the 8th person from the right?\
+৩০ জনৰ এটা শাৰীত বাওঁফালৰ পৰা ৮ম আৰু সোঁফালৰ পৰা ৮ম জনৰ মাজত কিমানজন আছে?\
+(A) 15 / ১৫\
+(B) 16 / ১৬\
+(C) 13 / ১৩\
+(D) 14 / ১৪
+
+**19.** 15 August 2026 is a Saturday. What day of the week is 15 August 2027?\
+১৫ আগষ্ট ২০২৬ শনিবাৰ। ১৫ আগষ্ট ২০২৭ কি বাৰ?\
+(A) Sunday / দেওবাৰ\
+(B) Saturday / শনিবাৰ\
+(C) Monday / সোমবাৰ\
+(D) Tuesday / মঙ্গলবাৰ
+
+**20.** What is the angle between the hour and minute hands of a clock at 4:20?\
+৪:২০ বজাত ঘড়ীৰ ঘণ্টা আৰু মিনিটৰ কাঁটাৰ মাজৰ কোণ কিমান?\
+(A) 15° / ১৫°\
+(B) 0° / ০°\
+(C) 10° / ১০°\
+(D) 350° / ৩৫০°
+
+**21.** Find the next letter in the series: **B, C, E, I, ?**\
+শৃংখলাটোৰ পিছৰ বৰ্ণটো উলিওৱা: **B, C, E, I, ?**\
+(A) P\
+(B) R\
+(C) Q\
+(D) S
+
+**22.** How many pairs of letters in the word **MONKEY** have as many letters between them in the word as in the English alphabet (counting both directions)?\
+**MONKEY** শব্দটোত কিমানযোৰ বৰ্ণৰ মাজত শব্দটোত যিমান বৰ্ণ আছে, বৰ্ণমালাতো সিমান বৰ্ণ আছে (দুয়োফালে গণি)?\
+(A) 2 / ২\
+(B) 1 / ১\
+(C) 0 / ০\
+(D) 3 / ৩
+
+**23.** In a family of six, A and B are a married couple and A is male. D is the only son of C, who is A's brother. E is D's sister. B is the daughter-in-law of F, a widow. How is E related to C?\
+ছয়জনীয়া এটা পৰিয়ালত A আৰু B স্বামী-স্ত্ৰী আৰু A পুৰুষ। D, Cৰ একমাত্ৰ পুত্ৰ, আৰু C, Aৰ ভাতৃ। E, Dৰ ভগ্নী। B, বিধৱা Fৰ বোৱাৰী। E, Cৰ কি হয়?\
+(A) Sister / ভগ্নী\
+(B) Nephew / ভতিজা\
+(C) Daughter / কন্যা\
+(D) Granddaughter / নাতিনী
+
+**24.** In a row, A is 8th from the left and B is 12th from the right. When they interchange places, A becomes 17th from the left. How many people are in the row?\
+এটা শাৰীত A বাওঁফালৰ পৰা ৮তম আৰু B সোঁফালৰ পৰা ১২তম। দুয়ো ঠাই সলনি কৰাত A বাওঁফালৰ পৰা ১৭তম হয়। শাৰীত কিমানজন আছে?\
+(A) 19 / ১৯\
+(B) 29 / ২৯\
 (C) 27 / ২৭\
-(D) 29 / ২৯
+(D) 28 / ২৮
 
-**3.** If A = 1, B = 2, …, Z = 26 and **RAIN** = 42, what is the value of **SNOW**?\
-যদি A = ১, B = ২, …, Z = ২৬ আৰু **RAIN** = ৪২, তেন্তে **SNOW**ৰ মান কিমান?\
-(A) 72 / ৭২\
-(B) 69 / ৬৯\
-(C) 71 / ৭১\
-(D) 74 / ৭৪
-
-**4.** If **FED** is coded as **654**, how is **BEAD** coded?\
-যদি **FED** ৰ সংকেত **৬৫৪**, তেন্তে **BEAD** ৰ সংকেত কি?\
-(A) 2514 / ২৫১৪\
-(B) 3625 / ৩৬২৫\
-(C) 4152 / ৪১৫২\
-(D) 5142 / ৫১৪২
-
-**5.** Rahul walks 4 km North, then turns right and walks 3 km. How far is he from his starting point?\
-ৰাহুলে উত্তৰ দিশে ৪ কি.মি. খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে আৰু ৩ কি.মি. খোজ কাঢ়ে। তেওঁ আৰম্ভণিৰ স্থানৰ পৰা কিমান দূৰত আছে?\
-(A) 5 km / ৫ কি.মি.\
-(B) 10 km / ১০ কি.মি.\
-(C) 7 km / ৭ কি.মি.\
-(D) 2 km / ২ কি.মি.
-
-**6.** Rahul walks 5 km South, then turns left and walks 12 km. How far is he from his starting point?\
-ৰাহুলে দক্ষিণ দিশে ৫ কি.মি. খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰে আৰু ১২ কি.মি. খোজ কাঢ়ে। তেওঁ আৰম্ভণিৰ স্থানৰ পৰা কিমান দূৰত আছে?\
-(A) 17 km / ১৭ কি.মি.\
-(B) 18 km / ১৮ কি.মি.\
-(C) 15 km / ১৫ কি.মি.\
-(D) 13 km / ১৩ কি.মি.
-
-**7.** Statement: **P > Q ≥ R = S**. Conclusions: I. P > S  II. Q ≥ S\
-বিবৃতি: **P > Q ≥ R = S**। সিদ্ধান্ত: I. P > S  II. Q ≥ S\
-(A) Only conclusion I follows / কেৱল সিদ্ধান্ত I সত্য\
-(B) Only conclusion II follows / কেৱল সিদ্ধান্ত II সত্য\
-(C) Both I and II follow / I আৰু II দুয়োটা সত্য\
-(D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়
-
-**8.** Which diagram best shows the relation among: **Fruits, Mangoes, Tables**?\
-তলৰ কেইটাৰ সম্পৰ্ক কোনটো চিত্ৰই আটাইতকৈ ভালকৈ দেখুৱায়: **ফল, আম, মেজ**?\
-(A) Three circles, one inside another / এটাৰ ভিতৰত আনটো, এনেকৈ তিনিটা বৃত্ত\
-(B) Two separate circles, both inside a third / তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত\
-(C) One circle inside another, the third separate / এটা বৃত্তৰ ভিতৰত আনটো, তৃতীয়টো পৃথক\
-(D) Three circles, each overlapping the other two / তিনিটা বৃত্ত, প্ৰতিটোৱে আন দুটাক আংশিকভাৱে ঢাকে
-
-**9.** Which diagram best shows the relation among: **Elephants, Tigers, Rhinoceroses**?\
-তলৰ কেইটাৰ সম্পৰ্ক কোনটো চিত্ৰই আটাইতকৈ ভালকৈ দেখুৱায়: **হাতী, বাঘ, গঁড়**?\
-(A) Three separate circles / তিনিটা পৃথক বৃত্ত\
-(B) Three circles, one inside another / এটাৰ ভিতৰত আনটো, এনেকৈ তিনিটা বৃত্ত\
-(C) Two separate circles, both inside a third / তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত\
-(D) One circle inside another, the third separate / এটা বৃত্তৰ ভিতৰত আনটো, তৃতীয়টো পৃথক
-
-**10.** Which diagram best shows the relation among: **Food, Vegetables, Potatoes**?\
-তলৰ কেইটাৰ সম্পৰ্ক কোনটো চিত্ৰই আটাইতকৈ ভালকৈ দেখুৱায়: **খাদ্য, শাক-পাচলি, আলু**?\
-(A) Two separate circles, both inside a third / তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত\
-(B) One circle inside another, the third separate / এটা বৃত্তৰ ভিতৰত আনটো, তৃতীয়টো পৃথক\
-(C) Three circles, one inside another / এটাৰ ভিতৰত আনটো, এনেকৈ তিনিটা বৃত্ত\
-(D) Three circles, each overlapping the other two / তিনিটা বৃত্ত, প্ৰতিটোৱে আন দুটাক আংশিকভাৱে ঢাকে
-
-**11.** In a certain code, **BOOK** is written as **DQQM**. How is **PAGE** written in that code?\
-এটা সংকেতত **BOOK** ক **DQQM** বুলি লিখা হয়। সেই সংকেতত **PAGE** কেনেকৈ লিখা হ'ব?\
-(A) SDJH\
-(B) RCIG\
-(C) NYEC\
-(D) GICR
-
-**12.** In a certain code, **RIVER** is written as **ULYHU**. How is **OCEAN** written in that code?\
-এটা সংকেতত **RIVER** ক **ULYHU** বুলি লিখা হয়। সেই সংকেতত **OCEAN** কেনেকৈ লিখা হ'ব?\
-(A) SGIER\
-(B) LZBXK\
-(C) QDHFR\
-(D) RFHDQ
-
-**13.** In a certain code, **GOLD** is written as **TLOW**. How is **SILVER** written?\
-এটা সংকেতত **GOLD** ক **TLOW** বুলি লিখা হয়। **SILVER** কেনেকৈ লিখা হ'ব?\
-(A) HROEVI\
-(B) IVEORH\
-(C) TJMWFS\
-(D) ISPFWJ
-
-**14.** Priya walks 6 km East, then turns left and walks 8 km. In which direction is she from her starting point?\
-প্ৰিয়াই পূব দিশে ৬ কি.মি. খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰে আৰু ৮ কি.মি. খোজ কাঢ়ে। তাই আৰম্ভণিৰ স্থানৰ পৰা কোন দিশত আছে?\
-(A) South-East / দক্ষিণ-পূব\
-(B) North-West / উত্তৰ-পশ্চিম\
-(C) North-East / উত্তৰ-পূব\
-(D) South-West / দক্ষিণ-পশ্চিম
-
-**15.** Rahul walks 7 km West, then turns right and walks 3 km, then turns right and walks 3 km. How far is he from his starting point?\
-ৰাহুলে পশ্চিম দিশে ৭ কি.মি. খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে আৰু ৩ কি.মি. খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে আৰু ৩ কি.মি. খোজ কাঢ়ে। তেওঁ আৰম্ভণিৰ স্থানৰ পৰা কিমান দূৰত আছে?\
-(A) 13 km / ১৩ কি.মি.\
-(B) 7 km / ৭ কি.মি.\
-(C) 5 km / ৫ কি.মি.\
-(D) 10 km / ১০ কি.মি.
-
-**16.** Rahul walks 9 km East, then turns right and walks 4 km, then turns right and walks 9 km, then turns left and walks 8 km. How far is he from his starting point?\
-ৰাহুলে পূব দিশে ৯ কি.মি. খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে আৰু ৪ কি.মি. খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে আৰু ৯ কি.মি. খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰে আৰু ৮ কি.মি. খোজ কাঢ়ে। তেওঁ আৰম্ভণিৰ স্থানৰ পৰা কিমান দূৰত আছে?\
-(A) 30 km / ৩০ কি.মি.\
-(B) 12 km / ১২ কি.মি.\
-(C) 14 km / ১৪ কি.মি.\
-(D) 16 km / ১৬ কি.মি.
-
-**17.** A man is facing East. He turns 180° clockwise, then 45° anticlockwise. Which direction is he facing now?\
-এজন মানুহ পূব দিশলৈ মুখ কৰি আছে। তেওঁ ১৮০° ঘড়ীৰ কাঁটাৰ দিশত, তাৰ পিছত ৪৫° ঘড়ীৰ কাঁটাৰ বিপৰীত দিশত ঘূৰে। এতিয়া তেওঁ কোন দিশলৈ মুখ কৰি আছে?\
-(A) North-West / উত্তৰ-পশ্চিম\
-(B) North-East / উত্তৰ-পূব\
-(C) South-East / দক্ষিণ-পূব\
-(D) South-West / দক্ষিণ-পশ্চিম
-
-**18.** If '+' means '÷', '÷' means '+', '−' means '×', '×' means '−', find the value of **36 + 4 − 3 × 10 ÷ 6**.\
-যদি '+' মানে '÷', '÷' মানে '+', '−' মানে '×', '×' মানে '−', তেন্তে **৩৬ + ৪ − ৩ × ১০ ÷ ৬**ৰ মান উলিওৱা।\
-(A) 25 / ২৫\
-(B) 20 / ২০\
-(C) 23 / ২৩\
-(D) 35 / ৩৫
-
-**19.** If '×' means '+', '+' means '×', '−' means '÷', '÷' means '−', find the value of **15 × 3 + 4 − 2 ÷ 5**.\
-যদি '×' মানে '+', '+' মানে '×', '−' মানে '÷', '÷' মানে '−', তেন্তে **১৫ × ৩ + ৪ − ২ ÷ ৫**ৰ মান উলিওৱা।\
-(A) 18 / ১৮\
-(B) 13 / ১৩\
-(C) 22 / ২২\
-(D) 16 / ১৬
-
-**20.** Statement: **H ≤ J < K > G**. Conclusions: I. H < K  II. J > G\
-বিবৃতি: **H ≤ J < K > G**। সিদ্ধান্ত: I. H < K  II. J > G\
-(A) Only conclusion I follows / কেৱল সিদ্ধান্ত I সত্য\
-(B) Only conclusion II follows / কেৱল সিদ্ধান্ত II সত্য\
-(C) Both I and II follow / I আৰু II দুয়োটা সত্য\
-(D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়
-
-**21.** Which diagram best shows the relation among: **Dogs, Cats, Animals**?\
-তলৰ কেইটাৰ সম্পৰ্ক কোনটো চিত্ৰই আটাইতকৈ ভালকৈ দেখুৱায়: **কুকুৰ, মেকুৰী, প্ৰাণী**?\
-(A) Three circles, one inside another / এটাৰ ভিতৰত আনটো, এনেকৈ তিনিটা বৃত্ত\
-(B) Two separate circles, both inside a third / তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত\
-(C) One circle inside another, the third separate / এটা বৃত্তৰ ভিতৰত আনটো, তৃতীয়টো পৃথক\
-(D) Three circles, each overlapping the other two / তিনিটা বৃত্ত, প্ৰতিটোৱে আন দুটাক আংশিকভাৱে ঢাকে
-
-**22.** Which diagram best shows the relation among: **Teachers, Singers, Women**?\
-তলৰ কেইটাৰ সম্পৰ্ক কোনটো চিত্ৰই আটাইতকৈ ভালকৈ দেখুৱায়: **শিক্ষক, গায়ক, মহিলা**?\
-(A) One circle inside another, the third separate / এটা বৃত্তৰ ভিতৰত আনটো, তৃতীয়টো পৃথক\
-(B) Three circles, one inside another / এটাৰ ভিতৰত আনটো, এনেকৈ তিনিটা বৃত্ত\
-(C) Two separate circles, both inside a third / তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত\
-(D) Three circles, each overlapping the other two / তিনিটা বৃত্ত, প্ৰতিটোৱে আন দুটাক আংশিকভাৱে ঢাকে
-
-**23.** In a group of 45 people, 25 speak Assamese, 22 speak Hindi and 10 speak both. How many speak neither language?\
-৪৫জনৰ এটা দলত ২৫জনে অসমীয়া, ২২জনে হিন্দী আৰু ১০জনে দুয়োটা ভাষা কয়। কিমানজনে কোনো ভাষাই নকয়?\
-(A) 18 / ১৮\
-(B) 13 / ১৩\
-(C) 9 / ৯\
-(D) 8 / ৮
-
-**24.** If 4 * 3 = 19, 6 * 2 = 20, 5 * 5 = 35, then 7 * 3 = ?\
-যদি ৪ * ৩ = ১৯, ৬ * ২ = ২০, ৫ * ৫ = ৩৫, তেন্তে ৭ * ৩ = ?\
-(A) 32 / ৩২\
-(B) 31 / ৩১\
-(C) 29 / ২৯\
-(D) 35 / ৩৫
-
-**25.** If 8 * 2 = 20, 9 * 3 = 30, 12 * 4 = 51, then 15 * 5 = ?\
-যদি ৮ * ২ = ২০, ৯ * ৩ = ৩০, ১২ * ৪ = ৫১, তেন্তে ১৫ * ৫ = ?\
-(A) 79 / ৭৯\
-(B) 76 / ৭৬\
-(C) 78 / ৭৮\
-(D) 82 / ৮২
+**25.** At what time between 7 and 8 o'clock do the hands of a clock coincide?\
+৭ আৰু ৮ বজাৰ মাজত কেতিয়া ঘড়ীৰ কাঁটা দুডাল একেলগ হয়?\
+(A) 35 minutes past 7 / ৩৫ minutes past ৭\
+(B) 38 minutes past 7 / ৩৮ minutes past ৭\
+(C) 38 2/11 minutes past 7 / ৩৮ ২/১১ minutes past ৭\
+(D) 40 minutes past 7 / ৪০ minutes past ৭
 
 ---
 
@@ -187,19 +187,19 @@
 
 | Q | Answer / উত্তৰ | Question ID | Q | Answer / উত্তৰ | Question ID |
 | --- | --- | --- | --- | --- | --- |
-| 1 | C | B10-C05-0003 | 14 | C | B10-C07-0003 |
-| 2 | A | B10-C05-0009 | 15 | C | B10-C07-0007 |
-| 3 | C | B10-C05-0011 | 16 | B | B10-C07-0010 |
-| 4 | A | B10-C05-0013 | 17 | D | B10-C07-0012 |
-| 5 | A | B10-C07-0001 | 18 | C | B10-C09-0003 |
-| 6 | D | B10-C07-0004 | 19 | D | B10-C09-0004 |
-| 7 | C | B10-C09-0008 | 20 | A | B10-C09-0012 |
-| 8 | C | B10-C11-0003 | 21 | B | B10-C11-0002 |
-| 9 | A | B10-C11-0005 | 22 | D | B10-C11-0004 |
-| 10 | C | B10-C11-0007 | 23 | D | B10-C11-0012 |
-| 11 | B | B10-C05-0002 | 24 | B | B10-C09-0006 |
-| 12 | D | B10-C05-0004 | 25 | C | B10-C09-0007 |
-| 13 | A | B10-C05-0005 |  |  |  |
+| 1 | D | B10-C04-0008 | 14 | C | B10-C06-0007 |
+| 2 | D | B10-C04-0028 | 15 | C | B10-C06-0021 |
+| 3 | C | B10-C06-0003 | 16 | D | B10-C06-0027 |
+| 4 | B | B10-C06-0010 | 17 | B | B10-C08-0014 |
+| 5 | A | B10-C08-0013 | 18 | D | B10-C08-0030 |
+| 6 | A | B10-C08-0021 | 19 | A | B10-C10-0001 |
+| 7 | B | B10-C08-0022 | 20 | C | B10-C10-0011 |
+| 8 | D | B10-C10-0025 | 21 | C | B10-C04-0007 |
+| 9 | B | B10-C10-0026 | 22 | B | B10-C04-0026 |
+| 10 | A | B10-C10-0028 | 23 | C | B10-C06-0015 |
+| 11 | D | B10-C04-0020 | 24 | D | B10-C08-0012 |
+| 12 | A | B10-C04-0031 | 25 | C | B10-C10-0031 |
+| 13 | A | B10-C05-0028 |  |  |  |
 
 Every question in this paper is from the chapter question banks; its explanation is under the same ID there.\
 এই প্ৰশ্নকাকতৰ প্ৰতিটো প্ৰশ্ন অধ্যায়ৰ প্ৰশ্নৰ ভঁৰালৰ পৰা লোৱা হৈছে; ইয়াৰ ব্যাখ্যা তাত একে ID ৰ তলত পোৱা যাব।

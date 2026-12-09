@@ -31,8 +31,8 @@ The Ahoms, a Tai people, ruled the Brahmaputra valley for about **600 years (122
 
 ## 4.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 19 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১৯টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 34 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৩৪টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Rise of the Ahoms / আহোমৰ উত্থান
 
@@ -249,11 +249,180 @@ Explanation: It was signed between the British East India Company and Burma, end
 ব্যাখ্যা: ব্ৰিটিছ ইষ্ট ইণ্ডিয়া কোম্পানী আৰু মানৰ মাজত স্বাক্ষৰিত এই সন্ধিয়ে প্ৰথম ইংৰাজ-মান যুদ্ধৰ অন্ত পেলায়। উজনি অসম ১৮৩৮ত অন্তৰ্ভুক্ত হয়; ১৮৭৪ত অসম মুখ্য আযুক্তৰ প্ৰদেশ হয়।\
 *B1-C04-0019 · Decline · Easy · ADRE-III, ADRE-IV, APC, APSI*
 
+<!-- supplement-2026-12 -->
+### D. D. More practice / অধিক অনুশীলন
+
+**20.** Sukapha reached the Brahmaputra valley from Mong Mao by crossing the:\
+চুকাফাই মং মাওৰ পৰা কি পাৰ হৈ ব্ৰহ্মপুত্ৰ উপত্যকা পাইছিল?\
+(A) Patkai hills / পাটকাই পাহাৰ\
+(B) Barail range / বৰাইল পৰ্বতমালা\
+(C) Mikir hills / মিকিৰ পাহাৰ\
+(D) Garo hills / গাৰো পাহাৰ\
+**Answer / উত্তৰ: (A) Patkai hills / পাটকাই পাহাৰ**\
+Explanation: He crossed the Patkai with his followers and spent years moving through Upper Assam before settling at Charaideo. [A1]\
+ব্যাখ্যা: তেওঁ অনুগামীসকলৰ সৈতে পাটকাই পাৰ হৈ উজনি অসমত কেইবছৰমান ঘূৰি অৱশেষত চৰাইদেউত থিতাপি লয়।\
+*B1-C04-0020 · Rise of the Ahoms · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**21.** "Asom Divas" (Sukapha Divas), observed every year on 2 December, commemorates:\
+প্ৰতি বছৰে ২ ডিচেম্বৰত পালন কৰা "অসম দিৱস" (চুকাফা দিৱস)য়ে কি স্মৰণ কৰে?\
+(A) The Battle of Saraighat / শৰাইঘাটৰ যুদ্ধ\
+(B) The Treaty of Yandabo / ইয়াণ্ডাবু সন্ধি\
+(C) The arrival of Sukapha in Assam / অসমলৈ চুকাফাৰ আগমন\
+(D) The death of Lachit Borphukan / লাচিত বৰফুকনৰ মৃত্যু\
+**Answer / উত্তৰ: (C) The arrival of Sukapha in Assam / অসমলৈ চুকাফাৰ আগমন**\
+Explanation: The day honours Sukapha, founder of the Ahom kingdom in 1228. [A2]\
+ব্যাখ্যা: এই দিনটোত ১২২৮ চনত আহোম ৰাজ্যৰ প্ৰতিষ্ঠাপক চুকাফাক সন্মান জনোৱা হয়।\
+*B1-C04-0021 · Rise of the Ahoms · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**22.** Sukapha brought under his rule and assimilated which local communities of Upper Assam?\
+চুকাফাই উজনি অসমৰ কোন স্থানীয় জনগোষ্ঠীক নিজৰ শাসনলৈ আনি আপোন কৰি লৈছিল?\
+(A) Morans and Borahis / মৰাণ আৰু বৰাহী\
+(B) Khasis and Jaintias / খাছী আৰু জয়ন্তীয়া\
+(C) Koches and Meches / কোচ আৰু মেচ\
+(D) Nagas and Kukis / নগা আৰু কুকি\
+**Answer / উত্তৰ: (A) Morans and Borahis / মৰাণ আৰু বৰাহী**\
+Explanation: He won over the Morans and Borahis by marriage and good treatment, laying the base of a mixed Ahom society. [A1]\
+ব্যাখ্যা: বিয়া-বাৰু আৰু সদ্ব্যৱহাৰেৰে তেওঁ মৰাণ আৰু বৰাহীসকলক আপোন কৰি লৈছিল; ই মিশ্ৰ আহোম সমাজৰ ভেটি গঢ়ে।\
+*B1-C04-0022 · Rise of the Ahoms · Moderate · ADRE-III, APC, APSI*
+
+**23.** The post of Borpatrogohain, the third great Gohain of the Ahom state, was created by:\
+আহোম ৰাজ্যৰ তৃতীয়জন ডাঙৰ গোহাঁই বৰপাত্ৰগোহাঁইৰ পদ কোনে সৃষ্টি কৰিছিল?\
+(A) Sukapha / চুকাফা\
+(B) Pratap Singha / প্ৰতাপ সিংহ\
+(C) Suhungmung (Dihingia Raja) / চুহুংমুং (দিহিঙীয়া ৰজা)\
+(D) Rudra Singha / ৰুদ্ৰ সিংহ\
+**Answer / উত্তৰ: (C) Suhungmung (Dihingia Raja) / চুহুংমুং (দিহিঙীয়া ৰজা)**\
+Explanation: Suhungmung added the Borpatrogohain to the older Burhagohain and Borgohain. [A1]\
+ব্যাখ্যা: চুহুংমুঙে পুৰণি বুঢ়াগোহাঁই আৰু বৰগোহাঁইৰ লগত বৰপাত্ৰগোহাঁইৰ পদ যোগ দিয়ে।\
+*B1-C04-0023 · Administration · Moderate · ADRE-III, APC, APSI*
+
+**24.** The posts of Borbarua and Borphukan were created by:\
+বৰবৰুৱা আৰু বৰফুকনৰ পদ কোনে সৃষ্টি কৰিছিল?\
+(A) Suhungmung / চুহুংমুং\
+(B) Gadadhar Singha / গদাধৰ সিংহ\
+(C) Siva Singha / শিৱ সিংহ\
+(D) Pratap Singha (Susengpha) / প্ৰতাপ সিংহ (চুচেংফা)\
+**Answer / উত্তৰ: (D) Pratap Singha (Susengpha) / প্ৰতাপ সিংহ (চুচেংফা)**\
+Explanation: Pratap Singha created both posts; the Borphukan governed Lower Assam from Guwahati. [A1]\
+ব্যাখ্যা: প্ৰতাপ সিংহই দুয়োটা পদ সৃষ্টি কৰে; বৰফুকনে গুৱাহাটীৰ পৰা নামনি অসম শাসন কৰিছিল।\
+*B1-C04-0024 · Administration · Moderate · ADRE-III, APC, APSI*
+
+**25.** Pratap Singha (Susengpha) is popularly known as:\
+প্ৰতাপ সিংহ (চুচেংফা) জনসাধাৰণৰ মাজত কি নামেৰে জনাজাত?\
+(A) Dihingia Raja / দিহিঙীয়া ৰজা\
+(B) Burha Raja / বুঢ়া ৰজা\
+(C) Garhgayan Raja / গড়গঞা ৰজা\
+(D) Khora Raja / খোৰা ৰজা\
+**Answer / উত্তৰ: (B) Burha Raja / বুঢ়া ৰজা**\
+Explanation: He became king at an advanced age and ruled 1603–41, hence "Burha Raja". [A1]\
+ব্যাখ্যা: তেওঁ বয়সস্থ অৱস্থাত ৰজা হৈছিল আৰু ১৬০৩–৪১ চনলৈ শাসন কৰিছিল; সেয়েহে "বুঢ়া ৰজা"।\
+*B1-C04-0025 · Administration · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**26.** Garhgaon became the Ahom capital in 1540 under:\
+১৫৪০ চনত কোনজন ৰজাৰ দিনত গড়গাঁও আহোম ৰাজধানী হয়?\
+(A) Sukapha / চুকাফা\
+(B) Suklenmung (Garhgayan Raja) / চুক্লেংমুং (গড়গঞা ৰজা)\
+(C) Rudra Singha / ৰুদ্ৰ সিংহ\
+(D) Jayadhwaj Singha / জয়ধ্বজ সিংহ\
+**Answer / উত্তৰ: (B) Suklenmung (Garhgayan Raja) / চুক্লেংমুং (গড়গঞা ৰজা)**\
+Explanation: Suklenmung shifted the capital to Garhgaon, which earned him the name "Garhgayan Raja". [A1]\
+ব্যাখ্যা: চুক্লেংমুঙে ৰাজধানী গড়গাঁৱলৈ নিয়ে; সেয়েহে তেওঁক "গড়গঞা ৰজা" বোলা হয়।\
+*B1-C04-0026 · Capitals · Moderate · ADRE-III, APC, APSI*
+
+**27.** The Ahom king at the time of Mir Jumla's invasion (1662) was:\
+মীৰজুমলাৰ আক্ৰমণৰ সময়ত (১৬৬২) আহোম ৰজা কোন আছিল?\
+(A) Chakradhwaj Singha / চক্ৰধ্বজ সিংহ\
+(B) Jayadhwaj Singha / জয়ধ্বজ সিংহ\
+(C) Udayaditya Singha / উদয়াদিত্য সিংহ\
+(D) Gadadhar Singha / গদাধৰ সিংহ\
+**Answer / উত্তৰ: (B) Jayadhwaj Singha / জয়ধ্বজ সিংহ**\
+Explanation: Jayadhwaj Singha fled to Namrup; he was forced to sign a humiliating treaty in 1663. [A1]\
+ব্যাখ্যা: জয়ধ্বজ সিংহ নামৰূপলৈ পলাই যায়; ১৬৬৩ চনত তেওঁ অপমানজনক সন্ধি কৰিবলৈ বাধ্য হয়।\
+*B1-C04-0027 · Wars with the Mughals · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**28.** The treaty signed by the Ahoms with Mir Jumla in January 1663 is known as the Treaty of:\
+১৬৬৩ চনৰ জানুৱাৰীত মীৰজুমলাৰ সৈতে আহোমে স্বাক্ষৰ কৰা সন্ধিখনক কি বোলা হয়?\
+(A) Yandabo / ইয়াণ্ডাবু\
+(B) Itakhuli / ইটাখুলি\
+(C) Saraighat / শৰাইঘাট\
+(D) Ghilajharighat / ঘিলাঝাৰিঘাট\
+**Answer / উত্তৰ: (D) Ghilajharighat / ঘিলাঝাৰিঘাট**\
+Explanation: Under it the Ahoms ceded territory, paid a heavy war indemnity and sent a princess to the Mughal court. [A1]\
+ব্যাখ্যা: ইয়াৰ চৰ্ত অনুসৰি আহোমে মাটি এৰি দিয়ে, যুদ্ধৰ ক্ষতিপূৰণ দিয়ে আৰু এগৰাকী ৰাজকুমাৰীক মোগল দৰবাৰলৈ পঠায়।\
+*B1-C04-0028 · Wars with the Mughals · Moderate · ADRE-III, APC, APSI*
+
+**29.** The Mughal commander defeated by Lachit Borphukan at Saraighat was:\
+শৰাইঘাটত লাচিত বৰফুকনৰ হাতত পৰাজিত মোগল সেনাপতিজন কোন?\
+(A) Mir Jumla / মীৰজুমলা\
+(B) Man Singh / মান সিংহ\
+(C) Shaista Khan / শ্বায়েস্তা খাঁ\
+(D) Raja Ram Singh of Amber / অম্বৰৰ ৰজা ৰাম সিংহ\
+**Answer / উত্তৰ: (D) Raja Ram Singh of Amber / অম্বৰৰ ৰজা ৰাম সিংহ**\
+Explanation: Aurangzeb sent Ram Singh, a Rajput general, to recover Guwahati; he was defeated in 1671. [A1]\
+ব্যাখ্যা: গুৱাহাটী পুনৰ দখল কৰিবলৈ ঔৰংজেবে ৰাজপুত সেনাপতি ৰাম সিংহক পঠাইছিল; ১৬৭১ চনত তেওঁ পৰাজিত হয়।\
+*B1-C04-0029 · Wars with the Mughals · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**30.** Lachit Borphukan's famous words "My uncle is not greater than my country" were spoken when he:\
+লাচিত বৰফুকনৰ বিখ্যাত বাক্য "দেশতকৈ মোমাই ডাঙৰ নহয়" তেওঁ কি কৰোঁতে কৈছিল?\
+(A) Rejected a Mughal bribe / মোগলৰ উৎকোচ প্ৰত্যাখ্যান কৰোঁতে\
+(B) Took charge as Borphukan / বৰফুকনৰ দায়িত্ব লওঁতে\
+(C) Punished his maternal uncle for neglecting work on a rampart / গড় নিৰ্মাণত অৱহেলা কৰা বাবে নিজৰ মোমায়েকক শাস্তি দিওঁতে\
+(D) Signed a truce with Ram Singh / ৰাম সিংহৰ সৈতে যুদ্ধবিৰতি কৰোঁতে\
+**Answer / উত্তৰ: (C) Punished his maternal uncle for neglecting work on a rampart / গড় নিৰ্মাণত অৱহেলা কৰা বাবে নিজৰ মোমায়েকক শাস্তি দিওঁতে**\
+Explanation: Finding his uncle slack in building the Amingaon rampart overnight, Lachit beheaded him with these words. [A1]\
+ব্যাখ্যা: ৰাতিৰ ভিতৰতে আমিনগাঁৱৰ গড় বন্ধাৰ কামত মোমায়েক এলাহ দেখি লাচিতে এই কথা কৈ তেওঁৰ শিৰচ্ছেদ কৰে।\
+*B1-C04-0030 · Wars with the Mughals · Moderate · ADRE-III, APC, APSI*
+
+**31.** "Lachit Divas", in honour of Lachit Borphukan, is observed on:\
+লাচিত বৰফুকনৰ সন্মানত "লাচিত দিৱস" কেতিয়া পালন কৰা হয়?\
+(A) 2 December / ২ ডিচেম্বৰ\
+(B) 24 November / ২৪ নৱেম্বৰ\
+(C) 20 September / ২০ ছেপ্তেম্বৰ\
+(D) 15 June / ১৫ জুন\
+**Answer / উত্তৰ: (B) 24 November / ২৪ নৱেম্বৰ**\
+Explanation: 24 November is his birth anniversary; the best NDA cadet receives the Lachit Borphukan Gold Medal. [A2]\
+ব্যাখ্যা: ২৪ নৱেম্বৰ তেওঁৰ জন্মদিন; এন.ডি.এ.ৰ শ্ৰেষ্ঠ কেডেটক লাচিত বৰফুকন সোণৰ পদক দিয়া হয়।\
+*B1-C04-0031 · Wars with the Mughals · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**32.** The Charaideo Moidams were inscribed as a UNESCO World Heritage Site in:\
+চৰাইদেউৰ মৈদামক কেতিয়া ইউনেস্কোৰ বিশ্ব ঐতিহ্য স্থান হিচাপে স্বীকৃতি দিয়া হয়?\
+(A) 2024 / ২০২৪\
+(B) 1985 / ১৯৮৫\
+(C) 2014 / ২০১৪\
+(D) 2021 / ২০২১\
+**Answer / উত্তৰ: (A) 2024 / ২০২৪**\
+Explanation: They were inscribed in July 2024 as "Moidams – the Mound-Burial System of the Ahom Dynasty", the first cultural site of the Northeast on the list. [A2]\
+ব্যাখ্যা: ২০২৪ চনৰ জুলাইত "মৈদাম – আহোম ৰাজবংশৰ সমাধি-স্তূপ ব্যৱস্থা" নামেৰে ইয়াক তালিকাভুক্ত কৰা হয়; ই উত্তৰ-পূবৰ প্ৰথম সাংস্কৃতিক বিশ্ব ঐতিহ্য স্থান।\
+*B1-C04-0032 · Heritage · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**33.** The Rang Ghar, an amphitheatre at Sivasagar used to watch games during Bihu, was built by:\
+বিহুৰ সময়ত খেল-ধেমালি চাবলৈ ব্যৱহৃত শিৱসাগৰৰ ৰংঘৰ কোনে নিৰ্মাণ কৰিছিল?\
+(A) Pramatta Singha / প্ৰমত্ত সিংহ\
+(B) Rudra Singha / ৰুদ্ৰ সিংহ\
+(C) Rajeswar Singha / ৰাজেশ্বৰ সিংহ\
+(D) Gaurinath Singha / গৌৰীনাথ সিংহ\
+**Answer / উত্তৰ: (A) Pramatta Singha / প্ৰমত্ত সিংহ**\
+Explanation: Pramatta Singha built the present brick Rang Ghar in 1746. [A1]\
+ব্যাখ্যা: প্ৰমত্ত সিংহই ১৭৪৬ চনত বৰ্তমানৰ ইটাৰ ৰংঘৰটো নিৰ্মাণ কৰে।\
+*B1-C04-0033 · Heritage · Moderate · ADRE-III, APC, APSI*
+
+**34.** The Joysagar tank near Sivasagar was dug by Rudra Singha in memory of his:\
+শিৱসাগৰৰ ওচৰৰ জয়সাগৰ পুখুৰী ৰুদ্ৰ সিংহই কাৰ স্মৃতিত খন্দাইছিল?\
+(A) Wife, Phuleswari / পত্নী ফুলেশ্বৰী\
+(B) Mother, Joymoti / মাতৃ জয়মতী\
+(C) Father, Gadadhar Singha / পিতৃ গদাধৰ সিংহ\
+(D) Teacher, Momai Tamuli / গুৰু মোমাই তামুলী\
+**Answer / উত্তৰ: (B) Mother, Joymoti / মাতৃ জয়মতী**\
+Explanation: Joysagar, one of the largest man-made tanks in India, honours Joymoti, mother of Rudra Singha. [A1]\
+ব্যাখ্যা: ভাৰতৰ আটাইতকৈ ডাঙৰ মানৱ-সৃষ্ট পুখুৰীৰ এটা জয়সাগৰে ৰুদ্ৰ সিংহৰ মাতৃ জয়মতীক সন্মান জনায়।\
+*B1-C04-0034 · Heritage · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
 ## 4.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
 | --- | --- | --- |
 | A1 | E.A. Gait, *A History of Assam*; S.K. Bhuyan (ed.), *Deodhai Asam Buranji* and *Satsari Asom Buranji*; H.K. Barpujari (ed.), *Comprehensive History of Assam*, Vols. II–III; SEBA Social Science | Standard reference facts; reign years follow Gait and may differ slightly in other books; page check before print |
 
-All 19 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| A2 | UNESCO World Heritage List — Moidams, the Mound-Burial System of the Ahom Dynasty (inscribed 2024); Government of Assam (Asom Divas, Lachit Divas) | Checked December 2026 |
+All 34 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

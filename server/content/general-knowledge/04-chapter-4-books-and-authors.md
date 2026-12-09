@@ -16,8 +16,8 @@
 
 ## 4.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 21 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২১টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 36 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৩৬টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Ancient and medieval works / প্ৰাচীন আৰু মধ্যযুগৰ গ্ৰন্থ
 
@@ -256,6 +256,174 @@ Explanation: Mamoni Raisom Goswami received the Jnanpith Award for 2000. [G1]\
 ব্যাখ্যা: মামণি ৰয়ছম গোস্বামীয়ে ২০০০ চনৰ জ্ঞানপীঠ বঁটা লাভ কৰে।\
 *B9-C04-0021 · Assamese literature · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### D. More practice / অধিক অনুশীলন
+
+**22.** The *Panchatantra*, a collection of animal fables, is attributed to:\
+জীৱ-জন্তুৰ নীতিকথাৰ সংকলন *পঞ্চতন্ত্ৰ* কাৰ ৰচনা বুলি ধৰা হয়?\
+(A) Kalidasa / কালিদাস\
+(B) Valmiki / বাল্মীকি\
+(C) Banabhatta / বাণভট্ট\
+(D) Vishnu Sharma / বিষ্ণু শৰ্মা\
+**Answer / উত্তৰ: (D) Vishnu Sharma / বিষ্ণু শৰ্মা**\
+Explanation: The fables were composed to teach statecraft to princes. [X1]\
+ব্যাখ্যা: ৰাজকুমাৰসকলক ৰাজনীতি শিকাবলৈ এই নীতিকথাবোৰ ৰচনা কৰা হৈছিল।\
+*B9-C04-0022 · Ancient works · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**23.** *Gita Govinda*, a Sanskrit poem on Radha and Krishna, was written by:\
+ৰাধা-কৃষ্ণৰ সংস্কৃত কাব্য *গীতগোবিন্দ* কোনে লিখিছিল?\
+(A) Tulsidas / তুলসীদাস\
+(B) Surdas / সূৰদাস\
+(C) Jayadeva / জয়দেৱ\
+(D) Bhavabhuti / ভৱভূতি\
+**Answer / উত্তৰ: (C) Jayadeva / জয়দেৱ**\
+Explanation: Jayadeva wrote it in the 12th century; it inspired Odissi and other classical arts. [X1]\
+ব্যাখ্যা: জয়দেৱে দ্বাদশ শতিকাত ইয়াক লিখিছিল; ই ওড়িছী আদি শাস্ত্ৰীয় কলাক অনুপ্ৰাণিত কৰে।\
+*B9-C04-0023 · Ancient works · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**24.** *Ramcharitmanas* was composed by:\
+*ৰামচৰিতমানস* কোনে ৰচনা কৰিছিল?\
+(A) Tulsidas / তুলসীদাস\
+(B) Kabir / কবীৰ\
+(C) Valmiki / বাল্মীকি\
+(D) Mirabai / মীৰাবাই\
+**Answer / উত্তৰ: (A) Tulsidas / তুলসীদাস**\
+Explanation: Tulsidas wrote it in Awadhi in the 16th century. [X1]\
+ব্যাখ্যা: তুলসীদাসে ষোড়শ শতিকাত অৱধী ভাষাত ইয়াক ৰচনা কৰে।\
+*B9-C04-0024 · Medieval works · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**25.** *Humayun-nama*, an account of Humayun's life, was written by his sister:\
+হুমায়ুনৰ জীৱনৰ বিৱৰণ *হুমায়ুননামা* তেওঁৰ কোন ভনীয়েকে লিখিছিল?\
+(A) Gulbadan Begum / গুলবদন বেগম\
+(B) Jahanara Begum / জাহানাৰা বেগম\
+(C) Nur Jahan / নূৰজাহান\
+(D) Mumtaz Mahal / মমতাজ মহল\
+**Answer / উত্তৰ: (A) Gulbadan Begum / গুলবদন বেগম**\
+Explanation: Gulbadan, Babur's daughter, wrote it at Akbar's request. [X1]\
+ব্যাখ্যা: বাবৰৰ কন্যা গুলবদনে আকবৰৰ অনুৰোধত ইয়াক লিখিছিল।\
+*B9-C04-0025 · Medieval works · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**26.** *Hind Swaraj* (1909) was written by:\
+*হিন্দ স্বৰাজ* (১৯০৯) কোনে লিখিছিল?\
+(A) Bal Gangadhar Tilak / বাল গংগাধৰ তিলক\
+(B) Aurobindo Ghosh / অৰবিন্দ ঘোষ\
+(C) Mahatma Gandhi / মহাত্মা গান্ধী\
+(D) Lala Lajpat Rai / লালা লাজপত ৰায়\
+**Answer / উত্তৰ: (C) Mahatma Gandhi / মহাত্মা গান্ধী**\
+Explanation: Gandhi wrote it in Gujarati on a voyage from London to South Africa. [X1]\
+ব্যাখ্যা: লণ্ডনৰ পৰা দক্ষিণ আফ্ৰিকালৈ জাহাজযাত্ৰাৰ সময়ত গান্ধীয়ে গুজৰাটীত ইয়াক লিখিছিল।\
+*B9-C04-0026 · Freedom movement · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**27.** *Annihilation of Caste* was written by:\
+*এনিহিলেচন অৱ কাষ্ট* কোনে লিখিছিল?\
+(A) Jyotiba Phule / জ্যোতিবা ফুলে\
+(B) E.V. Ramasamy (Periyar) / ই.ভি. ৰামাস্বামী (পেৰিয়াৰ)\
+(C) Raja Ram Mohan Roy / ৰাজা ৰামমোহন ৰায়\
+(D) B.R. Ambedkar / বি.আৰ. আম্বেদকৰ\
+**Answer / উত্তৰ: (D) B.R. Ambedkar / বি.আৰ. আম্বেদকৰ**\
+Explanation: Ambedkar prepared it as a speech in 1936 and published it himself. [X1]\
+ব্যাখ্যা: আম্বেদকৰে ১৯৩৬ চনত ইয়াক এটা ভাষণ হিচাপে প্ৰস্তুত কৰিছিল আৰু নিজেই প্ৰকাশ কৰিছিল।\
+*B9-C04-0027 · Freedom movement · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** *India Wins Freedom* is the autobiography of:\
+*ইণ্ডিয়া উইনছ ফ্ৰীডম* কাৰ আত্মজীৱনী?\
+(A) Jawaharlal Nehru / জৱাহৰলাল নেহৰু\
+(B) Maulana Abul Kalam Azad / মৌলানা আবুল কালাম আজাদ\
+(C) Sardar Patel / চৰ্দাৰ পেটেল\
+(D) Rajendra Prasad / ৰাজেন্দ্ৰ প্ৰসাদ\
+**Answer / উত্তৰ: (B) Maulana Abul Kalam Azad / মৌলানা আবুল কালাম আজাদ**\
+Explanation: Azad's account of the freedom struggle and Partition was published in 1959. [X1]\
+ব্যাখ্যা: স্বাধীনতা সংগ্ৰাম আৰু দেশ বিভাজনৰ বিষয়ে আজাদৰ এই বিৱৰণ ১৯৫৯ চনত প্ৰকাশিত হয়।\
+*B9-C04-0028 · Freedom movement · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** *Glimpses of World History*, written as letters to his daughter from prison, is by:\
+কাৰাগাৰৰ পৰা কন্যালৈ লিখা চিঠিৰ ৰূপত *গ্লিম্পছেছ অৱ ৱৰ্ল্ড হিষ্ট্ৰি* কাৰ ৰচনা?\
+(A) Mahatma Gandhi / মহাত্মা গান্ধী\
+(B) Jawaharlal Nehru / জৱাহৰলাল নেহৰু\
+(C) Rabindranath Tagore / ৰবীন্দ্ৰনাথ ঠাকুৰ\
+(D) Sarojini Naidu / সৰোজিনী নাইডু\
+**Answer / উত্তৰ: (B) Jawaharlal Nehru / জৱাহৰলাল নেহৰু**\
+Explanation: Nehru wrote these letters to Indira between 1930 and 1933. [X1]\
+ব্যাখ্যা: নেহৰুৱে ১৯৩০ৰ পৰা ১৯৩৩ৰ ভিতৰত ইন্দিৰালৈ এই চিঠিবোৰ লিখিছিল।\
+*B9-C04-0029 · Freedom movement · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**30.** *Midnight's Children*, winner of the Booker Prize in 1981, was written by:\
+১৯৮১ চনত বুকাৰ বঁটা লাভ কৰা *মিডনাইটছ চিলড্ৰেন* কোনে লিখিছিল?\
+(A) V.S. Naipaul / ভি.এছ. নাইপল\
+(B) Amitav Ghosh / অমিতাভ ঘোষ\
+(C) Salman Rushdie / চলমান ৰুছদী\
+(D) Vikram Seth / বিক্ৰম শেঠ\
+**Answer / উত্তৰ: (C) Salman Rushdie / চলমান ৰুছদী**\
+Explanation: It later won the "Booker of Bookers" (1993) and "Best of the Booker" (2008). [X1]\
+ব্যাখ্যা: পিছত ই "বুকাৰ অৱ বুকাৰ্ছ" (১৯৯৩) আৰু "বেষ্ট অৱ দ্য বুকাৰ" (২০০৮) লাভ কৰে।\
+*B9-C04-0030 · Modern fiction · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**31.** *The White Tiger*, which won the Booker Prize in 2008, was written by:\
+২০০৮ চনত বুকাৰ বঁটা লাভ কৰা *দ্য হোৱাইট টাইগাৰ* কোনে লিখিছিল?\
+(A) Kiran Desai / কিৰণ দেশাই\
+(B) Jhumpa Lahiri / ঝুম্পা লাহিড়ী\
+(C) Chetan Bhagat / চেতন ভগত\
+(D) Aravind Adiga / অৰবিন্দ আডিগা\
+**Answer / উত্তৰ: (D) Aravind Adiga / অৰবিন্দ আডিগা**\
+Explanation: Kiran Desai won the Booker in 2006 for *The Inheritance of Loss*. [X1]\
+ব্যাখ্যা: কিৰণ দেশাইয়ে ২০০৬ চনত *দ্য ইনহেৰিটেন্স অৱ লছ*ৰ বাবে বুকাৰ পায়।\
+*B9-C04-0031 · Modern fiction · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**32.** *Train to Pakistan*, a novel on the Partition, was written by:\
+দেশ বিভাজনৰ উপন্যাস *ট্ৰেইন টু পাকিস্তান* কোনে লিখিছিল?\
+(A) Mulk Raj Anand / মুলক ৰাজ আনন্দ\
+(B) Raja Rao / ৰাজা ৰাও\
+(C) Bhisham Sahni / ভীষ্ম সাহনী\
+(D) Khushwant Singh / খুশৱন্ত সিং\
+**Answer / উত্তৰ: (D) Khushwant Singh / খুশৱন্ত সিং**\
+Explanation: Published in 1956, it is set in a village on the India–Pakistan border. [X1]\
+ব্যাখ্যা: ১৯৫৬ চনত প্ৰকাশিত উপন্যাসখন ভাৰত-পাকিস্তান সীমান্তৰ এখন গাঁৱৰ পটভূমিত ৰচিত।\
+*B9-C04-0032 · Modern fiction · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**33.** *Malgudi Days*, stories set in a fictional south Indian town, was written by:\
+কাল্পনিক দক্ষিণ ভাৰতীয় চহৰৰ পটভূমিত ৰচিত গল্প *মালগুডি ডেজ* কোনে লিখিছিল?\
+(A) R.K. Laxman / আৰ.কে. লক্ষ্মণ\
+(B) R.K. Narayan / আৰ.কে. নাৰায়ণ\
+(C) Ruskin Bond / ৰাস্কিন বণ্ড\
+(D) Anita Desai / অনিতা দেশাই\
+**Answer / উত্তৰ: (B) R.K. Narayan / আৰ.কে. নাৰায়ণ**\
+Explanation: R.K. Narayan created Malgudi; his brother R.K. Laxman was a cartoonist. [X1]\
+ব্যাখ্যা: আৰ.কে. নাৰায়ণে মালগুডিৰ সৃষ্টি কৰে; তেওঁৰ ভায়েক আৰ.কে. লক্ষ্মণ এগৰাকী কাৰ্টুনিষ্ট।\
+*B9-C04-0033 · Modern fiction · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**34.** *A Suitable Boy*, one of the longest English novels, was written by:\
+ইংৰাজীৰ দীঘলতম উপন্যাসসমূহৰ এখন *আ চুইটেবল বয়* কোনে লিখিছিল?\
+(A) Rohinton Mistry / ৰোহিণ্টন মিস্ত্ৰী\
+(B) Vikram Seth / বিক্ৰম শেঠ\
+(C) Amitav Ghosh / অমিতাভ ঘোষ\
+(D) Shashi Tharoor / শশী থাৰুৰ\
+**Answer / উত্তৰ: (B) Vikram Seth / বিক্ৰম শেঠ**\
+Explanation: Published in 1993, it is set in newly independent India. [X1]\
+ব্যাখ্যা: ১৯৯৩ চনত প্ৰকাশিত এই উপন্যাস সদ্য স্বাধীন ভাৰতৰ পটভূমিত ৰচিত।\
+*B9-C04-0034 · Modern fiction · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**35.** *Iyaruingam*, an Assamese novel set among the Nagas, won the Sahitya Akademi Award for:\
+নগাসকলৰ পটভূমিত ৰচিত অসমীয়া উপন্যাস *ইয়াৰুইংগম*ৰ বাবে কোনে সাহিত্য অকাদেমি বঁটা লাভ কৰিছিল?\
+(A) Syed Abdul Malik / ছৈয়দ আব্দুল মালিক\
+(B) Homen Borgohain / হোমেন বৰগোহাঞি\
+(C) Birendra Kumar Bhattacharya / বীৰেন্দ্ৰ কুমাৰ ভট্টাচাৰ্য\
+(D) Bhabendra Nath Saikia / ভবেন্দ্ৰনাথ শইকীয়া\
+**Answer / উত্তৰ: (C) Birendra Kumar Bhattacharya / বীৰেন্দ্ৰ কুমাৰ ভট্টাচাৰ্য**\
+Explanation: The novel won the Sahitya Akademi Award in 1961; its author also edited the magazine *Ramdhenu*. [X1]\
+ব্যাখ্যা: উপন্যাসখনে ১৯৬১ চনত সাহিত্য অকাদেমি বঁটা লাভ কৰে; লেখকগৰাকীয়ে *ৰামধেনু* আলোচনীও সম্পাদনা কৰিছিল।\
+*B9-C04-0035 · Assamese literature · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**36.** *Unhappy India* (1928), a reply to Katherine Mayo's *Mother India*, was written by:\
+কেথাৰিন মেয়'ৰ *মাদাৰ ইণ্ডিয়া*ৰ উত্তৰত লিখা *আনহেপী ইণ্ডিয়া* (১৯২৮) কাৰ ৰচনা?\
+(A) Lala Lajpat Rai / লালা লাজপত ৰায়\
+(B) Bipin Chandra Pal / বিপিনচন্দ্ৰ পাল\
+(C) Annie Besant / এনী বেছাণ্ট\
+(D) Gopal Krishna Gokhale / গোপালকৃষ্ণ গোখলে\
+**Answer / উত্তৰ: (A) Lala Lajpat Rai / লালা লাজপত ৰায়**\
+Explanation: Lajpat Rai, the "Punjab Kesari", rebutted Mayo's attack on Indian society. [X1]\
+ব্যাখ্যা: "পঞ্জাব কেশৰী" লাজপত ৰায়ে ভাৰতীয় সমাজৰ ওপৰত মেয়'ৰ আক্ৰমণৰ প্ৰত্যুত্তৰ দিছিল।\
+*B9-C04-0036 · Freedom movement · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
 ## 4.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -263,5 +431,6 @@ Explanation: Mamoni Raisom Goswami received the Jnanpith Award for 2000. [G1]\
 | G1 | NCERT history and literature textbooks; Sahitya Akademi and Bharatiya Jnanpith award lists; Asam Sahitya Sabha publications | Standard reference facts; page check before print |
 | G2 | The Booker Prizes ([thebookerprizes.com](https://thebookerprizes.com/and-the-winner-is-0)) — Booker 2026 to *The End of Everything* (9 Nov 2026); International Booker 2025 *Heart Lamp*, 2026 *Taiwan Travelogue* | Checked online, 19 Nov 2026 |
 
-All 21 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | Standard literary references; Booker Prize Foundation (past winners); Sahitya Akademi (Assamese awards) | Checked December 2026 |
+All 36 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

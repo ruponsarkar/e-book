@@ -23,6 +23,9 @@ import { useAuth } from '../auth/AuthContext';
 import Avatar, { chooseAndUploadAvatar, removeAvatar } from '../components/Avatar';
 import { GOLD, PAPER, SERIF, splitTitle } from '../components/BookCover';
 import { day as fmtDay, usePremium } from '../ui/kit';
+import { shareStudentId } from './PersonScreen';
+
+const NAVY_ID = '#1f3a5f';
 
 const INK = '#2a2418';
 const MUTED = '#8a7a5c';
@@ -204,6 +207,18 @@ export default function ProfileScreen({ navigation }) {
             {user.email}
           </Text>
         </View>
+        {user.code ? (
+          <View style={[styles.infoRow, styles.divider]}>
+            <View style={{ flexShrink: 1 }}>
+              <Text style={styles.infoLabel}>Student ID</Text>
+              <Text style={styles.idHint}>Friends can search it to find you</Text>
+            </View>
+            <Pressable onPress={() => shareStudentId(user.code, user.name)} hitSlop={8} style={styles.idChip} accessibilityLabel={`Share your Student ID ${user.code}`}>
+              <Text style={styles.idValue}>{user.code}</Text>
+              <Ionicons name="share-social-outline" size={16} color={NAVY_ID} style={{ marginLeft: 8 }} />
+            </Pressable>
+          </View>
+        ) : null}
         {user.memberSince ? (
           <View style={[styles.infoRow, styles.divider]}>
             <Text style={styles.infoLabel}>Member since</Text>
@@ -669,6 +684,9 @@ const styles = StyleSheet.create({
   infoRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingVertical: 14 },
   infoLabel: { color: MUTED, fontSize: 14 },
   infoValue: { color: INK, fontSize: 14, flexShrink: 1, marginLeft: 12 },
+  idHint: { color: MUTED, fontSize: 11.5, marginTop: 2 },
+  idChip: { flexDirection: 'row', alignItems: 'center', borderWidth: 1, borderColor: '#e6dcc8', borderRadius: 999, paddingHorizontal: 12, paddingVertical: 6, marginLeft: 12 },
+  idValue: { color: NAVY_ID, fontWeight: '800', fontSize: 15, letterSpacing: 2 },
   input: {
     borderWidth: 1,
     borderColor: LINE,

@@ -20,8 +20,8 @@
 
 ## 21.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 22 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (২২টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 37 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (৩৭টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** What is the supplement of 65°?\
 ৬৫°ৰ সম্পূৰক কোণ কিমান?\
@@ -264,6 +264,174 @@ Solution: √(7² + 24²) = √625 = 25 cm.\
 Solution: √(9² + 40²) = √1681 = 41 cm.\
 সমাধান: √(৯² + ৪০²) = √১৬৮১ = ৪১ চে.মি.।\
 *B12-C21-0022 · Pythagoras theorem · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**23.** What is the complement of 38°?\
+৩৮°ৰ পূৰক কোণ কিমান?\
+(A) 52° / ৫২°\
+(B) 142° / ১৪২°\
+(C) 48° / ৪৮°\
+(D) 62° / ৬২°\
+**Answer / উত্তৰ: (A) 52° / ৫২°**\
+Solution: 90° − 38° = 52°.\
+সমাধান: ৯০° − ৩৮° = ৫২°।\
+*B12-C21-0023 · Angles · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**24.** An angle is half of its supplement. What is the angle?\
+এটা কোণ ইয়াৰ সম্পূৰক কোণৰ আধা। কোণটো কিমান?\
+(A) 45° / ৪৫°\
+(B) 90° / ৯০°\
+(C) 30° / ৩০°\
+(D) 60° / ৬০°\
+**Answer / উত্তৰ: (D) 60° / ৬০°**\
+Solution: x = (180° − x)/2 gives 3x = 180°, so x = 60°.\
+সমাধান: x = (১৮০° − x)/২ ৰ পৰা ৩x = ১৮০°, গতিকে x = ৬০°।\
+*B12-C21-0024 · Angles · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** The angles of a triangle are in the ratio 3 : 4 : 5. What is the smallest angle?\
+এটা ত্ৰিভুজৰ কোণবোৰৰ অনুপাত ৩ : ৪ : ৫। আটাইতকৈ সৰু কোণটো কিমান?\
+(A) 60° / ৬০°\
+(B) 75° / ৭৫°\
+(C) 45° / ৪৫°\
+(D) 30° / ৩০°\
+**Answer / উত্তৰ: (C) 45° / ৪৫°**\
+Solution: 3/12 × 180° = 45°.\
+সমাধান: ৩/১২ × ১৮০° = ৪৫°।\
+*B12-C21-0025 · Triangles · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**26.** An exterior angle of a triangle is 120°, and the two interior opposite angles are in the ratio 1 : 2. What is the larger of them?\
+এটা ত্ৰিভুজৰ বহিঃকোণ ১২০°, আৰু দুটা অন্তঃস্থ বিপৰীত কোণৰ অনুপাত ১ : ২। ডাঙৰটো কিমান?\
+(A) 60° / ৬০°\
+(B) 80° / ৮০°\
+(C) 40° / ৪০°\
+(D) 120° / ১২০°\
+**Answer / উত্তৰ: (B) 80° / ৮০°**\
+Solution: The exterior angle equals the sum of the two: 120° split 1 : 2 gives 40° and 80°.\
+সমাধান: বহিঃকোণ দুয়োটাৰ যোগফলৰ সমান: ১২০°ক ১ : ২ত ভাগ কৰিলে ৪০° আৰু ৮০°।\
+*B12-C21-0026 · Triangles · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**27.** What is the sum of the interior angles of a polygon with 10 sides?\
+১০টা বাহু থকা বহুভুজৰ অন্তঃকোণবোৰৰ যোগফল কিমান?\
+(A) 1260° / ১২৬০°\
+(B) 1620° / ১৬২০°\
+(C) 1440° / ১৪৪০°\
+(D) 1800° / ১৮০০°\
+**Answer / উত্তৰ: (C) 1440° / ১৪৪০°**\
+Solution: (n − 2) × 180° = 8 × 180° = 1440°.\
+সমাধান: (n − ২) × ১৮০° = ৮ × ১৮০° = ১৪৪০°।\
+*B12-C21-0027 · Polygons · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**28.** Each exterior angle of a regular polygon is 30°. How many sides does it have?\
+এটা সুষম বহুভুজৰ প্ৰতিটো বহিঃকোণ ৩০°। ইয়াৰ কেইটা বাহু আছে?\
+(A) 10 / ১০\
+(B) 6 / ৬\
+(C) 15 / ১৫\
+(D) 12 / ১২\
+**Answer / উত্তৰ: (D) 12 / ১২**\
+Solution: 360° ÷ 30° = 12.\
+সমাধান: ৩৬০° ÷ ৩০° = ১২।\
+*B12-C21-0028 · Polygons · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**29.** Each interior angle of a regular polygon is 140°. How many sides does it have?\
+এটা সুষম বহুভুজৰ প্ৰতিটো অন্তঃকোণ ১৪০°। ইয়াৰ কেইটা বাহু আছে?\
+(A) 8 / ৮\
+(B) 9 / ৯\
+(C) 10 / ১০\
+(D) 7 / ৭\
+**Answer / উত্তৰ: (B) 9 / ৯**\
+Solution: Exterior angle = 40°; 360° ÷ 40° = 9.\
+সমাধান: বহিঃকোণ = ৪০°; ৩৬০° ÷ ৪০° = ৯।\
+*B12-C21-0029 · Polygons · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**30.** The two legs of a right triangle are 12 cm and 16 cm. What is the hypotenuse?\
+এটা সমকোণী ত্ৰিভুজৰ দুটা বাহু ১২ ছে.মি. আৰু ১৬ ছে.মি.। অতিভুজ কিমান?\
+(A) 28 cm / ২৮ cm\
+(B) 18 cm / ১৮ cm\
+(C) 24 cm / ২৪ cm\
+(D) 20 cm / ২০ cm\
+**Answer / উত্তৰ: (D) 20 cm / ২০ cm**\
+Solution: √(144 + 256) = √400 = 20 cm.\
+সমাধান: √(১৪৪ + ২৫৬) = √৪০০ = ২০ ছে.মি.।\
+*B12-C21-0030 · Pythagoras · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**31.** The hypotenuse of a right triangle is 26 cm and one leg is 10 cm. What is the other leg?\
+এটা সমকোণী ত্ৰিভুজৰ অতিভুজ ২৬ ছে.মি. আৰু এটা বাহু ১০ ছে.মি.। আনটো বাহু কিমান?\
+(A) 16 cm / ১৬ cm\
+(B) 20 cm / ২০ cm\
+(C) 24 cm / ২৪ cm\
+(D) 36 cm / ৩৬ cm\
+**Answer / উত্তৰ: (C) 24 cm / ২৪ cm**\
+Solution: √(676 − 100) = √576 = 24 cm.\
+সমাধান: √(৬৭৬ − ১০০) = √৫৭৬ = ২৪ ছে.মি.।\
+*B12-C21-0031 · Pythagoras · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**32.** Two sides of a triangle are 7 cm and 11 cm. Which of these can be the third side?\
+এটা ত্ৰিভুজৰ দুটা বাহু ৭ ছে.মি. আৰু ১১ ছে.মি.। তলৰ কোনটো তৃতীয় বাহু হ'ব পাৰে?\
+(A) 3 cm / ৩ cm\
+(B) 5 cm / ৫ cm\
+(C) 18 cm / ১৮ cm\
+(D) 20 cm / ২০ cm\
+**Answer / উত্তৰ: (B) 5 cm / ৫ cm**\
+Solution: The third side must lie between 11 − 7 = 4 and 11 + 7 = 18 (exclusive).\
+সমাধান: তৃতীয় বাহু ১১ − ৭ = ৪ আৰু ১১ + ৭ = ১৮ৰ মাজত (দুয়োটা বাদে) হ'ব লাগিব।\
+*B12-C21-0032 · Triangles · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**33.** An arc subtends 140° at the centre of a circle. What angle does it subtend at a point on the remaining part of the circle?\
+এটা বৃত্তৰ কেন্দ্ৰত এটা চাপে ১৪০° কোণ উৎপন্ন কৰে। বৃত্তৰ বাকী অংশৰ এটা বিন্দুত ই কিমান কোণ উৎপন্ন কৰিব?\
+(A) 70° / ৭০°\
+(B) 140° / ১৪০°\
+(C) 110° / ১১০°\
+(D) 35° / ৩৫°\
+**Answer / উত্তৰ: (A) 70° / ৭০°**\
+Solution: The angle at the circumference is half the angle at the centre: 70°.\
+সমাধান: পৰিধিত কোণ কেন্দ্ৰৰ কোণৰ আধা: ৭০°।\
+*B12-C21-0033 · Circles · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**34.** In a cyclic quadrilateral one angle is 110°. What is the opposite angle?\
+এটা বৃত্তীয় চতুৰ্ভুজৰ এটা কোণ ১১০°। বিপৰীত কোণটো কিমান?\
+(A) 70° / ৭০°\
+(B) 110° / ১১০°\
+(C) 90° / ৯০°\
+(D) 250° / ২৫০°\
+**Answer / উত্তৰ: (A) 70° / ৭০°**\
+Solution: Opposite angles of a cyclic quadrilateral add up to 180°: 180° − 110° = 70°.\
+সমাধান: বৃত্তীয় চতুৰ্ভুজৰ বিপৰীত কোণৰ যোগফল ১৮০°: ১৮০° − ১১০° = ৭০°।\
+*B12-C21-0034 · Circles · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**35.** A chord 16 cm long is drawn in a circle of radius 10 cm. How far is it from the centre?\
+১০ ছে.মি. ব্যাসাৰ্ধৰ এটা বৃত্তত ১৬ ছে.মি. দীঘল এডাল জ্যা টনা হ'ল। ই কেন্দ্ৰৰ পৰা কিমান দূৰত?\
+(A) 8 cm / ৮ cm\
+(B) 4 cm / ৪ cm\
+(C) 6 cm / ৬ cm\
+(D) 12 cm / ১২ cm\
+**Answer / উত্তৰ: (C) 6 cm / ৬ cm**\
+Solution: Half-chord = 8; distance = √(100 − 64) = 6 cm.\
+সমাধান: আধা জ্যা = ৮; দূৰত্ব = √(১০০ − ৬৪) = ৬ ছে.মি.।\
+*B12-C21-0035 · Circles · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**36.** From a point 25 cm from the centre of a circle of radius 7 cm, a tangent is drawn. What is the length of the tangent?\
+৭ ছে.মি. ব্যাসাৰ্ধৰ বৃত্তৰ কেন্দ্ৰৰ পৰা ২৫ ছে.মি. দূৰৰ এটা বিন্দুৰ পৰা এডাল স্পৰ্শক টনা হ'ল। স্পৰ্শকৰ দৈৰ্ঘ্য কিমান?\
+(A) 18 cm / ১৮ cm\
+(B) 26 cm / ২৬ cm\
+(C) 24 cm / ২৪ cm\
+(D) 32 cm / ৩২ cm\
+**Answer / উত্তৰ: (C) 24 cm / ২৪ cm**\
+Solution: √(625 − 49) = √576 = 24 cm.\
+সমাধান: √(৬২৫ − ৪৯) = √৫৭৬ = ২৪ ছে.মি.।\
+*B12-C21-0036 · Tangents · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**37.** Two parallel lines are cut by a transversal. If one alternate interior angle is 65°, the other is:\
+দুডাল সমান্তৰাল ৰেখাক এডাল ছেদকে কাটে। এটা একান্তৰ অন্তঃকোণ ৬৫° হ'লে আনটো:\
+(A) 65° / ৬৫°\
+(B) 115° / ১১৫°\
+(C) 25° / ২৫°\
+(D) 130° / ১৩০°\
+**Answer / উত্তৰ: (A) 65° / ৬৫°**\
+Solution: Alternate interior angles are equal.\
+সমাধান: একান্তৰ অন্তঃকোণ সমান।\
+*B12-C21-0037 · Parallel lines · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
 
 ## 21.3 References and verification status / উৎস আৰু সত্যাপন
 

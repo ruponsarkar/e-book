@@ -31,8 +31,8 @@
 
 ## 25.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 24 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২৪টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 39 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৩৯টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Governor and Chief Minister / ৰাজ্যপাল আৰু মুখ্যমন্ত্ৰী
 
@@ -328,6 +328,174 @@ Explanation: 73rd – panchayats; 74th – municipalities; Ashok Mehta – two-t
 ব্যাখ্যা: ৭৩তম – পঞ্চায়ত; ৭৪তম – পৌৰসভা; অশোক মেহতা – দুস্তৰীয়; বলৱন্ত ৰায় মেহতা – তিনিস্তৰীয়।\
 *B8-C25-0024 · Review · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### E. More practice / অধিক অনুশীলন
+
+**25.** The Governor of a state normally holds office for:\
+এখন ৰাজ্যৰ ৰাজ্যপাল সাধাৰণতে কিমান সময়ৰ বাবে পদত থাকে?\
+(A) Five years, at the pleasure of the President / পাঁচ বছৰ, ৰাষ্ট্ৰপতিৰ ইচ্ছা অনুসৰি\
+(B) Six years, fixed / ছয় বছৰ, নিৰ্দিষ্ট\
+(C) Until age 65 / ৬৫ বছৰ বয়সলৈ\
+(D) For life / আজীৱন\
+**Answer / উত্তৰ: (A) Five years, at the pleasure of the President / পাঁচ বছৰ, ৰাষ্ট্ৰপতিৰ ইচ্ছা অনুসৰি**\
+Explanation: The President can remove or transfer a Governor before the term ends. [X1]\
+ব্যাখ্যা: কাৰ্যকাল শেষ হোৱাৰ আগতেই ৰাষ্ট্ৰপতিয়ে ৰাজ্যপালক আঁতৰাব বা বদলি কৰিব পাৰে।\
+*B8-C25-0025 · Governor · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**26.** The minimum age to be appointed Governor is:\
+ৰাজ্যপাল হিচাপে নিযুক্তিৰ ন্যূনতম বয়স কিমান?\
+(A) 25 years / ২৫ বছৰ\
+(B) 35 years / ৩৫ বছৰ\
+(C) 30 years / ৩০ বছৰ\
+(D) 40 years / ৪০ বছৰ\
+**Answer / উত্তৰ: (B) 35 years / ৩৫ বছৰ**\
+Explanation: The Governor must be a citizen of India. [X1]\
+ব্যাখ্যা: ৰাজ্যপাল ভাৰতৰ নাগৰিক হ'ব লাগিব।\
+*B8-C25-0026 · Governor · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**27.** The oath of office to a Governor is administered by the:\
+ৰাজ্যপালক কোনে শপত বাক্য পাঠ কৰায়?\
+(A) Chief Justice of the High Court / উচ্চ ন্যায়ালয়ৰ মুখ্য ন্যায়াধীশ\
+(B) President / ৰাষ্ট্ৰপতি\
+(C) Chief Minister / মুখ্যমন্ত্ৰী\
+(D) Speaker of the Assembly / বিধানসভাৰ অধ্যক্ষ\
+**Answer / উত্তৰ: (A) Chief Justice of the High Court / উচ্চ ন্যায়ালয়ৰ মুখ্য ন্যায়াধীশ**\
+Explanation: In his absence, the senior-most judge of that High Court does so. [X1]\
+ব্যাখ্যা: তেওঁৰ অনুপস্থিতিত সেই উচ্চ ন্যায়ালয়ৰ জ্যেষ্ঠতম ন্যায়াধীশে এই কাম কৰে।\
+*B8-C25-0027 · Governor · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**28.** A state Legislative Assembly can have at most how many members (with a general minimum of 60)?\
+এখন ৰাজ্যিক বিধানসভাত বেছিতকৈ কিমানজন সদস্য থাকিব পাৰে (সাধাৰণ ন্যূনতম ৬০)?\
+(A) 250 / ২৫০\
+(B) 500 / ৫০০\
+(C) 545 / ৫৪৫\
+(D) 403 / ৪০৩\
+**Answer / উত্তৰ: (B) 500 / ৫০০**\
+Explanation: Some small states, such as Sikkim and Goa, have fewer than 60 by special provision. [X1]\
+ব্যাখ্যা: বিশেষ ব্যৱস্থাৰে ছিকিম আৰু গোৱাৰ দৰে কিছুমান সৰু ৰাজ্যত ৬০তকৈ কম আছে।\
+*B8-C25-0028 · State legislature · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**29.** The state Council of Ministers is collectively responsible to the:\
+ৰাজ্যিক মন্ত্ৰিপৰিষদ সমূহীয়াভাৱে কাৰ ওচৰত দায়বদ্ধ?\
+(A) Governor / ৰাজ্যপাল\
+(B) High Court / উচ্চ ন্যায়ালয়\
+(C) Legislative Council / বিধান পৰিষদ\
+(D) Legislative Assembly / বিধানসভা\
+**Answer / উত্তৰ: (D) Legislative Assembly / বিধানসভা**\
+Explanation: A no-confidence motion passed by the Assembly forces it to resign. [X1]\
+ব্যাখ্যা: বিধানসভাত অনাস্থা প্ৰস্তাৱ গৃহীত হ'লে ই পদত্যাগ কৰিবলগীয়া হয়।\
+*B8-C25-0029 · State executive · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**30.** Constitutional status was given to urban local bodies (municipalities) by the:\
+নগৰীয়া স্থানীয় সংস্থা (পৌৰসভা)ক কিহৰ দ্বাৰা সাংবিধানিক মৰ্যাদা দিয়া হৈছিল?\
+(A) 73rd Amendment (1992) / ৭৩তম সংশোধনী (১৯৯২)\
+(B) 42nd Amendment (1976) / ৪২তম সংশোধনী (১৯৭৬)\
+(C) 61st Amendment (1988) / ৬১তম সংশোধনী (১৯৮৮)\
+(D) 74th Amendment (1992) / ৭৪তম সংশোধনী (১৯৯২)\
+**Answer / উত্তৰ: (D) 74th Amendment (1992) / ৭৪তম সংশোধনী (১৯৯২)**\
+Explanation: It came into force in 1993 and added Part IXA. [X1]\
+ব্যাখ্যা: ১৯৯৩ চনত ই কাৰ্যকৰী হয় আৰু নৱম (ক) ভাগ যোগ কৰে।\
+*B8-C25-0030 · Local government · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**31.** The Twelfth Schedule, listing functions of municipalities, contains how many subjects?\
+পৌৰসভাৰ কাম-কাজৰ তালিকা থকা দ্বাদশ অনুসূচীত কেইটা বিষয় আছে?\
+(A) 29 / ২৯\
+(B) 11 / ১১\
+(C) 18 / ১৮\
+(D) 22 / ২২\
+**Answer / উত্তৰ: (C) 18 / ১৮**\
+Explanation: Examples include urban planning, water supply and slum improvement. [X1]\
+ব্যাখ্যা: উদাহৰণস্বৰূপে নগৰ পৰিকল্পনা, পানী যোগান আৰু বস্তি উন্নয়ন।\
+*B8-C25-0031 · Local government · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**32.** The normal term of a panchayat is:\
+পঞ্চায়তৰ সাধাৰণ কাৰ্যকাল কিমান?\
+(A) Five years / পাঁচ বছৰ\
+(B) Three years / তিনি বছৰ\
+(C) Four years / চাৰি বছৰ\
+(D) Six years / ছয় বছৰ\
+**Answer / উত্তৰ: (A) Five years / পাঁচ বছৰ**\
+Explanation: If dissolved early, fresh elections must be held within six months. [X1]\
+ব্যাখ্যা: আগতেই ভংগ হ'লে ছমাহৰ ভিতৰত নতুন নিৰ্বাচন কৰিব লাগিব।\
+*B8-C25-0032 · Local government · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**33.** The minimum age to contest panchayat elections is:\
+পঞ্চায়ত নিৰ্বাচনত প্ৰতিদ্বন্দ্বিতা কৰিবলৈ ন্যূনতম বয়স কিমান?\
+(A) 18 years / ১৮ বছৰ\
+(B) 21 years / ২১ বছৰ\
+(C) 25 years / ২৫ বছৰ\
+(D) 30 years / ৩০ বছৰ\
+**Answer / উত্তৰ: (B) 21 years / ২১ বছৰ**\
+Explanation: Voters must be at least 18. [X1]\
+ব্যাখ্যা: ভোটাৰৰ বয়স অন্ততঃ ১৮ বছৰ হ'ব লাগিব।\
+*B8-C25-0033 · Local government · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**34.** How many autonomous councils under the Sixth Schedule function in Assam?\
+অসমত ষষ্ঠ অনুসূচীৰ অধীনত কেইটা স্বায়ত্তশাসিত পৰিষদ কাম কৰে?\
+(A) One / এটা\
+(B) Five / পাঁচটা\
+(C) Three / তিনিটা\
+(D) Seven / সাতটা\
+**Answer / উত্তৰ: (C) Three / তিনিটা**\
+Explanation: They are the Bodoland Territorial Council, the Karbi Anglong Autonomous Council and the Dima Hasao Autonomous Council. [X1]\
+ব্যাখ্যা: সেইকেইটা হ'ল বড়োলেণ্ড আঞ্চলিক পৰিষদ, কাৰ্বি আংলং স্বায়ত্তশাসিত পৰিষদ আৰু ডিমা হাছাও স্বায়ত্তশাসিত পৰিষদ।\
+*B8-C25-0034 · Assam · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**35.** The Ashok Mehta Committee (1977–78) recommended a Panchayati Raj system of:\
+অশোক মেহতা সমিতিয়ে (১৯৭৭-৭৮) কেনে পঞ্চায়তী ৰাজ ব্যৱস্থাৰ পৰামৰ্শ দিছিল?\
+(A) Three tiers / তিনি স্তৰ\
+(B) Two tiers / দুই স্তৰ\
+(C) One tier / এক স্তৰ\
+(D) Four tiers / চাৰি স্তৰ\
+**Answer / উত্তৰ: (B) Two tiers / দুই স্তৰ**\
+Explanation: It suggested Zila Parishads and Mandal Panchayats. [X1]\
+ব্যাখ্যা: ই জিলা পৰিষদ আৰু মণ্ডল পঞ্চায়তৰ পৰামৰ্শ দিছিল।\
+*B8-C25-0035 · Local government · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**36.** The committee of 1986 that recommended constitutional status for panchayats was headed by:\
+পঞ্চায়তক সাংবিধানিক মৰ্যাদা দিবলৈ পৰামৰ্শ দিয়া ১৯৮৬ চনৰ সমিতিৰ সভাপতি কোন আছিল?\
+(A) Ashok Mehta / অশোক মেহতা\
+(B) G.V.K. Rao / জি.ভি.কে. ৰাও\
+(C) Swaran Singh / স্বৰণ সিং\
+(D) L.M. Singhvi / এল.এম. সিংভী\
+**Answer / উত্তৰ: (D) L.M. Singhvi / এল.এম. সিংভী**\
+Explanation: It was set up to suggest ways of reviving Panchayati Raj institutions. [X1]\
+ব্যাখ্যা: পঞ্চায়তী ৰাজ প্ৰতিষ্ঠানসমূহ পুনৰুজ্জীৱিত কৰাৰ উপায় পৰামৰ্শ দিবলৈ ইয়াক গঠন কৰা হৈছিল।\
+*B8-C25-0036 · Local government · Hard · ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**37.** The Guwahati Municipal Corporation was set up in:\
+গুৱাহাটী পৌৰ নিগম কেতিয়া গঠন কৰা হৈছিল?\
+(A) 1948 / ১৯৪৮\
+(B) 1985 / ১৯৮৫\
+(C) 1974 / ১৯৭৪\
+(D) 2001 / ২০০১\
+**Answer / উত্তৰ: (C) 1974 / ১৯৭৪**\
+Explanation: It is headed by an elected Mayor. [X1]\
+ব্যাখ্যা: এজন নিৰ্বাচিত মেয়ৰে ইয়াৰ নেতৃত্ব দিয়ে।\
+*B8-C25-0037 · Assam · Hard · ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**38.** A Nagar Panchayat is the urban local body for:\
+নগৰ পঞ্চায়ত কিহৰ বাবে নগৰীয়া স্থানীয় সংস্থা?\
+(A) A metropolitan city / এখন মহানগৰ\
+(B) An area in transition from rural to urban / গ্ৰাম্যৰ পৰা নগৰীয়ালৈ পৰিৱৰ্তন হৈ থকা অঞ্চল\
+(C) A cantonment / এখন সেনানিবাস\
+(D) A union territory / এখন কেন্দ্ৰীয় শাসিত অঞ্চল\
+**Answer / উত্তৰ: (B) An area in transition from rural to urban / গ্ৰাম্যৰ পৰা নগৰীয়ালৈ পৰিৱৰ্তন হৈ থকা অঞ্চল**\
+Explanation: Larger towns have municipal councils, and big cities municipal corporations. [X1]\
+ব্যাখ্যা: ডাঙৰ চহৰত পৌৰ পৰিষদ আৰু মহানগৰত পৌৰ নিগম থাকে।\
+*B8-C25-0038 · Local government · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**39.** The elected head of a Gram Panchayat is commonly called the:\
+গাঁও পঞ্চায়তৰ নিৰ্বাচিত মুৰব্বীক সাধাৰণতে কি বোলা হয়?\
+(A) Mayor / মেয়ৰ\
+(B) Collector / জিলাধিপতি\
+(C) Mukhtiyar / মুখতিয়াৰ\
+(D) Sarpanch (President) / চৰপঞ্চ (সভাপতি)\
+**Answer / উত্তৰ: (D) Sarpanch (President) / চৰপঞ্চ (সভাপতি)**\
+Explanation: In Assam the term "President" of the Gaon Panchayat is used. [X1]\
+ব্যাখ্যা: অসমত গাঁও পঞ্চায়তৰ "সভাপতি" শব্দটো ব্যৱহাৰ হয়।\
+*B8-C25-0039 · Local government · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
 ## 25.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -338,5 +506,6 @@ Explanation: 73rd – panchayats; 74th – municipalities; Ashok Mehta – two-t
 | L1 | NCERT, *Indian Constitution at Work*, chapter "Local Governments"; Ministry of Panchayati Raj | Standard textbook facts; page check before print |
 | L2 | Assam Panchayat Act, 1994; Panchayat and Rural Development Department, Assam | Standard reference facts; page check before print |
 
-All 24 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | Constitution of India (Parts VI, IX, IXA; Sixth Schedule); Panchayati Raj committee reports; Guwahati Municipal Corporation | Checked December 2026 |
+All 39 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

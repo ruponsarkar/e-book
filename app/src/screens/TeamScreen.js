@@ -71,9 +71,11 @@ export default function TeamScreen({ route, navigation }) {
     navigation.navigate('NewChallenge', { to: { kind: 'team', id: team.id, name: team.name, color: team.color } });
   };
 
+  const openPerson = (person) => navigation.navigate('Person', { id: person.id, team: captain ? { id, name: team.name } : undefined });
   const memberMenu = (m) => {
-    if (!captain || m.id === me) return;
-    Alert.alert(m.name, 'Team member', [
+    if (!captain || m.id === me) return openPerson(m);
+    Alert.alert(m.name, m.code ? `Student ID ${m.code}` : 'Team member', [
+      { text: 'View profile', onPress: () => openPerson(m) },
       { text: 'Make captain', onPress: () => Alert.alert('Make captain?', `${m.name} will run the team. You stay as a member.`, [{ text: 'Cancel', style: 'cancel' }, { text: 'Make captain', onPress: () => act(() => api(`/teams/${id}/members/${m.id}/captain`, { method: 'POST', body: {} })) }]) },
       { text: 'Remove from team', style: 'destructive', onPress: () => Alert.alert('Remove?', `Remove ${m.name} from ${team.name}?`, [{ text: 'Cancel', style: 'cancel' }, { text: 'Remove', style: 'destructive', onPress: () => act(() => api(`/teams/${id}/members/${m.id}/remove`, { method: 'POST', body: {} })) }]) },
       { text: 'Close', style: 'cancel' },
@@ -172,11 +174,16 @@ export default function TeamScreen({ route, navigation }) {
             <SectionTitle title="Requests & invitations" />
             {data.requests.map((r) => (
               <Card key={r.id} style={styles.reqRow}>
-                <Avatar name={r.user?.name} uri={r.user?.avatar} size={36} />
-                <View style={{ flex: 1, marginLeft: 10 }}>
-                  <Text style={styles.memberName}>{r.user?.name}</Text>
-                  <Text style={styles.small}>{r.kind === 'join' ? 'wants to join' : 'invited · waiting for them'}</Text>
-                </View>
+                <Pressable onPress={() => r.user && openPerson(r.user)} style={{ flex: 1, flexDirection: 'row', alignItems: 'center' }} accessibilityLabel={`Open ${r.user?.name}'s profile`}>
+                  <Avatar name={r.user?.name} uri={r.user?.avatar} size={36} />
+                  <View style={{ flex: 1, marginLeft: 10 }}>
+                    <Text style={styles.memberName}>{r.user?.name}</Text>
+                    <Text style={styles.small}>
+                      {r.user?.code ? `ID ${r.user.code} · ` : ''}
+                      {r.kind === 'join' ? 'wants to join' : 'invited · waiting for them'}
+                    </Text>
+                  </View>
+                </Pressable>
                 {r.kind === 'join' ? (
                   <>
                     <Pressable onPress={() => act(() => api(`/teams/requests/${r.id}/accept`, { method: 'POST', body: {} }))} style={[styles.round, { backgroundColor: C.greenSoft }]} accessibilityLabel="Accept">
@@ -196,7 +203,7 @@ export default function TeamScreen({ route, navigation }) {
           </>
         ) : null}
 
-        <SectionTitle title="Members" sub={captain ? 'Tap a member to make them captain or remove them' : null} />
+        <SectionTitle title="Members" sub={captain ? 'Tap a member to see their profile, make them captain or remove them' : 'Tap a member to see their profile'} />
         <Card style={{ paddingVertical: 4 }}>
           {team.members.map((m, i) => (
             <Pressable key={m.id} onPress={() => memberMenu(m)} style={[styles.member, i > 0 && styles.memberBorder]}>
@@ -296,21 +303,36 @@ function InviteSheet({ visible, team, onClose, navigation }) {
       <View style={[styles.sheet, { paddingBottom: sheetBottom, flexShrink: 1, marginTop: insets.top + 8 }]}>
         <View style={styles.grabber} />
         <Text style={styles.sheetTitle}>Invite to {team.name}</Text>
-        <Text style={styles.small}>They get a request and join when they accept. Members need Premium.</Text>
+        <Text style={styles.small}>Search a name or a friend's Student ID, and tap someone to see their profile. They join when they accept; members need Premium.</Text>
         <View style={styles.search}>
           <Ionicons name="search" size={18} color={C.muted} />
-          <TextInput value={q} onChangeText={setQ} placeholder="Search students by name" placeholderTextColor="#a99b80" style={styles.searchInput} autoFocus />
+          <TextInput value={q} onChangeText={setQ} placeholder="Name or Student ID" placeholderTextColor="#a99b80" style={styles.searchInput} autoFocus />
           {loading ? <ActivityIndicator color={C.gold} /> : null}
         </View>
         <ScrollView style={{ maxHeight: 360, flexShrink: 1 }} keyboardShouldPersistTaps="handled">
           {q.trim().length >= 2 && !loading && people.length === 0 ? <Text style={[styles.small, { textAlign: 'center', marginTop: 16 }]}>No students found.</Text> : null}
           {people.map((p) => (
             <View key={p.id} style={styles.personRow}>
-              <Avatar name={p.name} uri={p.avatar} size={38} />
-              <View style={{ flex: 1, marginLeft: 12 }}>
-                <Text style={styles.memberName}>{p.name}</Text>
-                {p.premium ? <Text style={[styles.small, { color: C.goldInk }]}>⭐ Premium</Text> : <Text style={styles.small}>Free plan</Text>}
-              </View>
+              {/* Tap the person to see their profile (Student ID, exam, teams) before inviting. */}
+              <Pressable
+                onPress={() => {
+                  onClose();
+                  navigation.navigate('Person', { id: p.id, team: { id: team.id, name: team.name } });
+                }}
+                style={({ pressed }) => [{ flex: 1, flexDirection: 'row', alignItems: 'center' }, pressed && { opacity: 0.6 }]}
+                accessibilityLabel={`Open ${p.name}'s profile`}
+              >
+                <Avatar name={p.name} uri={p.avatar} size={38} />
+                <View style={{ flex: 1, marginLeft: 12 }}>
+                  <Text style={styles.memberName}>{p.name}</Text>
+                  <Text style={styles.small}>
+                    {p.code ? <Text style={styles.code}>ID {p.code}</Text> : null}
+                    {p.code ? ' · ' : ''}
+                    {p.premium ? <Text style={{ color: C.goldInk }}>⭐ Premium</Text> : 'Free plan'}
+                  </Text>
+                </View>
+                <Ionicons name="chevron-forward" size={16} color={C.muted} style={{ marginRight: 8 }} />
+              </Pressable>
               {p.status === 'member' ? <Pill text="MEMBER" color={C.green} /> : p.status === 'invited' ? <Pill text="INVITED" color={C.blue} /> : p.status === 'asked' ? <Pill text="ASKED TO JOIN" color={C.goldInk} /> : <Button title="Invite" small onPress={() => invite(p)} />}
             </View>
           ))}
@@ -341,6 +363,7 @@ const styles = StyleSheet.create({
   member: { flexDirection: 'row', alignItems: 'center', paddingVertical: 10 },
   memberBorder: { borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: C.line },
   memberName: { fontWeight: '700', color: C.ink, fontSize: 15 },
+  code: { color: C.navy, fontWeight: '800', letterSpacing: 0.5 },
   online: { position: 'absolute', right: 0, bottom: 0, width: 11, height: 11, borderRadius: 6, backgroundColor: '#3f8f5a', borderWidth: 2, borderColor: '#fff' },
   scrim: { flex: 1, backgroundColor: 'rgba(0,0,0,0.35)' },
   sheet: { backgroundColor: '#fff', borderTopLeftRadius: 22, borderTopRightRadius: 22, paddingHorizontal: 18, paddingTop: 10 },

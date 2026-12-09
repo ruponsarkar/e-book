@@ -21,8 +21,8 @@
 
 ## 9.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 12 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১২টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 27 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২৭টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. The Brahmaputra / ব্ৰহ্মপুত্ৰ
 
@@ -160,11 +160,180 @@ Explanation: The 1897 earthquake caused a forest area to sink, creating the lake
 ব্যাখ্যা: ১৮৯৭ৰ ভূমিকম্পত এখন অৰণ্য অঞ্চল তললৈ বহি গৈ বিলখন সৃষ্টি হয়।\
 *B1-C09-0012 · Wetlands · Moderate · ADRE-III, APC, APSI*
 
+<!-- supplement-2026-12 -->
+### C. C. More practice / অধিক অনুশীলন
+
+**13.** The total length of the Brahmaputra from its source to its confluence is about:\
+ব্ৰহ্মপুত্ৰৰ উৎসৰ পৰা সংগমলৈ মুঠ দৈৰ্ঘ্য প্ৰায় কিমান?\
+(A) 720 km / ৭২০ কি.মি.\
+(B) 1,450 km / ১,৪৫০ কি.মি.\
+(C) 2,900 km / ২,৯০০ কি.মি.\
+(D) 5,200 km / ৫,২০০ কি.মি.\
+**Answer / উত্তৰ: (C) 2,900 km / ২,৯০০ কি.মি.**\
+Explanation: Of about 2,900 km, roughly 720 km lies in Assam. [X1]\
+ব্যাখ্যা: প্ৰায় ২,৯০০ কি.মি.ৰ ভিতৰত প্ৰায় ৭২০ কি.মি. অসমত পৰে।\
+*B1-C09-0013 · Brahmaputra · Moderate · ADRE-III, APC, APSI*
+
+**14.** The Brahmaputra rises from the:\
+ব্ৰহ্মপুত্ৰৰ উৎস ক'ত?\
+(A) Gangotri glacier / গংগোত্ৰী হিমবাহ\
+(B) Chemayungdung glacier near Lake Mansarovar / মানসৰোবৰ হ্ৰদৰ ওচৰৰ চেমায়ুংডুং হিমবাহ\
+(C) Siachen glacier / চিয়াচেন হিমবাহ\
+(D) Zemu glacier in Sikkim / ছিকিমৰ জেমু হিমবাহ\
+**Answer / উত্তৰ: (B) Chemayungdung glacier near Lake Mansarovar / মানসৰোবৰ হ্ৰদৰ ওচৰৰ চেমায়ুংডুং হিমবাহ**\
+Explanation: It rises in south-western Tibet near Mansarovar and flows east as the Tsangpo. [X1]\
+ব্যাখ্যা: ই দক্ষিণ-পশ্চিম তিব্বতৰ মানসৰোবৰৰ ওচৰত উৎপত্তি হৈ চাংপো নামেৰে পূবলৈ বয়।\
+*B1-C09-0014 · Brahmaputra · Moderate · ADRE-III, APC, APSI*
+
+**15.** In Arunachal Pradesh, the Brahmaputra is known as the:\
+অৰুণাচল প্ৰদেশত ব্ৰহ্মপুত্ৰক কি নামেৰে জনা যায়?\
+(A) Lohit / লোহিত\
+(B) Kameng / কামেং\
+(C) Siang (Dihang) / চিয়াং (দিহাং)\
+(D) Tista / তিস্তা\
+**Answer / উত্তৰ: (C) Siang (Dihang) / চিয়াং (দিহাং)**\
+Explanation: The Tsangpo enters India as the Siang (Dihang) and becomes the Brahmaputra after meeting the Dibang and Lohit. [X1]\
+ব্যাখ্যা: চাংপো চিয়াং (দিহাং) নামেৰে ভাৰতত সোমায় আৰু দিবাং আৰু লোহিতৰ সৈতে মিলি ব্ৰহ্মপুত্ৰ হয়।\
+*B1-C09-0015 · Brahmaputra · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**16.** In Bangladesh, the main channel of the Brahmaputra is called the:\
+বাংলাদেশত ব্ৰহ্মপুত্ৰৰ মূল সোঁতক কি বোলা হয়?\
+(A) Jamuna / যমুনা\
+(B) Padma / পদ্মা\
+(C) Meghna / মেঘনা\
+(D) Surma / সুৰমা\
+**Answer / উত্তৰ: (A) Jamuna / যমুনা**\
+Explanation: As the Jamuna it joins the Padma (Ganga) at Goalundo, and the combined flow later meets the Meghna. [X1]\
+ব্যাখ্যা: যমুনা নামেৰে ই গোৱালন্দত পদ্মা (গংগা)ৰ সৈতে মিলিত হয় আৰু পিছত মেঘনাৰ সৈতে মিলে।\
+*B1-C09-0016 · Brahmaputra · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**17.** Unlike most Indian rivers, the name Brahmaputra is masculine. It means:\
+বেছিভাগ ভাৰতীয় নদীৰ বিপৰীতে ব্ৰহ্মপুত্ৰ নামটো পুংলিংগ। ইয়াৰ অৰ্থ কি?\
+(A) Daughter of the hills / পাহাৰৰ জীয়ৰী\
+(B) Red river / ৰঙা নদী\
+(C) Great sea / মহাসাগৰ\
+(D) Son of Brahma / ব্ৰহ্মাৰ পুত্ৰ\
+**Answer / উত্তৰ: (D) Son of Brahma / ব্ৰহ্মাৰ পুত্ৰ**\
+Explanation: Brahmaputra means "son of Brahma", which is why it is called a male river (*nad*). [X1]\
+ব্যাখ্যা: ব্ৰহ্মপুত্ৰ মানে "ব্ৰহ্মাৰ পুত্ৰ"; সেয়েহে ইয়াক পুৰুষ নদী (*নদ*) বোলা হয়।\
+*B1-C09-0017 · Brahmaputra · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**18.** The narrowest point of the Brahmaputra in Assam, at Guwahati, is at:\
+গুৱাহাটীত অসমৰ ব্ৰহ্মপুত্ৰৰ আটাইতকৈ ঠেক অংশ ক'ত?\
+(A) Pandu / পাণ্ডু\
+(B) Sualkuchi / শুৱালকুছি\
+(C) Palasbari / পলাশবাৰী\
+(D) Saraighat / শৰাইঘাট\
+**Answer / উত্তৰ: (D) Saraighat / শৰাইঘাট**\
+Explanation: The river narrows to about a kilometre at Saraighat, scene of the 1671 battle and of the first Brahmaputra bridge (1962). [X1]\
+ব্যাখ্যা: শৰাইঘাটত নদীখন প্ৰায় এক কি.মি.লৈ ঠেক হৈছে; ইয়াতে ১৬৭১ চনৰ যুদ্ধ হৈছিল আৰু ব্ৰহ্মপুত্ৰৰ প্ৰথম দলং (১৯৬২) নিৰ্মাণ হৈছিল।\
+*B1-C09-0018 · Brahmaputra · Moderate · ADRE-III, APC, APSI*
+
+**19.** The Brahmaputra from Sadiya to Dhubri is declared as which National Waterway?\
+শদিয়াৰ পৰা ধুবুৰীলৈ ব্ৰহ্মপুত্ৰক কোনটো ৰাষ্ট্ৰীয় জলপথ হিচাপে ঘোষণা কৰা হৈছে?\
+(A) National Waterway 2 / ৰাষ্ট্ৰীয় জলপথ ২\
+(B) National Waterway 1 / ৰাষ্ট্ৰীয় জলপথ ১\
+(C) National Waterway 3 / ৰাষ্ট্ৰীয় জলপথ ৩\
+(D) National Waterway 16 / ৰাষ্ট্ৰীয় জলপথ ১৬\
+**Answer / উত্তৰ: (A) National Waterway 2 / ৰাষ্ট্ৰীয় জলপথ ২**\
+Explanation: NW-2 (891 km) was declared in 1988; the Barak (Lakhipur–Bhanga) is NW-16. [X1]\
+ব্যাখ্যা: ৮৯১ কি.মি. দীঘল ৰাষ্ট্ৰীয় জলপথ ২ ১৯৮৮ চনত ঘোষণা কৰা হয়; বৰাক (লক্ষীপুৰ–ভাঙা) হৈছে ৰাষ্ট্ৰীয় জলপথ ১৬।\
+*B1-C09-0019 · Waterways · Moderate · ADRE-III, APC, APSI*
+
+**20.** The Barak river rises in the hills of:\
+বৰাক নদীৰ উৎপত্তি কোন ৰাজ্যৰ পাহাৰত?\
+(A) Mizoram / মিজোৰাম\
+(B) Manipur / মণিপুৰ\
+(C) Meghalaya / মেঘালয়\
+(D) Tripura / ত্ৰিপুৰা\
+**Answer / উত্তৰ: (B) Manipur / মণিপুৰ**\
+Explanation: It rises in the Manipur hills north of Imphal, flows through Cachar and enters Bangladesh. [X1]\
+ব্যাখ্যা: ই ইম্ফলৰ উত্তৰৰ মণিপুৰ পাহাৰত উৎপত্তি হৈ কাছাৰৰ মাজেৰে বৈ বাংলাদেশত সোমায়।\
+*B1-C09-0020 · Barak · Moderate · ADRE-III, APC, APSI*
+
+**21.** The Manas river, a north-bank tributary of the Brahmaputra, comes down from:\
+ব্ৰহ্মপুত্ৰৰ উত্তৰ পাৰৰ উপনৈ মানাহ ক'ৰ পৰা নামি আহিছে?\
+(A) Nagaland / নগালেণ্ড\
+(B) Meghalaya / মেঘালয়\
+(C) Sikkim / ছিকিম\
+(D) Bhutan / ভূটান\
+**Answer / উত্তৰ: (D) Bhutan / ভূটান**\
+Explanation: The Manas flows out of Bhutan and gives its name to Manas National Park. [X1]\
+ব্যাখ্যা: মানাহ নদী ভূটানৰ পৰা ওলাই আহে আৰু ইয়াৰ নামেৰেই মানাহ ৰাষ্ট্ৰীয় উদ্যানৰ নামকৰণ হৈছে।\
+*B1-C09-0021 · Tributaries · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**22.** The Dhansiri, a south-bank tributary, rises in:\
+দক্ষিণ পাৰৰ উপনৈ ধনশিৰিৰ উৎপত্তি ক'ত?\
+(A) Nagaland / নগালেণ্ড\
+(B) Bhutan / ভূটান\
+(C) Arunachal Pradesh / অৰুণাচল প্ৰদেশ\
+(D) Manipur / মণিপুৰ\
+**Answer / উত্তৰ: (A) Nagaland / নগালেণ্ড**\
+Explanation: It rises near Laisang peak in Nagaland and flows past Golaghat to join the Brahmaputra. [X1]\
+ব্যাখ্যা: ই নগালেণ্ডৰ লাইছাং শৃংগৰ ওচৰত উৎপত্তি হৈ গোলাঘাটৰ কাষেৰে বৈ ব্ৰহ্মপুত্ৰত মিলে।\
+*B1-C09-0022 · Tributaries · Moderate · ADRE-III, APC, APSI*
+
+**23.** Majuli was made a separate district, India's first river-island district, in:\
+মাজুলীক কেতিয়া ভাৰতৰ প্ৰথম নদী-দ্বীপ জিলা হিচাপে পৃথক জিলা কৰা হয়?\
+(A) 2001 / ২০০১\
+(B) 2011 / ২০১১\
+(C) 2016 / ২০১৬\
+(D) 2021 / ২০২১\
+**Answer / উত্তৰ: (C) 2016 / ২০১৬**\
+Explanation: Majuli was carved out of Jorhat district in 2016. [X1]\
+ব্যাখ্যা: ২০১৬ চনত যোৰহাট জিলাৰ পৰা মাজুলী জিলা গঠন কৰা হয়।\
+*B1-C09-0023 · River islands · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**24.** Majuli lies between the Brahmaputra on the south and, on the north, the:\
+মাজুলীৰ দক্ষিণে ব্ৰহ্মপুত্ৰ আৰু উত্তৰে কোন নদী?\
+(A) Subansiri and its channel, the Kherkutia Xuti / সোৱণশিৰি আৰু ইয়াৰ সুঁতি খেৰকটীয়া সুঁতি\
+(B) Dhansiri / ধনশিৰি\
+(C) Manas / মানাহ\
+(D) Kopili / কপিলী\
+**Answer / উত্তৰ: (A) Subansiri and its channel, the Kherkutia Xuti / সোৱণশিৰি আৰু ইয়াৰ সুঁতি খেৰকটীয়া সুঁতি**\
+Explanation: The Kherkutia Xuti, an old channel linked with the Subansiri, separates Majuli from the north bank. [X1]\
+ব্যাখ্যা: সোৱণশিৰিৰ সৈতে জড়িত পুৰণি সুঁতি খেৰকটীয়াই মাজুলীক উত্তৰ পাৰৰ পৰা পৃথক কৰিছে।\
+*B1-C09-0024 · River islands · Hard · ADRE-III, APSI*
+
+**25.** Low sandy islands formed in the bed of the Brahmaputra, often shifting with floods, are called:\
+ব্ৰহ্মপুত্ৰৰ বুকুত গঢ় লোৱা, বানপানীত প্ৰায়ে স্থান সলনি কৰা নিম্ন বালিময় দ্বীপক কি বোলা হয়?\
+(A) Beels / বিল\
+(B) Dooars / দুৱাৰ\
+(C) Haors / হাওৰ\
+(D) Chars (chaporis) / চৰ (চাপৰি)\
+**Answer / উত্তৰ: (D) Chars (chaporis) / চৰ (চাপৰি)**\
+Explanation: Chars and chaporis are temporary sandbar islands; beels are wetlands. [X1]\
+ব্যাখ্যা: চৰ আৰু চাপৰি হৈছে অস্থায়ী বালিচৰ দ্বীপ; বিল হৈছে জলাভূমি।\
+*B1-C09-0025 · River islands · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**26.** Deepor Beel, Assam's Ramsar wetland, is located in:\
+অসমৰ ৰামচাৰ জলাভূমি দীপৰ বিল ক'ত অৱস্থিত?\
+(A) Sribhumi district / শ্ৰীভূমি জিলা\
+(B) Guwahati (Kamrup Metropolitan district) / গুৱাহাটী (কামৰূপ মহানগৰ জিলা)\
+(C) Majuli district / মাজুলী জিলা\
+(D) Dibrugarh district / ডিব্ৰুগড় জিলা\
+**Answer / উত্তৰ: (B) Guwahati (Kamrup Metropolitan district) / গুৱাহাটী (কামৰূপ মহানগৰ জিলা)**\
+Explanation: Deepor Beel, on Guwahati's south-western edge, was declared a Ramsar site in 2002. [X1]\
+ব্যাখ্যা: গুৱাহাটীৰ দক্ষিণ-পশ্চিম প্ৰান্তৰ দীপৰ বিলক ২০০২ চনত ৰামচাৰ স্থান হিচাপে ঘোষণা কৰা হয়।\
+*B1-C09-0026 · Wetlands · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**27.** Which river is often called the "Sorrow of Assam" because of its floods and erosion?\
+বান আৰু খহনীয়াৰ বাবে কোন নদীক প্ৰায়ে "অসমৰ দুখ" বোলা হয়?\
+(A) Barak / বৰাক\
+(B) Brahmaputra / ব্ৰহ্মপুত্ৰ\
+(C) Kolong / কলং\
+(D) Dhansiri / ধনশিৰি\
+**Answer / উত্তৰ: (B) Brahmaputra / ব্ৰহ্মপুত্ৰ**\
+Explanation: Its huge water and silt load causes yearly floods and bank erosion across the valley. [X1]\
+ব্যাখ্যা: ইয়াৰ বিপুল পানী আৰু পলসে প্ৰতি বছৰে গোটেই উপত্যকাত বান আৰু পাৰ খহনীয়া ঘটায়।\
+*B1-C09-0027 · Brahmaputra · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
 ## 9.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
 | --- | --- | --- |
 | A1 | Brahmaputra Board and Water Resources Department, Assam; Assam State portal; Ramsar Sites Information Service (Deepor Beel); SEBA geography | Standard reference facts; page check before print |
 
-All 12 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | Central Water Commission and Brahmaputra Board basin reports; Inland Waterways Authority of India (NW-2, NW-16); Ramsar Sites Information Service (Deepor Beel); Government of Assam (Majuli district, 2016) | Checked December 2026 |
+All 27 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

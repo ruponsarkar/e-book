@@ -28,8 +28,8 @@
 
 ## 4.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and the rule it tests follow each question. All 19 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সংশ্লিষ্ট নিয়ম দিয়া হৈছে। আটাইকেইটা (১৯টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন। প্ৰশ্ন আৰু বিকল্প পৰীক্ষাৰ দৰে ইংৰাজীত ৰখা হৈছে।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and the rule it tests follow each question. All 34 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সংশ্লিষ্ট নিয়ম দিয়া হৈছে। আটাইকেইটা (৩৪টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন। প্ৰশ্ন আৰু বিকল্প পৰীক্ষাৰ দৰে ইংৰাজীত ৰখা হৈছে।
 
 ### A. Basic agreement / মূল সংগতি
 
@@ -244,6 +244,174 @@ Explanation: Rule: A collective noun acting as one unit takes a singular verb an
 ব্যাখ্যা: নিয়ম: এটা গোট হিচাপে কাম কৰা সমষ্টিবাচক বিশেষ্যৰ পিছত একবচন ক্ৰিয়া আৰু 'its' বহে।\
 *B11-C04-0019 · Collective nouns · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### C. More practice / অধিক অনুশীলন
+
+**20.** Choose the correct option to fill in the blank: **Not only the students but also the teacher ___ present.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) were\
+(B) are\
+(C) have been\
+(D) was\
+**Answer / উত্তৰ: (D) was**\
+Explanation: Rule: With 'not only … but also', the verb agrees with the nearer subject ('the teacher').\
+ব্যাখ্যা: নিয়ম: 'not only … but also'ৰ সৈতে ক্ৰিয়াই ওচৰৰ কৰ্তা ('the teacher')ৰ লগত মিল খায়।\
+*B11-C04-0020 · Subject–verb agreement · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**21.** Choose the correct option to fill in the blank: **The scissors ___ blunt.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) are\
+(B) is\
+(C) was\
+(D) has\
+**Answer / উত্তৰ: (A) are**\
+Explanation: Rule: Nouns for things made of two parts (scissors, trousers, tongs) take a plural verb.\
+ব্যাখ্যা: নিয়ম: দুটা অংশৰে গঠিত বস্তুৰ নাম (scissors, trousers, tongs)ৰ সৈতে বহুবচন ক্ৰিয়া বহে।\
+*B11-C04-0021 · Subject–verb agreement · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**22.** Choose the correct option to fill in the blank: **Every boy and every girl ___ given a prize.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) was\
+(B) were\
+(C) are\
+(D) have been\
+**Answer / উত্তৰ: (A) was**\
+Explanation: Rule: When subjects joined by 'and' are each preceded by 'every' or 'each', the verb is singular.\
+ব্যাখ্যা: নিয়ম: 'and'-এ সংযোগ কৰা কৰ্তাৰ প্ৰতিটোৰ আগত 'every' বা 'each' থাকিলে ক্ৰিয়া একবচন হয়।\
+*B11-C04-0022 · Subject–verb agreement · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**23.** Choose the correct option to fill in the blank: **The jury ___ divided in their opinions.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) was\
+(B) were\
+(C) is\
+(D) has\
+**Answer / উত্তৰ: (B) were**\
+Explanation: Rule: A collective noun takes a plural verb when its members act separately, as shown here by 'divided' and 'their'.\
+ব্যাখ্যা: নিয়ম: সমষ্টিবাচক বিশেষ্যৰ সদস্যসকলে পৃথকে কাম কৰিলে বহুবচন ক্ৰিয়া বহে; ইয়াত 'divided' আৰু 'their'-এ সেয়া দেখুৱাইছে।\
+*B11-C04-0023 · Subject–verb agreement · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**24.** Choose the correct option to fill in the blank: **Either the players or the coach ___ responsible for the defeat.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) are\
+(B) is\
+(C) were\
+(D) have been\
+**Answer / উত্তৰ: (B) is**\
+Explanation: Rule: With 'either … or', the verb agrees with the nearer subject ('the coach', singular).\
+ব্যাখ্যা: নিয়ম: 'either … or'ৰ সৈতে ক্ৰিয়াই ওচৰৰ কৰ্তা ('the coach', একবচন)ৰ লগত মিল খায়।\
+*B11-C04-0024 · Subject–verb agreement · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** Choose the correct option to fill in the blank: **The teacher, with his students, ___ going on a trip.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) are\
+(B) were\
+(C) have\
+(D) is\
+**Answer / উত্তৰ: (D) is**\
+Explanation: Rule: A phrase beginning with 'with' does not change the number of the subject ('the teacher').\
+ব্যাখ্যা: নিয়ম: 'with'-ৰে আৰম্ভ হোৱা বাক্যাংশই কৰ্তা ('the teacher')ৰ বচন সলনি নকৰে।\
+*B11-C04-0025 · Subject–verb agreement · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**26.** Choose the correct option to fill in the blank: **The quality of the mangoes ___ good.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) are\
+(B) were\
+(C) is\
+(D) have been\
+**Answer / উত্তৰ: (C) is**\
+Explanation: Rule: The verb agrees with the head noun 'quality', not with 'mangoes'.\
+ব্যাখ্যা: নিয়ম: ক্ৰিয়াই মূল বিশেষ্য 'quality'ৰ সৈতে মিল খায়, 'mangoes'ৰ সৈতে নহয়।\
+*B11-C04-0026 · Subject–verb agreement · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**27.** Choose the correct option to fill in the blank: **Measles ___ a contagious disease.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) are\
+(B) were\
+(C) have\
+(D) is\
+**Answer / উত্তৰ: (D) is**\
+Explanation: Rule: Names of diseases ending in -s (measles, mumps) take a singular verb.\
+ব্যাখ্যা: নিয়ম: -s-ত শেষ হোৱা ৰোগৰ নাম (measles, mumps)ৰ সৈতে একবচন ক্ৰিয়া বহে।\
+*B11-C04-0027 · Subject–verb agreement · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** Choose the correct option to fill in the blank: **The rich ___ not always happy.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) are\
+(B) is\
+(C) was\
+(D) has\
+**Answer / উত্তৰ: (A) are**\
+Explanation: Rule: 'The + adjective' referring to a class of people takes a plural verb.\
+ব্যাখ্যা: নিয়ম: লোকৰ এটা শ্ৰেণী বুজোৱা 'The + বিশেষণ'ৰ সৈতে বহুবচন ক্ৰিয়া বহে।\
+*B11-C04-0028 · Subject–verb agreement · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** Choose the correct option to fill in the blank: **Two-thirds of the work ___ done.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) are\
+(B) were\
+(C) is\
+(D) have been\
+**Answer / উত্তৰ: (C) is**\
+Explanation: Rule: With fractions, the verb follows the noun after 'of'; 'work' is uncountable, so the verb is singular.\
+ব্যাখ্যা: নিয়ম: ভগ্নাংশৰ ক্ষেত্ৰত ক্ৰিয়াই 'of'ৰ পিছৰ বিশেষ্য অনুসৰণ কৰে; 'work' অগণনীয়, গতিকে একবচন ক্ৰিয়া।\
+*B11-C04-0029 · Subject–verb agreement · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**30.** Choose the correct option to fill in the blank: **There ___ many reasons for his failure.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) is\
+(B) was\
+(C) are\
+(D) has\
+**Answer / উত্তৰ: (C) are**\
+Explanation: Rule: After 'there', the verb agrees with the noun that follows ('reasons', plural).\
+ব্যাখ্যা: নিয়ম: 'there'ৰ পিছত ক্ৰিয়াই পিছৰ বিশেষ্য ('reasons', বহুবচন)ৰ লগত মিল খায়।\
+*B11-C04-0030 · Subject–verb agreement · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**31.** Choose the correct option to fill in the blank: ***Gulliver's Travels* ___ written by Jonathan Swift.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) were\
+(B) are\
+(C) have been\
+(D) was\
+**Answer / উত্তৰ: (D) was**\
+Explanation: Rule: The title of a book is singular, even if it looks plural.\
+ব্যাখ্যা: নিয়ম: কিতাপৰ নাম বহুবচন যেন লাগিলেও একবচন।\
+*B11-C04-0031 · Subject–verb agreement · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**32.** Choose the correct option to fill in the blank: **The pair of shoes ___ new.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) is\
+(B) are\
+(C) were\
+(D) have been\
+**Answer / উত্তৰ: (A) is**\
+Explanation: Rule: With 'a pair of', the verb agrees with 'pair' (singular).\
+ব্যাখ্যা: নিয়ম: 'a pair of'-ৰ সৈতে ক্ৰিয়াই 'pair' (একবচন)ৰ লগত মিল খায়।\
+*B11-C04-0032 · Subject–verb agreement · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**33.** Choose the correct option to fill in the blank: **I, who ___ your friend, will help you.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) is\
+(B) are\
+(C) am\
+(D) be\
+**Answer / উত্তৰ: (C) am**\
+Explanation: Rule: A relative pronoun takes the person and number of its antecedent; here 'who' stands for 'I'.\
+ব্যাখ্যা: নিয়ম: সম্বন্ধবাচক সৰ্বনামে পূৰ্বপদৰ পুৰুষ আৰু বচন লয়; ইয়াত 'who' 'I'ৰ সলনি বহিছে।\
+*B11-C04-0033 · Subject–verb agreement · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**34.** Choose the correct option to fill in the blank: **Slow and steady ___ the race.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) win\
+(B) wins\
+(C) are winning\
+(D) have won\
+**Answer / উত্তৰ: (B) wins**\
+Explanation: Rule: Two words joined by 'and' that express one idea take a singular verb.\
+ব্যাখ্যা: নিয়ম: 'and'-এ সংযোগ কৰা দুটা শব্দই একেটা ধাৰণা বুজালে একবচন ক্ৰিয়া বহে।\
+*B11-C04-0034 · Subject–verb agreement · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
 ## 4.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -252,5 +420,5 @@ Explanation: Rule: A collective noun acting as one unit takes a singular verb an
 | E2 | NCERT/SEBA English grammar textbooks (Classes VI–X) | **Book check pending** |
 | E3 | Cambridge / Oxford learner's dictionaries (meanings, spellings, usage) | **Check pending** |
 
-All 19 questions are **\[Practice\]** questions written for this book; none is a previous-year question. They stay at status Fact-checked (not Verified) until the checks above are done.\
-আটাইকেইটা (১৯টা) প্ৰশ্ন এই কিতাপৰ বাবে লিখা **\[অনুশীলনী\]** প্ৰশ্ন; কোনোটোৱেই পূৰ্বৰ বছৰৰ প্ৰশ্ন নহয়। ওপৰৰ পৰীক্ষাসমূহ নোহোৱালৈকে এইবোৰ "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।
+All 34 questions are **\[Practice\]** questions written for this book; none is a previous-year question. They stay at status Fact-checked (not Verified) until the checks above are done.\
+আটাইকেইটা (৩৪টা) প্ৰশ্ন এই কিতাপৰ বাবে লিখা **\[অনুশীলনী\]** প্ৰশ্ন; কোনোটোৱেই পূৰ্বৰ বছৰৰ প্ৰশ্ন নহয়। ওপৰৰ পৰীক্ষাসমূহ নোহোৱালৈকে এইবোৰ "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

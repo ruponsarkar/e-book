@@ -28,8 +28,8 @@
 
 ## 14.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 14 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১৪টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 29 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২৯টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** Which shortcut copies the selected item?\
 কোন শ্বৰ্টকাটে বাছনি কৰা বস্তু কপি কৰে?\
@@ -185,6 +185,174 @@ Explanation: The image is copied to the clipboard. [C2]\
 ব্যাখ্যা: ছবিখন ক্লিপব'ৰ্ডলৈ কপি হয়।\
 *B7-C14-0014 · Keyboard keys · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
 
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**15.** Which shortcut cuts the selected item?\
+কোন শ্বৰ্টকাটে বাছনি কৰা বস্তু কাটি লয়?\
+(A) Ctrl + C\
+(B) Ctrl + V\
+(C) Ctrl + X\
+(D) Ctrl + Z\
+**Answer / উত্তৰ: (C) Ctrl + X**\
+Explanation: The item is removed and kept on the clipboard. [X1]\
+ব্যাখ্যা: বস্তুটো আঁতৰি ক্লিপব'ৰ্ডত থাকে।\
+*B7-C14-0015 · Editing shortcuts · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**16.** Which shortcut pastes the clipboard contents?\
+কোন শ্বৰ্টকাটে ক্লিপব'ৰ্ডৰ বস্তু পেষ্ট কৰে?\
+(A) Ctrl + V\
+(B) Ctrl + P\
+(C) Ctrl + B\
+(D) Ctrl + S\
+**Answer / উত্তৰ: (A) Ctrl + V**\
+Explanation: It works in almost every program. [X1]\
+ব্যাখ্যা: ই প্ৰায় সকলো প্ৰ'গ্ৰামত কাম কৰে।\
+*B7-C14-0016 · Editing shortcuts · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**17.** Which shortcut undoes the last action?\
+কোন শ্বৰ্টকাটে শেষৰ কামটো বাতিল কৰে?\
+(A) Ctrl + Z\
+(B) Ctrl + U\
+(C) Ctrl + Y\
+(D) Ctrl + E\
+**Answer / উত্তৰ: (A) Ctrl + Z**\
+Explanation: It can usually be pressed several times to go further back. [X1]\
+ব্যাখ্যা: আৰু পিছলৈ যাবলৈ ইয়াক সাধাৰণতে কেইবাবাৰো টিপিব পাৰি।\
+*B7-C14-0017 · Editing shortcuts · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**18.** In Windows, Windows key + D:\
+উইণ্ড'জত Windows key + Dয়ে কি কৰে?\
+(A) Deletes a file / এটা ফাইল মচে\
+(B) Shows the desktop (minimises all windows) / ডেস্কটপ দেখুৱায় (সকলো উইণ্ড' সৰু কৰে)\
+(C) Opens Word / ৱৰ্ড খোলে\
+(D) Disconnects Wi-Fi / ৱাই-ফাই বিচ্ছিন্ন কৰে\
+**Answer / উত্তৰ: (B) Shows the desktop (minimises all windows) / ডেস্কটপ দেখুৱায় (সকলো উইণ্ড' সৰু কৰে)**\
+Explanation: Pressing it again restores the windows. [X1]\
+ব্যাখ্যা: পুনৰ টিপিলে উইণ্ড'বোৰ ঘূৰি আহে।\
+*B7-C14-0018 · Windows shortcuts · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**19.** In Windows, Windows key + E opens:\
+উইণ্ড'জত Windows key + Eয়ে কি খোলে?\
+(A) Microsoft Edge / মাইক্ৰ'ছফ্ট এজ\
+(B) Excel / এক্সেল\
+(C) File Explorer / ফাইল এক্সপ্ল'ৰাৰ\
+(D) Settings / ছেটিংছ\
+**Answer / উত্তৰ: (C) File Explorer / ফাইল এক্সপ্ল'ৰাৰ**\
+Explanation: File Explorer shows drives, folders and files. [X1]\
+ব্যাখ্যা: ফাইল এক্সপ্ল'ৰাৰে ড্ৰাইভ, ফ'ল্ডাৰ আৰু ফাইল দেখুৱায়।\
+*B7-C14-0019 · Windows shortcuts · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**20.** In Windows File Explorer, Ctrl + Shift + N creates a:\
+উইণ্ড'জ ফাইল এক্সপ্ল'ৰাৰত Ctrl + Shift + Nয়ে কি সৃষ্টি কৰে?\
+(A) New document / নতুন নথি\
+(B) New user / নতুন ব্যৱহাৰকাৰী\
+(C) New window only / কেৱল নতুন উইণ্ড'\
+(D) New folder / নতুন ফ'ল্ডাৰ\
+**Answer / উত্তৰ: (D) New folder / নতুন ফ'ল্ডাৰ**\
+Explanation: The folder name is ready to be typed. [X1]\
+ব্যাখ্যা: ফ'ল্ডাৰৰ নাম টাইপ কৰিবলৈ সাজু থাকে।\
+*B7-C14-0020 · Windows shortcuts · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**21.** Pressing F5 in a browser or File Explorer:\
+ব্ৰাউজাৰ বা ফাইল এক্সপ্ল'ৰাৰত F5 টিপিলে কি হয়?\
+(A) Opens Help / সহায় খোলে\
+(B) Renames a file / ফাইলৰ নাম সলনি হয়\
+(C) Refreshes the view / দৃশ্য পুনৰ ল'ড (ৰিফ্ৰেশ্ব) হয়\
+(D) Closes the window / উইণ্ড' বন্ধ হয়\
+**Answer / উত্তৰ: (C) Refreshes the view / দৃশ্য পুনৰ ল'ড (ৰিফ্ৰেশ্ব) হয়**\
+Explanation: It reloads the latest content. [X1]\
+ব্যাখ্যা: ই শেহতীয়া বিষয়বস্তু পুনৰ ল'ড কৰে।\
+*B7-C14-0021 · Function keys · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**22.** In Windows, Windows key + I opens:\
+উইণ্ড'জত Windows key + Iয়ে কি খোলে?\
+(A) Internet Explorer / ইণ্টাৰনেট এক্সপ্ল'ৰাৰ\
+(B) Inbox / ইনবক্স\
+(C) Image viewer / ছবি দৰ্শক\
+(D) Settings / ছেটিংছ\
+**Answer / উত্তৰ: (D) Settings / ছেটিংছ**\
+Explanation: Settings controls display, network, updates and accounts. [X1]\
+ব্যাখ্যা: ছেটিংছে ডিছপ্লে, নেটৱৰ্ক, আপডেট আৰু একাউণ্ট নিয়ন্ত্ৰণ কৰে।\
+*B7-C14-0022 · Windows shortcuts · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**23.** Ctrl + Alt + Delete in Windows opens:\
+উইণ্ড'জত Ctrl + Alt + Deleteয়ে কি খোলে?\
+(A) The Recycle Bin / ৰিচাইকেল বিন\
+(B) A security screen with options such as Lock, Sign out and Task Manager / লক, ছাইন আউট আৰু টাস্ক মেনেজাৰৰ দৰে বিকল্প থকা সুৰক্ষা স্ক্ৰীন\
+(C) Paint / পেইণ্ট\
+(D) The calculator / কেলকুলেটৰ\
+**Answer / উত্তৰ: (B) A security screen with options such as Lock, Sign out and Task Manager / লক, ছাইন আউট আৰু টাস্ক মেনেজাৰৰ দৰে বিকল্প থকা সুৰক্ষা স্ক্ৰীন**\
+Explanation: It was once used to restart frozen computers. [X1]\
+ব্যাখ্যা: এসময়ত স্থবিৰ হোৱা কম্পিউটাৰ পুনৰ আৰম্ভ কৰিবলৈ ইয়াক ব্যৱহাৰ কৰা হৈছিল।\
+*B7-C14-0023 · Windows shortcuts · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**24.** In Windows, Windows key + Tab opens:\
+উইণ্ড'জত Windows key + Tabএ কি খোলে?\
+(A) A new tab in the browser / ব্ৰাউজাৰত নতুন টেব\
+(B) Task View (all open windows and virtual desktops) / টাস্ক ভিউ (সকলো খোলা উইণ্ড' আৰু ভাৰ্চুৱেল ডেস্কটপ)\
+(C) The Start menu only / কেৱল ষ্টাৰ্ট মেনু\
+(D) The Tab settings / টেব ছেটিংছ\
+**Answer / উত্তৰ: (B) Task View (all open windows and virtual desktops) / টাস্ক ভিউ (সকলো খোলা উইণ্ড' আৰু ভাৰ্চুৱেল ডেস্কটপ)**\
+Explanation: You can create extra virtual desktops from here. [X1]\
+ব্যাখ্যা: ইয়াৰ পৰা অতিৰিক্ত ভাৰ্চুৱেল ডেস্কটপ সৃষ্টি কৰিব পাৰি।\
+*B7-C14-0024 · Windows shortcuts · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**25.** In Windows, Windows key + Shift + S lets you:\
+উইণ্ড'জত Windows key + Shift + Sয়ে কি কৰিবলৈ দিয়ে?\
+(A) Shut down / বন্ধ কৰা\
+(B) Search the web / ৱেবত সন্ধান কৰা\
+(C) Switch user / ব্যৱহাৰকাৰী সলনি কৰা\
+(D) Capture part of the screen as a snip / স্ক্ৰীনৰ অংশ স্নিপ হিচাপে লোৱা\
+**Answer / উত্তৰ: (D) Capture part of the screen as a snip / স্ক্ৰীনৰ অংশ স্নিপ হিচাপে লোৱা**\
+Explanation: The snip is copied to the clipboard. [X1]\
+ব্যাখ্যা: স্নিপটো ক্লিপব'ৰ্ডলৈ কপি হয়।\
+*B7-C14-0025 · Windows shortcuts · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**26.** In File Explorer, Alt + Enter on a selected file opens its:\
+ফাইল এক্সপ্ল'ৰাৰত বাছনি কৰা ফাইলত Alt + Enterএ কি খোলে?\
+(A) Contents in Notepad / নোটপেডত বিষয়বস্তু\
+(B) Print preview / প্ৰিণ্ট প্ৰিভিউ\
+(C) Delete prompt / মচাৰ সোধনি\
+(D) Properties / প্ৰপাৰ্টিজ\
+**Answer / উত্তৰ: (D) Properties / প্ৰপাৰ্টিজ**\
+Explanation: Properties show size, location and dates. [X1]\
+ব্যাখ্যা: প্ৰপাৰ্টিজে আকাৰ, স্থান আৰু তাৰিখ দেখুৱায়।\
+*B7-C14-0026 · Windows shortcuts · Hard · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**27.** A file with the extension .txt is a plain text file that opens by default in:\
+.txt এক্সটেনচনৰ ফাইল এটা সাধাৰণ লিখনি ফাইল, যিটো ডিফল্টভাৱে কিহত খোলে?\
+(A) Notepad / ন'টপেড\
+(B) Paint / পেইণ্ট\
+(C) Excel / এক্সেল\
+(D) Media Player / মিডিয়া প্লেয়াৰ\
+**Answer / উত্তৰ: (A) Notepad / ন'টপেড**\
+Explanation: Plain text has no fonts or formatting. [X1]\
+ব্যাখ্যা: সাধাৰণ লিখনিত ফণ্ট বা ফৰমেটিং নাথাকে।\
+*B7-C14-0027 · Files · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**28.** In Windows 10 and 11, the icon earlier called "My Computer" is named:\
+উইণ্ড'জ ১০ আৰু ১১ত আগতে "মাই কম্পিউটাৰ" বুলি কোৱা আইকনটোৰ নাম কি?\
+(A) My Device / মাই ডিভাইচ\
+(B) Home Drive / হোম ড্ৰাইভ\
+(C) This PC / দিছ পিচি\
+(D) Control Panel / কণ্ট্ৰ'ল পেনেল\
+**Answer / উত্তৰ: (C) This PC / দিছ পিচি**\
+Explanation: It shows the drives connected to the computer. [X1]\
+ব্যাখ্যা: ই কম্পিউটাৰৰ সৈতে সংযুক্ত ড্ৰাইভবোৰ দেখুৱায়।\
+*B7-C14-0028 · Windows basics · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**29.** Pressing the Windows key alone:\
+কেৱল Windows key টিপিলে কি হয়?\
+(A) Shuts down the computer / কম্পিউটাৰ বন্ধ কৰে\
+(B) Opens or closes the Start menu / ষ্টাৰ্ট মেনু খোলে বা বন্ধ কৰে\
+(C) Locks the keyboard / কীব'ৰ্ড লক কৰে\
+(D) Opens the browser / ব্ৰাউজাৰ খোলে\
+**Answer / উত্তৰ: (B) Opens or closes the Start menu / ষ্টাৰ্ট মেনু খোলে বা বন্ধ কৰে**\
+Explanation: From the Start menu you can search for apps and files. [X1]\
+ব্যাখ্যা: ষ্টাৰ্ট মেনুৰ পৰা এপ আৰু ফাইল বিচাৰিব পাৰি।\
+*B7-C14-0029 · Windows basics · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
 ## 14.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -193,5 +361,6 @@ Explanation: The image is copied to the clipboard. [C2]\
 | C2 | Vendor documentation (Microsoft Support for Office and Windows) and standards bodies (IETF, W3C) | **Page check pending** |
 | C3 | Government sources: MeitY, CERT-In, NPCI, UIDAI, Digital India and Sewa Setu portals | Checked online 19 November 2026 where marked |
 
-All 14 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | Microsoft Support, *Keyboard shortcuts in Windows*; NIELIT CCC study material | Checked December 2026 |
+All 29 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

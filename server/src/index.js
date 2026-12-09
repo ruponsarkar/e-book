@@ -88,6 +88,8 @@ mongoose
     await require('./lib/settings').load();
     await require('./lib/premium').load();
     await require('./lib/exams').load();
+    const ids = await require('./models/User').backfillCodes();
+    if (ids) console.log(`Gave Student IDs to ${ids} accounts`);
     // Messages from before team chats existed belong to the community chat.
     await require('./models/ChatMessage').updateMany({ room: { $exists: false } }, { $set: { room: 'global' } });
     require('./lib/bank').get().catch((e) => console.error('Question bank:', e.message)); // warm up

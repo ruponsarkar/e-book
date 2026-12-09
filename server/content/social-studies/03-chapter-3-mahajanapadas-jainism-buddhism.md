@@ -75,8 +75,8 @@ The split into **Hinayana** and **Mahayana** is linked with the Fourth Council.\
 
 ## 3.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 45 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৪৫টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 60 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৬০টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Mahajanapadas and Magadha / মহাজনপদ আৰু মগধ
 
@@ -615,6 +615,174 @@ Explanation: Mahavira was born near Vaishali, and the Buddha visited and preache
 ব্যাখ্যা: মহাবীৰৰ জন্ম বৈশালীৰ ওচৰত হৈছিল, আৰু বুদ্ধই তালৈ গৈ উপদেশ দিছিল; দ্বিতীয় বৌদ্ধ সংগীতিও বৈশালীত হৈছিল।\
 *B8-C03-0045 · Comparison · Moderate · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### E. More practice / অধিক অনুশীলন
+
+**46.** The Buddha's childhood name was:\
+বুদ্ধৰ শৈশৱৰ নাম কি আছিল?\
+(A) Vardhamana / বৰ্ধমান\
+(B) Devadatta / দেৱদত্ত\
+(C) Siddhartha / সিদ্ধাৰ্থ\
+(D) Ananda / আনন্দ\
+**Answer / উত্তৰ: (C) Siddhartha / সিদ্ধাৰ্থ**\
+Explanation: Vardhamana was Mahavira's name; Ananda was the Buddha's close disciple. [X1]\
+ব্যাখ্যা: বৰ্ধমান মহাবীৰৰ নাম; আনন্দ বুদ্ধৰ ঘনিষ্ঠ শিষ্য।\
+*B8-C03-0046 · Buddhism · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**47.** The Buddha's father was:\
+বুদ্ধৰ পিতৃ কোন আছিল?\
+(A) Bimbisara / বিম্বিসাৰ\
+(B) Prasenajit / প্ৰসেনজিৎ\
+(C) Suddhodana / শুদ্ধোদন\
+(D) Siddhartha / সিদ্ধাৰ্থ\
+**Answer / উত্তৰ: (C) Suddhodana / শুদ্ধোদন**\
+Explanation: He was a chief of the Shakya clan at Kapilavastu. [X1]\
+ব্যাখ্যা: তেওঁ কপিলাবস্তুৰ শাক্য বংশৰ মুখিয়াল আছিল।\
+*B8-C03-0047 · Buddhism · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**48.** How many Noble Truths did the Buddha teach?\
+বুদ্ধই কেইটা আৰ্যসত্যৰ শিক্ষা দিছিল?\
+(A) Three / তিনিটা\
+(B) Five / পাঁচটা\
+(C) Eight / আঠটা\
+(D) Four / চাৰিটা\
+**Answer / উত্তৰ: (D) Four / চাৰিটা**\
+Explanation: They concern suffering, its cause, its end and the path to its end. [X1]\
+ব্যাখ্যা: এইবোৰ দুখ, ইয়াৰ কাৰণ, ইয়াৰ অন্ত আৰু অন্তৰ পথৰ বিষয়ে।\
+*B8-C03-0048 · Buddhism · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**49.** The path taught by the Buddha to end suffering has how many parts?\
+দুখৰ অন্ত পেলাবলৈ বুদ্ধই শিকোৱা পথৰ কেইটা অংগ?\
+(A) Four / চাৰিটা\
+(B) Five / পাঁচটা\
+(C) Ten / দহটা\
+(D) Eight / আঠটা\
+**Answer / উত্তৰ: (D) Eight / আঠটা**\
+Explanation: It includes right view, right speech, right action and right livelihood, among others. [X1]\
+ব্যাখ্যা: ইয়াত সম্যক দৃষ্টি, সম্যক বাক্, সম্যক কৰ্ম আৰু সম্যক জীৱিকা আদি অন্তৰ্ভুক্ত।\
+*B8-C03-0049 · Buddhism · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**50.** The *Abhidhamma Pitaka* of the Buddhist canon deals with:\
+বৌদ্ধ গ্ৰন্থৰ *অভিধম্ম পিটক*ত কি বিষয় আছে?\
+(A) Philosophy / দৰ্শন\
+(B) Rules for monks / ভিক্ষুৰ নিয়ম\
+(C) Stories of past births / পূৰ্বজন্মৰ কাহিনী\
+(D) Royal genealogies / ৰাজবংশাৱলী\
+**Answer / উত্তৰ: (A) Philosophy / দৰ্শন**\
+Explanation: The three "baskets" are the Vinaya, Sutta and Abhidhamma Pitakas. [X1]\
+ব্যাখ্যা: তিনিটা "পিটক" হ'ল বিনয়, সুত্ত আৰু অভিধম্ম পিটক।\
+*B8-C03-0050 · Buddhist texts · Moderate · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**51.** Early Jaina texts were written mainly in:\
+প্ৰাৰম্ভিক জৈন গ্ৰন্থবোৰ মূলতঃ কোন ভাষাত লিখা হৈছিল?\
+(A) Classical Sanskrit / ধ্ৰুপদী সংস্কৃত\
+(B) Ardhamagadhi Prakrit / অৰ্ধমাগধী প্ৰাকৃত\
+(C) Tamil / তামিল\
+(D) Greek / গ্ৰীক\
+**Answer / উত্তৰ: (B) Ardhamagadhi Prakrit / অৰ্ধমাগধী প্ৰাকৃত**\
+Explanation: Mahavira taught in Prakrit so ordinary people could understand. [X1]\
+ব্যাখ্যা: সাধাৰণ মানুহে বুজিবলৈ মহাবীৰে প্ৰাকৃতত শিক্ষা দিছিল।\
+*B8-C03-0051 · Jainism · Moderate · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**52.** In Jainism, the supreme knowledge attained by Mahavira is called:\
+জৈন ধৰ্মত মহাবীৰে লাভ কৰা পৰম জ্ঞানক কি বোলা হয়?\
+(A) Nirvana / নিৰ্বাণ\
+(B) Kevala jnana / কেৱল জ্ঞান\
+(C) Samadhi / সমাধি\
+(D) Bodhi / বোধি\
+**Answer / উত্তৰ: (B) Kevala jnana / কেৱল জ্ঞান**\
+Explanation: He attained it after about twelve years of austerity. [X1]\
+ব্যাখ্যা: প্ৰায় বাৰ বছৰৰ কঠোৰ তপস্যাৰ পিছত তেওঁ ইয়াক লাভ কৰে।\
+*B8-C03-0052 · Jainism · Moderate · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**53.** The first woman to be admitted to the Buddhist sangha was the Buddha's foster-mother:\
+বৌদ্ধ সংঘত গ্ৰহণ কৰা প্ৰথম মহিলা বুদ্ধৰ পালিতা মাতৃ কোন আছিল?\
+(A) Yashodhara / যশোধৰা\
+(B) Sujata / সুজাতা\
+(C) Amrapali / আম্ৰপালী\
+(D) Mahaprajapati Gotami / মহাপ্ৰজাপতি গৌতমী\
+**Answer / উত্তৰ: (D) Mahaprajapati Gotami / মহাপ্ৰজাপতি গৌতমী**\
+Explanation: Women who joined were called *bhikkhunis*. [X1]\
+ব্যাখ্যা: যোগদান কৰা মহিলাসকলক *ভিক্ষুণী* বোলা হৈছিল।\
+*B8-C03-0053 · Buddhism · Moderate · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**54.** In Mahayana Buddhism, a being who delays his own nirvana to help others is called a:\
+মহাযান বৌদ্ধ ধৰ্মত আনক সহায় কৰিবলৈ নিজৰ নিৰ্বাণ পিছুৱাই ৰখা সত্তাক কি বোলা হয়?\
+(A) Tirthankara / তীৰ্থংকৰ\
+(B) Arhat / অৰ্হৎ\
+(C) Bodhisattva / বোধিসত্ত্ব\
+(D) Bhikkhu / ভিক্ষু\
+**Answer / উত্তৰ: (C) Bodhisattva / বোধিসত্ত্ব**\
+Explanation: The arhat ideal of personal liberation is linked with older Theravada practice. [X1]\
+ব্যাখ্যা: ব্যক্তিগত মুক্তিৰ অৰ্হৎ আদৰ্শ পুৰণি থেৰবাদৰ সৈতে জড়িত।\
+*B8-C03-0054 · Buddhism · Moderate · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**55.** A *vihara* is a:\
+*বিহাৰ* কি?\
+(A) Royal palace / ৰাজপ্ৰাসাদ\
+(B) Buddhist monastery where monks lived / ভিক্ষুসকল থকা বৌদ্ধ মঠ\
+(C) Market town / বজাৰ চহৰ\
+(D) Fire altar / অগ্নিবেদী\
+**Answer / উত্তৰ: (B) Buddhist monastery where monks lived / ভিক্ষুসকল থকা বৌদ্ধ মঠ**\
+Explanation: The modern state of Bihar takes its name from the many viharas there. [X1]\
+ব্যাখ্যা: বহুতো বিহাৰ থকাৰ বাবে বৰ্তমানৰ বিহাৰ ৰাজ্যৰ নাম হৈছে।\
+*B8-C03-0055 · Buddhism · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**56.** The Jaina doctrine that truth has many sides is called:\
+সত্যৰ বহু দিশ থাকে বুলি কোৱা জৈন মতবাদক কি বোলা হয়?\
+(A) Anekantavada / অনেকান্তবাদ\
+(B) Advaita / অদ্বৈত\
+(C) Shunyavada / শূন্যবাদ\
+(D) Karmayoga / কৰ্মযোগ\
+**Answer / উত্তৰ: (A) Anekantavada / অনেকান্তবাদ**\
+Explanation: Its companion, *syadvada*, holds that every statement is true only from a certain point of view. [X1]\
+ব্যাখ্যা: ইয়াৰ সহযোগী *স্যাদবাদে* কয় যে প্ৰতিটো উক্তি কেৱল এক নিৰ্দিষ্ট দৃষ্টিকোণৰ পৰাহে সত্য।\
+*B8-C03-0056 · Jainism · Hard · ADRE-III-P4, APSI, SSC*
+
+**57.** Alexander fought the Indian king Porus in 326 BCE on the banks of the:\
+৩২৬ খ্ৰীষ্টপূৰ্বত আলেকজেণ্ডাৰে কোন নদীৰ পাৰত ভাৰতীয় ৰজা পুৰুৰ সৈতে যুদ্ধ কৰিছিল?\
+(A) Ganga / গংগা\
+(B) Jhelum (Hydaspes) / ঝিলাম (হাইডাছপেছ)\
+(C) Yamuna / যমুনা\
+(D) Narmada / নৰ্মদা\
+**Answer / উত্তৰ: (B) Jhelum (Hydaspes) / ঝিলাম (হাইডাছপেছ)**\
+Explanation: Alexander's troops later refused to go beyond the Beas. [X1]\
+ব্যাখ্যা: পিছত আলেকজেণ্ডাৰৰ সৈন্যই বিপাছা পাৰ হ'বলৈ অস্বীকাৰ কৰে।\
+*B8-C03-0057 · Foreign invasions · Moderate · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**58.** The Persian Achaemenid ruler who brought parts of the north-west, including Gandhara, under his empire was:\
+গান্ধাৰকে ধৰি উত্তৰ-পশ্চিমৰ কিছু অংশ নিজৰ সাম্ৰাজ্যৰ অন্তৰ্ভুক্ত কৰা পাৰস্যৰ হখামনীষীয় শাসকজন কোন?\
+(A) Cyrus the Younger / সৰু চাইৰাছ\
+(B) Xerxes II / দ্বিতীয় জেৰেক্সেছ\
+(C) Seleucus / চেলুকাছ\
+(D) Darius I / প্ৰথম দাৰায়ুছ\
+**Answer / উত্তৰ: (D) Darius I / প্ৰথম দাৰায়ুছ**\
+Explanation: Gandhara and the Indus region appear in his inscriptions around 518 BCE. [X1]\
+ব্যাখ্যা: প্ৰায় ৫১৮ খ্ৰীষ্টপূৰ্বত তেওঁৰ শিলালিপিত গান্ধাৰ আৰু সিন্ধু অঞ্চলৰ উল্লেখ আছে।\
+*B8-C03-0058 · Foreign invasions · Hard · ADRE-III-P4, APSI, SSC*
+
+**59.** In early Buddhist texts, a *gahapati* was:\
+প্ৰাৰম্ভিক বৌদ্ধ গ্ৰন্থত *গহপতি* কোন আছিল?\
+(A) A Buddhist monk / এজন বৌদ্ধ ভিক্ষু\
+(B) A foreign merchant / এজন বিদেশী বেপাৰী\
+(C) The owner, master or head of a household / এটা পৰিয়ালৰ মালিক বা মুৰব্বী\
+(D) A royal spy / এজন ৰাজকীয় চোৰাংচোৱা\
+**Answer / উত্তৰ: (C) The owner, master or head of a household / এটা পৰিয়ালৰ মালিক বা মুৰব্বী**\
+Explanation: The term was also used for wealthy men of towns. [X1]\
+ব্যাখ্যা: চহৰৰ ধনী লোকসকলৰ বাবেও শব্দটো ব্যৱহাৰ হৈছিল।\
+*B8-C03-0059 · Society · Hard · ADRE-III-P4, APSI, SSC*
+
+**60.** Buddhist monks were known as:\
+বৌদ্ধ সন্ন্যাসীসকলক কি বোলা হৈছিল?\
+(A) Bhikkhus / ভিক্ষু\
+(B) Tirthankaras / তীৰ্থংকৰ\
+(C) Purohitas / পুৰোহিত\
+(D) Shramanas only of Jainism / কেৱল জৈন শ্ৰমণ\
+**Answer / উত্তৰ: (A) Bhikkhus / ভিক্ষু**\
+Explanation: The word means "beggar", as monks lived on alms. [X1]\
+ব্যাখ্যা: শব্দটোৰ অৰ্থ "ভিক্ষাৰী", কিয়নো ভিক্ষুসকলে ভিক্ষাৰে জীৱন নিৰ্বাহ কৰিছিল।\
+*B8-C03-0060 · Buddhism · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
 ## 3.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -625,5 +793,6 @@ Explanation: Mahavira was born near Vaishali, and the Buddha visited and preache
 | M4 | R.S. Sharma, *India's Ancient Past* (OUP) / old NCERT *Ancient India* (Class XI) | **Book check pending** (dynasty, council and tirthankara details) |
 | M5 | UNESCO World Heritage List: "Lumbini, the Birthplace of the Lord Buddha"; "Mahabodhi Temple Complex at Bodh Gaya" | Check online before print |
 
-All 45 questions are **\[Practice\]**. They stay at status Fact-checked (not Verified) until the book checks above are done.\
+| X1 | NCERT *Our Pasts* I (Class 6) and *Themes in Indian History* Part I (Class 12), Themes 2 and 4; R.S. Sharma, *India's Ancient Past* | Checked December 2026 |
+All 60 questions are **\[Practice\]**. They stay at status Fact-checked (not Verified) until the book checks above are done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। ওপৰৰ উৎসৰ সৈতে মিলাই চোৱা নোহোৱালৈকে প্ৰশ্নবোৰ "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

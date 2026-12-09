@@ -1,185 +1,185 @@
 # Test Paper 4 / আৰ্হি প্ৰশ্নকাকত ৪
 
-**Coverage:** Quarter 4 — September to November 2026 (Chapters 10–12) · **Time:** 30 minutes · **Total marks:** 25\
-**পাঠ্যক্ৰম:** চতুৰ্থ ত্ৰৈমাসিক — ছেপ্তেম্বৰৰ পৰা নৱেম্বৰ ২০২৬ (অধ্যায় ১০–১২) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
+**Coverage:** Half-year 1 — December 2025 to May 2026 (Chapters 1–6) · **Time:** 30 minutes · **Total marks:** 25\
+**পাঠ্যক্ৰম:** প্ৰথম ছমাহ — ডিচেম্বৰ ২০২৫ৰ পৰা মে' ২০২৬লৈ (অধ্যায় ১–৬) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
 
 **Instructions:** Each question carries 1 mark. Choose the one correct option. For ADRE-style practice, deduct 0.25 mark for each wrong answer. The answer key is at the end.\
 **নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ মূল্য ১ নম্বৰ। এটা শুদ্ধ বিকল্প বাছি উলিওৱা। ADRE ধৰণৰ অনুশীলনৰ বাবে প্ৰতিটো ভুল উত্তৰৰ বাবে ০.২৫ নম্বৰ কাটি লওক। উত্তৰমালা শেষত দিয়া আছে।
 
-**1.** In October 2026, which became India's first 100% organic Union Territory?\
-অক্টোবৰ ২০২৬ত কোনখন ভাৰতৰ প্ৰথম ১০০% জৈৱিক কেন্দ্ৰীয় শাসিত অঞ্চল হয়?\
-(A) Lakshadweep / লাক্ষাদ্বীপ\
-(B) Puducherry / পুডুচেৰী\
-(C) Andaman and Nicobar Islands / আন্দামান আৰু নিকোবৰ দ্বীপপুঞ্জ\
-(D) Ladakh / লাডাখ
+**1.** On 20 December 2025, the Prime Minister inaugurated the new terminal building of which airport?\
+২০ ডিচেম্বৰ ২০২৫ত প্ৰধানমন্ত্ৰীয়ে কোনখন বিমানবন্দৰৰ নতুন টাৰ্মিনেল ভৱন উদ্বোধন কৰিছিল?\
+(A) Dibrugarh Airport, Mohanbari / ডিব্ৰুগড় বিমানবন্দৰ, মোহনবাৰী\
+(B) Lokapriya Gopinath Bardoloi International Airport, Guwahati / লোকপ্ৰিয় গোপীনাথ বৰদলৈ আন্তৰ্জাতিক বিমানবন্দৰ, গুৱাহাটী\
+(C) Jorhat Airport, Rowriah / যোৰহাট বিমানবন্দৰ, ৰৌৰিয়া\
+(D) Silchar Airport, Kumbhirgram / শিলচৰ বিমানবন্দৰ, কুম্ভীৰগ্ৰাম
 
-**2.** Who presented the Swachh Survekshan Awards 2025–26 on 11 November 2026?\
-১১ নৱেম্বৰ ২০২৬ত Swachh Survekshan Awards 2025–26 কোনে প্ৰদান কৰে?\
-(A) Prime Minister Narendra Modi / প্ৰধানমন্ত্ৰী নৰেন্দ্ৰ মোদী\
-(B) President Droupadi Murmu / ৰাষ্ট্ৰপতি দ্ৰৌপদী মুৰ্মু\
-(C) Vice-President C.P. Radhakrishnan / উপ-ৰাষ্ট্ৰপতি চি. পি. ৰাধাকৃষ্ণন\
-(D) Chief Justice Surya Kant / মুখ্য ন্যায়াধীশ সূৰ্য কান্ত
+**2.** Who presented Assam's interim budget for 2026–27?\
+অসমৰ ২০২৬–২৭ বৰ্ষৰ অন্তৰ্বৰ্তী বাজেট কোনে দাখিল কৰিছিল?\
+(A) Ajanta Neog / অজন্তা নেওগ\
+(B) Himanta Biswa Sarma / হিমন্ত বিশ্ব শৰ্মা\
+(C) Chandra Mohan Patowary / চন্দ্ৰমোহন পাটোৱাৰী\
+(D) Keshab Mahanta / কেশৱ মহন্ত
 
-**3.** Janjatiya Gaurav Diwas, observed on 15 November, marks the birth anniversary of:\
-১৫ নৱেম্বৰত পালন কৰা জনজাতীয় গৌৰৱ দিৱস কাৰ জন্মজয়ন্তী?\
-(A) Birsa Munda / বিৰছা মুণ্ডা\
-(B) Tirot Sing / তিৰোত সিং\
-(C) Rani Gaidinliu / ৰাণী গাইডিনলিউ\
-(D) Alluri Sitarama Raju / আল্লুৰী সীতাৰাম ৰাজু
+**3.** Which country topped the medal table at the Milan–Cortina 2026 Winter Olympics?\
+মিলান–কৰ্টিনা ২০২৬ শীতকালীন অলিম্পিকত কোনখন দেশ পদক তালিকাৰ শীৰ্ষত আছিল?\
+(A) United States / আমেৰিকা যুক্তৰাষ্ট্ৰ\
+(B) Italy / ইটালী\
+(C) Germany / জাৰ্মানী\
+(D) Norway / নৰৱে
 
-**4.** In September 2026, which historic group of monuments in Assam was added to India's UNESCO Tentative List?\
-ছেপ্তেম্বৰ ২০২৬ত অসমৰ কোন ঐতিহাসিক স্মাৰকৰ গোট ইউনেস্ক'ৰ সম্ভাৱ্য তালিকাত (Tentative List) অন্তৰ্ভুক্ত হয়?\
-(A) Moidams of Charaideo / চৰাইদেউৰ মৈদাম\
-(B) Madan Kamdev temples / মদন কামদেৱৰ মন্দিৰ\
-(C) Rangpur–Sivasagar Historic Ensemble / ৰংপুৰ–শিৱসাগৰ ঐতিহাসিক সমষ্টি\
-(D) Hajo temple complex / হাজোৰ মন্দিৰ চৌহদ
+**4.** On 15 March 2026, the Election Commission announced that Assam's Assembly election would be held:\
+১৫ মাৰ্চ ২০২৬ত নিৰ্বাচন আয়োগে অসমৰ বিধানসভা নিৰ্বাচন কেনেকৈ অনুষ্ঠিত হ'ব বুলি ঘোষণা কৰে?\
+(A) In two phases on 9 and 23 April 2026 / ৯ আৰু ২৩ এপ্ৰিল ২০২৬ত দুটা পৰ্যায়ত\
+(B) In three phases in March 2026 / মাৰ্চ ২০২৬ত তিনিটা পৰ্যায়ত\
+(C) In a single phase on 9 April 2026 / ৯ এপ্ৰিল ২০২৬ত এক পৰ্যায়ত\
+(D) In a single phase on 29 April 2026 / ২৯ এপ্ৰিল ২০২৬ত এক পৰ্যায়ত
 
-**5.** Khel Maharan 3.0, approved by the Assam Cabinet in September 2026, is also called:\
-ছেপ্তেম্বৰ ২০২৬ত অসম কেবিনেটে অনুমোদন জনোৱা খেল মহাৰণ ৩.০ক আন কি নামেৰে জনা যায়?\
-(A) Yuva Utsav / যুৱ উৎসৱ\
-(B) Sishu Krida Samaroh / শিশু ক্ৰীড়া সমাৰোহ\
-(C) Asom Darshan / অসম দৰ্শন\
-(D) Gunotsav / গুণোৎসৱ
+**5.** At the 23rd India–Russia Annual Summit in December 2025, both sides set a bilateral trade target of:\
+ডিচেম্বৰ ২০২৫ৰ ২৩তম ভাৰত–ৰাছিয়া বাৰ্ষিক সন্মিলনত দুয়ো দেশে কি বাণিজ্যিক লক্ষ্য নিৰ্ধাৰণ কৰে?\
+(A) USD 50 billion by 2028 / ২০২৮ৰ ভিতৰত ৫০ বিলিয়ন ডলাৰ\
+(B) USD 200 billion by 2035 / ২০৩৫ৰ ভিতৰত ২০০ বিলিয়ন ডলাৰ\
+(C) USD 100 billion by 2030 / ২০৩০ৰ ভিতৰত ১০০ বিলিয়ন ডলাৰ\
+(D) USD 30 billion by 2027 / ২০২৭ৰ ভিতৰত ৩০ বিলিয়ন ডলাৰ
 
-**6.** In September 2026, the EPFO wage ceiling was raised from ₹15,000 to:\
-ছেপ্তেম্বৰ ২০২৬ত EPFO-ৰ দৰমহাৰ ঊৰ্ধ্বসীমা ₹১৫,০০০ৰ পৰা কিমানলৈ বৃদ্ধি কৰা হয়?\
-(A) ₹21,000 a month / মাহে ₹২১,০০০\
-(B) ₹30,000 a month / মাহে ₹৩০,০০০\
-(C) ₹25,000 a month / মাহে ₹২৫,০০০\
-(D) ₹18,000 a month / মাহে ₹১৮,০০০
+**6.** The SHANTI Bill, 2025, approved by the Union Cabinet in December 2025, relates to:\
+ডিচেম্বৰ ২০২৫ত কেন্দ্ৰীয় কেবিনেটে অনুমোদন জনোৱা শান্তি (SHANTI) বিধেয়ক, ২০২৫ কিহৰ সৈতে জড়িত?\
+(A) Wildlife protection / বন্যপ্ৰাণী সুৰক্ষা\
+(B) Higher education / উচ্চ শিক্ষা\
+(C) Atomic energy, targeting 100 GW of nuclear power by 2047 / পাৰমাণৱিক শক্তি, ২০৪৭ চনৰ ভিতৰত ১০০ গিগাৱাট পাৰমাণৱিক বিদ্যুতৰ লক্ষ্য\
+(D) Inland waterways / অন্তৰ্দেশীয় জলপথ
 
-**7.** India's foreign exchange reserves reached a record in September 2026 of about:\
-ছেপ্তেম্বৰ ২০২৬ত ভাৰতৰ বৈদেশিক মুদ্ৰা ভঁড়াল প্ৰায় কিমানৰ ৰেকৰ্ডত উপনীত হয়?\
-(A) USD 785.7 billion / ৭৮৫.৭ বিলিয়ন ডলাৰ\
-(B) USD 500 billion / ৫০০ বিলিয়ন ডলাৰ\
-(C) USD 1 trillion / ১ ট্ৰিলিয়ন ডলাৰ\
-(D) USD 640 billion / ৬৪০ বিলিয়ন ডলাৰ
+**7.** The National Textiles Ministers' Conference 2026, held on 8–9 January 2026, took place in:\
+৮–৯ জানুৱাৰী ২০২৬ত অনুষ্ঠিত ৰাষ্ট্ৰীয় বস্ত্ৰমন্ত্ৰী সন্মিলন ২০২৬ ক'ত হৈছিল?\
+(A) Varanasi / বাৰাণসী\
+(B) Surat / সুৰাট\
+(C) Coimbatore / কোয়েম্বাটোৰ\
+(D) Guwahati / গুৱাহাটী
 
-**8.** When Project Cheetah completed four years on 17 September 2026, India's cheetah population was:\
-১৭ ছেপ্তেম্বৰ ২০২৬ত প্ৰজেক্ট চিতাৰ চাৰি বছৰ পূৰ্ণ হওঁতে ভাৰতত চিতাৰ সংখ্যা কিমান আছিল?\
-(A) 12 / ১২\
-(B) 52 / ৫২\
-(C) 100 / ১০০\
-(D) 20 / ২০
+**8.** "Sanjha Shakti", held on 8–9 January 2026, was the Indian Army's first:\
+৮-৯ জানুৱাৰী ২০২৬ত অনুষ্ঠিত "সাঞ্ঝা শক্তি" ভাৰতীয় সেনাৰ প্ৰথম কি আছিল?\
+(A) Joint exercise with Japan / জাপানৰ সৈতে যৌথ অনুশীলন\
+(B) Space exercise / মহাকাশ অনুশীলন\
+(C) Cyber-security hackathon / চাইবাৰ সুৰক্ষা হেকাথন\
+(D) Military–civil fusion exercise / সামৰিক-অসামৰিক সমন্বয় অনুশীলন
 
-**9.** In the Global Gender Gap Index 2026, India was ranked:\
-Global Gender Gap Index 2026-ত ভাৰতৰ স্থান কিমান?\
-(A) 101st / ১০১তম\
-(B) 87th / ৮৭তম\
-(C) 148th / ১৪৮তম\
-(D) 131st / ১৩১তম
+**9.** In February 2026, which port became India's first to begin installing an advanced anti-drone system?\
+ফেব্ৰুৱাৰী ২০২৬ত কোন বন্দৰ উন্নত ড্ৰ'ন-বিৰোধী ব্যৱস্থা স্থাপন আৰম্ভ কৰা ভাৰতৰ প্ৰথম বন্দৰ হৈছিল?\
+(A) Kolkata Port / কলকাতা বন্দৰ\
+(B) Paradip Port / পাৰাদ্বীপ বন্দৰ\
+(C) V.O. Chidambaranar Port, Thoothukudi / ভি.অ'. চিদম্বৰনাৰ বন্দৰ, থুথুকুডি\
+(D) Kandla Port / কাণ্ডলা বন্দৰ
 
-**10.** In October 2026, the Assam Cabinet approved what reservation for former Agniveers in specified constable-level posts?\
-অক্টোবৰ ২০২৬ত অসম কেবিনেটে নিৰ্দিষ্ট কনিষ্টবল পৰ্যায়ৰ পদত প্ৰাক্তন অগ্নিবীৰসকলৰ বাবে কিমান সংৰক্ষণ অনুমোদন কৰে?\
-(A) 3% / ৩%\
-(B) 12% / ১২%\
+**10.** On 21 February 2026, ISRO successfully tested which component for the Gaganyaan mission?\
+২১ ফেব্ৰুৱাৰী ২০২৬ত ইছৰোৱে গগনযান অভিযানৰ বাবে কোন অংশ সফলতাৰে পৰীক্ষা কৰিছিল?\
+(A) Cryogenic engine / ক্ৰায়'জেনিক ইঞ্জিন\
+(B) Drogue parachute / ড্ৰ'গ পেৰাচুট\
+(C) Moon lander / চন্দ্ৰ অৱতৰণকাৰী\
+(D) Solar panel / সৌৰ পেনেল
+
+**11.** Who was the Chief Election Commissioner who announced the 2026 Assembly poll schedule?\
+২০২৬ৰ বিধানসভা নিৰ্বাচনৰ সূচী ঘোষণা কৰা মুখ্য নিৰ্বাচন আয়ুক্ত কোন আছিল?\
+(A) Gyanesh Kumar / জ্ঞানেশ কুমাৰ\
+(B) Rajiv Kumar / ৰাজীৱ কুমাৰ\
+(C) Sushil Chandra / সুশীল চন্দ্ৰ\
+(D) Sukhbir Singh Sandhu / সুখবীৰ সিং সান্ধু
+
+**12.** According to SIPRI's arms transfer data for 2021–2025, released in March 2026, India was the world's:\
+মাৰ্চ ২০২৬ত প্ৰকাশিত SIPRI-ৰ ২০২১–২৫ৰ অস্ত্ৰ হস্তান্তৰৰ তথ্য অনুসৰি ভাৰত বিশ্বৰ কিমান নম্বৰ?\
+(A) Largest arms importer / বৃহত্তম অস্ত্ৰ আমদানিকাৰী\
+(B) Largest arms exporter / বৃহত্তম অস্ত্ৰ ৰপ্তানিকাৰী\
+(C) Second-largest arms importer / দ্বিতীয় বৃহত্তম অস্ত্ৰ আমদানিকাৰী\
+(D) Tenth-largest arms importer / দশম বৃহত্তম অস্ত্ৰ আমদানিকাৰী
+
+**13.** Which north-eastern state launched India's first State Innovation Mission under Atal Innovation Mission 2.0, around 28 February 2026?\
+প্ৰায় ২৮ ফেব্ৰুৱাৰী ২০২৬ত অটল ইন'ভেচন মিছন ২.০ৰ অধীনত ভাৰতৰ প্ৰথম ৰাজ্যিক উদ্ভাৱন মিছন কোন উত্তৰ-পূৰ্বাঞ্চলীয় ৰাজ্যই আৰম্ভ কৰিছিল?\
+(A) Assam / অসম\
+(B) Meghalaya / মেঘালয়\
+(C) Tripura / ত্ৰিপুৰা\
+(D) Sikkim / ছিকিম
+
+**14.** Which other state voted on the same day as Assam, 9 April 2026?\
+অসমৰ সৈতে একেদিনাই (৯ এপ্ৰিল ২০২৬) আন কোনখন ৰাজ্যত ভোটগ্ৰহণ হৈছিল?\
+(A) West Bengal / পশ্চিমবংগ\
+(B) Tamil Nadu / তামিলনাডু\
+(C) Bihar / বিহাৰ\
+(D) Kerala / কেৰালা
+
+**15.** Sanshodhak, delivered to the Navy on 30 March 2026 by GRSE Kolkata, is a:\
+৩০ মাৰ্চ ২০২৬ত জি.আৰ.এছ.ই. কলকাতাই নৌসেনাক হস্তান্তৰ কৰা সংশোধক কি?\
+(A) Destroyer / ডেষ্ট্ৰয়াৰ\
+(B) Survey vessel / জৰীপ জাহাজ\
+(C) Tanker / টেংকাৰ\
+(D) Submarine / ডুবজাহাজ
+
+**16.** In April 2026, the Cabinet Committee on Economic Affairs approved the Kalai-II Hydro Electric Project in:\
+এপ্ৰিল ২০২৬ত অৰ্থনৈতিক পৰিক্ৰমা সম্পৰ্কীয় কেবিনেট সমিতিয়ে কালাই-২ জলবিদ্যুৎ প্ৰকল্প ক'ত অনুমোদন কৰিছিল?\
+(A) Sikkim / ছিকিম\
+(B) Arunachal Pradesh / অৰুণাচল প্ৰদেশ\
+(C) Uttarakhand / উত্তৰাখণ্ড\
+(D) Himachal Pradesh / হিমাচল প্ৰদেশ
+
+**17.** Which two wetlands were added to India's Ramsar list in December 2025?\
+ডিচেম্বৰ ২০২৫ত কোন দুটা জলাভূমি ভাৰতৰ ৰামচাৰ তালিকাত যোগ কৰা হৈছিল?\
+(A) Deepor Beel and Son Beel (Assam) / দীপৰ বিল আৰু শোণ বিল (অসম)\
+(B) Chilika and Loktak / চিল্কা আৰু লোকটাক\
+(C) Wular and Dal (Jammu & Kashmir) / উলাৰ আৰু ডাল (জম্মু-কাশ্মীৰ)\
+(D) Siliserh Lake (Rajasthan) and Kopra Jalashay (Chhattisgarh) / চিলিচেৰ হ্ৰদ (ৰাজস্থান) আৰু কোপ্ৰা জলাশয় (ছত্তীছগড়)
+
+**18.** During India–UAE talks in January 2026, ADNOC Gas agreed to supply LNG to which Indian company for 10 years?\
+জানুৱাৰী ২০২৬ত ভাৰত-সংযুক্ত আৰব আমিৰশ্বাহীৰ আলোচনাৰ সময়ত এ.ডি.এন.অ'.চি. গেছে ১০ বছৰৰ বাবে কোন ভাৰতীয় কোম্পানীক এল.এন.জি. যোগান ধৰিবলৈ সন্মত হৈছিল?\
+(A) ONGC / অ'.এন.জি.চি.\
+(B) Oil India / অইল ইণ্ডিয়া\
+(C) Reliance / ৰিলায়েন্স\
+(D) HPCL / এইচ.পি.চি.এল.
+
+**19.** In the ICJS 2.0 implementation rankings reported in early 2026, which state ranked first?\
+২০২৬ চনৰ আৰম্ভণিতে প্ৰকাশিত আই.চি.জে.এছ. ২.০ ৰূপায়ণৰ ক্ৰমাংকনত কোন ৰাজ্য প্ৰথম স্থানত আছিল?\
+(A) Assam / অসম\
+(B) Kerala / কেৰেলা\
+(C) Uttarakhand / উত্তৰাখণ্ড\
+(D) Delhi / দিল্লী
+
+**20.** On 20 March 2026, the rupee hit a record low against the US dollar of about:\
+২০ মাৰ্চ ২০২৬ত আমেৰিকান ডলাৰৰ বিপৰীতে টকাই প্ৰায় কিমানৰ অভিলেখ নিম্ন স্তৰ স্পৰ্শ কৰিছিল?\
+(A) ₹83.50 / ₹৮৩.৫০\
+(B) ₹93.72 / ₹৯৩.৭২\
+(C) ₹90.00 / ₹৯০.০০\
+(D) ₹99.10 / ₹৯৯.১০
+
+**21.** In April 2026, India was reported to have issued the most internationally recognised certificates of compliance globally under which biodiversity agreement?\
+এপ্ৰিল ২০২৬ত ভাৰতে কোন জৈৱবৈচিত্ৰ্য চুক্তিৰ অধীনত বিশ্বতে আটাইতকৈ বেছি আন্তঃৰাষ্ট্ৰীয়ভাৱে স্বীকৃত অনুপালন প্ৰমাণপত্ৰ প্ৰদান কৰা বুলি জনোৱা হৈছিল?\
+(A) Kyoto Protocol / কিয়োটো প্ৰট'কল\
+(B) Montreal Protocol / মন্ট্ৰিয়েল প্ৰট'কল\
+(C) Cartagena Protocol / কাৰ্টাজেনা প্ৰট'কল\
+(D) Nagoya Protocol / নাগোয়া প্ৰট'কল
+
+**22.** In May 2026, the basic customs duty on gold and silver was raised from 5% to:\
+মে' ২০২৬ত সোণ আৰু ৰূপৰ মূল সীমা শুল্ক ৫%ৰ পৰা কিমানলৈ বৃদ্ধি কৰা হয়?\
+(A) 7.5% / ৭.৫%\
+(B) 15% / ১৫%\
 (C) 20% / ২০%\
-(D) 33% / ৩৩%
+(D) 10% / ১০%
 
-**11.** Operation Trident 2026, launched on 23 October 2026, targets:\
-২৩ অক্টোবৰ ২০২৬ত আৰম্ভ কৰা Operation Trident 2026-ৰ লক্ষ্য কি?\
-(A) Drug-trafficking networks in Northeast India / উত্তৰ-পূব ভাৰতৰ ড্ৰাগছ চোৰাংবেপাৰৰ নেটৱৰ্ক\
-(B) Illegal coal mining in Meghalaya / মেঘালয়ৰ অবৈধ কয়লা খনন\
-(C) Flood relief in Assam / অসমৰ বানপীড়িতলৈ সাহায্য\
-(D) Rhino poaching in Kaziranga / কাজিৰঙাৰ গঁড় চিকাৰ
+**23.** On 1 May 2026, the Home Ministry notified new Citizenship (Amendment) Rules, 2026, which overhauled the rules of:\
+১ মে' ২০২৬ত গৃহ মন্ত্ৰালয়ে জাননী দিয়া নতুন নাগৰিকত্ব (সংশোধনী) নিয়মাৱলী, ২০২৬এ কোন বছৰৰ নিয়মাৱলী সম্পূৰ্ণৰূপে সংশোধন কৰিছিল?\
+(A) 1955 / ১৯৫৫\
+(B) 2009 / ২০০৯\
+(C) 1987 / ১৯৮৭\
+(D) 2019 / ২০১৯
 
-**12.** On 8 October 2026, the RBI changed the repo rate to:\
-৮ অক্টোবৰ ২০২৬ত ৰিজাৰ্ভ বেংকে ৰেপ' হাৰ কিমানলৈ সলনি কৰে?\
-(A) 5.5% (a 25-bps increase) / ৫.৫% (২৫ বেছিছ পইণ্ট বৃদ্ধি)\
-(B) 5.0% (a 25-bps cut) / ৫.০% (২৫ বেছিছ পইণ্ট হ্ৰাস)\
-(C) 5.25% (no change) / ৫.২৫% (অপৰিৱৰ্তিত)\
-(D) 6.5% (a 125-bps increase) / ৬.৫% (১২৫ বেছিছ পইণ্ট বৃদ্ধি)
+**24.** Project Deepak of the BRO, which marked its 66th Raising Day on 4 May 2026, is headquartered at:\
+৪ মে' ২০২৬ত ৬৬তম প্ৰতিষ্ঠা দিৱস পালন কৰা বি.আৰ.অ'ৰ প্ৰজেক্ট দীপকৰ মুখ্য কাৰ্যালয় ক'ত?\
+(A) Shimla / চিমলা\
+(B) Leh / লে\
+(C) Tezpur / তেজপুৰ\
+(D) Gangtok / গেংটক
 
-**13.** India's first national snow leopard assessment, released in October 2026, counted:\
-অক্টোবৰ ২০২৬ত প্ৰকাশিত ভাৰতৰ প্ৰথম ৰাষ্ট্ৰীয় হিম নাহৰফুটুকী মূল্যায়নত কিমানটা গণনা কৰা হয়?\
-(A) 3,682 / ৩,৬৮২\
-(B) 150 / ১৫০\
-(C) 2,000 / ২,০০০\
-(D) 718 / ৭১৮
-
-**14.** On 31 October 2026, GSLV-F18 launched which satellite?\
-৩১ অক্টোবৰ ২০২৬ত GSLV-F18-এ কোনটো উপগ্ৰহ উৎক্ষেপণ কৰে?\
-(A) Chandrayaan-4 / চন্দ্ৰযান-৪\
-(B) NVS-03 navigation satellite / NVS-03 দিশনিৰ্ণয় উপগ্ৰহ\
-(C) NISAR\
-(D) Gaganyaan G1 / গগনযান G1
-
-**15.** The 2026 Nobel Prize in Physiology or Medicine recognised work on:\
-২০২৬ৰ চিকিৎসা বিজ্ঞানৰ নোবেল বঁটাই কি বিষয়ৰ গৱেষণাক স্বীকৃতি দিয়ে?\
-(A) Optogenetics / অপট'জেনেটিক্স\
-(B) mRNA vaccines / mRNA টীকা\
-(C) Gene editing with CRISPR / CRISPR জিন সম্পাদনা\
-(D) Insulin discovery / ইনচুলিন আৱিষ্কাৰ
-
-**16.** In November 2026, the Assam Cabinet cleared ₹200 crore for which health scheme?\
-নৱেম্বৰ ২০২৬ত অসম কেবিনেটে কোন স্বাস্থ্য আঁচনিৰ বাবে ₹২০০ কোটি অনুমোদন কৰে?\
-(A) Atal Amrit Abhiyan only / কেৱল অটল অমৃত অভিযান\
-(B) Sneha Sparsha / স্নেহ স্পৰ্শ\
-(C) Ayushman Asom / আয়ুষ্মান অসম\
-(D) Mission Basundhara / মিছন বসুন্ধৰা
-
-**17.** In November 2026, the Union Cabinet approved ₹14,500 crore of Viability Gap Funding for:\
-নৱেম্বৰ ২০২৬ত কেন্দ্ৰীয় কেবিনেটে কিহৰ বাবে ₹১৪,৫০০ কোটিৰ Viability Gap Funding অনুমোদন কৰে?\
-(A) High-speed rail / দ্ৰুতগামী ৰেল\
-(B) New airports / নতুন বিমানবন্দৰ\
-(C) Grid-scale battery energy storage / গ্ৰিড-পৰ্যায়ৰ বেটাৰী শক্তি সঞ্চয়\
-(D) Urban metro lines / নগৰীয়া মেট্ৰ' লাইন
-
-**18.** In the Climate Change Performance Index 2027, released at COP31 in November 2026, India was ranked:\
-নৱেম্বৰ ২০২৬ত COP31-ত প্ৰকাশিত Climate Change Performance Index 2027-ত ভাৰতৰ স্থান কিমান?\
-(A) 10th / ১০ম\
-(B) 4th / ৪ৰ্থ\
-(C) 28th / ২৮তম\
-(D) 68th / ৬৮তম
-
-**19.** COP31, the UN climate conference held in November 2026, took place in:\
-নৱেম্বৰ ২০২৬ত অনুষ্ঠিত ৰাষ্ট্ৰসংঘৰ জলবায়ু সন্মিলন COP31 ক'ত হৈছিল?\
-(A) Antalya, Türkiye / আন্টালিয়া, তুৰ্কী\
-(B) Belém, Brazil / বেলেম, ব্ৰাজিল\
-(C) Baku, Azerbaijan / বাকু, আজাৰবাইজান\
-(D) Adelaide, Australia / এডিলেইড, অষ্ট্ৰেলিয়া
-
-**20.** Khel Maharan 3.0 was set to begin on:\
-খেল মহাৰণ ৩.০ কেতিয়াৰ পৰা আৰম্ভ হোৱাৰ কথা আছিল?\
-(A) 1 November 2026 / ১ নৱেম্বৰ ২০২৬\
-(B) 15 August 2026 / ১৫ আগষ্ট ২০২৬\
-(C) 1 January 2027 / ১ জানুৱাৰী ২০২৭\
-(D) 2 October 2026 / ২ অক্টোবৰ ২০২৬
-
-**21.** India's real GDP growth for April–June 2026 (Q1 FY27), released in 2026, was:\
-এপ্ৰিল–জুন ২০২৬ (২০২৬–২৭ৰ প্ৰথম ত্ৰৈমাসিক)ত ভাৰতৰ প্ৰকৃত জিডিপি বৃদ্ধি কিমান আছিল?\
-(A) 5.4% / ৫.৪%\
-(B) 9.6% / ৯.৬%\
-(C) 6.1% / ৬.১%\
-(D) 7.8% / ৭.৮%
-
-**22.** In September 2026, the 81st UN General Assembly adopted by consensus a declaration on:\
-ছেপ্তেম্বৰ ২০২৬ত ৰাষ্ট্ৰসংঘৰ ৮১তম সাধাৰণ সভাই সৰ্বসন্মতিক্ৰমে কি বিষয়ত ঘোষণাপত্ৰ গ্ৰহণ কৰে?\
-(A) Artificial intelligence / কৃত্ৰিম বুদ্ধিমত্তা\
-(B) Nuclear disarmament / পাৰমাণৱিক নিৰস্ত্ৰীকৰণ\
-(C) Sea level rise / সাগৰৰ জলপৃষ্ঠ বৃদ্ধি\
-(D) Plastic pollution / প্লাষ্টিক প্ৰদূষণ
-
-**23.** The Nobel Prize in Chemistry 2026 was awarded to:\
-২০২৬ৰ ৰসায়ন বিজ্ঞানৰ নোবেল বঁটা কোনে লাভ কৰে?\
-(A) Karl Deisseroth, Peter Hegemann and Georg Nagel / কাৰ্ল ডাইছেৰথ, পিটাৰ হেগেমান আৰু গেঅৰ্গ নাগেল\
-(B) Robert E. Hall and Michael Woodford / ৰবাৰ্ট ই. হল আৰু মাইকেল উডফৰ্ড\
-(C) Francis Halzen / ফ্ৰান্সিছ হালজেন\
-(D) Henri Kagan and Kenso Soai / অঁৰি কাগান আৰু কেনছ' ছ'আই
-
-**24.** The Winter Session of the 16th Assam Legislative Assembly was announced to begin on:\
-ষোড়শ অসম বিধানসভাৰ শীতকালীন অধিৱেশন কেতিয়া আৰম্ভ হ'ব বুলি ঘোষণা কৰা হয়?\
-(A) 1 December 2026 / ১ ডিচেম্বৰ ২০২৬\
-(B) 26 January 2027 / ২৬ জানুৱাৰী ২০২৭\
-(C) 20 November 2026 / ২০ নৱেম্বৰ ২০২৬\
-(D) 14 December 2026 / ১৪ ডিচেম্বৰ ২০২৬
-
-**25.** In November 2026, who became Bulgaria's first elected woman President?\
-নৱেম্বৰ ২০২৬ত বুলগেৰিয়াৰ প্ৰথম নিৰ্বাচিত মহিলা ৰাষ্ট্ৰপতি কোন হয়?\
-(A) Rumen Radev / ৰুমেন ৰাদেভ\
-(B) Iliana Iotova / ইলিয়ানা ইয়টোভা\
-(C) Kristalina Georgieva / ক্ৰিষ্টালিনা জৰ্জিয়েভা\
-(D) Ursula von der Leyen / উৰ্ছুলা ভন ডেৰ লেয়েন
+**25.** According to *Women and Men in India 2025*, released on 1 May 2026, the mean age at marriage in India is about:\
+১ মে' ২০২৬ত প্ৰকাশিত *ভাৰতত মহিলা আৰু পুৰুষ ২০২৫* অনুসৰি ভাৰতত বিবাহৰ গড় বয়স প্ৰায় কিমান?\
+(A) 18.0 years / ১৮.০ বছৰ\
+(B) 21.0 years / ২১.০ বছৰ\
+(C) 29.5 years / ২৯.৫ বছৰ\
+(D) 24.3 years / ২৪.৩ বছৰ
 
 ---
 
@@ -187,19 +187,19 @@ Global Gender Gap Index 2026-ত ভাৰতৰ স্থান কিমান
 
 | Q | Answer / উত্তৰ | Question ID | Q | Answer / উত্তৰ | Question ID |
 | --- | --- | --- | --- | --- | --- |
-| 1 | D | B3-C11-0004 | 14 | B | B3-C11-0008 |
-| 2 | B | B3-C12-0004 | 15 | A | B3-C11-0010 |
-| 3 | A | B3-C12-0007 | 16 | C | B3-C12-0002 |
-| 4 | C | B3-C10-0001 | 17 | C | B3-C12-0006 |
-| 5 | B | B3-C10-0002 | 18 | C | B3-C12-0008 |
-| 6 | C | B3-C10-0004 | 19 | A | B3-C12-0009 |
-| 7 | A | B3-C10-0005 | 20 | A | B3-C10-0003 |
-| 8 | B | B3-C10-0006 | 21 | D | B3-C10-0007 |
-| 9 | D | B3-C10-0009 | 22 | C | B3-C10-0010 |
-| 10 | B | B3-C11-0001 | 23 | D | B3-C11-0009 |
-| 11 | A | B3-C11-0002 | 24 | D | B3-C12-0003 |
-| 12 | A | B3-C11-0003 | 25 | B | B3-C12-0010 |
-| 13 | D | B3-C11-0005 |  |  |  |
+| 1 | B | B3-C01-0001 | 14 | D | B3-C05-0003 |
+| 2 | A | B3-C03-0005 | 15 | B | B3-C05-0013 |
+| 3 | D | B3-C03-0011 | 16 | B | B3-C05-0017 |
+| 4 | C | B3-C04-0001 | 17 | D | B3-C01-0025 |
+| 5 | C | B3-C01-0008 | 18 | D | B3-C02-0021 |
+| 6 | C | B3-C01-0023 | 19 | C | B3-C02-0025 |
+| 7 | D | B3-C02-0003 | 20 | B | B3-C04-0021 |
+| 8 | D | B3-C02-0015 | 21 | D | B3-C05-0025 |
+| 9 | C | B3-C03-0016 | 22 | D | B3-C06-0003 |
+| 10 | B | B3-C03-0027 | 23 | B | B3-C06-0011 |
+| 11 | A | B3-C04-0002 | 24 | A | B3-C06-0013 |
+| 12 | C | B3-C04-0008 | 25 | D | B3-C06-0024 |
+| 13 | C | B3-C04-0013 |  |  |  |
 
 Every question in this paper is from the chapter question banks; its explanation is under the same ID there.\
 এই প্ৰশ্নকাকতৰ প্ৰতিটো প্ৰশ্ন অধ্যায়ৰ প্ৰশ্নৰ ভঁৰালৰ পৰা লোৱা হৈছে; ইয়াৰ ব্যাখ্যা তাত একে ID ৰ তলত পোৱা যাব।

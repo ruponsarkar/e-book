@@ -26,8 +26,8 @@
 
 ## 26.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 23 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২৩টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 38 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৩৮টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Sectors and national income / খণ্ড আৰু ৰাষ্ট্ৰীয় আয়
 
@@ -311,6 +311,174 @@ Explanation: Most developed economies moved from farming to industry and then to
 ব্যাখ্যা: বেছিভাগ উন্নত অৰ্থনীতি কৃষিৰ পৰা উদ্যোগলৈ আৰু তাৰ পিছত সেৱালৈ আগবাঢ়িছে।\
 *B8-C26-0023 · Sectors · Easy · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### E. More practice / অধিক অনুশীলন
+
+**24.** Making cloth from cotton is an activity of the:\
+কপাহৰ পৰা কাপোৰ তৈয়াৰ কৰাটো কোন খণ্ডৰ কাম?\
+(A) Primary sector / প্ৰাথমিক খণ্ড\
+(B) Tertiary sector / তৃতীয় খণ্ড\
+(C) Secondary sector / গৌণ খণ্ড\
+(D) Quaternary sector only / কেৱল চতুৰ্থ খণ্ড\
+**Answer / উত্তৰ: (C) Secondary sector / গৌণ খণ্ড**\
+Explanation: The secondary sector turns natural products into other forms through manufacturing. [X1]\
+ব্যাখ্যা: গৌণ খণ্ডই উৎপাদনৰ জৰিয়তে প্ৰাকৃতিক সামগ্ৰীক আন ৰূপলৈ পৰিৱৰ্তন কৰে।\
+*B8-C26-0024 · Sectors · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** When people with degrees cannot find jobs suited to their education, it is called:\
+ডিগ্ৰীধাৰী লোকে নিজৰ শিক্ষাৰ উপযোগী চাকৰি নাপালে তাক কি বোলা হয়?\
+(A) Seasonal unemployment / ঋতুভিত্তিক নিবনুৱা\
+(B) Disguised unemployment / ছদ্মবেশী নিবনুৱা\
+(C) Frictional unemployment / ঘৰ্ষণজনিত নিবনুৱা\
+(D) Educated unemployment / শিক্ষিত নিবনুৱা\
+**Answer / উত্তৰ: (D) Educated unemployment / শিক্ষিত নিবনুৱা**\
+Explanation: It is common in many Indian towns and cities. [X1]\
+ব্যাখ্যা: ভাৰতৰ বহু চহৰ-নগৰত ই সাধাৰণ।\
+*B8-C26-0025 · Unemployment · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**26.** India's Wholesale Price Index (WPI) is compiled by the:\
+ভাৰতৰ পাইকাৰী মূল্য সূচকাংক (ডব্লিউ.পি.আই.) কোনে প্ৰস্তুত কৰে?\
+(A) Reserve Bank of India / ভাৰতীয় ৰিজাৰ্ভ বেংক\
+(B) NITI Aayog / নীতি আয়োগ\
+(C) Election Commission / নিৰ্বাচন আয়োগ\
+(D) Office of the Economic Adviser, DPIIT (Ministry of Commerce and Industry) / অৰ্থনৈতিক উপদেষ্টাৰ কাৰ্যালয়, ডি.পি.আই.আই.টি. (বাণিজ্য আৰু উদ্যোগ মন্ত্ৰালয়)\
+**Answer / উত্তৰ: (D) Office of the Economic Adviser, DPIIT (Ministry of Commerce and Industry) / অৰ্থনৈতিক উপদেষ্টাৰ কাৰ্যালয়, ডি.পি.আই.আই.টি. (বাণিজ্য আৰু উদ্যোগ মন্ত্ৰালয়)**\
+Explanation: WPI tracks prices at the wholesale level, unlike the consumer index. [X1]\
+ব্যাখ্যা: উপভোক্তা সূচকাংকৰ বিপৰীতে ডব্লিউ.পি.আই.য়ে পাইকাৰী পৰ্যায়ৰ মূল্য অনুসৰণ কৰে।\
+*B8-C26-0026 · Inflation · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**27.** A sustained fall in the general price level is called:\
+সাধাৰণ মূল্যস্তৰৰ এক নিৰন্তৰ হ্ৰাসক কি বোলা হয়?\
+(A) Inflation / মুদ্ৰাস্ফীতি\
+(B) Deflation / মুদ্ৰাসংকোচন (ডিফ্লেচন)\
+(C) Stagflation / ষ্টেগফ্লেচন\
+(D) Devaluation / অৱমূল্যায়ন\
+**Answer / উত্তৰ: (B) Deflation / মুদ্ৰাসংকোচন (ডিফ্লেচন)**\
+Explanation: Devaluation is an official lowering of a currency's exchange value. [X1]\
+ব্যাখ্যা: অৱমূল্যায়ন হ'ল মুদ্ৰাৰ বিনিময় মূল্যৰ চৰকাৰী হ্ৰাস।\
+*B8-C26-0027 · Inflation · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** High inflation combined with slow growth and high unemployment is called:\
+উচ্চ মুদ্ৰাস্ফীতিৰ লগতে লেহেমীয়া বৃদ্ধি আৰু উচ্চ নিবনুৱাক কি বোলা হয়?\
+(A) Deflation / ডিফ্লেচন\
+(B) Stagflation / ষ্টেগফ্লেচন\
+(C) Disinflation / ডিছইনফ্লেচন\
+(D) Boom / উত্থান\
+**Answer / উত্তৰ: (B) Stagflation / ষ্টেগফ্লেচন**\
+Explanation: The word combines "stagnation" and "inflation". [X1]\
+ব্যাখ্যা: শব্দটো "স্থবিৰতা" আৰু "মুদ্ৰাস্ফীতি"ৰ সংমিশ্ৰণ।\
+*B8-C26-0028 · Inflation · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**29.** The value of the next best alternative given up when making a choice is called:\
+এটা বাছনি কৰোঁতে এৰি দিয়া পৰৱৰ্তী শ্ৰেষ্ঠ বিকল্পৰ মূল্যক কি বোলা হয়?\
+(A) Fixed cost / স্থিৰ ব্যয়\
+(B) Marginal revenue / প্ৰান্তীয় ৰাজহ\
+(C) Opportunity cost / সুযোগ ব্যয়\
+(D) Sunk cost / নিমজ্জিত ব্যয়\
+**Answer / উত্তৰ: (C) Opportunity cost / সুযোগ ব্যয়**\
+Explanation: It reflects the basic problem of scarcity. [X1]\
+ব্যাখ্যা: ই অভাৱৰ মৌলিক সমস্যা প্ৰতিফলিত কৰে।\
+*B8-C26-0029 · Basic concepts · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**30.** The Gini coefficient is used to measure:\
+গিনি সহগ কি জুখিবলৈ ব্যৱহাৰ কৰা হয়?\
+(A) Inequality of income or wealth / আয় বা সম্পদৰ অসমতা\
+(B) Inflation / মুদ্ৰাস্ফীতি\
+(C) Population growth / জনসংখ্যা বৃদ্ধি\
+(D) Literacy / সাক্ষৰতা\
+**Answer / উত্তৰ: (A) Inequality of income or wealth / আয় বা সম্পদৰ অসমতা**\
+Explanation: A value of 0 means perfect equality; 1 means maximum inequality. [X1]\
+ব্যাখ্যা: ০ মানে সম্পূৰ্ণ সমতা; ১ মানে সৰ্বাধিক অসমতা।\
+*B8-C26-0030 · Development · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**31.** According to the law of supply, other things being equal, when the price of a good rises, its supply:\
+যোগানৰ সূত্ৰ অনুসৰি, আন কথা একে থাকিলে, এটা সামগ্ৰীৰ দাম বাঢ়িলে ইয়াৰ যোগান:\
+(A) Rises / বাঢ়ে\
+(B) Falls / কমে\
+(C) Stays the same / একে থাকে\
+(D) Becomes zero / শূন্য হয়\
+**Answer / উত্তৰ: (A) Rises / বাঢ়ে**\
+Explanation: Higher prices make it more profitable to sell. [X1]\
+ব্যাখ্যা: উচ্চ দামত বিক্ৰী কৰাটো অধিক লাভজনক হয়।\
+*B8-C26-0031 · Basic concepts · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**32.** In a capitalist (market) economy, prices are mainly decided by:\
+পুঁজিবাদী (বজাৰ) অৰ্থনীতিত দাম মূলতঃ কিহৰ দ্বাৰা নিৰ্ধাৰিত হয়?\
+(A) A central planning authority / কেন্দ্ৰীয় পৰিকল্পনা কৰ্তৃপক্ষ\
+(B) Religious leaders / ধৰ্মীয় নেতা\
+(C) Village councils / গাঁও পৰিষদ\
+(D) Demand and supply in the market / বজাৰৰ চাহিদা আৰু যোগান\
+**Answer / উত্তৰ: (D) Demand and supply in the market / বজাৰৰ চাহিদা আৰু যোগান**\
+Explanation: In a socialist economy, a central authority plays the main role. [X1]\
+ব্যাখ্যা: সমাজবাদী অৰ্থনীতিত কেন্দ্ৰীয় কৰ্তৃপক্ষই মুখ্য ভূমিকা লয়।\
+*B8-C26-0032 · Economic systems · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**33.** Investment in education, training and health that raises productivity creates:\
+উৎপাদনশীলতা বৃদ্ধি কৰা শিক্ষা, প্ৰশিক্ষণ আৰু স্বাস্থ্যত কৰা বিনিয়োগে কি সৃষ্টি কৰে?\
+(A) Human capital / মানৱ মূলধন\
+(B) Physical capital / ভৌতিক মূলধন\
+(C) Working capital / কাৰ্যকৰী মূলধন\
+(D) Foreign capital / বিদেশী মূলধন\
+**Answer / উত্তৰ: (A) Human capital / মানৱ মূলধন**\
+Explanation: Physical capital includes machines and buildings. [X1]\
+ব্যাখ্যা: ভৌতিক মূলধনত যন্ত্ৰ আৰু অট্টালিকা অন্তৰ্ভুক্ত।\
+*B8-C26-0033 · Human resources · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**34.** The economic advantage of having a large share of working-age people in the population is called the:\
+জনসংখ্যাত কৰ্মক্ষম বয়সৰ লোকৰ অংশ বেছি থকাৰ অৰ্থনৈতিক সুবিধাক কি বোলা হয়?\
+(A) Population explosion / জনবিস্ফোৰণ\
+(B) Dependency ratio / নিৰ্ভৰশীলতাৰ অনুপাত\
+(C) Brain drain / মেধা নিষ্কাষণ\
+(D) Demographic dividend / জনসাংখ্যিক লাভাংশ\
+**Answer / উত্তৰ: (D) Demographic dividend / জনসাংখ্যিক লাভাংশ**\
+Explanation: It helps only if the workers are healthy, skilled and employed. [X1]\
+ব্যাখ্যা: কৰ্মীসকল সুস্থ, দক্ষ আৰু নিয়োজিত হ'লেহে ই সহায় কৰে।\
+*B8-C26-0034 · Human resources · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**35.** Comparing incomes across countries by adjusting for differences in price levels uses:\
+দেশসমূহৰ মাজত মূল্যস্তৰৰ পাৰ্থক্য সমন্বয় কৰি আয় তুলনা কৰিবলৈ কি ব্যৱহাৰ কৰা হয়?\
+(A) Fixed exchange rates / স্থিৰ বিনিময় হাৰ\
+(B) Purchasing power parity (PPP) / ক্ৰয়ক্ষমতা সমতা (পি.পি.পি.)\
+(C) The Gini coefficient / গিনি সহগ\
+(D) The repo rate / ৰেপ' হাৰ\
+**Answer / উত্তৰ: (B) Purchasing power parity (PPP) / ক্ৰয়ক্ষমতা সমতা (পি.পি.পি.)**\
+Explanation: By PPP, India's economy ranks higher than by market exchange rates. [X1]\
+ব্যাখ্যা: পি.পি.পি. অনুসৰি ভাৰতৰ অৰ্থনীতিৰ স্থান বজাৰ বিনিময় হাৰতকৈ ওপৰত।\
+*B8-C26-0035 · National income · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**36.** An economy is commonly said to be in recession when its GDP:\
+এটা অৰ্থনীতিক সাধাৰণতে কেতিয়া মন্দাত থকা বুলি কোৱা হয়?\
+(A) Falls for two consecutive quarters / ক্ৰমান্বয়ে দুটা ত্ৰৈমাসিকত জি.ডি.পি. হ্ৰাস পালে\
+(B) Grows above 10% / ১০%তকৈ অধিক বৃদ্ধি পালে\
+(C) Stays exactly the same for a month / এমাহ ঠিক একে থাকিলে\
+(D) Is published late / পলমকৈ প্ৰকাশ হ'লে\
+**Answer / উত্তৰ: (A) Falls for two consecutive quarters / ক্ৰমান্বয়ে দুটা ত্ৰৈমাসিকত জি.ডি.পি. হ্ৰাস পালে**\
+Explanation: This is a common rule of thumb, not a formal legal definition. [X1]\
+ব্যাখ্যা: ই এক সাধাৰণ নিয়ম, আনুষ্ঠানিক আইনী সংজ্ঞা নহয়।\
+*B8-C26-0036 · National income · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**37.** Jobs with regular salaries, fixed hours and benefits such as paid leave belong to the:\
+নিয়মীয়া দৰমহা, নিৰ্দিষ্ট সময় আৰু দৰমহাসহ ছুটীৰ দৰে সুবিধা থকা চাকৰি কোন খণ্ডৰ?\
+(A) Unorganised sector / অসংগঠিত খণ্ড\
+(B) Primary sector only / কেৱল প্ৰাথমিক খণ্ড\
+(C) Organised sector / সংগঠিত খণ্ড\
+(D) Informal household sector / অনানুষ্ঠানিক গৃহস্থালি খণ্ড\
+**Answer / উত্তৰ: (C) Organised sector / সংগঠিত খণ্ড**\
+Explanation: Most Indian workers are in the unorganised sector. [X1]\
+ব্যাখ্যা: বেছিভাগ ভাৰতীয় শ্ৰমিক অসংগঠিত খণ্ডত আছে।\
+*B8-C26-0037 · Sectors · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**38.** Small groups of poor people, mostly women, who pool savings and lend to members are called:\
+সঞ্চয় একত্ৰিত কৰি সদস্যক ঋণ দিয়া দৰিদ্ৰ লোক, বিশেষকৈ মহিলাৰ সৰু গোটক কি বোলা হয়?\
+(A) Self-help groups (SHGs) / আত্মসহায়ক গোট (এছ.এইচ.জি.)\
+(B) Joint-stock companies / যৌথ মূলধনী কোম্পানী\
+(C) Trade unions / শ্ৰমিক সংগঠন\
+(D) Chambers of commerce / বাণিজ্য সংঘ\
+**Answer / উত্তৰ: (A) Self-help groups (SHGs) / আত্মসহায়ক গোট (এছ.এইচ.জি.)**\
+Explanation: SHGs often link with banks to get larger loans. [X1]\
+ব্যাখ্যা: ডাঙৰ ঋণ পাবলৈ আত্মসহায়ক গোটে প্ৰায়ে বেংকৰ সৈতে সংযোগ কৰে।\
+*B8-C26-0038 · Credit · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
 ## 26.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -322,5 +490,6 @@ Explanation: Most developed economies moved from farming to industry and then to
 | B5 | NCERT, *Understanding Economic Development* (Class X), chapter "Money and Credit" | Standard textbook facts; page check before print |
 | B6 | NCERT, *Introductory Microeconomics* (Class XII) | Standard textbook facts; page check before print |
 
-All 23 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | NCERT *Economics* (Class 9), *Understanding Economic Development* (Class 10) and *Introductory Macroeconomics* (Class 12); Office of the Economic Adviser, DPIIT (WPI) | Checked December 2026 |
+All 38 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

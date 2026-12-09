@@ -18,8 +18,8 @@
 
 ## 19.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and the rule it tests follow each question. All 18 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সংশ্লিষ্ট নিয়ম দিয়া হৈছে। আটাইকেইটা (১৮টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন। প্ৰশ্ন আৰু বিকল্প পৰীক্ষাৰ দৰে ইংৰাজীত ৰখা হৈছে।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and the rule it tests follow each question. All 33 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সংশ্লিষ্ট নিয়ম দিয়া হৈছে। আটাইকেইটা (৩৩টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন। প্ৰশ্ন আৰু বিকল্প পৰীক্ষাৰ দৰে ইংৰাজীত ৰখা হৈছে।
 
 **1.** Choose the one word that can replace: **The life story of a person written by himself**\
 তলৰ বাক্যাংশটোৰ ঠাইত বহিব পৰা এটা শব্দ বাছি উলিওৱা:\
@@ -219,6 +219,174 @@ Explanation: Claustrophobia is fear of confined places; xenophobia is fear of fo
 ব্যাখ্যা: বন্ধ ঠাইৰ ভয়; xenophobia মানে বিদেশীৰ প্ৰতি ভয়।\
 *B11-C19-0018 · Fear · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**19.** Choose the one word that can replace: **The life story of a person written by someone else**\
+তলৰ বাক্যাংশটোৰ ঠাইত বহিব পৰা এটা শব্দ বাছি উলিওৱা:\
+(A) Autobiography\
+(B) Biography\
+(C) Memoir\
+(D) Diary\
+**Answer / উত্তৰ: (B) Biography**\
+Explanation: 'Biography' means an account of a person's life written by another.\
+ব্যাখ্যা: 'Biography' মানে আন কোনোবাই লিখা কোনো ব্যক্তিৰ জীৱনী।\
+*B11-C19-0019 · One-word substitution · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**20.** Choose the one word that can replace: **One who eats only plant food**\
+তলৰ বাক্যাংশটোৰ ঠাইত বহিব পৰা এটা শব্দ বাছি উলিওৱা:\
+(A) Vegetarian\
+(B) Carnivore\
+(C) Cannibal\
+(D) Omnivore\
+**Answer / উত্তৰ: (A) Vegetarian**\
+Explanation: 'Vegetarian' means a person who does not eat meat.\
+ব্যাখ্যা: 'Vegetarian' মানে মাংস নোখোৱা ব্যক্তি।\
+*B11-C19-0020 · One-word substitution · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**21.** Choose the one word that can replace: **A speech delivered without preparation**\
+তলৰ বাক্যাংশটোৰ ঠাইত বহিব পৰা এটা শব্দ বাছি উলিওৱা:\
+(A) Extempore\
+(B) Monologue\
+(C) Lecture\
+(D) Dialogue\
+**Answer / উত্তৰ: (A) Extempore**\
+Explanation: 'Extempore' means spoken without preparation.\
+ব্যাখ্যা: 'Extempore' মানে প্ৰস্তুতি নোহোৱাকৈ দিয়া।\
+*B11-C19-0021 · One-word substitution · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**22.** Choose the one word that can replace: **One who is present everywhere**\
+তলৰ বাক্যাংশটোৰ ঠাইত বহিব পৰা এটা শব্দ বাছি উলিওৱা:\
+(A) Omnipotent\
+(B) Omniscient\
+(C) Omnivorous\
+(D) Omnipresent\
+**Answer / উত্তৰ: (D) Omnipresent**\
+Explanation: 'Omnipresent' means present everywhere at the same time.\
+ব্যাখ্যা: 'Omnipresent' মানে একেসময়তে সকলোতে উপস্থিত।\
+*B11-C19-0022 · One-word substitution · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**23.** Choose the one word that can replace: **That which cannot be seen**\
+তলৰ বাক্যাংশটোৰ ঠাইত বহিব পৰা এটা শব্দ বাছি উলিওৱা:\
+(A) Inaudible\
+(B) Illegible\
+(C) Invisible\
+(D) Invincible\
+**Answer / উত্তৰ: (C) Invisible**\
+Explanation: 'Invisible' means not able to be seen.\
+ব্যাখ্যা: 'Invisible' মানে দেখা নোপোৱা।\
+*B11-C19-0023 · One-word substitution · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**24.** Choose the one word that can replace: **A person who lives alone and avoids other people**\
+তলৰ বাক্যাংশটোৰ ঠাইত বহিব পৰা এটা শব্দ বাছি উলিওৱা:\
+(A) Rebel\
+(B) Nomad\
+(C) Tourist\
+(D) Recluse\
+**Answer / উত্তৰ: (D) Recluse**\
+Explanation: 'Recluse' means a person who lives apart from society.\
+ব্যাখ্যা: 'Recluse' মানে সমাজৰ পৰা আঁতৰি অকলে থকা ব্যক্তি।\
+*B11-C19-0024 · One-word substitution · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**25.** Choose the one word that can replace: **A substance that prevents infection by killing germs**\
+তলৰ বাক্যাংশটোৰ ঠাইত বহিব পৰা এটা শব্দ বাছি উলিওৱা:\
+(A) Antibiotic\
+(B) Antidote\
+(C) Anaesthetic\
+(D) Antiseptic\
+**Answer / উত্তৰ: (D) Antiseptic**\
+Explanation: 'Antiseptic' means a substance that kills germs on the body.\
+ব্যাখ্যা: 'Antiseptic' মানে শৰীৰৰ বীজাণু ধ্বংস কৰা পদাৰ্থ।\
+*B11-C19-0025 · One-word substitution · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**26.** Choose the one word that can replace: **The scientific study of birds**\
+তলৰ বাক্যাংশটোৰ ঠাইত বহিব পৰা এটা শব্দ বাছি উলিওৱা:\
+(A) Ornithology\
+(B) Entomology\
+(C) Zoology\
+(D) Ichthyology\
+**Answer / উত্তৰ: (A) Ornithology**\
+Explanation: 'Ornithology' means the study of birds.\
+ব্যাখ্যা: 'Ornithology' মানে চৰাইৰ অধ্যয়ন।\
+*B11-C19-0026 · One-word substitution · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**27.** Choose the one word that can replace: **A home for children whose parents are dead**\
+তলৰ বাক্যাংশটোৰ ঠাইত বহিব পৰা এটা শব্দ বাছি উলিওৱা:\
+(A) Asylum\
+(B) Hostel\
+(C) Orphanage\
+(D) Nursery\
+**Answer / উত্তৰ: (C) Orphanage**\
+Explanation: 'Orphanage' means a home for orphans.\
+ব্যাখ্যা: 'Orphanage' মানে অনাথ শিশুৰ আশ্ৰম।\
+*B11-C19-0027 · One-word substitution · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**28.** Choose the one word that can replace: **The killing of one's own mother**\
+তলৰ বাক্যাংশটোৰ ঠাইত বহিব পৰা এটা শব্দ বাছি উলিওৱা:\
+(A) Patricide\
+(B) Matricide\
+(C) Homicide\
+(D) Suicide\
+**Answer / উত্তৰ: (B) Matricide**\
+Explanation: 'Matricide' means the killing of one's mother.\
+ব্যাখ্যা: 'Matricide' মানে নিজৰ মাতৃক হত্যা।\
+*B11-C19-0028 · One-word substitution · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**29.** Choose the one word that can replace: **A list of items to be discussed at a meeting**\
+তলৰ বাক্যাংশটোৰ ঠাইত বহিব পৰা এটা শব্দ বাছি উলিওৱা:\
+(A) Minutes\
+(B) Memo\
+(C) Agenda\
+(D) Catalogue\
+**Answer / উত্তৰ: (C) Agenda**\
+Explanation: 'Agenda' means the list of topics for a meeting.\
+ব্যাখ্যা: 'Agenda' মানে সভাত আলোচনা কৰিবলগীয়া বিষয়ৰ তালিকা।\
+*B11-C19-0029 · One-word substitution · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**30.** Choose the one word that can replace: **That which cannot be avoided**\
+তলৰ বাক্যাংশটোৰ ঠাইত বহিব পৰা এটা শব্দ বাছি উলিওৱা:\
+(A) Invincible\
+(B) Inaccessible\
+(C) Inevitable\
+(D) Indelible\
+**Answer / উত্তৰ: (C) Inevitable**\
+Explanation: 'Inevitable' means certain to happen.\
+ব্যাখ্যা: 'Inevitable' মানে নিশ্চিতভাৱে ঘটিব লগা।\
+*B11-C19-0030 · One-word substitution · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**31.** Choose the one word that can replace: **Animals that eat flesh**\
+তলৰ বাক্যাংশটোৰ ঠাইত বহিব পৰা এটা শব্দ বাছি উলিওৱা:\
+(A) Herbivorous\
+(B) Omnivorous\
+(C) Insectivorous\
+(D) Carnivorous\
+**Answer / উত্তৰ: (D) Carnivorous**\
+Explanation: 'Carnivorous' means flesh-eating.\
+ব্যাখ্যা: 'Carnivorous' মানে মাংসভোজী।\
+*B11-C19-0031 · One-word substitution · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**32.** Choose the one word that can replace: **A person who sells flowers**\
+তলৰ বাক্যাংশটোৰ ঠাইত বহিব পৰা এটা শব্দ বাছি উলিওৱা:\
+(A) Grocer\
+(B) Florist\
+(C) Gardener\
+(D) Botanist\
+**Answer / উত্তৰ: (B) Florist**\
+Explanation: 'Florist' means a seller of flowers.\
+ব্যাখ্যা: 'Florist' মানে ফুল বিক্ৰেতা।\
+*B11-C19-0032 · One-word substitution · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**33.** Choose the one word that can replace: **Government by one person with unlimited power**\
+তলৰ বাক্যাংশটোৰ ঠাইত বহিব পৰা এটা শব্দ বাছি উলিওৱা:\
+(A) Democracy\
+(B) Bureaucracy\
+(C) Autocracy\
+(D) Aristocracy\
+**Answer / উত্তৰ: (C) Autocracy**\
+Explanation: 'Autocracy' means rule by one person with absolute power.\
+ব্যাখ্যা: 'Autocracy' মানে অসীম ক্ষমতা থকা এজন ব্যক্তিৰ শাসন।\
+*B11-C19-0033 · One-word substitution · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
 ## 19.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -227,5 +395,5 @@ Explanation: Claustrophobia is fear of confined places; xenophobia is fear of fo
 | E2 | NCERT/SEBA English grammar textbooks (Classes VI–X) | **Book check pending** |
 | E3 | Cambridge / Oxford learner's dictionaries (meanings, spellings, usage) | **Check pending** |
 
-All 18 questions are **\[Practice\]** questions written for this book; none is a previous-year question. They stay at status Fact-checked (not Verified) until the checks above are done.\
-আটাইকেইটা (১৮টা) প্ৰশ্ন এই কিতাপৰ বাবে লিখা **\[অনুশীলনী\]** প্ৰশ্ন; কোনোটোৱেই পূৰ্বৰ বছৰৰ প্ৰশ্ন নহয়। ওপৰৰ পৰীক্ষাসমূহ নোহোৱালৈকে এইবোৰ "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।
+All 33 questions are **\[Practice\]** questions written for this book; none is a previous-year question. They stay at status Fact-checked (not Verified) until the checks above are done.\
+আটাইকেইটা (৩৩টা) প্ৰশ্ন এই কিতাপৰ বাবে লিখা **\[অনুশীলনী\]** প্ৰশ্ন; কোনোটোৱেই পূৰ্বৰ বছৰৰ প্ৰশ্ন নহয়। ওপৰৰ পৰীক্ষাসমূহ নোহোৱালৈকে এইবোৰ "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

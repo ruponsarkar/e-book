@@ -17,8 +17,8 @@
 
 ## 15.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and the rule it tests follow each question. All 12 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সংশ্লিষ্ট নিয়ম দিয়া হৈছে। আটাইকেইটা (১২টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন। প্ৰশ্ন আৰু বিকল্প পৰীক্ষাৰ দৰে ইংৰাজীত ৰখা হৈছে।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and the rule it tests follow each question. All 27 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সংশ্লিষ্ট নিয়ম দিয়া হৈছে। আটাইকেইটা (২৭টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন। প্ৰশ্ন আৰু বিকল্প পৰীক্ষাৰ দৰে ইংৰাজীত ৰখা হৈছে।
 
 ### A. Sentence parts (P, Q, R, S) / বাক্যৰ অংশ
 
@@ -212,6 +212,242 @@ Explanation: Rule: Q explains sentence 1; P ('Yet') contrasts; S explains the pr
 ব্যাখ্যা: নিয়ম: Q-এ ১ নং বাক্য বুজায়; P ('Yet') বৈপৰীত্য; S সমস্যা; R ('therefore') সিদ্ধান্ত।\
 *B11-C15-0012 · Paragraph order · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### C. More practice / অধিক অনুশীলন
+
+**13.** Arrange the parts P, Q, R and S to form a meaningful sentence:\
+P, Q, R আৰু S অংশকেইটা সজাই এটা অৰ্থপূৰ্ণ বাক্য গঠন কৰা:\
+P: in the garden\
+Q: the children\
+R: were playing\
+S: happily\
+(A) PQRS\
+(B) RQPS\
+(C) QRSP\
+(D) SPQR\
+**Answer / উত্তৰ: (C) QRSP**\
+Explanation: Subject (Q) + verb (R) + manner (S) + place (P): 'The children were playing happily in the garden.'\
+ব্যাখ্যা: কৰ্তা (Q) + ক্ৰিয়া (R) + ৰীতি (S) + স্থান (P): 'The children were playing happily in the garden.'\
+*B11-C15-0013 · Sentence arrangement · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**14.** Arrange the parts P, Q, R and S to form a meaningful sentence:\
+P, Q, R আৰু S অংশকেইটা সজাই এটা অৰ্থপূৰ্ণ বাক্য গঠন কৰা:\
+P: the tallest building\
+Q: in the town\
+R: is\
+S: this tower\
+(A) PRSQ\
+(B) SPRQ\
+(C) QRPS\
+(D) SRPQ\
+**Answer / উত্তৰ: (D) SRPQ**\
+Explanation: Subject (S) + verb (R) + complement (P) + place (Q): 'This tower is the tallest building in the town.'\
+ব্যাখ্যা: কৰ্তা (S) + ক্ৰিয়া (R) + পূৰক (P) + স্থান (Q): 'This tower is the tallest building in the town.'\
+*B11-C15-0014 · Sentence arrangement · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**15.** Arrange the parts P, Q, R and S to form a meaningful sentence:\
+P, Q, R আৰু S অংশকেইটা সজাই এটা অৰ্থপূৰ্ণ বাক্য গঠন কৰা:\
+P: she went\
+Q: to bed early\
+R: as she was\
+S: very tired\
+(A) RSPQ\
+(B) PRSQ\
+(C) QPRS\
+(D) PQRS\
+**Answer / উত্তৰ: (D) PQRS**\
+Explanation: Main clause (P, Q) + reason clause (R, S): 'She went to bed early as she was very tired.'\
+ব্যাখ্যা: মুখ্য খণ্ডবাক্য (P, Q) + কাৰণ (R, S): 'She went to bed early as she was very tired.'\
+*B11-C15-0015 · Sentence arrangement · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**16.** Arrange the parts P, Q, R and S to form a meaningful sentence:\
+P, Q, R আৰু S অংশকেইটা সজাই এটা অৰ্থপূৰ্ণ বাক্য গঠন কৰা:\
+P: a letter\
+Q: to his friend\
+R: wrote\
+S: Rahul\
+(A) SRQP\
+(B) RSPQ\
+(C) SRPQ\
+(D) PQSR\
+**Answer / উত্তৰ: (C) SRPQ**\
+Explanation: Subject (S) + verb (R) + object (P) + receiver (Q): 'Rahul wrote a letter to his friend.'\
+ব্যাখ্যা: কৰ্তা (S) + ক্ৰিয়া (R) + কৰ্ম (P) + প্ৰাপক (Q): 'Rahul wrote a letter to his friend.'\
+*B11-C15-0016 · Sentence arrangement · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**17.** Arrange the parts P, Q, R and S to form a meaningful sentence:\
+P, Q, R আৰু S অংশকেইটা সজাই এটা অৰ্থপূৰ্ণ বাক্য গঠন কৰা:\
+P: the Bihu dance\
+Q: during the festival\
+R: young people\
+S: perform\
+(A) PSRQ\
+(B) RSPQ\
+(C) RQSP\
+(D) SRPQ\
+**Answer / উত্তৰ: (B) RSPQ**\
+Explanation: Subject (R) + verb (S) + object (P) + time (Q): 'Young people perform the Bihu dance during the festival.'\
+ব্যাখ্যা: কৰ্তা (R) + ক্ৰিয়া (S) + কৰ্ম (P) + সময় (Q): 'Young people perform the Bihu dance during the festival.'\
+*B11-C15-0017 · Sentence arrangement · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**18.** Arrange the parts P, Q, R and S to form a meaningful sentence:\
+P, Q, R আৰু S অংশকেইটা সজাই এটা অৰ্থপূৰ্ণ বাক্য গঠন কৰা:\
+P: unless\
+Q: you will not\
+R: you study regularly\
+S: pass the exam\
+(A) PRQS\
+(B) QSPR\
+(C) QPRS\
+(D) SQPR\
+**Answer / উত্তৰ: (B) QSPR**\
+Explanation: Main clause (Q, S) + condition (P, R): 'You will not pass the exam unless you study regularly.'\
+ব্যাখ্যা: মুখ্য খণ্ডবাক্য (Q, S) + চৰ্ত (P, R): 'You will not pass the exam unless you study regularly.'\
+*B11-C15-0018 · Sentence arrangement · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**19.** Arrange the parts P, Q, R and S to form a meaningful sentence:\
+P, Q, R আৰু S অংশকেইটা সজাই এটা অৰ্থপূৰ্ণ বাক্য গঠন কৰা:\
+P: who was injured\
+Q: the man\
+R: to the hospital\
+S: was taken\
+(A) QPSR\
+(B) QSPR\
+(C) PQSR\
+(D) QPRS\
+**Answer / উত্তৰ: (A) QPSR**\
+Explanation: The relative clause (P) follows its noun (Q): 'The man who was injured was taken to the hospital.'\
+ব্যাখ্যা: সম্বন্ধবাচক খণ্ডবাক্য (P) বিশেষ্য (Q)ৰ পিছত বহে: 'The man who was injured was taken to the hospital.'\
+*B11-C15-0019 · Sentence arrangement · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**20.** Arrange the parts P, Q, R and S to form a meaningful sentence:\
+P, Q, R আৰু S অংশকেইটা সজাই এটা অৰ্থপূৰ্ণ বাক্য গঠন কৰা:\
+P: the bus\
+Q: before we reached\
+R: had left\
+S: the stop\
+(A) PRQS\
+(B) PQRS\
+(C) QSPR\
+(D) RPQS\
+**Answer / উত্তৰ: (A) PRQS**\
+Explanation: Main clause (P, R) + time clause (Q, S): 'The bus had left before we reached the stop.'\
+ব্যাখ্যা: মুখ্য খণ্ডবাক্য (P, R) + সময় (Q, S): 'The bus had left before we reached the stop.'\
+*B11-C15-0020 · Sentence arrangement · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**21.** Arrange the parts P, Q, R and S to form a meaningful sentence:\
+P, Q, R আৰু S অংশকেইটা সজাই এটা অৰ্থপূৰ্ণ বাক্য গঠন কৰা:\
+P: to protect\
+Q: we must plant\
+R: more trees\
+S: the environment\
+(A) QRPS\
+(B) PSQR\
+(C) QPSR\
+(D) RQPS\
+**Answer / উত্তৰ: (A) QRPS**\
+Explanation: Main clause (Q, R) + purpose (P, S): 'We must plant more trees to protect the environment.'\
+ব্যাখ্যা: মুখ্য খণ্ডবাক্য (Q, R) + উদ্দেশ্য (P, S): 'We must plant more trees to protect the environment.'\
+*B11-C15-0021 · Sentence arrangement · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**22.** Arrange the parts P, Q, R and S to form a meaningful sentence:\
+P, Q, R আৰু S অংশকেইটা সজাই এটা অৰ্থপূৰ্ণ বাক্য গঠন কৰা:\
+P: if it rains\
+Q: will be cancelled\
+R: tomorrow,\
+S: the match\
+(A) PRSQ\
+(B) SQPR\
+(C) PSQR\
+(D) RPSQ\
+**Answer / উত্তৰ: (A) PRSQ**\
+Explanation: Condition (P, R) + main clause (S, Q): 'If it rains tomorrow, the match will be cancelled.'\
+ব্যাখ্যা: চৰ্ত (P, R) + মুখ্য খণ্ডবাক্য (S, Q): 'If it rains tomorrow, the match will be cancelled.'\
+*B11-C15-0022 · Sentence arrangement · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**23.** Arrange the parts P, Q, R and S to form a meaningful sentence:\
+P, Q, R আৰু S অংশকেইটা সজাই এটা অৰ্থপূৰ্ণ বাক্য গঠন কৰা:\
+P: the old woman\
+Q: across the road\
+R: helped\
+S: the young boy\
+(A) PRSQ\
+(B) SRPQ\
+(C) SQRP\
+(D) RSQP\
+**Answer / উত্তৰ: (B) SRPQ**\
+Explanation: Subject (S) + verb (R) + object (P) + place (Q): 'The young boy helped the old woman across the road.'\
+ব্যাখ্যা: কৰ্তা (S) + ক্ৰিয়া (R) + কৰ্ম (P) + স্থান (Q): 'The young boy helped the old woman across the road.'\
+*B11-C15-0023 · Sentence arrangement · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**24.** The first (1) and last (6) sentences are given. Arrange P, Q, R and S in the correct order:\
+প্ৰথম (১) আৰু শেষ (৬) বাক্য দিয়া আছে। P, Q, R আৰু S শুদ্ধ ক্ৰমত সজোৱা:\
+1. Rina woke up late on the day of her exam.\
+P: She quickly got ready and ran to the bus stop.\
+Q: Her alarm clock had not rung.\
+R: Luckily, a bus arrived just then.\
+S: She reached the hall five minutes before the exam began.\
+6. She decided never to depend on one alarm again.\
+(A) PQRS\
+(B) QPRS\
+(C) QRPS\
+(D) PRQS\
+**Answer / উত্তৰ: (B) QPRS**\
+Explanation: Q explains why she woke late; P is what she did next; R and S follow in time order.\
+ব্যাখ্যা: Q-এ তাই কিয় পলমকৈ সাৰ পালে বুজায়; P তাৰ পিছৰ কাম; R আৰু S সময়ৰ ক্ৰমত আহে।\
+*B11-C15-0024 · Paragraph arrangement · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** The first (1) and last (6) sentences are given. Arrange P, Q, R and S in the correct order:\
+প্ৰথম (১) আৰু শেষ (৬) বাক্য দিয়া আছে। P, Q, R আৰু S শুদ্ধ ক্ৰমত সজোৱা:\
+1. Plastic bags are a serious threat to the environment.\
+P: As a result, rainwater cannot drain away and floods occur.\
+Q: They do not rot easily and remain in the soil for years.\
+R: They also block drains in towns and cities.\
+S: Animals sometimes eat them and die.\
+6. We should therefore use cloth or jute bags instead.\
+(A) RQPS\
+(B) QPRS\
+(C) QRPS\
+(D) SQRP\
+**Answer / উত্তৰ: (C) QRPS**\
+Explanation: Q gives the first harm; R adds a second ('also'); P is its result ('As a result'); S adds another harm before the conclusion.\
+ব্যাখ্যা: Q-এ প্ৰথম ক্ষতি দিয়ে; R-এ দ্বিতীয়টো যোগ কৰে ('also'); P তাৰ ফল ('As a result'); সামৰণিৰ আগত S-এ আন এটা ক্ষতি যোগ কৰে।\
+*B11-C15-0025 · Paragraph arrangement · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**26.** The first (1) and last (6) sentences are given. Arrange P, Q, R and S in the correct order:\
+প্ৰথম (১) আৰু শেষ (৬) বাক্য দিয়া আছে। P, Q, R আৰু S শুদ্ধ ক্ৰমত সজোৱা:\
+1. Last Sunday our class went on a picnic.\
+P: We reached the riverbank at about nine in the morning.\
+Q: The bus left the school gate at seven.\
+R: After lunch we played games and sang songs.\
+S: Our teachers had cooked a delicious lunch for us.\
+6. We returned home tired but happy.\
+(A) PQSR\
+(B) QSPR\
+(C) PSQR\
+(D) QPSR\
+**Answer / উত্তৰ: (D) QPSR**\
+Explanation: The events follow time order: leaving (Q), arriving (P), lunch (S), and after lunch (R).\
+ব্যাখ্যা: ঘটনাবোৰ সময়ৰ ক্ৰমত আহে: যাত্ৰা আৰম্ভ (Q), উপস্থিতি (P), দুপৰীয়াৰ আহাৰ (S), আহাৰৰ পিছত (R)।\
+*B11-C15-0026 · Paragraph arrangement · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**27.** The first (1) and last (6) sentences are given. Arrange P, Q, R and S in the correct order:\
+প্ৰথম (১) আৰু শেষ (৬) বাক্য দিয়া আছে। P, Q, R আৰু S শুদ্ধ ক্ৰমত সজোৱা:\
+1. Regular exercise is good for both body and mind.\
+P: It also reduces stress and helps us sleep better.\
+Q: It keeps the heart healthy and the muscles strong.\
+R: Even a brisk walk of thirty minutes a day is useful.\
+S: A healthy body and a calm mind help us work better.\
+6. Everyone should make exercise a daily habit.\
+(A) PQRS\
+(B) QSRP\
+(C) QPSR\
+(D) RQPS\
+**Answer / উত্তৰ: (C) QPSR**\
+Explanation: Q gives the bodily benefit, P adds the mental benefit ('also'), S sums up both, and R gives a practical tip before the conclusion.\
+ব্যাখ্যা: Q-এ শাৰীৰিক লাভ দিয়ে, P-এ মানসিক লাভ যোগ কৰে ('also'), S-এ দুয়োটা সামৰে, আৰু সামৰণিৰ আগত R-এ ব্যৱহাৰিক পৰামৰ্শ দিয়ে।\
+*B11-C15-0027 · Paragraph arrangement · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
 ## 15.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -220,5 +456,5 @@ Explanation: Rule: Q explains sentence 1; P ('Yet') contrasts; S explains the pr
 | E2 | NCERT/SEBA English grammar textbooks (Classes VI–X) | **Book check pending** |
 | E3 | Cambridge / Oxford learner's dictionaries (meanings, spellings, usage) | **Check pending** |
 
-All 12 questions are **\[Practice\]** questions written for this book; none is a previous-year question. They stay at status Fact-checked (not Verified) until the checks above are done.\
-আটাইকেইটা (১২টা) প্ৰশ্ন এই কিতাপৰ বাবে লিখা **\[অনুশীলনী\]** প্ৰশ্ন; কোনোটোৱেই পূৰ্বৰ বছৰৰ প্ৰশ্ন নহয়। ওপৰৰ পৰীক্ষাসমূহ নোহোৱালৈকে এইবোৰ "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।
+All 27 questions are **\[Practice\]** questions written for this book; none is a previous-year question. They stay at status Fact-checked (not Verified) until the checks above are done.\
+আটাইকেইটা (২৭টা) প্ৰশ্ন এই কিতাপৰ বাবে লিখা **\[অনুশীলনী\]** প্ৰশ্ন; কোনোটোৱেই পূৰ্বৰ বছৰৰ প্ৰশ্ন নহয়। ওপৰৰ পৰীক্ষাসমূহ নোহোৱালৈকে এইবোৰ "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

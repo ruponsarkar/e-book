@@ -29,8 +29,8 @@
 
 ## 18.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 34 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৩৪টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 49 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৪৯টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Rivers and lakes / নদী আৰু হ্ৰদ
 
@@ -447,6 +447,174 @@ Explanation: The Kaveri rises at Talakaveri; the Krishna rises near Mahabaleshwa
 ব্যাখ্যা: কাবেৰী তালাকাবেৰীত উৎপত্তি; কৃষ্ণাৰ উৎপত্তি মহাবলেশ্বৰৰ ওচৰত আৰু নৰ্মদাৰ অমৰকণ্টকত।\
 *B8-C18-0034 · Peninsular rivers · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### F. More practice / অধিক অনুশীলন
+
+**35.** The Yamuna joins the Ganga at:\
+যমুনা নদী ক'ত গংগাৰ সৈতে মিলিত হয়?\
+(A) Varanasi / বাৰাণসী\
+(B) Haridwar / হৰিদ্বাৰ\
+(C) Patna / পাটনা\
+(D) Prayagraj (Allahabad) / প্ৰয়াগৰাজ (এলাহাবাদ)\
+**Answer / উত্তৰ: (D) Prayagraj (Allahabad) / প্ৰয়াগৰাজ (এলাহাবাদ)**\
+Explanation: The confluence is known as the Triveni Sangam. [X1]\
+ব্যাখ্যা: সংগমস্থলটোক ত্ৰিৱেণী সংগম বোলা হয়।\
+*B8-C18-0035 · Rivers · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**36.** The Krishna river rises near:\
+কৃষ্ণা নদীৰ উৎপত্তি ক'ৰ ওচৰত?\
+(A) Mahabaleshwar / মহাবালেশ্বৰ\
+(B) Nashik / নাছিক\
+(C) Amarkantak / অমৰকণ্টক\
+(D) Brahmagiri / ব্ৰহ্মগিৰি\
+**Answer / উত্তৰ: (A) Mahabaleshwar / মহাবালেশ্বৰ**\
+Explanation: Amarkantak is the source of the Narmada and Nashik region of the Godavari. [X1]\
+ব্যাখ্যা: অমৰকণ্টক নৰ্মদাৰ আৰু নাছিক অঞ্চল গোদাবৰীৰ উৎস।\
+*B8-C18-0036 · Rivers · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**37.** The Indus rises in Tibet near:\
+সিন্ধু নদী তিব্বতৰ ক'ৰ ওচৰত উৎপত্তি হৈছে?\
+(A) Lake Wular / উলাৰ হ্ৰদ\
+(B) Lake Dal / ডাল হ্ৰদ\
+(C) Lake Chilika / চিল্কা হ্ৰদ\
+(D) Lake Mansarovar / মানসৰোবৰ হ্ৰদ\
+**Answer / উত্তৰ: (D) Lake Mansarovar / মানসৰোবৰ হ্ৰদ**\
+Explanation: It enters India in Ladakh. [X1]\
+ব্যাখ্যা: ই লাডাখত ভাৰতত প্ৰৱেশ কৰে।\
+*B8-C18-0037 · Rivers · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**38.** The Sutlej enters India through the pass of:\
+শতদ্ৰু নদী কোন গিৰিপথেৰে ভাৰতত সোমাইছে?\
+(A) Nathu La / নাথু লা\
+(B) Zoji La / জোজি লা\
+(C) Shipki La / শ্বিপকি লা\
+(D) Bomdi La / বমডি লা\
+**Answer / উত্তৰ: (C) Shipki La / শ্বিপকি লা**\
+Explanation: Shipki La is in Himachal Pradesh. [X1]\
+ব্যাখ্যা: শ্বিপকি লা হিমাচল প্ৰদেশত।\
+*B8-C18-0038 · Rivers · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**39.** Pre-monsoon showers in Kerala and Karnataka that help ripen mangoes are called:\
+আম পকাত সহায় কৰা কেৰেলা আৰু কৰ্ণাটকৰ প্ৰাক্-মৌচুমী বৰষুণক কি বোলা হয়?\
+(A) Kal Baisakhi / কালবৈশাখী\
+(B) Mango showers / আম বৰষুণ (মেংগো শ্বাৱাৰ)\
+(C) Loo / লু\
+(D) Western disturbances / পশ্চিমীয়া বিক্ষোভ\
+**Answer / উত্তৰ: (B) Mango showers / আম বৰষুণ (মেংগো শ্বাৱাৰ)**\
+Explanation: The Loo is the hot, dry summer wind of north India. [X1]\
+ব্যাখ্যা: লু হ'ল উত্তৰ ভাৰতৰ গৰম, শুকান গ্ৰীষ্মকালীন বতাহ।\
+*B8-C18-0039 · Climate · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**40.** Among these, the region of India with the lowest rainfall is:\
+তলৰবোৰৰ ভিতৰত ভাৰতৰ কোন অঞ্চলত আটাইতকৈ কম বৰষুণ হয়?\
+(A) Western Rajasthan, around Jaisalmer / জয়চলমেৰৰ আশে-পাশে পশ্চিম ৰাজস্থান\
+(B) Assam valley / অসম উপত্যকা\
+(C) Konkan coast / কোংকণ উপকূল\
+(D) Sundarbans / সুন্দৰবন\
+**Answer / উত্তৰ: (A) Western Rajasthan, around Jaisalmer / জয়চলমেৰৰ আশে-পাশে পশ্চিম ৰাজস্থান**\
+Explanation: Parts of this area get less than 15 cm of rain a year. [X1]\
+ব্যাখ্যা: এই অঞ্চলৰ কিছু ঠাইত বছৰি ১৫ চে.মি.তকৈ কম বৰষুণ হয়।\
+*B8-C18-0040 · Climate · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**41.** Peaty (marshy) soils rich in organic matter are found mainly in:\
+জৈৱ পদাৰ্থৰে সমৃদ্ধ পিট (জলাময়) মাটি মূলতঃ ক'ত পোৱা যায়?\
+(A) Areas of heavy rain and high humidity, such as parts of Kerala and the Sundarbans / অধিক বৰষুণ আৰু উচ্চ আৰ্দ্ৰতাৰ অঞ্চল, যেনে কেৰেলা আৰু সুন্দৰবনৰ কিছু অংশ\
+(B) The Thar Desert / থৰ মৰুভূমি\
+(C) The Deccan Trap / দাক্ষিণাত্য ট্ৰেপ\
+(D) The Ladakh plateau / লাডাখ মালভূমি\
+**Answer / উত্তৰ: (A) Areas of heavy rain and high humidity, such as parts of Kerala and the Sundarbans / অধিক বৰষুণ আৰু উচ্চ আৰ্দ্ৰতাৰ অঞ্চল, যেনে কেৰেলা আৰু সুন্দৰবনৰ কিছু অংশ**\
+Explanation: They are black, heavy and highly acidic. [X1]\
+ব্যাখ্যা: এইবোৰ ক'লা, গধুৰ আৰু অত্যধিক অম্লীয়।\
+*B8-C18-0041 · Soils · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**42.** Thorn forests and scrubs are typical of:\
+কাঁইটীয়া বন আৰু জোপোহা উদ্ভিদ ক'ত সাধাৰণতে দেখা যায়?\
+(A) The Western Ghats / পশ্চিম ঘাট\
+(B) The Brahmaputra valley / ব্ৰহ্মপুত্ৰ উপত্যকা\
+(C) The Sundarbans / সুন্দৰবন\
+(D) Dry areas of Rajasthan and Gujarat / ৰাজস্থান আৰু গুজৰাটৰ শুকান অঞ্চল\
+**Answer / উত্তৰ: (D) Dry areas of Rajasthan and Gujarat / ৰাজস্থান আৰু গুজৰাটৰ শুকান অঞ্চল**\
+Explanation: Acacia, babool and cacti are common there. [X1]\
+ব্যাখ্যা: তাত একেচিয়া, বাবুল আৰু কেক্টাছ সাধাৰণ।\
+*B8-C18-0042 · Vegetation · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**43.** Teak and sal are typical trees of the:\
+চেগুন আৰু চাল কি প্ৰকাৰৰ বনৰ সাধাৰণ গছ?\
+(A) Tropical evergreen forests / ক্ৰান্তীয় চিৰসেউজ বন\
+(B) Tropical deciduous forests / ক্ৰান্তীয় পৰ্ণমোচী বন\
+(C) Mangrove forests / মেংগ্ৰ'ভ বন\
+(D) Alpine forests / আলপাইন বন\
+**Answer / উত্তৰ: (B) Tropical deciduous forests / ক্ৰান্তীয় পৰ্ণমোচী বন**\
+Explanation: These trees shed their leaves in the dry season. [X1]\
+ব্যাখ্যা: এই গছবোৰে শুকান বতৰত পাত সৰায়।\
+*B8-C18-0043 · Vegetation · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**44.** Pine, deodar and fir are found mainly in:\
+পাইন, দেৱদাৰু আৰু ফাৰ মূলতঃ ক'ত পোৱা যায়?\
+(A) The Thar Desert / থৰ মৰুভূমি\
+(B) The higher slopes of the Himalaya (coniferous forests) / হিমালয়ৰ উচ্চ ঢাল (শংকুধাৰী বন)\
+(C) Coastal deltas / উপকূলীয় ব-দ্বীপ\
+(D) The Deccan plateau / দাক্ষিণাত্য মালভূমি\
+**Answer / উত্তৰ: (B) The higher slopes of the Himalaya (coniferous forests) / হিমালয়ৰ উচ্চ ঢাল (শংকুধাৰী বন)**\
+Explanation: These trees have needle-like leaves suited to cold climates. [X1]\
+ব্যাখ্যা: এই গছবোৰৰ বেজীৰ দৰে পাত ঠাণ্ডা জলবায়ুৰ উপযোগী।\
+*B8-C18-0044 · Vegetation · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**45.** The Jog Falls in Karnataka are on the river:\
+কৰ্ণাটকৰ জগ জলপ্ৰপাত কোন নদীত?\
+(A) Kaveri / কাবেৰী\
+(B) Tungabhadra / তুংগভদ্ৰা\
+(C) Sharavati / শৰাৱতী\
+(D) Krishna / কৃষ্ণা\
+**Answer / উত্তৰ: (C) Sharavati / শৰাৱতী**\
+Explanation: They are among India's highest plunge waterfalls. [X1]\
+ব্যাখ্যা: এইবোৰ ভাৰতৰ আটাইতকৈ ওখ জলপ্ৰপাতসমূহৰ অন্যতম।\
+*B8-C18-0045 · Rivers · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**46.** After entering Bangladesh, the main stream of the Brahmaputra is known as the:\
+বাংলাদেশত প্ৰৱেশ কৰাৰ পিছত ব্ৰহ্মপুত্ৰৰ মূল সোঁতক কি নামেৰে জনা যায়?\
+(A) Padma / পদ্মা\
+(B) Meghna / মেঘনা\
+(C) Jamuna / যমুনা\
+(D) Surma / সুৰমা\
+**Answer / উত্তৰ: (C) Jamuna / যমুনা**\
+Explanation: It later joins the Padma (Ganga). [X1]\
+ব্যাখ্যা: পিছত ই পদ্মা (গংগা)ৰ সৈতে মিলিত হয়।\
+*B8-C18-0046 · Rivers · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**47.** The Tehri dam is built on the river:\
+টিহিৰি বান্ধ কোন নদীত নিৰ্মাণ কৰা হৈছে?\
+(A) Alaknanda / অলকানন্দা\
+(B) Bhagirathi / ভাগীৰথী\
+(C) Yamuna / যমুনা\
+(D) Sutlej / শতদ্ৰু\
+**Answer / উত্তৰ: (B) Bhagirathi / ভাগীৰথী**\
+Explanation: It is in Uttarakhand and is one of India's tallest dams. [X1]\
+ব্যাখ্যা: ই উত্তৰাখণ্ডত আছে আৰু ভাৰতৰ আটাইতকৈ ওখ বান্ধসমূহৰ অন্যতম।\
+*B8-C18-0047 · Rivers · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**48.** The river once called the "Sorrow of Bengal" because of its floods is the:\
+বানপানীৰ বাবে এসময়ত "বংগৰ দুখ" বুলি কোৱা নদীখন কোনখন?\
+(A) Hooghly / হুগলী\
+(B) Teesta / তিস্তা\
+(C) Damodar / দামোদৰ\
+(D) Subarnarekha / সুবৰ্ণৰেখা\
+**Answer / উত্তৰ: (C) Damodar / দামোদৰ**\
+Explanation: The Damodar Valley Corporation was set up in 1948 to control it. [X1]\
+ব্যাখ্যা: ইয়াক নিয়ন্ত্ৰণ কৰিবলৈ ১৯৪৮ চনত দামোদৰ উপত্যকা নিগম গঠন কৰা হয়।\
+*B8-C18-0048 · Rivers · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**49.** The river called the "Sorrow of Bihar" is the:\
+"বিহাৰৰ দুখ" বুলি কোৱা নদীখন কোনখন?\
+(A) Son / শোণ\
+(B) Gandak / গণ্ডক\
+(C) Kosi / কোচী\
+(D) Ghaghara / ঘাঘৰা\
+**Answer / উত্তৰ: (C) Kosi / কোচী**\
+Explanation: It shifts its course often and causes severe floods. [X1]\
+ব্যাখ্যা: ই সঘনাই গতিপথ সলনি কৰে আৰু ভয়াৱহ বানপানী সৃষ্টি কৰে।\
+*B8-C18-0049 · Rivers · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
 ## 18.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -456,5 +624,6 @@ Explanation: The Kaveri rises at Talakaveri; the Krishna rises near Mahabaleshwa
 | R3 | India Meteorological Department — monsoon onset and ENSO explainer | Standard reference facts; page check before print |
 | R4 | Forest Survey of India, *India State of Forest Report 2023* (released December 2024): forest cover 21.76%, tree cover 3.41%, total 25.17%; Lakshadweep 91.33%, Mizoram 85.34%. Indus Waters Treaty held in abeyance by India (April 2025) | ISFR figures checked online, 19 Nov 2026; IWT abeyance widely reported |
 
-All 34 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | NCERT *Contemporary India* I (Class 9) and *India: Physical Environment* (Class 11); India Meteorological Department; Central Water Commission | Checked December 2026 |
+All 49 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

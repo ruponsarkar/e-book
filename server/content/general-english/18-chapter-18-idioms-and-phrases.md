@@ -25,8 +25,8 @@ An **idiom** is a group of words whose meaning is different from the meanings of
 
 ## 18.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and the rule it tests follow each question. All 17 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সংশ্লিষ্ট নিয়ম দিয়া হৈছে। আটাইকেইটা (১৭টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন। প্ৰশ্ন আৰু বিকল্প পৰীক্ষাৰ দৰে ইংৰাজীত ৰখা হৈছে।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and the rule it tests follow each question. All 32 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সংশ্লিষ্ট নিয়ম দিয়া হৈছে। আটাইকেইটা (৩২টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন। প্ৰশ্ন আৰু বিকল্প পৰীক্ষাৰ দৰে ইংৰাজীত ৰখা হৈছে।
 
 **1.** Choose the correct meaning of the idiom/phrase: **A bolt from the blue**\
 খণ্ডবাক্য/জতুৱা ঠাঁচটোৰ শুদ্ধ অৰ্থটো বাছি উলিওৱা:\
@@ -215,6 +215,174 @@ Explanation: It means to sense that something is wrong or dishonest.\
 ব্যাখ্যা: কিবা ভুল বা অসৎ কাম চলি আছে বুলি সন্দেহ কৰা।\
 *B11-C18-0017 · Idioms · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**18.** Choose the correct meaning of the idiom/phrase: **A wild goose chase**\
+খণ্ডবাক্য/জতুৱা ঠাঁচটোৰ শুদ্ধ অৰ্থটো বাছি উলিওৱা:\
+(A) A hunting trip\
+(B) A fast race\
+(C) A clever plan\
+(D) A useless search for something unlikely to be found\
+**Answer / উত্তৰ: (D) A useless search for something unlikely to be found**\
+Explanation: 'A wild goose chase' means 'a useless search for something unlikely to be found'.\
+ব্যাখ্যা: 'A wild goose chase' মানে পোৱাৰ সম্ভাৱনা নথকা বস্তুৰ বাবে অনৰ্থক সন্ধান।\
+*B11-C18-0018 · Idioms and phrases · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**19.** Choose the correct meaning of the idiom/phrase: **Beat about the bush**\
+খণ্ডবাক্য/জতুৱা ঠাঁচটোৰ শুদ্ধ অৰ্থটো বাছি উলিওৱা:\
+(A) Work very hard\
+(B) Avoid coming to the point\
+(C) Punish someone\
+(D) Search a forest\
+**Answer / উত্তৰ: (B) Avoid coming to the point**\
+Explanation: 'Beat about the bush' means 'avoid coming to the point'.\
+ব্যাখ্যা: 'Beat about the bush' মানে মূল কথালৈ নহা।\
+*B11-C18-0019 · Idioms and phrases · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**20.** Choose the correct meaning of the idiom/phrase: **Hold one's tongue**\
+খণ্ডবাক্য/জতুৱা ঠাঁচটোৰ শুদ্ধ অৰ্থটো বাছি উলিওৱা:\
+(A) Speak loudly\
+(B) Feel pain\
+(C) Keep silent\
+(D) Tell a lie\
+**Answer / উত্তৰ: (C) Keep silent**\
+Explanation: 'Hold one's tongue' means 'keep silent'.\
+ব্যাখ্যা: 'Hold one's tongue' মানে মনে মনে থকা।\
+*B11-C18-0020 · Idioms and phrases · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**21.** Choose the correct meaning of the idiom/phrase: **In the same boat**\
+খণ্ডবাক্য/জতুৱা ঠাঁচটোৰ শুদ্ধ অৰ্থটো বাছি উলিওৱা:\
+(A) Travelling together\
+(B) Good friends\
+(C) In the same difficult situation\
+(D) Rich and happy\
+**Answer / উত্তৰ: (C) In the same difficult situation**\
+Explanation: 'In the same boat' means 'in the same difficult situation'.\
+ব্যাখ্যা: 'In the same boat' মানে একে বিপদত পৰা।\
+*B11-C18-0021 · Idioms and phrases · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**22.** Choose the correct meaning of the idiom/phrase: **Under the weather**\
+খণ্ডবাক্য/জতুৱা ঠাঁচটোৰ শুদ্ধ অৰ্থটো বাছি উলিওৱা:\
+(A) Slightly unwell\
+(B) Very happy\
+(C) Out in the rain\
+(D) Very busy\
+**Answer / উত্তৰ: (A) Slightly unwell**\
+Explanation: 'Under the weather' means 'slightly unwell'.\
+ব্যাখ্যা: 'Under the weather' মানে অলপ অসুস্থ।\
+*B11-C18-0022 · Idioms and phrases · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**23.** Choose the correct meaning of the idiom/phrase: **Add fuel to the fire**\
+খণ্ডবাক্য/জতুৱা ঠাঁচটোৰ শুদ্ধ অৰ্থটো বাছি উলিওৱা:\
+(A) Cook a meal\
+(B) Make a bad situation worse\
+(C) Help someone in need\
+(D) Solve a problem\
+**Answer / উত্তৰ: (B) Make a bad situation worse**\
+Explanation: 'Add fuel to the fire' means 'make a bad situation worse'.\
+ব্যাখ্যা: 'Add fuel to the fire' মানে বেয়া অৱস্থা আৰু বেয়া কৰা।\
+*B11-C18-0023 · Idioms and phrases · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**24.** Choose the correct meaning of the idiom/phrase: **Lose one's temper**\
+খণ্ডবাক্য/জতুৱা ঠাঁচটোৰ শুদ্ধ অৰ্থটো বাছি উলিওৱা:\
+(A) Become angry\
+(B) Become sad\
+(C) Lose a game\
+(D) Forget something\
+**Answer / উত্তৰ: (A) Become angry**\
+Explanation: 'Lose one's temper' means 'become angry'.\
+ব্যাখ্যা: 'Lose one's temper' মানে খং উঠা।\
+*B11-C18-0024 · Idioms and phrases · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**25.** Choose the correct meaning of the idiom/phrase: **Through thick and thin**\
+খণ্ডবাক্য/জতুৱা ঠাঁচটোৰ শুদ্ধ অৰ্থটো বাছি উলিওৱা:\
+(A) In good times and bad\
+(B) With great difficulty\
+(C) Very quickly\
+(D) Only in good times\
+**Answer / উত্তৰ: (A) In good times and bad**\
+Explanation: 'Through thick and thin' means 'in good times and bad'.\
+ব্যাখ্যা: 'Through thick and thin' মানে সুখে-দুখে সকলো সময়তে।\
+*B11-C18-0025 · Idioms and phrases · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**26.** Choose the correct meaning of the idiom/phrase: **The apple of one's eye**\
+খণ্ডবাক্য/জতুৱা ঠাঁচটোৰ শুদ্ধ অৰ্থটো বাছি উলিওৱা:\
+(A) A sweet fruit\
+(B) A rare object\
+(C) An eye disease\
+(D) A person who is loved very much\
+**Answer / উত্তৰ: (D) A person who is loved very much**\
+Explanation: 'The apple of one's eye' means 'a person who is loved very much'.\
+ব্যাখ্যা: 'The apple of one's eye' মানে অতি মৰমৰ ব্যক্তি।\
+*B11-C18-0026 · Idioms and phrases · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**27.** Choose the correct meaning of the idiom/phrase: **By leaps and bounds**\
+খণ্ডবাক্য/জতুৱা ঠাঁচটোৰ শুদ্ধ অৰ্থটো বাছি উলিওৱা:\
+(A) Very rapidly\
+(B) Slowly and steadily\
+(C) By jumping\
+(D) With great fear\
+**Answer / উত্তৰ: (A) Very rapidly**\
+Explanation: 'By leaps and bounds' means 'very rapidly'.\
+ব্যাখ্যা: 'By leaps and bounds' মানে অতি দ্ৰুতগতিত।\
+*B11-C18-0027 · Idioms and phrases · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** Choose the correct meaning of the idiom/phrase: **A blessing in disguise**\
+খণ্ডবাক্য/জতুৱা ঠাঁচটোৰ শুদ্ধ অৰ্থটো বাছি উলিওৱা:\
+(A) A hidden enemy\
+(B) A false friend\
+(C) A surprise gift\
+(D) Something good that first seemed bad\
+**Answer / উত্তৰ: (D) Something good that first seemed bad**\
+Explanation: 'A blessing in disguise' means 'something good that first seemed bad'.\
+ব্যাখ্যা: 'A blessing in disguise' মানে প্ৰথমতে বেয়া যেন লগা কিন্তু শেষত ভাল হোৱা কথা।\
+*B11-C18-0028 · Idioms and phrases · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** Choose the correct meaning of the idiom/phrase: **Pull someone's leg**\
+খণ্ডবাক্য/জতুৱা ঠাঁচটোৰ শুদ্ধ অৰ্থটো বাছি উলিওৱা:\
+(A) Hurt someone\
+(B) Help someone walk\
+(C) Cheat someone\
+(D) Tease or joke with someone\
+**Answer / উত্তৰ: (D) Tease or joke with someone**\
+Explanation: 'Pull someone's leg' means 'tease or joke with someone'.\
+ব্যাখ্যা: 'Pull someone's leg' মানে জোকোৱা বা ধেমালি কৰা।\
+*B11-C18-0029 · Idioms and phrases · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**30.** Choose the correct meaning of the idiom/phrase: **Bury the hatchet**\
+খণ্ডবাক্য/জতুৱা ঠাঁচটোৰ শুদ্ধ অৰ্থটো বাছি উলিওৱা:\
+(A) Hide a weapon\
+(B) Make peace and end a quarrel\
+(C) Start a fight\
+(D) Dig a grave\
+**Answer / উত্তৰ: (B) Make peace and end a quarrel**\
+Explanation: 'Bury the hatchet' means 'make peace and end a quarrel'.\
+ব্যাখ্যা: 'Bury the hatchet' মানে কাজিয়া এৰি মিলাপ্ৰীতি কৰা।\
+*B11-C18-0030 · Idioms and phrases · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**31.** Choose the correct meaning of the idiom/phrase: **Face the music**\
+খণ্ডবাক্য/জতুৱা ঠাঁচটোৰ শুদ্ধ অৰ্থটো বাছি উলিওৱা:\
+(A) Enjoy a concert\
+(B) Accept the consequences of one's actions\
+(C) Sing in public\
+(D) Run away from trouble\
+**Answer / উত্তৰ: (B) Accept the consequences of one's actions**\
+Explanation: 'Face the music' means 'accept the consequences of one's actions'.\
+ব্যাখ্যা: 'Face the music' মানে নিজৰ কামৰ পৰিণাম ভোগ কৰা।\
+*B11-C18-0031 · Idioms and phrases · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**32.** Choose the correct meaning of the idiom/phrase: **Keep one's fingers crossed**\
+খণ্ডবাক্য/জতুৱা ঠাঁচটোৰ শুদ্ধ অৰ্থটো বাছি উলিওৱা:\
+(A) Tell a lie\
+(B) Pray in a temple\
+(C) Hope for a good result\
+(D) Refuse to help\
+**Answer / উত্তৰ: (C) Hope for a good result**\
+Explanation: 'Keep one's fingers crossed' means 'hope for a good result'.\
+ব্যাখ্যা: 'Keep one's fingers crossed' মানে ভাল ফলৰ আশা কৰা।\
+*B11-C18-0032 · Idioms and phrases · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
 ## 18.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -223,5 +391,5 @@ Explanation: It means to sense that something is wrong or dishonest.\
 | E2 | NCERT/SEBA English grammar textbooks (Classes VI–X) | **Book check pending** |
 | E3 | Cambridge / Oxford learner's dictionaries (meanings, spellings, usage) | **Check pending** |
 
-All 17 questions are **\[Practice\]** questions written for this book; none is a previous-year question. They stay at status Fact-checked (not Verified) until the checks above are done.\
-আটাইকেইটা (১৭টা) প্ৰশ্ন এই কিতাপৰ বাবে লিখা **\[অনুশীলনী\]** প্ৰশ্ন; কোনোটোৱেই পূৰ্বৰ বছৰৰ প্ৰশ্ন নহয়। ওপৰৰ পৰীক্ষাসমূহ নোহোৱালৈকে এইবোৰ "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।
+All 32 questions are **\[Practice\]** questions written for this book; none is a previous-year question. They stay at status Fact-checked (not Verified) until the checks above are done.\
+আটাইকেইটা (৩২টা) প্ৰশ্ন এই কিতাপৰ বাবে লিখা **\[অনুশীলনী\]** প্ৰশ্ন; কোনোটোৱেই পূৰ্বৰ বছৰৰ প্ৰশ্ন নহয়। ওপৰৰ পৰীক্ষাসমূহ নোহোৱালৈকে এইবোৰ "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

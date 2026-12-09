@@ -22,8 +22,8 @@
 
 ## 10.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 17 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১৭টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 32 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৩২টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Units and mechanics / একক আৰু বলবিদ্যা
 
@@ -220,11 +220,180 @@ Explanation: It works by mutual induction, which needs a changing current. [G1]\
 ব্যাখ্যা: ই পাৰস্পৰিক আৱেশৰ দ্বাৰা কাম কৰে, যাৰ বাবে সলনি হৈ থকা প্ৰবাহ লাগে।\
 *B9-C10-0017 · Electricity · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### E. More practice / অধিক অনুশীলন
+
+**18.** The SI unit of power is the:\
+ক্ষমতাৰ এছ.আই. একক কি?\
+(A) Joule / জুল\
+(B) Newton / নিউটন\
+(C) Pascal / পাস্কেল\
+(D) Watt / ৱাট\
+**Answer / উত্তৰ: (D) Watt / ৱাট**\
+Explanation: One watt is one joule of work done per second. [X1]\
+ব্যাখ্যা: প্ৰতি ছেকেণ্ডত এক জুল কাৰ্যই এক ৱাট।\
+*B9-C10-0018 · Units · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**19.** The SI unit of electric current is the:\
+বিদ্যুৎ প্ৰবাহৰ এছ.আই. একক কি?\
+(A) Ampere / এম্পিয়াৰ\
+(B) Volt / ভল্ট\
+(C) Ohm / ওম\
+(D) Coulomb / কুলম্ব\
+**Answer / উত্তৰ: (A) Ampere / এম্পিয়াৰ**\
+Explanation: Volt measures potential difference, ohm resistance and coulomb charge. [X1]\
+ব্যাখ্যা: ভল্টে বিভৱভেদ, ওমে ৰোধ আৰু কুলম্বে আধান জোখে।\
+*B9-C10-0019 · Units · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**20.** The "unit" on a household electricity bill is equal to one:\
+ঘৰুৱা বিদ্যুৎ বিলৰ এটা "ইউনিট" কিহৰ সমান?\
+(A) Kilowatt / কিলোৱাট\
+(B) Watt-second / ৱাট-ছেকেণ্ড\
+(C) Kilowatt-hour / কিলোৱাট-ঘণ্টা\
+(D) Megajoule / মেগাজুল\
+**Answer / উত্তৰ: (C) Kilowatt-hour / কিলোৱাট-ঘণ্টা**\
+Explanation: 1 kWh = 3.6 × 10⁶ joules. [X1]\
+ব্যাখ্যা: ১ কিলোৱাট-ঘণ্টা = ৩.৬ × ১০⁶ জুল।\
+*B9-C10-0020 · Electricity · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**21.** Ohm's law states that, at constant temperature:\
+ওমৰ সূত্ৰ অনুসৰি স্থিৰ উষ্ণতাত:\
+(A) V = IR\
+(B) P = VI²\
+(C) V = I/R\
+(D) R = VI\
+**Answer / উত্তৰ: (A) V = IR**\
+Explanation: Voltage across a conductor is proportional to the current through it. [X1]\
+ব্যাখ্যা: পৰিবাহীৰ দুই মূৰৰ বিভৱভেদ ইয়াৰ মাজেৰে যোৱা প্ৰবাহৰ সমানুপাতিক।\
+*B9-C10-0021 · Electricity · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**22.** The speed of light in vacuum is about:\
+শূন্যস্থানত পোহৰৰ বেগ প্ৰায় কিমান?\
+(A) 3 × 10⁶ m/s / ৩ × ১০⁶ মিটাৰ/ছেকেণ্ড\
+(B) 3 × 10⁸ m/s / ৩ × ১০⁸ মিটাৰ/ছেকেণ্ড\
+(C) 340 m/s / ৩৪০ মিটাৰ/ছেকেণ্ড\
+(D) 3 × 10⁵ m/s / ৩ × ১০⁵ মিটাৰ/ছেকেণ্ড\
+**Answer / উত্তৰ: (B) 3 × 10⁸ m/s / ৩ × ১০⁸ মিটাৰ/ছেকেণ্ড**\
+Explanation: About 340 m/s is the speed of sound in air. [X1]\
+ব্যাখ্যা: বায়ুত শব্দৰ বেগ প্ৰায় ৩৪০ মিটাৰ/ছেকেণ্ড।\
+*B9-C10-0022 · Light · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**23.** A light-year is a unit of:\
+আলোকবৰ্ষ কিহৰ একক?\
+(A) Time / সময়\
+(B) Speed / বেগ\
+(C) Distance / দূৰত্ব\
+(D) Brightness / উজ্জ্বলতা\
+**Answer / উত্তৰ: (C) Distance / দূৰত্ব**\
+Explanation: It is the distance light travels in one year, about 9.46 × 10¹² km. [X1]\
+ব্যাখ্যা: পোহৰে এবছৰত অতিক্ৰম কৰা দূৰত্ব, প্ৰায় ৯.৪৬ × ১০¹² কিলোমিটাৰ।\
+*B9-C10-0023 · Units · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**24.** Sound travels fastest in:\
+শব্দ আটাইতকৈ দ্ৰুত কিহৰ মাজেৰে যায়?\
+(A) Liquids / তৰল পদাৰ্থ\
+(B) Solids / কঠিন পদাৰ্থ\
+(C) Gases / গেছ\
+(D) Vacuum / শূন্যস্থান\
+**Answer / উত্তৰ: (B) Solids / কঠিন পদাৰ্থ**\
+Explanation: Particles are packed closest in solids, so vibrations pass fastest. [X1]\
+ব্যাখ্যা: কঠিন পদাৰ্থত কণাবোৰ আটাইতকৈ ওচৰা-ওচৰিকৈ থাকে, সেয়ে কম্পন দ্ৰুত বিয়পে।\
+*B9-C10-0024 · Sound · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**25.** A rainbow forms mainly because of:\
+ৰামধেনু মূলতঃ কিহৰ বাবে সৃষ্টি হয়?\
+(A) Diffraction by clouds / মেঘৰ দ্বাৰা অপবৰ্তন\
+(B) Polarisation by dust / ধূলিৰ দ্বাৰা সমবৰ্তন\
+(C) Magnetism of the Earth / পৃথিৱীৰ চুম্বকত্ব\
+(D) Dispersion of sunlight by raindrops / বৰষুণৰ টোপালে সূৰ্যৰ পোহৰৰ বিচ্ছুৰণ\
+**Answer / উত্তৰ: (D) Dispersion of sunlight by raindrops / বৰষুণৰ টোপালে সূৰ্যৰ পোহৰৰ বিচ্ছুৰণ**\
+Explanation: Raindrops refract, disperse and internally reflect sunlight into its colours. [X1]\
+ব্যাখ্যা: বৰষুণৰ টোপালে সূৰ্যৰ পোহৰ প্ৰতিসৰণ, বিচ্ছুৰণ আৰু আভ্যন্তৰীণ প্ৰতিফলন কৰি ৰঙবোৰত ভাগ কৰে।\
+*B9-C10-0025 · Light · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**26.** Hypermetropia (long-sightedness) is corrected using a:\
+দূৰদৃষ্টি দোষ (হাইপাৰমেট্ৰপিয়া) কিহৰ সহায়ত শুধৰোৱা হয়?\
+(A) Concave lens / অৱতল লেন্স\
+(B) Plane mirror / সমতল দাপোন\
+(C) Cylindrical mirror / চুঙাকৃতি দাপোন\
+(D) Convex lens / উত্তল লেন্স\
+**Answer / উত্তৰ: (D) Convex lens / উত্তল লেন্স**\
+Explanation: A converging lens brings the image forward onto the retina. [X1]\
+ব্যাখ্যা: অভিসাৰী লেন্সে প্ৰতিবিম্বক আগলৈ আনি ৰেটিনাত পেলায়।\
+*B9-C10-0026 · Light · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**27.** Absolute zero on the Kelvin scale is equal to about:\
+কেলভিন স্কেলৰ পৰম শূন্য প্ৰায় কিমানৰ সমান?\
+(A) −273 °C / −২৭৩ °C\
+(B) 0 °C / ০ °C\
+(C) −100 °C / −১০০ °C\
+(D) −459 °C / −৪৫৯ °C\
+**Answer / উত্তৰ: (A) −273 °C / −২৭৩ °C**\
+Explanation: More exactly −273.15 °C; it is −459.67 °F. [X1]\
+ব্যাখ্যা: অধিক শুদ্ধকৈ −২৭৩.১৫ °C; ই −৪৫৯.৬৭ °F।\
+*B9-C10-0027 · Heat · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** The pitch of a sound depends on its:\
+শব্দৰ তীক্ষ্ণতা (পিচ) কিহৰ ওপৰত নিৰ্ভৰ কৰে?\
+(A) Amplitude / বিস্তাৰ\
+(B) Speed / বেগ\
+(C) Frequency / কম্পনাংক\
+(D) Loudness / প্ৰাবল্য\
+**Answer / উত্তৰ: (C) Frequency / কম্পনাংক**\
+Explanation: Loudness depends on amplitude, not pitch. [X1]\
+ব্যাখ্যা: প্ৰাবল্য বিস্তাৰৰ ওপৰত নিৰ্ভৰ কৰে, পিচৰ ওপৰত নহয়।\
+*B9-C10-0028 · Sound · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** A mirage in a hot desert is caused by:\
+গৰম মৰুভূমিত মৰীচিকা কিহৰ বাবে সৃষ্টি হয়?\
+(A) Scattering of light by dust / ধূলিৰ দ্বাৰা পোহৰৰ বিক্ষেপণ\
+(B) Refraction and total internal reflection in heated air layers / গৰম বায়ুৰ স্তৰত প্ৰতিসৰণ আৰু পূৰ্ণ আভ্যন্তৰীণ প্ৰতিফলন\
+(C) Reflection from water / পানীৰ পৰা প্ৰতিফলন\
+(D) Absorption of light by sand / বালিৰ দ্বাৰা পোহৰ শোষণ\
+**Answer / উত্তৰ: (B) Refraction and total internal reflection in heated air layers / গৰম বায়ুৰ স্তৰত প্ৰতিসৰণ আৰু পূৰ্ণ আভ্যন্তৰীণ প্ৰতিফলন**\
+Explanation: Hot air near the ground is less dense, bending light upward. [X1]\
+ব্যাখ্যা: মাটিৰ ওচৰৰ গৰম বায়ু কম ঘন, ফলত পোহৰ ওপৰলৈ বেঁকা হয়।\
+*B9-C10-0029 · Light · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**30.** Electric current in a circuit is measured with an:\
+বৰ্তনীত বিদ্যুৎ প্ৰবাহ কিহেৰে জোখা হয়?\
+(A) Voltmeter / ভল্টমিটাৰ\
+(B) Galvanometer only / কেৱল গেলভেন'মিটাৰ\
+(C) Ammeter / এমমিটাৰ\
+(D) Barometer / বেৰ'মিটাৰ\
+**Answer / উত্তৰ: (C) Ammeter / এমমিটাৰ**\
+Explanation: An ammeter is connected in series; a voltmeter is connected in parallel. [X1]\
+ব্যাখ্যা: এমমিটাৰ শ্ৰেণীবদ্ধভাৱে আৰু ভল্টমিটাৰ সমান্তৰালভাৱে সংযোগ কৰা হয়।\
+*B9-C10-0030 · Electricity · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**31.** The force that keeps the planets in orbit around the Sun is:\
+গ্ৰহবোৰক সূৰ্যৰ চাৰিওফালে কক্ষপথত ধৰি ৰখা বল কি?\
+(A) Magnetism / চুম্বকত্ব\
+(B) Friction / ঘৰ্ষণ\
+(C) Electrostatic force / স্থিৰবৈদ্যুতিক বল\
+(D) Gravitation / মহাকৰ্ষণ\
+**Answer / উত্তৰ: (D) Gravitation / মহাকৰ্ষণ**\
+Explanation: Newton's law of universal gravitation explains planetary motion. [X1]\
+ব্যাখ্যা: নিউটনৰ সাৰ্বজনীন মহাকৰ্ষণ সূত্ৰই গ্ৰহৰ গতি ব্যাখ্যা কৰে।\
+*B9-C10-0031 · Gravitation · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**32.** An object weighs less on the Moon than on Earth because the Moon's gravity is about:\
+চন্দ্ৰৰ মহাকৰ্ষণ পৃথিৱীৰ প্ৰায় কিমান হোৱা বাবে চন্দ্ৰত বস্তুৰ ওজন কম হয়?\
+(A) Half of Earth's / পৃথিৱীৰ আধা\
+(B) One-tenth of Earth's / পৃথিৱীৰ এক-দশমাংশ\
+(C) Twice Earth's / পৃথিৱীৰ দুগুণ\
+(D) One-sixth of Earth's / পৃথিৱীৰ এক-ষষ্ঠাংশ\
+**Answer / উত্তৰ: (D) One-sixth of Earth's / পৃথিৱীৰ এক-ষষ্ঠাংশ**\
+Explanation: Mass stays the same; only weight changes. [X1]\
+ব্যাখ্যা: ভৰ একে থাকে; কেৱল ওজন সলনি হয়।\
+*B9-C10-0032 · Gravitation · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
 ## 10.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
 | --- | --- | --- |
 | G1 | NCERT Science, Classes VI–X; SEBA General Science textbooks | Standard reference facts; page check before print |
 
-All 17 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | NCERT Science, Classes 8–10 and Physics Class 11–12 | Checked December 2026 |
+All 32 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

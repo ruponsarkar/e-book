@@ -21,8 +21,8 @@
 
 ## 7.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 18 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১৮টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 33 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৩৩টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. United Nations bodies / ৰাষ্ট্ৰসংঘৰ সংস্থা
 
@@ -230,11 +230,180 @@ Explanation: It was set up under the North Eastern Council Act, 1971. The Assam 
 ব্যাখ্যা: উত্তৰ-পূব পৰিষদ আইন, ১৯৭১ৰ অধীনত স্থাপিত। অসম ৰাইফলছৰো মুখ্য কাৰ্যালয় শ্বিলঙত।\
 *B9-C07-0018 · North-East · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### E. More practice / অধিক অনুশীলন
+
+**19.** The headquarters of the United Nations is in:\
+ৰাষ্ট্ৰসংঘৰ মুখ্য কাৰ্যালয় ক'ত?\
+(A) Geneva / জেনেভা\
+(B) Paris / পেৰিছ\
+(C) New York / নিউয়ৰ্ক\
+(D) Washington, D.C. / ৱাশ্বিংটন ডি.চি.\
+**Answer / উত্তৰ: (C) New York / নিউয়ৰ্ক**\
+Explanation: Geneva hosts the UN's main European office. [X1]\
+ব্যাখ্যা: জেনেভাত ৰাষ্ট্ৰসংঘৰ মুখ্য ইউৰোপীয় কাৰ্যালয় আছে।\
+*B9-C07-0019 · United Nations · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**20.** The United Nations came into existence on:\
+ৰাষ্ট্ৰসংঘ কেতিয়া গঠন হৈছিল?\
+(A) 26 June 1945 / ২৬ জুন ১৯৪৫\
+(B) 10 December 1948 / ১০ ডিচেম্বৰ ১৯৪৮\
+(C) 24 October 1945 / ২৪ অক্টোবৰ ১৯৪৫\
+(D) 1 January 1942 / ১ জানুৱাৰী ১৯৪২\
+**Answer / উত্তৰ: (C) 24 October 1945 / ২৪ অক্টোবৰ ১৯৪৫**\
+Explanation: The Charter was signed on 26 June 1945 and came into force on 24 October, now UN Day. [X1]\
+ব্যাখ্যা: ১৯৪৫ চনৰ ২৬ জুনত সনদ স্বাক্ষৰিত হয় আৰু ২৪ অক্টোবৰত কাৰ্যকৰী হয়; এই দিনটো এতিয়া ৰাষ্ট্ৰসংঘ দিৱস।\
+*B9-C07-0020 · United Nations · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**21.** How many permanent members does the UN Security Council have?\
+ৰাষ্ট্ৰসংঘৰ নিৰাপত্তা পৰিষদৰ স্থায়ী সদস্য কেইখন?\
+(A) Five / পাঁচখন\
+(B) Ten / দহখন\
+(C) Fifteen / পোন্ধৰখন\
+(D) Seven / সাতখন\
+**Answer / উত্তৰ: (A) Five / পাঁচখন**\
+Explanation: China, France, Russia, the UK and the USA hold veto power; ten other members are elected for two years. [X1]\
+ব্যাখ্যা: চীন, ফ্ৰান্স, ৰাছিয়া, যুক্তৰাজ্য আৰু আমেৰিকাৰ ভেট' ক্ষমতা আছে; আন দহখন সদস্য দুবছৰৰ বাবে নিৰ্বাচিত হয়।\
+*B9-C07-0021 · United Nations · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**22.** The World Trade Organization (WTO), set up in 1995, is headquartered in:\
+১৯৯৫ চনত গঠিত বিশ্ব বাণিজ্য সংস্থা (ডব্লিউ.টি.অ')ৰ মুখ্য কাৰ্যালয় ক'ত?\
+(A) New York / নিউয়ৰ্ক\
+(B) Geneva / জেনেভা\
+(C) Brussels / ব্ৰাছেলছ\
+(D) Vienna / ভিয়েনা\
+**Answer / উত্তৰ: (B) Geneva / জেনেভা**\
+Explanation: The WTO replaced the General Agreement on Tariffs and Trade (GATT). [X1]\
+ব্যাখ্যা: ডব্লিউ.টি.অ'য়ে শুল্ক আৰু বাণিজ্য সম্পৰ্কীয় সাধাৰণ চুক্তি (গেট)ৰ স্থান লয়।\
+*B9-C07-0022 · International bodies · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**23.** The International Labour Organization (ILO) is headquartered in:\
+আন্তঃৰাষ্ট্ৰীয় শ্ৰম সংস্থা (আই.এল.অ')ৰ মুখ্য কাৰ্যালয় ক'ত?\
+(A) Rome / ৰোম\
+(B) Geneva / জেনেভা\
+(C) The Hague / দ্য হেগ\
+(D) Paris / পেৰিছ\
+**Answer / উত্তৰ: (B) Geneva / জেনেভা**\
+Explanation: Founded in 1919, it is the oldest specialised agency of the UN. [X1]\
+ব্যাখ্যা: ১৯১৯ চনত প্ৰতিষ্ঠিত ই ৰাষ্ট্ৰসংঘৰ আটাইতকৈ পুৰণি বিশেষ সংস্থা।\
+*B9-C07-0023 · UN agencies · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**24.** NATO, a military alliance, has its headquarters in:\
+সামৰিক মিত্ৰজোঁট নাটোৰ মুখ্য কাৰ্যালয় ক'ত?\
+(A) Brussels / ব্ৰাছেলছ\
+(B) Washington, D.C. / ৱাশ্বিংটন ডি.চি.\
+(C) London / লণ্ডন\
+(D) Berlin / বাৰ্লিন\
+**Answer / উত্তৰ: (A) Brussels / ব্ৰাছেলছ**\
+Explanation: NATO was formed in 1949 and is based in Belgium's capital. [X1]\
+ব্যাখ্যা: ১৯৪৯ চনত নাটো গঠিত হয় আৰু ইয়াৰ কাৰ্যালয় বেলজিয়ামৰ ৰাজধানীত।\
+*B9-C07-0024 · International bodies · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**25.** The African Union is headquartered in:\
+আফ্ৰিকান ইউনিয়নৰ মুখ্য কাৰ্যালয় ক'ত?\
+(A) Cairo / কাইৰো\
+(B) Lagos / লাগোছ\
+(C) Pretoria / প্ৰিটোৰিয়া\
+(D) Addis Ababa / আদ্দিছ আবাবা\
+**Answer / উত্তৰ: (D) Addis Ababa / আদ্দিছ আবাবা**\
+Explanation: Addis Ababa is the capital of Ethiopia. [X1]\
+ব্যাখ্যা: আদ্দিছ আবাবা ইথিওপিয়াৰ ৰাজধানী।\
+*B9-C07-0025 · International bodies · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**26.** OPEC, the organisation of oil-exporting countries, is headquartered in:\
+তেল ৰপ্তানিকাৰী দেশৰ সংগঠন অ'পেকৰ মুখ্য কাৰ্যালয় ক'ত?\
+(A) Riyadh / ৰিয়াধ\
+(B) Dubai / দুবাই\
+(C) Tehran / তেহৰান\
+(D) Vienna / ভিয়েনা\
+**Answer / উত্তৰ: (D) Vienna / ভিয়েনা**\
+Explanation: OPEC was founded in Baghdad in 1960 and moved to Austria's capital in 1965. [X1]\
+ব্যাখ্যা: ১৯৬০ চনত বাগদাদত অ'পেক প্ৰতিষ্ঠিত হয় আৰু ১৯৬৫ চনত অষ্ট্ৰিয়াৰ ৰাজধানীলৈ স্থানান্তৰিত হয়।\
+*B9-C07-0026 · International bodies · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**27.** The Asian Development Bank (ADB) is headquartered in:\
+এছিয়ান ডেভেলপমেণ্ট বেংক (এ.ডি.বি.)ৰ মুখ্য কাৰ্যালয় ক'ত?\
+(A) Tokyo / টোকিঅ'\
+(B) Beijing / বেইজিং\
+(C) Manila / মানিলা\
+(D) Singapore / ছিংগাপুৰ\
+**Answer / উত্তৰ: (C) Manila / মানিলা**\
+Explanation: The ADB was set up in 1966 in the Philippines. [X1]\
+ব্যাখ্যা: ১৯৬৬ চনত ফিলিপাইনছত এ.ডি.বি. স্থাপন কৰা হয়।\
+*B9-C07-0027 · Financial bodies · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** The secretariat of BIMSTEC is located in:\
+বিমষ্টেকৰ সচিবালয় ক'ত অৱস্থিত?\
+(A) Dhaka / ঢাকা\
+(B) Kathmandu / কাঠমাণ্ডু\
+(C) Colombo / কলম্বো\
+(D) Bangkok / বেংকক\
+**Answer / উত্তৰ: (A) Dhaka / ঢাকা**\
+Explanation: BIMSTEC links seven countries around the Bay of Bengal, including India. [X1]\
+ব্যাখ্যা: বিমষ্টেকে ভাৰতকে ধৰি বংগোপসাগৰৰ চাৰিওফালৰ সাতখন দেশক সংযোগ কৰে।\
+*B9-C07-0028 · Regional bodies · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**29.** The World Wide Fund for Nature (WWF) is headquartered in:\
+ৱৰ্ল্ড ৱাইড ফাণ্ড ফৰ নেচাৰ (ডব্লিউ.ডব্লিউ.এফ.)ৰ মুখ্য কাৰ্যালয় ক'ত?\
+(A) London, UK / লণ্ডন, যুক্তৰাজ্য\
+(B) Nairobi, Kenya / নাইৰোবি, কেনিয়া\
+(C) Washington, D.C., USA / ৱাশ্বিংটন ডি.চি., আমেৰিকা\
+(D) Gland, Switzerland / গ্লেণ্ড, ছুইজাৰলেণ্ড\
+**Answer / উত্তৰ: (D) Gland, Switzerland / গ্লেণ্ড, ছুইজাৰলেণ্ড**\
+Explanation: Its logo is the giant panda. [X1]\
+ব্যাখ্যা: ইয়াৰ প্ৰতীক-চিহ্ন হ'ল বৃহৎ পাণ্ডা।\
+*B9-C07-0029 · NGOs · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**30.** Amnesty International, a human rights organisation, is headquartered in:\
+মানৱ অধিকাৰ সংস্থা এমনেষ্টি ইণ্টাৰনেশ্যনেলৰ মুখ্য কাৰ্যালয় ক'ত?\
+(A) Geneva / জেনেভা\
+(B) Paris / পেৰিছ\
+(C) London / লণ্ডন\
+(D) Stockholm / ষ্টকহোম\
+**Answer / উত্তৰ: (C) London / লণ্ডন**\
+Explanation: It was founded in 1961 and won the Nobel Peace Prize in 1977. [X1]\
+ব্যাখ্যা: ১৯৬১ চনত ইয়াক প্ৰতিষ্ঠা কৰা হয় আৰু ১৯৭৭ চনত নোবেল শান্তি বঁটা লাভ কৰে।\
+*B9-C07-0030 · NGOs · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**31.** The Forest Research Institute (FRI) is located in:\
+বন গৱেষণা প্ৰতিষ্ঠান (এফ.আৰ.আই.) ক'ত অৱস্থিত?\
+(A) Bhopal / ভোপাল\
+(B) Shimla / চিমলা\
+(C) Jorhat / যোৰহাট\
+(D) Dehradun / দেৰাদুন\
+**Answer / উত্তৰ: (D) Dehradun / দেৰাদুন**\
+Explanation: Founded in 1906, it is housed in a famous colonial-era building in Uttarakhand. [X1]\
+ব্যাখ্যা: ১৯০৬ চনত প্ৰতিষ্ঠিত প্ৰতিষ্ঠানটো উত্তৰাখণ্ডৰ এটা বিখ্যাত ঔপনিৱেশিক যুগৰ অট্টালিকাত অৱস্থিত।\
+*B9-C07-0031 · Indian institutions · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**32.** The National Rice Research Institute (formerly Central Rice Research Institute) is in:\
+ৰাষ্ট্ৰীয় ধান গৱেষণা প্ৰতিষ্ঠান (পূৰ্বৰ কেন্দ্ৰীয় ধান গৱেষণা প্ৰতিষ্ঠান) ক'ত অৱস্থিত?\
+(A) Cuttack / কটক\
+(B) Hyderabad / হায়দৰাবাদ\
+(C) Karnal / কৰ্ণাল\
+(D) Titabar / তিতাবৰ\
+**Answer / উত্তৰ: (A) Cuttack / কটক**\
+Explanation: It was set up in Odisha in 1946 under ICAR. [X1]\
+ব্যাখ্যা: আই.চি.এ.আৰ.ৰ অধীনত ১৯৪৬ চনত ওড়িশাত ইয়াক স্থাপন কৰা হয়।\
+*B9-C07-0032 · Indian institutions · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**33.** Assam Agricultural University has its main campus at:\
+অসম কৃষি বিশ্ববিদ্যালয়ৰ মূল চৌহদ ক'ত?\
+(A) Guwahati / গুৱাহাটী\
+(B) Jorhat / যোৰহাট\
+(C) Tezpur / তেজপুৰ\
+(D) Dibrugarh / ডিব্ৰুগড়\
+**Answer / উত্তৰ: (B) Jorhat / যোৰহাট**\
+Explanation: Established in 1969, it is the first agricultural university of the North-East. [X1]\
+ব্যাখ্যা: ১৯৬৯ চনত প্ৰতিষ্ঠিত এই বিশ্ববিদ্যালয় উত্তৰ-পূৰ্বাঞ্চলৰ প্ৰথম কৃষি বিশ্ববিদ্যালয়।\
+*B9-C07-0033 · Assam institutions · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
 ## 7.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
 | --- | --- | --- |
 | G1 | Official websites of the UN system and the organisations named; Reserve Bank of India; ISRO; NITI Aayog; Oil India Ltd; NF Railway; Tea Research Association; North Eastern Council | Standard reference facts; page check before print |
 
-All 18 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | Official websites of the UN and its agencies, NATO, AU, OPEC, ADB, WWF, BIMSTEC; ICAR and ICFRE institute pages | Checked December 2026 |
+All 33 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

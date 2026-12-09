@@ -57,33 +57,33 @@ Question IDs: **B9-C01-0001** (book, chapter, serial number).
 | Ch | Chapter / অধ্যায় | Target Qs | Status |
 | --- | --- | --- | --- |
 |  | **Part A — Static GK / স্থিৰ সাধাৰণ জ্ঞান** |  |  |
-| 1 | National Symbols and Firsts of India / ৰাষ্ট্ৰীয় প্ৰতীক আৰু ভাৰতৰ প্ৰথম | 60 | Drafted (60) |
-| 2 | Countries, Capitals, Currencies and Parliaments / দেশ, ৰাজধানী, মুদ্ৰা আৰু সংসদ | 70 | Drafted (65) |
-| 3 | Important Days and Themes / গুৰুত্বপূৰ্ণ দিৱস | 60 | Drafted (23) |
-| 4 | Books and Authors / গ্ৰন্থ আৰু লেখক | 60 | Drafted (21) |
-| 5 | Awards and Honours / বঁটা আৰু সন্মান | 70 | Drafted (19) |
-| 6 | Sports: Terms, Trophies, Venues, Records / ক্ৰীড়া | 70 | Drafted (17) |
-| 7 | Organisations and Headquarters / সংস্থা আৰু মুখ্য কাৰ্যালয় | 60 | Drafted (18) |
-| 8 | Art, Dance, Music and Monuments of India / ভাৰতৰ কলা, নৃত্য, সংগীত আৰু স্মাৰক | 70 | Drafted (18) |
-| 9 | Assam Quick Facts: Symbols, Firsts, Places / অসমৰ চমু তথ্য | 60 | Drafted (16) |
+| 1 | National Symbols and Firsts of India / ৰাষ্ট্ৰীয় প্ৰতীক আৰু ভাৰতৰ প্ৰথম | 60 | Drafted (75) |
+| 2 | Countries, Capitals, Currencies and Parliaments / দেশ, ৰাজধানী, মুদ্ৰা আৰু সংসদ | 70 | Drafted (80) |
+| 3 | Important Days and Themes / গুৰুত্বপূৰ্ণ দিৱস | 60 | Drafted (38) |
+| 4 | Books and Authors / গ্ৰন্থ আৰু লেখক | 60 | Drafted (36) |
+| 5 | Awards and Honours / বঁটা আৰু সন্মান | 70 | Drafted (34) |
+| 6 | Sports: Terms, Trophies, Venues, Records / ক্ৰীড়া | 70 | Drafted (32) |
+| 7 | Organisations and Headquarters / সংস্থা আৰু মুখ্য কাৰ্যালয় | 60 | Drafted (33) |
+| 8 | Art, Dance, Music and Monuments of India / ভাৰতৰ কলা, নৃত্য, সংগীত আৰু স্মাৰক | 70 | Drafted (33) |
+| 9 | Assam Quick Facts: Symbols, Firsts, Places / অসমৰ চমু তথ্য | 60 | Drafted (31) |
 |  | **Part B — General Science / সাধাৰণ বিজ্ঞান** |  |  |
-| 10 | Physics in Everyday Life / দৈনন্দিন জীৱনত পদাৰ্থ বিজ্ঞান | 80 | Drafted (17) |
-| 11 | Chemistry in Everyday Life / দৈনন্দিন জীৱনত ৰসায়ন বিজ্ঞান | 70 | Drafted (16) |
-| 12 | Biology: Plants, Animals, Human Body / জীৱ বিজ্ঞান | 90 | Drafted (17) |
-| 13 | Health, Nutrition and Diseases / স্বাস্থ্য, পুষ্টি আৰু ৰোগ | 60 | Drafted (17) |
-| 14 | Environment, Ecology and Climate Change / পৰিৱেশ, পৰিস্থিতিতন্ত্ৰ আৰু জলবায়ু পৰিৱৰ্তন | 70 | Drafted (15) |
-| 15 | Space, Defence and Technology / মহাকাশ, প্ৰতিৰক্ষা আৰু প্ৰযুক্তি | 60 | Drafted (14) |
-| 16 | Computers and Digital India (basics) / কম্পিউটাৰ আৰু ডিজিটেল ইণ্ডিয়া | 40 | Drafted (14) |
+| 10 | Physics in Everyday Life / দৈনন্দিন জীৱনত পদাৰ্থ বিজ্ঞান | 80 | Drafted (32) |
+| 11 | Chemistry in Everyday Life / দৈনন্দিন জীৱনত ৰসায়ন বিজ্ঞান | 70 | Drafted (31) |
+| 12 | Biology: Plants, Animals, Human Body / জীৱ বিজ্ঞান | 90 | Drafted (32) |
+| 13 | Health, Nutrition and Diseases / স্বাস্থ্য, পুষ্টি আৰু ৰোগ | 60 | Drafted (32) |
+| 14 | Environment, Ecology and Climate Change / পৰিৱেশ, পৰিস্থিতিতন্ত্ৰ আৰু জলবায়ু পৰিৱৰ্তন | 70 | Drafted (30) |
+| 15 | Space, Defence and Technology / মহাকাশ, প্ৰতিৰক্ষা আৰু প্ৰযুক্তি | 60 | Drafted (29) |
+| 16 | Computers and Digital India (basics) / কম্পিউটাৰ আৰু ডিজিটেল ইণ্ডিয়া | 40 | Drafted (29) |
 |  | **Part C — Schemes and Current Affairs / আঁচনি আৰু সাম্প্ৰতিক ঘটনা** |  |  |
-| 17 | Central Government Schemes / কেন্দ্ৰীয় চৰকাৰৰ আঁচনি | 70 | Drafted (14) |
-| 18 | Assam Government Schemes / অসম চৰকাৰৰ আঁচনি | 70 | Drafted (12) |
-| 19 | National and International Current Affairs (last 12 months) / ৰাষ্ট্ৰীয় আৰু আন্তৰ্জাতিক সাম্প্ৰতিক ঘটনা | 80 | Drafted (14) |
-| 20 | Assam Current Affairs (last 12 months) / অসমৰ সাম্প্ৰতিক ঘটনা | 70 | Drafted (15) |
+| 17 | Central Government Schemes / কেন্দ্ৰীয় চৰকাৰৰ আঁচনি | 70 | Drafted (29) |
+| 18 | Assam Government Schemes / অসম চৰকাৰৰ আঁচনি | 70 | Drafted (27) |
+| 19 | National and International Current Affairs (last 12 months) / ৰাষ্ট্ৰীয় আৰু আন্তৰ্জাতিক সাম্প্ৰতিক ঘটনা | 80 | Drafted (29) |
+| 20 | Assam Current Affairs (last 12 months) / অসমৰ সাম্প্ৰতিক ঘটনা | 70 | Drafted (30) |
 |  | **Back matter:** 10 test papers (25 Qs each); full ADRE-pattern GK sections | — | Papers drafted; rest planned |
-|  | **Total** | **1,400** | **Drafted: 422** |
+|  | **Total** | **1,400** | **Drafted: 722** |
 
-**Test Papers 1–5** (Chapters 1–2) and **Test Papers 6–10** (6–7: Part A, Static GK, Ch 3–9; 8–9: Part B, General Science, Ch 10–16; 10: Part C, Schemes and Current Affairs, Ch 17–20). Each has 25 questions with the answer key at the end, and no question repeats across papers — drafted.\
-**আৰ্হি প্ৰশ্নকাকত ১–৫** (অধ্যায় ১–২) আৰু **আৰ্হি প্ৰশ্নকাকত ৬–১০** (৬–৭: খণ্ড ক, স্থিৰ সাধাৰণ জ্ঞান, অধ্যায় ৩–৯; ৮–৯: খণ্ড খ, সাধাৰণ বিজ্ঞান, অধ্যায় ১০–১৬; ১০: খণ্ড গ, আঁচনি আৰু সাম্প্ৰতিক ঘটনা, অধ্যায় ১৭–২০)। প্ৰতিখনত ২৫টা প্ৰশ্ন আৰু শেষত উত্তৰমালা আছে; কোনো প্ৰশ্ন দুবাৰ নাই — প্ৰস্তুত।
+**Test Papers 1–6** (Chapters 1–2), **7–15** (Part A, Static GK, Ch 3–9), **16–23** (Part B, General Science, Ch 10–16), **24–27** (Part C, Schemes and Current Affairs, Ch 17–20) and **28** (full syllabus). Each has 25 questions with the answer key at the end, and no question repeats within or across papers — drafted.\
+**আৰ্হি প্ৰশ্নকাকত ১–৬** (অধ্যায় ১–২), **৭–১৫** (খণ্ড ক, স্থিৰ সাধাৰণ জ্ঞান, অধ্যায় ৩–৯), **১৬–২৩** (খণ্ড খ, সাধাৰণ বিজ্ঞান, অধ্যায় ১০–১৬), **২৪–২৭** (খণ্ড গ, আঁচনি আৰু সাম্প্ৰতিক ঘটনা, অধ্যায় ১৭–২০) আৰু **২৮** (সম্পূৰ্ণ পাঠ্যক্ৰম)। প্ৰতিখনত ২৫টা প্ৰশ্ন আৰু শেষত উত্তৰমালা আছে; কোনো প্ৰশ্ন একেখন বা বেলেগ প্ৰশ্নকাকতত দুবাৰ নাই — প্ৰস্তুত।
 
 *Current affairs (Chapters 19–20) cover December 2025 to November 2026 and were checked online on 19 November 2026. Scheme amounts (Chapters 17–18) change often; recheck before each exam.*\
 *সাম্প্ৰতিক ঘটনা (অধ্যায় ১৯–২০)ত ২০২৫ৰ ডিচেম্বৰৰ পৰা ২০২৬ৰ নৱেম্বৰলৈ সামৰা হৈছে আৰু ১৯ নৱেম্বৰ ২০২৬ত অনলাইনত পৰীক্ষা কৰা হৈছে। আঁচনিৰ ধনৰ পৰিমাণ (অধ্যায় ১৭–১৮) সঘনাই সলনি হয়; প্ৰতিখন পৰীক্ষাৰ আগতে পুনৰ পৰীক্ষা কৰক।*

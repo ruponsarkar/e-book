@@ -6,180 +6,180 @@
 **Instructions:** Each question carries 1 mark. Choose the one correct option. For ADRE-style practice, deduct 0.25 mark for each wrong answer. The answer key is at the end.\
 **নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ মূল্য ১ নম্বৰ। এটা শুদ্ধ বিকল্প বাছি উলিওৱা। ADRE ধৰণৰ অনুশীলনৰ বাবে প্ৰতিটো ভুল উত্তৰৰ বাবে ০.২৫ নম্বৰ কাটি লওক। উত্তৰমালা শেষত দিয়া আছে।
 
-**1.** What is the smallest prime number?\
-আটাইতকৈ সৰু মৌলিক সংখ্যাটো কি?\
-(A) 2 / ২\
-(B) 1 / ১\
-(C) 3 / ৩\
-(D) 0 / ০
+**1.** How many numbers from 1 to 100 are divisible by 7?\
+১ৰ পৰা ১০০লৈ কিমানটা সংখ্যা ৭-ৰে বিভাজ্য?\
+(A) 15 / ১৫\
+(B) 14 / ১৪\
+(C) 13 / ১৩\
+(D) 12 / ১২
 
-**2.** The recurring decimal 0.333… (0.3 recurring) as a fraction is:\
-পুনৰাবৃত্ত দশমিক ০.৩৩৩… ভগ্নাংশত:\
-(A) 3/10 / ৩/১০\
-(B) 33/100 / ৩৩/১০০\
-(C) 1/3 / ১/৩\
-(D) 1/9 / ১/৯
+**2.** What is the place value of 7 in 57,342?\
+৫৭,৩৪২-ত ৭-ৰ স্থানীয় মান কিমান?\
+(A) 700 / ৭০০\
+(B) 70000 / ৭০০০০\
+(C) 7000 / ৭০০০\
+(D) 7 / ৭
 
-**3.** Find the HCF of 36 and 48.\
-৩৬ আৰু ৪৮-ৰ গ.সা.গু. উলিওৱা।\
-(A) 24 / ২৪\
-(B) 6 / ৬\
-(C) 12 / ১২\
-(D) 36 / ৩৬
+**3.** If a number is divisible by both 3 and 5, it is always divisible by:\
+এটা সংখ্যা ৩ আৰু ৫ দুয়োটাৰে বিভাজ্য হ'লে ই সদায় কিহেৰে বিভাজ্য?\
+(A) 8 / ৮\
+(B) 30 / ৩০\
+(C) 45 / ৪৫\
+(D) 15 / ১৫
 
-**4.** The product of two numbers is 2160 and their HCF is 12. What is their LCM?\
-দুটা সংখ্যাৰ পূৰণফল ২১৬০ আৰু গ.সা.গু. ১২। সিহঁতৰ ল.সা.গু. কিমান?\
-(A) 160 / ১৬০\
-(B) 180 / ১৮০\
-(C) 216 / ২১৬\
-(D) 120 / ১২০
+**4.** What is the sum of the first 25 natural numbers?\
+প্ৰথম ২৫টা স্বাভাৱিক সংখ্যাৰ যোগফল কিমান?\
+(A) 300 / ৩০০\
+(B) 350 / ৩৫০\
+(C) 625 / ৬২৫\
+(D) 325 / ৩২৫
 
-**5.** What is the HCF of any two consecutive natural numbers?\
-যিকোনো দুটা পৰ পৰ স্বাভাৱিক সংখ্যাৰ গ.সা.গু. কিমান?\
-(A) 2 / ২\
-(B) 0 / ০\
-(C) Their difference\
-(D) 1 / ১
+**5.** Which of these numbers is divisible by 8?\
+তলৰ কোনটো সংখ্যা ৮ৰে বিভাজ্য?\
+(A) 34516 / ৩৪৫১৬\
+(B) 34512 / ৩৪৫১২\
+(C) 34522 / ৩৪৫২২\
+(D) 34530 / ৩৪৫৩০
 
-**6.** The LCM of two co-prime numbers is 117. If one of them is 9, what is the other?\
-দুটা সহমৌলিক সংখ্যাৰ ল.সা.গু. ১১৭। এটা ৯ হ'লে আনটো কি?\
-(A) 13 / ১৩\
-(B) 9 / ৯\
-(C) 11 / ১১\
-(D) 117 / ১১৭
+**6.** What is the smallest digit that can replace * in 53*4 so that the number is divisible by 3?\
+৫৩*৪ সংখ্যাটো ৩-ৰে বিভাজ্য কৰিবলৈ *-ৰ ঠাইত আটাইতকৈ সৰু কোনটো অংক বহিব?\
+(A) 0 / ০\
+(B) 3 / ৩\
+(C) 1 / ১\
+(D) 2 / ২
 
-**7.** Simplify: **2.5 ÷ 0.05**\
-সৰল কৰা: **২.৫ ÷ ০.০৫**\
-(A) 5 / ৫\
-(B) 500 / ৫০০\
-(C) 50 / ৫০\
-(D) 0.5 / ০.৫
-
-**8.** Simplify: **0.2 + 0.02 + 0.002**\
-সৰল কৰা: **০.২ + ০.০২ + ০.০০২**\
-(A) 0.006 / ০.০০৬\
-(B) 0.2002 / ০.২০০২\
-(C) 0.222 / ০.২২২\
-(D) 0.22 / ০.২২
-
-**9.** Simplify: **3.5 + 4.25 − 1.75**\
-সৰল কৰা: **৩.৫ + ৪.২৫ − ১.৭৫**\
-(A) 6.5 / ৬.৫\
-(B) 5.5 / ৫.৫\
-(C) 9.5 / ৯.৫\
-(D) 6 / ৬
-
-**10.** What digit should replace * in 74*26 to make it divisible by 9?\
+**7.** What digit should replace * in 74*26 to make it divisible by 9?\
 ৭৪*২৬ সংখ্যাটো ৯-ৰে বিভাজ্য কৰিবলৈ *-ৰ ঠাইত কোনটো অংক বহিব?\
 (A) 9 / ৯\
 (B) 8 / ৮\
 (C) 7 / ৭\
 (D) 1 / ১
 
-**11.** What is the smallest four-digit number divisible by 23?\
+**8.** What is the smallest four-digit number divisible by 23?\
 ২৩-ৰে বিভাজ্য চাৰি অংকৰ আটাইতকৈ সৰু সংখ্যাটো কি?\
 (A) 989 / ৯৮৯\
 (B) 1001 / ১০০১\
 (C) 1035 / ১০৩৫\
 (D) 1012 / ১০১২
 
-**12.** What is the unit digit of 7^35?\
+**9.** What is the unit digit of 7^35?\
 ৭^৩৫-ৰ একক স্থানৰ অংকটো কি?\
 (A) 3 / ৩\
 (B) 7 / ৭\
 (C) 9 / ৯\
 (D) 1 / ১
 
-**13.** What is the unit digit of 9^100?\
+**10.** What is the unit digit of 9^100?\
 ৯^১০০-ৰ একক স্থানৰ অংকটো কি?\
 (A) 9 / ৯\
 (B) 3 / ৩\
 (C) 7 / ৭\
 (D) 1 / ১
 
-**14.** Which of these is the smallest: 3/5, 5/8, 7/12, 2/3?\
-তলৰ কোনটো আটাইতকৈ সৰু: ৩/৫, ৫/৮, ৭/১২, ২/৩?\
-(A) 3/5 / ৩/৫\
-(B) 7/12 / ৭/১২\
-(C) 5/8 / ৫/৮\
-(D) 2/3 / ২/৩
+**11.** How many zeros are there at the end of 25! (factorial 25)?\
+২৫! (ক্ৰমগুণিত ২৫)-ৰ শেষত কিমানটা শূন্য আছে?\
+(A) 5 / ৫\
+(B) 7 / ৭\
+(C) 8 / ৮\
+(D) 6 / ৬
 
-**15.** Two numbers are in the ratio 5 : 7 and their LCM is 420. What is the smaller number?\
-দুটা সংখ্যাৰ অনুপাত ৫ : ৭ আৰু ল.সা.গু. ৪২০। সৰু সংখ্যাটো কি?\
-(A) 84 / ৮৪\
+**12.** What is the sum of the first 20 odd numbers?\
+প্ৰথম ২০টা অযুগ্ম সংখ্যাৰ যোগফল কিমান?\
+(A) 420 / ৪২০\
+(B) 210 / ২১০\
+(C) 400 / ৪০০\
+(D) 380 / ৩৮০
+
+**13.** What is the sum of the first 15 even numbers?\
+প্ৰথম ১৫টা যুগ্ম সংখ্যাৰ যোগফল কিমান?\
+(A) 240 / ২৪০\
+(B) 225 / ২২৫\
+(C) 120 / ১২০\
+(D) 255 / ২৫৫
+
+**14.** What is the smallest number that must be added to 1000 to make it exactly divisible by 13?\
+১০০০-ক ১৩-ৰে সম্পূৰ্ণৰূপে বিভাজ্য কৰিবলৈ ইয়াৰ লগত আটাইতকৈ সৰু কোনটো সংখ্যা যোগ কৰিব লাগিব?\
+(A) 1 / ১\
 (B) 12 / ১২\
-(C) 70 / ৭০\
-(D) 60 / ৬০
-
-**16.** Simplify: **√0.0081**\
-সৰল কৰা: **√০.০০৮১**\
-(A) 0.9 / ০.৯\
-(B) 0.009 / ০.০০৯\
-(C) 0.09 / ০.০৯\
-(D) 0.81 / ০.৮১
-
-**17.** Simplify: **(64)^(1/3) + (81)^(1/2)**\
-সৰল কৰা: **(৬৪)^(১/৩) + (৮১)^(১/২)**\
-(A) 13 / ১৩\
-(B) 17 / ১৭\
-(C) 12 / ১২\
-(D) 25 / ২৫
-
-**18.** Find the missing number: **? % of 250 = 75**\
-নোহোৱা সংখ্যাটো উলিওৱা: **২৫০-ৰ ?% = ৭৫**\
-(A) 25 / ২৫\
-(B) 35 / ৩৫\
 (C) 3 / ৩\
-(D) 30 / ৩০
+(D) 9 / ৯
 
-**19.** Find the missing number: **3/5 of ? = 87**\
-নোহোৱা সংখ্যাটো উলিওৱা: **?-ৰ ৩/৫ = ৮৭**\
-(A) 52 / ৫২\
-(B) 145 / ১৪৫\
-(C) 135 / ১৩৫\
-(D) 155 / ১৫৫
+**15.** The product of two consecutive even numbers is 168. What is the larger number?\
+পৰ পৰ দুটা যুগ্ম সংখ্যাৰ পূৰণফল ১৬৮। ডাঙৰ সংখ্যাটো কি?\
+(A) 12 / ১২\
+(B) 14 / ১৪\
+(C) 16 / ১৬\
+(D) 13 / ১৩
 
-**20.** Simplify: **(a² − b²) ÷ (a − b)** when a = 7 and b = 3.\
-a = ৭ আৰু b = ৩ হ'লে **(a² − b²) ÷ (a − b)** সৰল কৰা।\
+**16.** What is the largest four-digit number divisible by 19?\
+১৯ৰে বিভাজ্য আটাইতকৈ ডাঙৰ চাৰি অংকৰ সংখ্যাটো কি?\
+(A) 9975 / ৯৯৭৫\
+(B) 9990 / ৯৯৯০\
+(C) 9994 / ৯৯৯৪\
+(D) 9996 / ৯৯৯৬
+
+**17.** What is the smallest number that must be added to 2500 to make it exactly divisible by 17?\
+২৫০০ক ১৭ৰে সম্পূৰ্ণ বিভাজ্য কৰিবলৈ ইয়াৰ লগত আটাইতকৈ সৰু কোন সংখ্যা যোগ কৰিব লাগিব?\
+(A) 16 / ১৬\
+(B) 1 / ১\
+(C) 15 / ১৫\
+(D) 14 / ১৪
+
+**18.** What is the sum of all even numbers from 2 to 50?\
+২ৰ পৰা ৫০লৈ সকলো যুগ্ম সংখ্যাৰ যোগফল কিমান?\
+(A) 625 / ৬২৫\
+(B) 650 / ৬৫০\
+(C) 600 / ৬০০\
+(D) 676 / ৬৭৬
+
+**19.** The sum of two numbers is 28 and their product is 192. What is the larger number?\
+দুটা সংখ্যাৰ যোগফল ২৮ আৰু পূৰণফল ১৯২। ডাঙৰ সংখ্যাটো কি?\
+(A) 12 / ১২\
+(B) 16 / ১৬\
+(C) 18 / ১৮\
+(D) 24 / ২৪
+
+**20.** Which of these numbers is divisible by 11?\
+তলৰ কোনটো সংখ্যা ১১-ৰে বিভাজ্য?\
+(A) 918081 / ৯১৮০৮১\
+(B) 918082 / ৯১৮০৮২\
+(C) 918083 / ৯১৮০৮৩\
+(D) 918092 / ৯১৮০৯২
+
+**21.** What is the unit digit of 2^33?\
+২^৩৩-ৰ একক স্থানৰ অংকটো কি?\
 (A) 4 / ৪\
-(B) 10 / ১০\
-(C) 40 / ৪০\
-(D) 21 / ২১
+(B) 8 / ৮\
+(C) 6 / ৬\
+(D) 2 / ২
 
-**21.** When a number is divided by 5 the remainder is 3. What is the remainder when its square is divided by 5?\
+**22.** How many zeros are there at the end of 100! (factorial 100)?\
+১০০! (ক্ৰমগুণিত ১০০)-ৰ শেষত কিমানটা শূন্য আছে?\
+(A) 24 / ২৪\
+(B) 20 / ২০\
+(C) 25 / ২৫\
+(D) 23 / ২৩
+
+**23.** When a number is divided by 5 the remainder is 3. What is the remainder when its square is divided by 5?\
 এটা সংখ্যাক ৫-ৰে হৰণ কৰিলে ভাগশেষ ৩ হয়। সংখ্যাটোৰ বৰ্গক ৫-ৰে হৰণ কৰিলে ভাগশেষ কিমান হ'ব?\
 (A) 3 / ৩\
 (B) 4 / ৪\
 (C) 1 / ১\
 (D) 9 / ৯
 
-**22.** What is the remainder when 2^10 is divided by 7?\
+**24.** What is the remainder when 2^10 is divided by 7?\
 ২^১০-ক ৭-ৰে হৰণ কৰিলে ভাগশেষ কিমান?\
 (A) 1 / ১\
 (B) 4 / ৪\
 (C) 3 / ৩\
 (D) 2 / ২
 
-**23.** A room is 12.6 m long and 14.4 m wide. What is the side of the largest square tile (in cm) that can pave the floor exactly?\
-এটা কোঠাৰ দৈৰ্ঘ্য ১২.৬ মিটাৰ আৰু প্ৰস্থ ১৪.৪ মিটাৰ। মজিয়াখন সম্পূৰ্ণকৈ ঢাকিব পৰা আটাইতকৈ ডাঙৰ বৰ্গাকাৰ টাইলৰ বাহুৰ দৈৰ্ঘ্য (ছে.মি.ত) কিমান?\
-(A) 90 / ৯০\
-(B) 360 / ৩৬০\
-(C) 120 / ১২০\
-(D) 180 / ১৮০
-
-**24.** Find the HCF of 2/3, 4/9 and 8/15.\
-২/৩, ৪/৯ আৰু ৮/১৫-ৰ গ.সা.গু. উলিওৱা।\
-(A) 2/45 / ২/৪৫\
-(B) 8/3 / ৮/৩\
-(C) 2/3 / ২/৩\
-(D) 2/15 / ২/১৫
-
-**25.** Find the LCM of 0.6, 0.9 and 1.5.\
-০.৬, ০.৯ আৰু ১.৫-ৰ ল.সা.গু. উলিওৱা।\
-(A) 90 / ৯০\
-(B) 0.9 / ০.৯\
-(C) 4.5 / ৪.৫\
-(D) 9 / ৯
+**25.** A number leaves remainder 4 when divided by 7. What remainder does twice the number leave when divided by 7?\
+এটা সংখ্যাক ৭ৰে হৰণ কৰিলে ভাগশেষ ৪ থাকে। সংখ্যাটোৰ দুগুণক ৭ৰে হৰণ কৰিলে ভাগশেষ কিমান হ'ব?\
+(A) 1 / ১\
+(B) 4 / ৪\
+(C) 2 / ২\
+(D) 6 / ৬
 
 ---
 
@@ -187,19 +187,19 @@ a = ৭ আৰু b = ৩ হ'লে **(a² − b²) ÷ (a − b)** সৰল �
 
 | Q | Answer / উত্তৰ | Question ID | Q | Answer / উত্তৰ | Question ID |
 | --- | --- | --- | --- | --- | --- |
-| 1 | A | B12-C01-0001 | 14 | B | B12-C01-0045 |
-| 2 | C | B12-C01-0030 | 15 | D | B12-C02-0014 |
-| 3 | C | B12-C02-0001 | 16 | C | B12-C03-0017 |
-| 4 | B | B12-C02-0012 | 17 | A | B12-C03-0021 |
-| 5 | D | B12-C02-0015 | 18 | D | B12-C03-0032 |
-| 6 | A | B12-C02-0031 | 19 | B | B12-C03-0034 |
-| 7 | C | B12-C03-0011 | 20 | B | B12-C03-0040 |
-| 8 | C | B12-C03-0012 | 21 | B | B12-C01-0037 |
-| 9 | D | B12-C03-0027 | 22 | D | B12-C01-0038 |
-| 10 | B | B12-C01-0012 | 23 | D | B12-C02-0025 |
-| 11 | D | B12-C01-0015 | 24 | A | B12-C02-0029 |
-| 12 | A | B12-C01-0018 | 25 | D | B12-C02-0040 |
-| 13 | D | B12-C01-0021 |  |  |  |
+| 1 | B | B12-C01-0016 | 14 | A | B12-C01-0040 |
+| 2 | C | B12-C01-0027 | 15 | B | B12-C01-0043 |
+| 3 | D | B12-C01-0047 | 16 | C | B12-C01-0054 |
+| 4 | D | B12-C01-0056 | 17 | A | B12-C01-0057 |
+| 5 | B | B12-C01-0058 | 18 | B | B12-C01-0061 |
+| 6 | A | B12-C01-0011 | 19 | B | B12-C01-0062 |
+| 7 | B | B12-C01-0012 | 20 | B | B12-C01-0010 |
+| 8 | D | B12-C01-0015 | 21 | D | B12-C01-0022 |
+| 9 | A | B12-C01-0018 | 22 | A | B12-C01-0026 |
+| 10 | D | B12-C01-0021 | 23 | B | B12-C01-0037 |
+| 11 | D | B12-C01-0024 | 24 | D | B12-C01-0038 |
+| 12 | C | B12-C01-0034 | 25 | A | B12-C01-0063 |
+| 13 | A | B12-C01-0035 |  |  |  |
 
 Every question in this paper is from the chapter question banks; its explanation is under the same ID there.\
 এই প্ৰশ্নকাকতৰ প্ৰতিটো প্ৰশ্ন অধ্যায়ৰ প্ৰশ্নৰ ভঁৰালৰ পৰা লোৱা হৈছে; ইয়াৰ ব্যাখ্যা তাত একে ID ৰ তলত পোৱা যাব।

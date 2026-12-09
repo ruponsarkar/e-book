@@ -29,8 +29,8 @@
 
 ## 13.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 36 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৩৬টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 51 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৫১টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Kamarupa / কামৰূপ
 
@@ -480,6 +480,174 @@ Explanation: Chilarai's campaigns made the Koch kingdom the leading power in the
 ব্যাখ্যা: চিলাৰায়ৰ অভিযানে কোচ ৰাজ্যক অঞ্চলটোৰ প্ৰধান শক্তি কৰি তুলিছিল, যদিও বেছিভাগ বিজয় ক্ষণস্থায়ী আছিল।\
 *B8-C13-0036 · Koch · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
 
+<!-- supplement-2026-12 -->
+### E. More practice / অধিক অনুশীলন
+
+**37.** In legend, the founder of the kingdom of Pragjyotisha was:\
+কিংবদন্তি অনুসৰি প্ৰাগজ্যোতিষ ৰাজ্যৰ প্ৰতিষ্ঠাপক কোন আছিল?\
+(A) Bana / বাণ\
+(B) Narakasura / নৰকাসুৰ\
+(C) Bhismaka / ভীষ্মক\
+(D) Arimatta / অৰিমত্ত\
+**Answer / উত্তৰ: (B) Narakasura / নৰকাসুৰ**\
+Explanation: Bana is linked with Sonitpur (Tezpur) and Bhismaka with Kundil (Sadiya) in legend. [X1]\
+ব্যাখ্যা: কিংবদন্তিত বাণ শোণিতপুৰ (তেজপুৰ)ৰ সৈতে আৰু ভীষ্মক কুণ্ডিল (শদিয়া)ৰ সৈতে জড়িত।\
+*B8-C13-0037 · Legends · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI*
+
+**38.** In the Mahabharata, the king of Pragjyotisha who fought in the Kurukshetra war was:\
+মহাভাৰতত কুৰুক্ষেত্ৰ যুদ্ধত অংশ লোৱা প্ৰাগজ্যোতিষৰ ৰজাজন কোন?\
+(A) Ghatotkacha / ঘটোৎকচ\
+(B) Jarasandha / জৰাসন্ধ\
+(C) Shishupala / শিশুপাল\
+(D) Bhagadatta / ভগদত্ত\
+**Answer / উত্তৰ: (D) Bhagadatta / ভগদত্ত**\
+Explanation: He fought on the side of the Kauravas, riding a famous elephant. [X1]\
+ব্যাখ্যা: এটা বিখ্যাত হাতীত উঠি তেওঁ কৌৰৱৰ পক্ষত যুঁজিছিল।\
+*B8-C13-0038 · Legends · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**39.** The *Kalika Purana*, an important text on Kamarupa, is closely associated with the worship of:\
+কামৰূপৰ এখন গুৰুত্বপূৰ্ণ গ্ৰন্থ *কালিকা পুৰাণ* কাৰ উপাসনাৰ সৈতে ঘনিষ্ঠভাৱে জড়িত?\
+(A) Lord Jagannath / জগন্নাথ\
+(B) The Buddha / বুদ্ধ\
+(C) Goddess Kamakhya / দেৱী কামাখ্যা\
+(D) Lord Rama / ৰাম\
+**Answer / উত্তৰ: (C) Goddess Kamakhya / দেৱী কামাখ্যা**\
+Explanation: It was probably composed around the 10th–11th centuries. [X1]\
+ব্যাখ্যা: ইয়াক সম্ভৱতঃ দশম-একাদশ শতিকাত ৰচনা কৰা হৈছিল।\
+*B8-C13-0039 · Sources · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**40.** The capital of the Varman kings of Kamarupa was:\
+কামৰূপৰ বৰ্মন ৰজাসকলৰ ৰাজধানী কি আছিল?\
+(A) Pragjyotishpura (Guwahati area) / প্ৰাগজ্যোতিষপুৰ (গুৱাহাটী অঞ্চল)\
+(B) Sadiya / শদিয়া\
+(C) Kamatapur / কমতাপুৰ\
+(D) Dimapur / ডিমাপুৰ\
+**Answer / উত্তৰ: (A) Pragjyotishpura (Guwahati area) / প্ৰাগজ্যোতিষপুৰ (গুৱাহাটী অঞ্চল)**\
+Explanation: Pragjyotishpura is generally located in and around present-day Guwahati. [X1]\
+ব্যাখ্যা: প্ৰাগজ্যোতিষপুৰক সাধাৰণতে বৰ্তমানৰ গুৱাহাটী আৰু তাৰ আশে-পাশে বুলি ধৰা হয়।\
+*B8-C13-0040 · Kamarupa · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**41.** Bhaskaravarman of Kamarupa was also known by the name:\
+কামৰূপৰ ভাস্কৰবৰ্মনক আন কি নামেৰেও জনা যায়?\
+(A) Vikramaditya / বিক্ৰমাদিত্য\
+(B) Devapala / দেৱপাল\
+(C) Tyagasimha / ত্যাগসিংহ\
+(D) Kumara / কুমাৰ\
+**Answer / উত্তৰ: (D) Kumara / কুমাৰ**\
+Explanation: He is often called "Kumara Raja" because he never married. [X1]\
+ব্যাখ্যা: বিয়া নকৰোৱাৰ বাবে তেওঁক প্ৰায়ে "কুমাৰ ৰাজা" বুলি কোৱা হয়।\
+*B8-C13-0041 · Kamarupa · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**42.** The Khen dynasty of Kamata was founded by:\
+কমতাৰ খেন বংশ কোনে প্ৰতিষ্ঠা কৰিছিল?\
+(A) Nilambar / নীলাম্বৰ\
+(B) Biswa Singha / বিশ্ব সিংহ\
+(C) Niladhvaj / নীলধ্বজ\
+(D) Durlabhnarayan / দুৰ্লভনাৰায়ণ\
+**Answer / উত্তৰ: (C) Niladhvaj / নীলধ্বজ**\
+Explanation: Nilambar was the last Khen king. [X1]\
+ব্যাখ্যা: নীলাম্বৰ শেষ খেন ৰজা।\
+*B8-C13-0042 · Kamata · Hard · ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**43.** The ruins of Kamatapur, the Khen capital, are at Gosanimari in present-day:\
+খেন ৰাজধানী কমতাপুৰৰ ধ্বংসাৱশেষ বৰ্তমানৰ কোন জিলাৰ গোসানিমাৰীত আছে?\
+(A) Kamrup, Assam / কামৰূপ, অসম\
+(B) Goalpara, Assam / গোৱালপাৰা, অসম\
+(C) Cooch Behar, West Bengal / কোচবিহাৰ, পশ্চিমবংগ\
+(D) Jalpaiguri, West Bengal / জলপাইগুৰি, পশ্চিমবংগ\
+**Answer / উত্তৰ: (C) Cooch Behar, West Bengal / কোচবিহাৰ, পশ্চিমবংগ**\
+Explanation: The site has large earthen ramparts. [X1]\
+ব্যাখ্যা: স্থানটোত বৃহৎ মাটিৰ গড় আছে।\
+*B8-C13-0043 · Kamata · Hard · ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**44.** The Tamreswari (Dikkaravasini) temple, known for its copper roof, was associated with the:\
+তামৰ চালৰ বাবে জনাজাত তাম্ৰেশ্বৰী (দিক্কৰবাসিনী) মন্দিৰ কাৰ সৈতে জড়িত আছিল?\
+(A) Koch kingdom / কোচ ৰাজ্য\
+(B) Dimasa kingdom / ডিমাছা ৰাজ্য\
+(C) Jaintia kingdom / জয়ন্তীয়া ৰাজ্য\
+(D) Chutiya kingdom near Sadiya / শদিয়াৰ ওচৰৰ চুতীয়া ৰাজ্য\
+**Answer / উত্তৰ: (D) Chutiya kingdom near Sadiya / শদিয়াৰ ওচৰৰ চুতীয়া ৰাজ্য**\
+Explanation: Only ruins of the shrine survive. [X1]\
+ব্যাখ্যা: মন্দিৰটোৰ কেৱল ধ্বংসাৱশেষহে আছে।\
+*B8-C13-0044 · Chutiyas · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**45.** The real name of the Koch general Chilarai was:\
+কোচ সেনাপতি চিলাৰায়ৰ প্ৰকৃত নাম কি আছিল?\
+(A) Malladev / মল্লদেৱ\
+(B) Sukladhwaj / শুক্লধ্বজ\
+(C) Raghudev / ৰঘুদেৱ\
+(D) Lakshminarayan / লক্ষ্মীনাৰায়ণ\
+**Answer / উত্তৰ: (B) Sukladhwaj / শুক্লধ্বজ**\
+Explanation: He earned the name "Chila" (kite) for the speed of his attacks. [X1]\
+ব্যাখ্যা: আক্ৰমণৰ দ্ৰুততাৰ বাবে তেওঁ "চিলা" নাম পাইছিল।\
+*B8-C13-0045 · Koch kingdom · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**46.** Srimanta Sankardeva spread his teachings for many years from:\
+শ্ৰীমন্ত শংকৰদেৱে বহু বছৰ ধৰি ক'ৰ পৰা তেওঁৰ শিক্ষা প্ৰচাৰ কৰিছিল?\
+(A) Patbausi, Barpeta / বৰপেটাৰ পাটবাউসী\
+(B) Sivasagar / শিৱসাগৰ\
+(C) Sadiya / শদিয়া\
+(D) Hajo / হাজো\
+**Answer / উত্তৰ: (A) Patbausi, Barpeta / বৰপেটাৰ পাটবাউসী**\
+Explanation: He moved to the Koch kingdom after facing hostility in the Ahom kingdom. [X1]\
+ব্যাখ্যা: আহোম ৰাজ্যত বিৰোধিতাৰ সন্মুখীন হোৱাৰ পিছত তেওঁ কোচ ৰাজ্যলৈ যায়।\
+*B8-C13-0046 · Sankardeva · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**47.** Sankardeva died in 1568 at:\
+১৫৬৮ চনত শংকৰদেৱৰ মৃত্যু ক'ত হৈছিল?\
+(A) Barpeta / বৰপেটা\
+(B) Cooch Behar / কোচবিহাৰ\
+(C) Majuli / মাজুলী\
+(D) Puri / পুৰী\
+**Answer / উত্তৰ: (B) Cooch Behar / কোচবিহাৰ**\
+Explanation: He spent his last years under Koch royal patronage. [X1]\
+ব্যাখ্যা: জীৱনৰ শেষ বছৰবোৰ তেওঁ কোচ ৰাজকীয় পৃষ্ঠপোষকতাত কটাইছিল।\
+*B8-C13-0047 · Sankardeva · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**48.** On his first long pilgrimage, Sankardeva visited:\
+প্ৰথম দীঘলীয়া তীৰ্থযাত্ৰাত শংকৰদেৱে ক'লৈ গৈছিল?\
+(A) Mecca / মক্কা\
+(B) Puri and other holy places of north and east India / পুৰী আৰু উত্তৰ-পূব ভাৰতৰ আন তীৰ্থস্থান\
+(C) Sri Lanka / শ্ৰীলংকা\
+(D) Kashmir only / কেৱল কাশ্মীৰ\
+**Answer / উত্তৰ: (B) Puri and other holy places of north and east India / পুৰী আৰু উত্তৰ-পূব ভাৰতৰ আন তীৰ্থস্থান**\
+Explanation: The pilgrimage lasted about twelve years. [X1]\
+ব্যাখ্যা: তীৰ্থযাত্ৰাটো প্ৰায় বাৰ বছৰ ধৰি চলিছিল।\
+*B8-C13-0048 · Sankardeva · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**49.** Chandivara, an ancestor of Sankardeva, was one of the:\
+শংকৰদেৱৰ এজন পূৰ্বপুৰুষ চণ্ডীবৰ কি আছিল?\
+(A) Ahom kings / আহোম ৰজাসকলৰ এজন\
+(B) Koch generals / কোচ সেনাপতিসকলৰ এজন\
+(C) Mughal officers / মোগল বিষয়াসকলৰ এজন\
+(D) Bhuyan chiefs / ভূঞা প্ৰধানসকলৰ এজন\
+**Answer / উত্তৰ: (D) Bhuyan chiefs / ভূঞা প্ৰধানসকলৰ এজন**\
+Explanation: Tradition says he migrated to Assam from Kanauj. [X1]\
+ব্যাখ্যা: পৰম্পৰা অনুসৰি তেওঁ কনৌজৰ পৰা অসমলৈ আহিছিল।\
+*B8-C13-0049 · Bhuyans · Hard · ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**50.** Surya Pahar, an archaeological site with Hindu, Buddhist and Jaina remains, is in:\
+হিন্দু, বৌদ্ধ আৰু জৈন ধ্বংসাৱশেষ থকা প্ৰত্নস্থল সূৰ্য পাহাৰ ক'ত?\
+(A) Goalpara district / গোৱালপাৰা জিলা\
+(B) Sivasagar district / শিৱসাগৰ জিলা\
+(C) Cachar district / কাছাৰ জিলা\
+(D) Lakhimpur district / লখিমপুৰ জিলা\
+**Answer / উত্তৰ: (A) Goalpara district / গোৱালপাৰা জিলা**\
+Explanation: It has many rock-cut Shiva lingas and stupas. [X1]\
+ব্যাখ্যা: ইয়াত বহুতো শিলত কটা শিৱলিংগ আৰু স্তূপ আছে।\
+*B8-C13-0050 · Archaeology · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**51.** *Prahrada Charita*, often called one of the earliest Assamese literary works, was written by:\
+প্ৰাচীনতম অসমীয়া সাহিত্যকৰ্মসমূহৰ অন্যতম বুলি কোৱা *প্ৰহ্ৰাদ চৰিত* কোনে লিখিছিল?\
+(A) Madhav Kandali / মাধৱ কন্দলি\
+(B) Sankardeva / শংকৰদেৱ\
+(C) Rama Saraswati / ৰাম সৰস্বতী\
+(D) Hema Saraswati / হেম সৰস্বতী\
+**Answer / উত্তৰ: (D) Hema Saraswati / হেম সৰস্বতী**\
+Explanation: Madhav Kandali later rendered the Ramayana into Assamese. [X1]\
+ব্যাখ্যা: পিছত মাধৱ কন্দলিয়ে ৰামায়ণ অসমীয়ালৈ অনুবাদ কৰিছিল।\
+*B8-C13-0051 · Literature · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
 ## 13.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -490,5 +658,6 @@ Explanation: Chilarai's campaigns made the Koch kingdom the leading power in the
 | A4 | Assam GK (Book 1), Chapter 4 (Ahoms) | Planned chapter |
 | A5 | Assam GK (Book 1), Chapter 16; Maheswar Neog, *Sankaradeva and His Times* | **Book check pending** |
 
-All 36 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | Edward Gait, *A History of Assam*; P.C. Choudhury, *The History of Civilisation of the People of Assam*; SCERT Assam Class 9–10 Social Science; Directorate of Archaeology, Assam | Checked December 2026 |
+All 51 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

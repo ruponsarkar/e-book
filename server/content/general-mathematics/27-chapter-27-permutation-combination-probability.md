@@ -19,8 +19,8 @@
 
 ## 27.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 18 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (১৮টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 33 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (৩৩টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** In how many ways can 5 people stand in a row?\
 ৫ জন মানুহ এশাৰীত কিমান ধৰণে থিয় হ'ব পাৰে?\
@@ -219,6 +219,174 @@ Solution: P = 5/8 = 0.625.\
 Solution: P = 7/12 = 7/12.\
 সমাধান: P = ৭/১২ = ৭/১২।\
 *B12-C27-0018 · Probability · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**19.** In how many ways can 6 different books be arranged on a shelf?\
+৬খন বেলেগ বেলেগ কিতাপ এখন তাকত কিমান ধৰণে সজাব পাৰি?\
+(A) 120 / ১২০\
+(B) 36 / ৩৬\
+(C) 720 / ৭২০\
+(D) 5040 / ৫০৪০\
+**Answer / উত্তৰ: (C) 720 / ৭২০**\
+Solution: 6! = 720.\
+সমাধান: ৬! = ৭২০।\
+*B12-C27-0019 · Permutations · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**20.** In how many ways can a captain and a vice-captain be chosen from 11 players?\
+১১ জন খেলুৱৈৰ পৰা এজন অধিনায়ক আৰু এজন উপ-অধিনায়ক কিমান ধৰণে বাছিব পাৰি?\
+(A) 110 / ১১০\
+(B) 55 / ৫৫\
+(C) 121 / ১২১\
+(D) 22 / ২২\
+**Answer / উত্তৰ: (A) 110 / ১১০**\
+Solution: 11 × 10 = 110 (order matters).\
+সমাধান: ১১ × ১০ = ১১০ (ক্ৰম গুৰুত্বপূৰ্ণ)।\
+*B12-C27-0020 · Permutations · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**21.** In how many ways can a committee of 4 be chosen from 9 people?\
+৯ জন মানুহৰ পৰা ৪ জনৰ এখন সমিতি কিমান ধৰণে বাছিব পাৰি?\
+(A) 36 / ৩৬\
+(B) 3024 / ৩০২৪\
+(C) 126 / ১২৬\
+(D) 84 / ৮৪\
+**Answer / উত্তৰ: (C) 126 / ১২৬**\
+Solution: ⁹C₄ = 126.\
+সমাধান: ⁹C₄ = ১২৬।\
+*B12-C27-0021 · Combinations · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**22.** How many different arrangements can be made of the letters of the word BANANA?\
+BANANA শব্দটোৰ আখৰবোৰ কিমান বেলেগ বেলেগ ধৰণে সজাব পাৰি?\
+(A) 60 / ৬০\
+(B) 120 / ১২০\
+(C) 720 / ৭২০\
+(D) 360 / ৩৬০\
+**Answer / উত্তৰ: (A) 60 / ৬০**\
+Solution: 6!/(3! × 2!) = 720/12 = 60 (A three times, N twice).\
+সমাধান: ৬!/(৩! × ২!) = ৭২০/১২ = ৬০ (A তিনিবাৰ, N দুবাৰ)।\
+*B12-C27-0022 · Arrangements with repetition · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**23.** How many straight lines can be drawn through 8 points, no three of which are collinear?\
+৮টা বিন্দুৰ কোনো তিনিটা একৰেখীয় নহ'লে সিহঁতৰ মাজেৰে কেইডাল সৰল ৰেখা টানিব পাৰি?\
+(A) 56 / ৫৬\
+(B) 28 / ২৮\
+(C) 16 / ১৬\
+(D) 64 / ৬৪\
+**Answer / উত্তৰ: (B) 28 / ২৮**\
+Solution: ⁸C₂ = 28.\
+সমাধান: ⁸C₂ = ২৮।\
+*B12-C27-0023 · Combinations · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**24.** How many diagonals does an octagon have?\
+এটা অষ্টভুজৰ কেইডাল কৰ্ণ আছে?\
+(A) 28 / ২৮\
+(B) 16 / ১৬\
+(C) 24 / ২৪\
+(D) 20 / ২০\
+**Answer / উত্তৰ: (D) 20 / ২০**\
+Solution: n(n − 3)/2 = 8 × 5/2 = 20.\
+সমাধান: n(n − ৩)/২ = ৮ × ৫/২ = ২০।\
+*B12-C27-0024 · Combinations · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** A die is thrown once. What is the probability of getting a prime number?\
+এটা লুডুগুটি এবাৰ দলিওৱা হ'ল। মৌলিক সংখ্যা পোৱাৰ সম্ভাৱিতা কিমান?\
+(A) 1/3 / ১/৩\
+(B) 1/2 / ১/২\
+(C) 2/3 / ২/৩\
+(D) 1/6 / ১/৬\
+**Answer / উত্তৰ: (B) 1/2 / ১/২**\
+Solution: Primes 2, 3, 5: 3/6 = 1/2.\
+সমাধান: মৌলিক ২, ৩, ৫: ৩/৬ = ১/২।\
+*B12-C27-0025 · Probability · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**26.** Three coins are tossed. What is the probability of getting exactly two heads?\
+তিনিটা মুদ্ৰা টছ কৰা হ'ল। ঠিক দুটা হেড পোৱাৰ সম্ভাৱিতা কিমান?\
+(A) 1/2 / ১/২\
+(B) 1/4 / ১/৪\
+(C) 1/8 / ১/৮\
+(D) 3/8 / ৩/৮\
+**Answer / উত্তৰ: (D) 3/8 / ৩/৮**\
+Solution: HHT, HTH, THH: 3 of 8 outcomes.\
+সমাধান: HHT, HTH, THH: ৮টা ফলাফলৰ ৩টা।\
+*B12-C27-0026 · Probability · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**27.** Two dice are thrown. What is the probability that the sum is 10?\
+দুটা লুডুগুটি দলিওৱা হ'ল। যোগফল ১০ হোৱাৰ সম্ভাৱিতা কিমান?\
+(A) 1/9 / ১/৯\
+(B) 1/12 / ১/১২\
+(C) 1/6 / ১/৬\
+(D) 5/36 / ৫/৩৬\
+**Answer / উত্তৰ: (B) 1/12 / ১/১২**\
+Solution: (4, 6), (5, 5), (6, 4): 3/36 = 1/12.\
+সমাধান: (৪, ৬), (৫, ৫), (৬, ৪): ৩/৩৬ = ১/১২।\
+*B12-C27-0027 · Probability · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** A card is drawn from a well-shuffled pack of 52. What is the probability that it is a heart?\
+ভালদৰে মিহলোৱা ৫২খন তাচৰ পৰা এখন উলিওৱা হ'ল। সেইখন হাৰ্ট হোৱাৰ সম্ভাৱিতা কিমান?\
+(A) 1/13 / ১/১৩\
+(B) 1/4 / ১/৪\
+(C) 1/2 / ১/২\
+(D) 1/52 / ১/৫২\
+**Answer / উত্তৰ: (B) 1/4 / ১/৪**\
+Solution: 13 hearts out of 52: 1/4.\
+সমাধান: ৫২খনৰ ১৩খন হাৰ্ট: ১/৪।\
+*B12-C27-0028 · Probability · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**29.** A bag has 5 red and 3 green balls. One ball is drawn at random. What is the probability that it is green?\
+এটা মোনাত ৫টা ৰঙা আৰু ৩টা সেউজীয়া বল আছে। যাদৃচ্ছিকভাৱে এটা বল উলিওৱা হ'ল। সেইটো সেউজীয়া হোৱাৰ সম্ভাৱিতা কিমান?\
+(A) 5/8 / ৫/৮\
+(B) 3/5 / ৩/৫\
+(C) 3/8 / ৩/৮\
+(D) 1/3 / ১/৩\
+**Answer / উত্তৰ: (C) 3/8 / ৩/৮**\
+Solution: 3 green out of 8 balls.\
+সমাধান: ৮টা বলৰ ৩টা সেউজীয়া।\
+*B12-C27-0029 · Probability · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**30.** A bag has 5 red and 3 green balls. Two balls are drawn together at random. What is the probability that both are red?\
+এটা মোনাত ৫টা ৰঙা আৰু ৩টা সেউজীয়া বল আছে। যাদৃচ্ছিকভাৱে একেলগে দুটা বল উলিওৱা হ'ল। দুয়োটা ৰঙা হোৱাৰ সম্ভাৱিতা কিমান?\
+(A) 25/64 / ২৫/৬৪\
+(B) 5/8 / ৫/৮\
+(C) 3/14 / ৩/১৪\
+(D) 5/14 / ৫/১৪\
+**Answer / উত্তৰ: (D) 5/14 / ৫/১৪**\
+Solution: ⁵C₂/⁸C₂ = 10/28 = 5/14.\
+সমাধান: ⁵C₂/⁸C₂ = ১০/২৮ = ৫/১৪।\
+*B12-C27-0030 · Probability · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**31.** If the probability of an event is 0.72, what is the probability that it does not happen?\
+এটা ঘটনাৰ সম্ভাৱিতা ০.৭২ হ'লে ই নঘটাৰ সম্ভাৱিতা কিমান?\
+(A) 0.72 / ০.৭২\
+(B) 1.72 / ১.৭২\
+(C) 0.38 / ০.৩৮\
+(D) 0.28 / ০.২৮\
+**Answer / উত্তৰ: (D) 0.28 / ০.২৮**\
+Solution: 1 − 0.72 = 0.28.\
+সমাধান: ১ − ০.৭২ = ০.২৮।\
+*B12-C27-0031 · Probability · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**32.** Find the value of 7C3.\
+৭C৩ৰ মান উলিওৱা।\
+(A) 35 / ৩৫\
+(B) 210 / ২১০\
+(C) 21 / ২১\
+(D) 42 / ৪২\
+**Answer / উত্তৰ: (A) 35 / ৩৫**\
+Solution: 7 × 6 × 5 / (3 × 2 × 1) = 35.\
+সমাধান: ৭ × ৬ × ৫ / (৩ × ২ × ১) = ৩৫।\
+*B12-C27-0032 · Combinations · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**33.** In how many ways can 2 boys and 1 girl be chosen from 5 boys and 4 girls?\
+৫ জন ল'ৰা আৰু ৪ জনী ছোৱালীৰ পৰা ২ জন ল'ৰা আৰু ১ জনী ছোৱালী কিমান ধৰণে বাছিব পাৰি?\
+(A) 40 / ৪০\
+(B) 20 / ২০\
+(C) 60 / ৬০\
+(D) 84 / ৮৪\
+**Answer / উত্তৰ: (A) 40 / ৪০**\
+Solution: ⁵C₂ × ⁴C₁ = 10 × 4 = 40.\
+সমাধান: ⁵C₂ × ⁴C₁ = ১০ × ৪ = ৪০।\
+*B12-C27-0033 · Combinations · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
 ## 27.3 References and verification status / উৎস আৰু সত্যাপন
 

@@ -27,8 +27,8 @@
 
 ## 2.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 40 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (৪০টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 55 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (৫৫টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** Find the HCF of 36 and 48.\
 ৩৬ আৰু ৪৮-ৰ গ.সা.গু. উলিওৱা।\
@@ -469,6 +469,174 @@ Solution: Write as 6, 9, 15 tenths. HCF(6, 9, 15) = 3, so HCF = 0.3.\
 Solution: As tenths: 6, 9, 15. LCM(6, 9, 15) = 90 tenths = 9.0.\
 সমাধান: দশমাংশত: ৬, ৯, ১৫। ল.সা.গু.(৬, ৯, ১৫) = ৯০ দশমাংশ = ৯.০।\
 *B12-C02-0040 · LCM of decimals · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**41.** Find the HCF of 96 and 156.\
+৯৬ আৰু ১৫৬ৰ গ.সা.উ. উলিওৱা।\
+(A) 6 / ৬\
+(B) 12 / ১২\
+(C) 24 / ২৪\
+(D) 18 / ১৮\
+**Answer / উত্তৰ: (B) 12 / ১২**\
+Solution: 96 = 2⁵ × 3 and 156 = 2² × 3 × 13, so HCF = 2² × 3 = 12.\
+সমাধান: ৯৬ = ২⁵ × ৩ আৰু ১৫৬ = ২² × ৩ × ১৩, গতিকে গ.সা.উ. = ২² × ৩ = ১২।\
+*B12-C02-0041 · HCF · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**42.** Find the LCM of 21 and 28.\
+২১ আৰু ২৮ৰ ল.সা.গু. উলিওৱা।\
+(A) 42 / ৪২\
+(B) 84 / ৮৪\
+(C) 168 / ১৬৮\
+(D) 588 / ৫৮৮\
+**Answer / উত্তৰ: (B) 84 / ৮৪**\
+Solution: 21 = 3 × 7 and 28 = 2² × 7, so LCM = 2² × 3 × 7 = 84.\
+সমাধান: ২১ = ৩ × ৭ আৰু ২৮ = ২² × ৭, গতিকে ল.সা.গু. = ২² × ৩ × ৭ = ৮৪।\
+*B12-C02-0042 · LCM · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**43.** Find the LCM of 10, 14 and 35.\
+১০, ১৪ আৰু ৩৫ৰ ল.সা.গু. উলিওৱা।\
+(A) 70 / ৭০\
+(B) 140 / ১৪০\
+(C) 35 / ৩৫\
+(D) 490 / ৪৯০\
+**Answer / উত্তৰ: (A) 70 / ৭০**\
+Solution: 10 = 2 × 5, 14 = 2 × 7, 35 = 5 × 7, so LCM = 2 × 5 × 7 = 70.\
+সমাধান: ১০ = ২ × ৫, ১৪ = ২ × ৭, ৩৫ = ৫ × ৭, গতিকে ল.সা.গু. = ২ × ৫ × ৭ = ৭০।\
+*B12-C02-0043 · LCM · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**44.** Find the HCF of 120, 150 and 210.\
+১২০, ১৫০ আৰু ২১০ৰ গ.সা.উ. উলিওৱা।\
+(A) 30 / ৩০\
+(B) 15 / ১৫\
+(C) 10 / ১০\
+(D) 60 / ৬০\
+**Answer / উত্তৰ: (A) 30 / ৩০**\
+Solution: All three are multiples of 30 (4 × 30, 5 × 30, 7 × 30), and 4, 5, 7 have no common factor.\
+সমাধান: তিনিওটা ৩০ৰ গুণিতক (৪ × ৩০, ৫ × ৩০, ৭ × ৩০), আৰু ৪, ৫, ৭ৰ কোনো উমৈহতীয়া উৎপাদক নাই।\
+*B12-C02-0044 · HCF · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**45.** The HCF of two numbers is 8 and their LCM is 240. If one number is 48, what is the other?\
+দুটা সংখ্যাৰ গ.সা.উ. ৮ আৰু ল.সা.গু. ২৪০। এটা সংখ্যা ৪৮ হ'লে আনটো কি?\
+(A) 30 / ৩০\
+(B) 60 / ৬০\
+(C) 40 / ৪০\
+(D) 32 / ৩২\
+**Answer / উত্তৰ: (C) 40 / ৪০**\
+Solution: HCF × LCM = product of the numbers: 8 × 240 / 48 = 40.\
+সমাধান: গ.সা.উ. × ল.সা.গু. = সংখ্যা দুটাৰ পূৰণফল: ৮ × ২৪০ / ৪৮ = ৪০।\
+*B12-C02-0045 · HCF–LCM relation · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**46.** Two numbers are in the ratio 2 : 5 and their HCF is 9. What is their LCM?\
+দুটা সংখ্যাৰ অনুপাত ২ : ৫ আৰু গ.সা.উ. ৯। ইহঁতৰ ল.সা.গু. কিমান?\
+(A) 45 / ৪৫\
+(B) 18 / ১৮\
+(C) 90 / ৯০\
+(D) 180 / ১৮০\
+**Answer / উত্তৰ: (C) 90 / ৯০**\
+Solution: The numbers are 18 and 45; LCM = 9 × 2 × 5 = 90.\
+সমাধান: সংখ্যা দুটা ১৮ আৰু ৪৫; ল.সা.গু. = ৯ × ২ × ৫ = ৯০।\
+*B12-C02-0046 · HCF–LCM relation · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**47.** Find the smallest number which, when divided by 8, 12 and 18, leaves remainder 5 in each case.\
+৮, ১২ আৰু ১৮ৰে হৰণ কৰিলে প্ৰতিবাৰ ৫ ভাগশেষ থকা আটাইতকৈ সৰু সংখ্যাটো উলিওৱা।\
+(A) 72 / ৭২\
+(B) 67 / ৬৭\
+(C) 149 / ১৪৯\
+(D) 77 / ৭৭\
+**Answer / উত্তৰ: (D) 77 / ৭৭**\
+Solution: LCM of 8, 12 and 18 is 72; add the remainder: 72 + 5 = 77.\
+সমাধান: ৮, ১২ আৰু ১৮ৰ ল.সা.গু. ৭২; ভাগশেষ যোগ কৰি: ৭২ + ৫ = ৭৭।\
+*B12-C02-0047 · LCM applications · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**48.** Find the greatest number that divides 62, 132 and 237 leaving the same remainder in each case.\
+৬২, ১৩২ আৰু ২৩৭ক হৰণ কৰিলে প্ৰতিবাৰ একে ভাগশেষ থকা আটাইতকৈ ডাঙৰ সংখ্যাটো উলিওৱা।\
+(A) 7 / ৭\
+(B) 35 / ৩৫\
+(C) 5 / ৫\
+(D) 70 / ৭০\
+**Answer / উত্তৰ: (B) 35 / ৩৫**\
+Solution: Take the differences: 70, 105 and 175. Their HCF is 35.\
+সমাধান: পাৰ্থক্যবোৰ লোৱা: ৭০, ১০৫ আৰু ১৭৫। ইহঁতৰ গ.সা.উ. ৩৫।\
+*B12-C02-0048 · HCF applications · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**49.** Three lights blink every 30, 45 and 60 seconds. If they blink together now, after how many seconds will they next blink together?\
+তিনিটা লাইট প্ৰতি ৩০, ৪৫ আৰু ৬০ ছেকেণ্ডত জ্বলে-নুমায়। এতিয়া একেলগে জ্বলিলে কিমান ছেকেণ্ডৰ পিছত আকৌ একেলগে জ্বলিব?\
+(A) 90 / ৯০\
+(B) 135 / ১৩৫\
+(C) 180 / ১৮০\
+(D) 360 / ৩৬০\
+**Answer / উত্তৰ: (C) 180 / ১৮০**\
+Solution: LCM of 30, 45 and 60 = 180 seconds.\
+সমাধান: ৩০, ৪৫ আৰু ৬০ৰ ল.সা.গু. = ১৮০ ছেকেণ্ড।\
+*B12-C02-0049 · LCM applications · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**50.** Find the largest number that divides 245 and 1029 leaving remainder 5 in each case.\
+২৪৫ আৰু ১০২৯ক হৰণ কৰিলে প্ৰতিবাৰ ৫ ভাগশেষ থকা আটাইতকৈ ডাঙৰ সংখ্যাটো উলিওৱা।\
+(A) 16 / ১৬\
+(B) 8 / ৮\
+(C) 32 / ৩২\
+(D) 4 / ৪\
+**Answer / উত্তৰ: (A) 16 / ১৬**\
+Solution: Subtract the remainder: HCF of 240 and 1024 is 16.\
+সমাধান: ভাগশেষ বাদ দি: ২৪০ আৰু ১০২৪ৰ গ.সা.উ. ১৬।\
+*B12-C02-0050 · HCF applications · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**51.** A floor is 6 m 24 cm long and 4 m 20 cm wide. What is the least number of equal square tiles needed to cover it?\
+এখন মজিয়াৰ দৈৰ্ঘ্য ৬ মি. ২৪ ছে.মি. আৰু প্ৰস্থ ৪ মি. ২০ ছে.মি.। ইয়াক ঢাকিবলৈ কমেও কেইখন সমান বৰ্গাকাৰ টাইল লাগিব?\
+(A) 1560 / ১৫৬০\
+(B) 2080 / ২০৮০\
+(C) 910 / ৯১০\
+(D) 1820 / ১৮২০\
+**Answer / উত্তৰ: (D) 1820 / ১৮২০**\
+Solution: HCF of 624 cm and 420 cm is 12 cm, so tiles = (624/12) × (420/12) = 52 × 35 = 1820.\
+সমাধান: ৬২৪ ছে.মি. আৰু ৪২০ ছে.মি.ৰ গ.সা.উ. ১২ ছে.মি., গতিকে টাইল = (৬২৪/১২) × (৪২০/১২) = ৫২ × ৩৫ = ১৮২০।\
+*B12-C02-0051 · HCF applications · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**52.** Find the greatest three-digit number exactly divisible by 8, 12 and 15.\
+৮, ১২ আৰু ১৫ৰে সম্পূৰ্ণ বিভাজ্য আটাইতকৈ ডাঙৰ তিনি অংকৰ সংখ্যাটো উলিওৱা।\
+(A) 960 / ৯৬০\
+(B) 840 / ৮৪০\
+(C) 990 / ৯৯০\
+(D) 900 / ৯০০\
+**Answer / উত্তৰ: (A) 960 / ৯৬০**\
+Solution: LCM = 120; the largest multiple of 120 below 1000 is 960.\
+সমাধান: ল.সা.গু. = ১২০; ১০০০ৰ তলত ১২০ৰ আটাইতকৈ ডাঙৰ গুণিতক ৯৬০।\
+*B12-C02-0052 · LCM applications · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**53.** Find the HCF of 3/4, 9/10 and 15/8.\
+৩/৪, ৯/১০ আৰু ১৫/৮ৰ গ.সা.উ. উলিওৱা।\
+(A) 3/8 / ৩/৮\
+(B) 3/40 / ৩/৪০\
+(C) 45/2 / ৪৫/২\
+(D) 1/40 / ১/৪০\
+**Answer / উত্তৰ: (B) 3/40 / ৩/৪০**\
+Solution: HCF of fractions = HCF of numerators / LCM of denominators = 3/40.\
+সমাধান: ভগ্নাংশৰ গ.সা.উ. = লবৰ গ.সা.উ. / হৰৰ ল.সা.গু. = ৩/৪০।\
+*B12-C02-0053 · HCF and LCM of fractions · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**54.** Find the LCM of 2/5, 4/15 and 6/25.\
+২/৫, ৪/১৫ আৰু ৬/২৫ৰ ল.সা.গু. উলিওৱা।\
+(A) 6/5 / ৬/৫\
+(B) 12/25 / ১২/২৫\
+(C) 12/5 / ১২/৫\
+(D) 24/5 / ২৪/৫\
+**Answer / উত্তৰ: (C) 12/5 / ১২/৫**\
+Solution: LCM of fractions = LCM of numerators / HCF of denominators = 12/5.\
+সমাধান: ভগ্নাংশৰ ল.সা.গু. = লবৰ ল.সা.গু. / হৰৰ গ.সা.উ. = ১২/৫।\
+*B12-C02-0054 · HCF and LCM of fractions · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**55.** The sum of two numbers is 72 and their HCF is 12. How many such pairs of numbers are possible?\
+দুটা সংখ্যাৰ যোগফল ৭২ আৰু গ.সা.উ. ১২। এনে কেইযোৰ সংখ্যা সম্ভৱ?\
+(A) 2 / ২\
+(B) 3 / ৩\
+(C) 4 / ৪\
+(D) 1 / ১\
+**Answer / উত্তৰ: (D) 1 / ১**\
+Solution: Write them as 12a and 12b with a + b = 6 and a, b co-prime. Only (1, 5) works, giving 12 and 60.\
+সমাধান: সংখ্যা দুটা ১২a আৰু ১২b, য'ত a + b = ৬ আৰু a, b পৰস্পৰ মৌলিক। কেৱল (১, ৫) খাটে, অৰ্থাৎ ১২ আৰু ৬০।\
+*B12-C02-0055 · HCF applications · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
 
 ## 2.3 References and verification status / উৎস আৰু সত্যাপন
 

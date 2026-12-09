@@ -29,8 +29,8 @@
 
 ## 7.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 50 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৫০টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 65 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৬৫টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Babur, Humayun and Sher Shah / বাবৰ, হুমায়ুন আৰু শ্বেৰ শ্বাহ
 
@@ -626,6 +626,174 @@ Explanation: NCERT Class XII uses the Ain-i-Akbari as a key source on agrarian s
 ব্যাখ্যা: NCERT দ্বাদশ শ্ৰেণীত কৃষিভিত্তিক সমাজ আৰু প্ৰশাসনৰ মূল উৎস হিচাপে *আইন-ই-আকবৰী* ব্যৱহাৰ কৰা হৈছে।\
 *B8-C07-0050 · Sources · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### G. More practice / অধিক অনুশীলন
+
+**51.** Babur came to India from Kabul; his original homeland was:\
+বাবৰ কাবুলৰ পৰা ভাৰতলৈ আহিছিল; তেওঁৰ মূল জন্মভূমি আছিল:\
+(A) Persia / পাৰস্য\
+(B) Ferghana, in Central Asia / মধ্য এছিয়াৰ ফাৰগানা\
+(C) Turkey / তুৰস্ক\
+(D) Mongolia / মংগোলিয়া\
+**Answer / উত্তৰ: (B) Ferghana, in Central Asia / মধ্য এছিয়াৰ ফাৰগানা**\
+Explanation: He was driven out of Ferghana by the Uzbeks. [X1]\
+ব্যাখ্যা: উজবেকসকলে তেওঁক ফাৰগানাৰ পৰা খেদি পঠিয়াইছিল।\
+*B8-C07-0051 · Babur · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**52.** Humayun's tomb in Delhi was built under the patronage of:\
+দিল্লীৰ হুমায়ুনৰ সমাধি কাৰ পৃষ্ঠপোষকতাত নিৰ্মিত হৈছিল?\
+(A) His widow, Haji Begum (Bega Begum) / তেওঁৰ বিধৱা পত্নী হাজী বেগম (বেগা বেগম)\
+(B) Babur / বাবৰ\
+(C) Shah Jahan / শ্বাহজাহান\
+(D) Sher Shah / শ্বেৰ শ্বাহ\
+**Answer / উত্তৰ: (A) His widow, Haji Begum (Bega Begum) / তেওঁৰ বিধৱা পত্নী হাজী বেগম (বেগা বেগম)**\
+Explanation: Completed around 1570, it is a UNESCO site and an early garden-tomb. [X1]\
+ব্যাখ্যা: প্ৰায় ১৫৭০ চনত সম্পূৰ্ণ হোৱা ই ইউনেস্কো স্থল আৰু এক প্ৰাৰম্ভিক উদ্যান-সমাধি।\
+*B8-C07-0052 · Architecture · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**53.** The tomb of Sher Shah Suri is at:\
+শ্বেৰ শ্বাহ শূৰৰ সমাধি ক'ত আছে?\
+(A) Agra / আগ্ৰা\
+(B) Delhi / দিল্লী\
+(C) Sasaram, Bihar / চাছাৰাম, বিহাৰ\
+(D) Lahore / লাহোৰ\
+**Answer / উত্তৰ: (C) Sasaram, Bihar / চাছাৰাম, বিহাৰ**\
+Explanation: It stands in the middle of an artificial lake. [X1]\
+ব্যাখ্যা: ই এটা কৃত্ৰিম হ্ৰদৰ মাজত অৱস্থিত।\
+*B8-C07-0053 · Sur dynasty · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**54.** Akbar was born in 1542 at:\
+১৫৪২ চনত আকবৰ ক'ত জন্মগ্ৰহণ কৰিছিল?\
+(A) Agra / আগ্ৰা\
+(B) Kabul / কাবুল\
+(C) Fatehpur Sikri / ফতেহপুৰ চিক্ৰী\
+(D) Amarkot, in Sindh / ছিন্ধৰ অমৰকোট\
+**Answer / উত্তৰ: (D) Amarkot, in Sindh / ছিন্ধৰ অমৰকোট**\
+Explanation: Humayun was then a fugitive after his defeat by Sher Shah. [X1]\
+ব্যাখ্যা: সেই সময়ত শ্বেৰ শ্বাহৰ হাতত পৰাজয়ৰ পিছত হুমায়ুন পলাতক আছিল।\
+*B8-C07-0054 · Akbar · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**55.** Mughal miniature painting was begun under Humayun by two Persian masters, Abdus Samad and:\
+হুমায়ুনৰ দিনত আব্দুছ ছামাদ আৰু কোনজন পাৰস্যৰ ওস্তাদে মোগল অণুচিত্ৰ আৰম্ভ কৰিছিল?\
+(A) Ustad Mansur / ওস্তাদ মনছুৰ\
+(B) Basawan / বাছাৱান\
+(C) Bishandas / বিষণদাস\
+(D) Mir Sayyid Ali / মীৰ ছৈয়দ আলী\
+**Answer / উত্তৰ: (D) Mir Sayyid Ali / মীৰ ছৈয়দ আলী**\
+Explanation: Their work grew into the large *Hamzanama* project under Akbar. [X1]\
+ব্যাখ্যা: তেওঁলোকৰ কাম আকবৰৰ দিনত বৃহৎ *হামজানামা* প্ৰকল্পলৈ পৰিণত হয়।\
+*B8-C07-0055 · Painting · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**56.** After Aurangzeb seized power in 1658, Shah Jahan spent his last years as a prisoner in:\
+১৬৫৮ চনত ঔৰংগজেবে ক্ষমতা দখল কৰাৰ পিছত শ্বাহজাহানে শেষৰ বছৰকেইটা ক'ত বন্দী হৈ কটাইছিল?\
+(A) Agra Fort / আগ্ৰা দুৰ্গ\
+(B) Red Fort, Delhi / লালকিল্লা, দিল্লী\
+(C) Gwalior Fort / গোৱালিয়ৰ দুৰ্গ\
+(D) Lahore Fort / লাহোৰ দুৰ্গ\
+**Answer / উত্তৰ: (A) Agra Fort / আগ্ৰা দুৰ্গ**\
+Explanation: He died there in 1666. [X1]\
+ব্যাখ্যা: ১৬৬৬ চনত তাতেই তেওঁৰ মৃত্যু হয়।\
+*B8-C07-0056 · Shah Jahan · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**57.** Dara Shikoh had the Upanishads translated into Persian under the title:\
+দাৰা শ্বিকোহে উপনিষদসমূহ কি নামেৰে পাৰ্চীলৈ অনুবাদ কৰাইছিল?\
+(A) *Razmnama* / *ৰজমনামা*\
+(B) *Sirr-i-Akbar* / *ছিৰ-ই-আকবৰ*\
+(C) *Akbarnama* / *আকবৰনামা*\
+(D) *Padshahnama* / *পাদশ্বাহনামা*\
+**Answer / উত্তৰ: (B) *Sirr-i-Akbar* / *ছিৰ-ই-আকবৰ***\
+Explanation: He also wrote *Majma-ul-Bahrain* on the meeting of Sufi and Hindu thought. [X1]\
+ব্যাখ্যা: তেওঁ চুফী আৰু হিন্দু চিন্তাৰ মিলনৰ ওপৰত *মজমা-উল-বাহৰাইন*ও লিখিছিল।\
+*B8-C07-0057 · Culture · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**58.** The Bibi ka Maqbara at Aurangabad, resembling the Taj Mahal, is the tomb of:\
+তাজমহলৰ দৰে দেখা ঔৰংগাবাদৰ বিবি কা মকবৰা কাৰ সমাধি?\
+(A) Nur Jahan / নূৰজাহান\
+(B) Aurangzeb's wife, Dilras Banu Begum / ঔৰংগজেবৰ পত্নী দিলৰাছ বানু বেগম\
+(C) Jahanara / জাহানাৰা\
+(D) Mumtaz Mahal / মমতাজ মহল\
+**Answer / উত্তৰ: (B) Aurangzeb's wife, Dilras Banu Begum / ঔৰংগজেবৰ পত্নী দিলৰাছ বানু বেগম**\
+Explanation: It was built by their son Azam Shah. [X1]\
+ব্যাখ্যা: তেওঁলোকৰ পুত্ৰ আজম শ্বাহে ইয়াক নিৰ্মাণ কৰিছিল।\
+*B8-C07-0058 · Architecture · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**59.** In 1659 Shivaji killed the Bijapur general:\
+১৬৫৯ চনত শিৱাজীয়ে বিজাপুৰৰ কোনজন সেনাপতিক হত্যা কৰিছিল?\
+(A) Shaista Khan / শ্বায়েস্তা খান\
+(B) Jai Singh / জয় সিং\
+(C) Afzal Khan / আফজল খান\
+(D) Mir Jumla / মীৰ জুমলা\
+**Answer / উত্তৰ: (C) Afzal Khan / আফজল খান**\
+Explanation: Shivaji later surprised the Mughal governor Shaista Khan in Pune in 1663. [X1]\
+ব্যাখ্যা: পিছত ১৬৬৩ চনত শিৱাজীয়ে পুণেত মোগল শাসনকৰ্তা শ্বায়েস্তা খানক অতৰ্কিতে আক্ৰমণ কৰে।\
+*B8-C07-0059 · Marathas · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**60.** The Treaty of Purandar (1665) was signed between Shivaji and the Mughal general:\
+পুৰন্দৰৰ সন্ধি (১৬৬৫) শিৱাজী আৰু কোনজন মোগল সেনাপতিৰ মাজত স্বাক্ষৰিত হৈছিল?\
+(A) Raja Man Singh / ৰাজা মান সিং\
+(B) Raja Jai Singh of Amber / আম্বেৰৰ ৰাজা জয় সিং\
+(C) Mir Jumla / মীৰ জুমলা\
+(D) Bairam Khan / বৈৰাম খান\
+**Answer / উত্তৰ: (B) Raja Jai Singh of Amber / আম্বেৰৰ ৰাজা জয় সিং**\
+Explanation: Shivaji had to give up many forts under the treaty. [X1]\
+ব্যাখ্যা: সন্ধি অনুসৰি শিৱাজীয়ে বহুতো দুৰ্গ এৰি দিবলগীয়া হৈছিল।\
+*B8-C07-0060 · Marathas · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**61.** The first of the powerful Peshwas, appointed in 1713, was:\
+১৭১৩ চনত নিযুক্ত শক্তিশালী পেছোৱাসকলৰ প্ৰথমজন কোন আছিল?\
+(A) Balaji Vishwanath / বালাজী বিশ্বনাথ\
+(B) Baji Rao I / প্ৰথম বাজীৰাও\
+(C) Balaji Baji Rao / বালাজী বাজীৰাও\
+(D) Madhav Rao / মাধৱৰাও\
+**Answer / উত্তৰ: (A) Balaji Vishwanath / বালাজী বিশ্বনাথ**\
+Explanation: Under his son Baji Rao I, Maratha power expanded rapidly. [X1]\
+ব্যাখ্যা: তেওঁৰ পুত্ৰ প্ৰথম বাজীৰাওৰ দিনত মাৰাঠা শক্তি দ্ৰুতগতিত বিস্তাৰিত হয়।\
+*B8-C07-0061 · Marathas · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**62.** After the death of the tenth Sikh Guru in 1708, Sikh resistance against the Mughals was led by:\
+১৭০৮ চনত দশম শিখ গুৰুৰ মৃত্যুৰ পিছত মোগলৰ বিৰুদ্ধে শিখসকলৰ প্ৰতিৰোধৰ নেতৃত্ব কোনে দিছিল?\
+(A) Ranjit Singh / ৰঞ্জিত সিং\
+(B) Guru Har Rai / গুৰু হৰ ৰায়\
+(C) Banda Singh Bahadur / বান্দা সিং বাহাদুৰ\
+(D) Jassa Singh Ahluwalia / জস্সা সিং আহলুৱালিয়া\
+**Answer / উত্তৰ: (C) Banda Singh Bahadur / বান্দা সিং বাহাদুৰ**\
+Explanation: He was captured and executed in Delhi in 1716. [X1]\
+ব্যাখ্যা: ১৭১৬ চনত দিল্লীত তেওঁক বন্দী কৰি মৃত্যুদণ্ড দিয়া হয়।\
+*B8-C07-0062 · Sikhs · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**63.** The Shalimar Bagh in Srinagar was laid out by:\
+শ্ৰীনগৰৰ শালিমাৰ বাগ কোনে নিৰ্মাণ কৰাইছিল?\
+(A) Akbar / আকবৰ\
+(B) Aurangzeb / ঔৰংগজেব\
+(C) Jahangir / জাহাংগীৰ\
+(D) Babur / বাবৰ\
+**Answer / উত্তৰ: (C) Jahangir / জাহাংগীৰ**\
+Explanation: Jahangir loved Kashmir and visited it often. [X1]\
+ব্যাখ্যা: জাহাংগীৰে কাশ্মীৰ ভাল পাইছিল আৰু সঘনাই তালৈ গৈছিল।\
+*B8-C07-0063 · Architecture · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**64.** The tomb of Itimad-ud-Daula at Agra, an early example of white marble with pietra dura inlay, was built by:\
+শ্বেতমৰ্মৰ আৰু পিয়েট্ৰা ডুৰা খচিত কামৰ প্ৰাৰম্ভিক উদাহৰণ আগ্ৰাৰ ইতিমাদ-উদ-দৌলাৰ সমাধি কোনে নিৰ্মাণ কৰাইছিল?\
+(A) Nur Jahan / নূৰজাহান\
+(B) Shah Jahan / শ্বাহজাহান\
+(C) Akbar / আকবৰ\
+(D) Mumtaz Mahal / মমতাজ মহল\
+**Answer / উত্তৰ: (A) Nur Jahan / নূৰজাহান**\
+Explanation: It honours her father, Mirza Ghiyas Beg. [X1]\
+ব্যাখ্যা: ই তেওঁৰ পিতৃ মীৰ্জা গিয়াছ বেগক সন্মান জনায়।\
+*B8-C07-0064 · Architecture · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**65.** In 1562 Akbar married a princess of Amber, daughter of:\
+১৫৬২ চনত আকবৰে আম্বেৰৰ কাৰ কন্যাক বিয়া কৰাইছিল?\
+(A) Rana Pratap / ৰাণা প্ৰতাপ\
+(B) Raja Todar Mal / ৰাজা টোডৰমল\
+(C) Rana Sanga / ৰাণা সংগ্ৰাম সিংহ\
+(D) Raja Bharmal / ৰাজা ভাৰমল\
+**Answer / উত্তৰ: (D) Raja Bharmal / ৰাজা ভাৰমল**\
+Explanation: This alliance began Akbar's policy of friendship with Rajput rulers. [X1]\
+ব্যাখ্যা: এই মিত্ৰতাই ৰাজপুত শাসকৰ সৈতে আকবৰৰ বন্ধুত্বৰ নীতিৰ সূচনা কৰে।\
+*B8-C07-0065 · Akbar · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
 ## 7.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -638,5 +806,6 @@ Explanation: NCERT Class XII uses the Ain-i-Akbari as a key source on agrarian s
 | M6 | Satish Chandra, *History of Medieval India* (Orient BlackSwan) | **Book check pending** |
 | M7 | Assam GK (Book 1), Chapter 4; S.L. Baruah, *A Comprehensive History of Assam* | **Book check pending** |
 
-All 50 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | NCERT *Our Pasts* II (Class 7) and *Themes in Indian History* Part II (Class 12); Satish Chandra, *Medieval India*; Archaeological Survey of India | Checked December 2026 |
+All 65 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

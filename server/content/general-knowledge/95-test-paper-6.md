@@ -1,185 +1,193 @@
 # Test Paper 6 / আৰ্হি প্ৰশ্নকাকত ৬
 
-**Coverage:** Part A — Static GK (Chapters 3–9) · **Time:** 30 minutes · **Total marks:** 25\
-**পাঠ্যক্ৰম:** খণ্ড ক — স্থিৰ সাধাৰণ জ্ঞান (অধ্যায় ৩–৯) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
+**Coverage:** Chapters 1–2 (National Symbols and Firsts; Countries, Capitals, Currencies and Parliaments) · **Time:** 30 minutes · **Total marks:** 25\
+**পাঠ্যক্ৰম:** অধ্যায় ১–২ (ৰাষ্ট্ৰীয় প্ৰতীক, প্ৰথম, দেশ, ৰাজধানী আৰু মুদ্ৰা) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
 
 **Instructions:** Each question carries 1 mark. Choose the one correct option. For ADRE-style practice, deduct 0.25 mark for each wrong answer. The answer key is at the end.\
 **নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ মূল্য ১ নম্বৰ। এটা শুদ্ধ বিকল্প বাছি উলিওৱা। ADRE ধৰণৰ অনুশীলনৰ বাবে প্ৰতিটো ভুল উত্তৰৰ বাবে ০.২৫ নম্বৰ কাটি লওক। উত্তৰমালা শেষত দিয়া আছে।
 
-**1.** National Unity Day (Rashtriya Ekta Diwas) on 31 October marks the birth anniversary of:\
-৩১ অক্টোবৰৰ ৰাষ্ট্ৰীয় একতা দিৱস কাৰ জন্ম জয়ন্তী?\
-(A) Indira Gandhi / ইন্দিৰা গান্ধী\
-(B) Sardar Vallabhbhai Patel / চৰ্দাৰ বল্লভভাই পেটেল\
-(C) Lal Bahadur Shastri / লাল বাহাদুৰ শাস্ত্ৰী\
-(D) B.R. Ambedkar / বি. আৰ. আম্বেদকাৰ
+**1.** The currency of Bhutan is the:\
+ভূটানৰ মুদ্ৰা:\
+(A) Ngultrum / ঙুলট্ৰাম\
+(B) Rufiyaa / ৰুফিয়া\
+(C) Kyat / কিয়াট\
+(D) Taka / টাকা
 
-**2.** Which day is observed as the International Day of Non-Violence?\
-কোনটো দিন আন্তৰ্জাতিক অহিংসা দিৱস হিচাপে পালন কৰা হয়?\
-(A) 30 January / ৩০ জানুৱাৰী\
-(B) 2 October / ২ অক্টোবৰ\
-(C) 10 December / ১০ ডিচেম্বৰ\
-(D) 15 August / ১৫ আগষ্ট
+**2.** The currency of Bangladesh is the:\
+বাংলাদেশৰ মুদ্ৰা:\
+(A) Rupee / ৰুপী\
+(B) Rufiyaa / ৰুফিয়া\
+(C) Taka / টাকা\
+(D) Ngultrum / ঙুলট্ৰাম
 
-**3.** Lachit Divas, honouring the hero of the Battle of Saraighat, is observed on:\
-শৰাইঘাটৰ যুদ্ধৰ বীৰৰ সন্মানত লাচিত দিৱস কেতিয়া পালন কৰা হয়?\
-(A) 2 December / ২ ডিচেম্বৰ\
-(B) 20 June / ২০ জুন\
-(C) 10 December / ১০ ডিচেম্বৰ\
-(D) 24 November / ২৪ নৱেম্বৰ
+**3.** Which two countries share an international border with Assam?\
+অসমৰ সৈতে কোনদুখন দেশৰ আন্তঃৰাষ্ট্ৰীয় সীমা আছে?\
+(A) Bhutan and Bangladesh / ভূটান আৰু বাংলাদেশ\
+(B) Nepal and Bhutan / নেপাল আৰু ভূটান\
+(C) Bangladesh and Myanmar / বাংলাদেশ আৰু ম্যানমাৰ\
+(D) China and Bhutan / চীন আৰু ভূটান
 
-**4.** *Abhijnanashakuntalam* is a famous Sanskrit play by:\
-*অভিজ্ঞানশকুন্তলম্* কাৰ ৰচিত বিখ্যাত সংস্কৃত নাটক?\
-(A) Bhasa / ভাস\
-(B) Kalidasa / কালিদাস\
-(C) Shudraka / শূদ্ৰক\
-(D) Harsha / হৰ্ষ
+**4.** The capital of Australia is:\
+অষ্ট্ৰেলিয়াৰ ৰাজধানী:\
+(A) Sydney / চিডনী\
+(B) Melbourne / মেলব'ৰ্ণ\
+(C) Perth / পাৰ্থ\
+(D) Canberra / কেনবেৰা
 
-**5.** The Bharat Ratna was instituted in:\
-ভাৰতৰত্ন বঁটা কেতিয়া প্ৰৱৰ্তন কৰা হৈছিল?\
-(A) 1950 / ১৯৫০\
-(B) 1954 / ১৯৫৪\
-(C) 1947 / ১৯৪৭\
-(D) 1961 / ১৯৬১
+**5.** The capital of the United Arab Emirates is:\
+সংযুক্ত আৰৱ আমিৰাতৰ ৰাজধানী:\
+(A) Dubai / দুবাই\
+(B) Sharjah / শাৰজা\
+(C) Doha / দোহা\
+(D) Abu Dhabi / আবু ধাবি
 
-**6.** The Dronacharya Award is given to:\
-দ্ৰোণাচাৰ্য বঁটা কাক দিয়া হয়?\
-(A) Outstanding teachers / উৎকৃষ্ট শিক্ষক\
-(B) Military commanders / সামৰিক সেনাপতি\
-(C) Archers only / কেৱল ধনুৰ্বিদ\
-(D) Outstanding sports coaches / উৎকৃষ্ট ক্ৰীড়া প্ৰশিক্ষক
+**6.** The currency of Japan is the:\
+জাপানৰ মুদ্ৰা:\
+(A) Won / ৱন\
+(B) Yuan / য়ুৱান\
+(C) Yen / য়েন\
+(D) Baht / বাত
 
-**7.** The Ramon Magsaysay Award, often called "Asia's Nobel Prize", is given by a foundation in:\
-"এছিয়াৰ ন'বেল বঁটা" বুলি কোৱা ৰেমন মেগছেছে বঁটা কোন দেশৰ এটা প্ৰতিষ্ঠানে দিয়ে?\
-(A) The Philippines / ফিলিপাইনছ\
-(B) Japan / জাপান\
-(C) Singapore / ছিংগাপুৰ\
-(D) Thailand / থাইলেণ্ড
+**7.** The legislature of the United States is called the:\
+আমেৰিকা যুক্তৰাষ্ট্ৰৰ বিধানমণ্ডলক কি বোলা হয়?\
+(A) Parliament / পাৰ্লিয়ামেণ্ট\
+(B) Congress / কংগ্ৰেছ\
+(C) Diet / ডায়েট\
+(D) Majlis / মজলিছ
 
-**8.** The Durand Cup, the oldest tournament of its kind in Asia, is associated with:\
-এছিয়াৰ আটাইতকৈ পুৰণি প্ৰতিযোগিতা ডুৰাণ্ড কাপ কোন খেলৰ সৈতে জড়িত?\
-(A) Cricket / ক্ৰিকেট\
-(B) Football / ফুটবল\
-(C) Hockey / হকী\
-(D) Polo / পোল'
+**8.** According to UN estimates, which country became the world's most populous in 2023?\
+ৰাষ্ট্ৰসংঘৰ হিচাপ অনুসৰি ২০২৩ চনত কোনখন দেশ বিশ্বৰ আটাইতকৈ জনবহুল দেশ হৈ পৰিল?\
+(A) China / চীন\
+(B) USA / আমেৰিকা\
+(C) Indonesia / ইণ্ডোনেছিয়া\
+(D) India / ভাৰত
 
-**9.** "Checkmate" is a term used in:\
-"চেকমেট" শব্দটো কোন খেলত ব্যৱহাৰ কৰা হয়?\
-(A) Carrom / কেৰম\
-(B) Bridge / ব্ৰিজ\
-(C) Billiards / বিলিয়াৰ্ডছ\
-(D) Chess / দবা
+**9.** The capital of Afghanistan is:\
+আফগানিস্তানৰ ৰাজধানী:\
+(A) Kandahar / কান্দাহাৰ\
+(B) Herat / হেৰাত\
+(C) Mazar-i-Sharif / মাজাৰ-ই-চৰিফ\
+(D) Kabul / কাবুল
 
-**10.** The world's largest cricket stadium by capacity, the Narendra Modi Stadium, is in:\
-ধাৰণ ক্ষমতাৰ ফালৰ পৰা বিশ্বৰ বৃহত্তম ক্ৰিকেট ষ্টেডিয়াম নৰেন্দ্ৰ মোদী ষ্টেডিয়াম ক'ত?\
-(A) Kolkata / কলিকতা\
-(B) Ahmedabad / আহমেদাবাদ\
-(C) Mumbai / মুম্বাই\
-(D) Hyderabad / হায়দৰাবাদ
+**10.** The capital of Kenya is:\
+কেনিয়াৰ ৰাজধানী কি?\
+(A) Mombasa / মোম্বাছা\
+(B) Kampala / কাম্পালা\
+(C) Dodoma / ডোডোমা\
+(D) Nairobi / নাইৰোবি
 
-**11.** The headquarters of UNESCO is in:\
-ইউনেস্কোৰ মুখ্য কাৰ্যালয় ক'ত?\
-(A) Geneva / জেনেভা\
-(B) New York / নিউয়ৰ্ক\
-(C) Rome / ৰোম\
-(D) Paris / পেৰিছ
+**11.** The capital of Argentina is:\
+আৰ্জেণ্টিনাৰ ৰাজধানী কি?\
+(A) Buenos Aires / বুয়েনচ এয়াৰছ\
+(B) Santiago / ছান্টিয়াগো\
+(C) Montevideo / মণ্টেভিডিঅ'\
+(D) Lima / লিমা
 
-**12.** The headquarters of the Northeast Frontier Railway is at:\
-উত্তৰ-পূব সীমান্ত ৰেলৱেৰ মুখ্য কাৰ্যালয় ক'ত?\
-(A) Lumding / লামডিং\
-(B) Dibrugarh / ডিব্ৰুগড়\
-(C) New Jalpaiguri / নিউ জলপাইগুৰি\
-(D) Maligaon, Guwahati / মালিগাঁও, গুৱাহাটী
+**12.** The currency of Indonesia is the:\
+ইণ্ডোনেছিয়াৰ মুদ্ৰা কি?\
+(A) Ringgit / ৰিংগিট\
+(B) Baht / বাত\
+(C) Peso / পেছো\
+(D) Rupiah / ৰুপিয়া
 
-**13.** Rang Ghar, often called the "amphitheatre of Asia", was built by the Ahom king:\
-"এছিয়াৰ এম্ফিথিয়েটাৰ" বুলি কোৱা ৰংঘৰ কোনজন আহোম ৰজাই নিৰ্মাণ কৰিছিল?\
-(A) Rudra Singha / ৰুদ্ৰ সিংহ\
-(B) Pramatta Singha / প্ৰমত্ত সিংহ\
-(C) Rajeswar Singha / ৰাজেশ্বৰ সিংহ\
-(D) Gadadhar Singha / গদাধৰ সিংহ
+**13.** The currency of Mexico is the:\
+মেক্সিকোৰ মুদ্ৰা কি?\
+(A) Dollar / ডলাৰ\
+(B) Peso / পেছো\
+(C) Real / ৰিয়েল\
+(D) Bolívar / বলিভাৰ
 
-**14.** The state song of Assam, *O Mur Apunar Desh*, was written by:\
-অসমৰ ৰাজ্যিক সংগীত *অ' মোৰ আপোনাৰ দেশ*ৰ ৰচয়িতা কোন?\
-(A) Bhupen Hazarika / ভূপেন হাজৰিকা\
-(B) Jyoti Prasad Agarwala / জ্যোতিপ্ৰসাদ আগৰৱালা\
-(C) Lakshminath Bezbaroa / লক্ষ্মীনাথ বেজবৰুৱা\
-(D) Ambikagiri Raichoudhury / অম্বিকাগিৰি ৰায়চৌধুৰী
+**14.** The present capital of Myanmar is:\
+ম্যানমাৰৰ বৰ্তমান ৰাজধানী:\
+(A) Yangon / য়াংগন\
+(B) Mandalay / মাণ্ডালে\
+(C) Bago / বাগো\
+(D) Naypyidaw / নেপিডো
 
-**15.** How many members are there in the Assam Legislative Assembly?\
-অসম বিধানসভাৰ সদস্য সংখ্যা কিমান?\
-(A) 140 / ১৪০\
-(B) 114 / ১১৪\
-(C) 60 / ৬০\
-(D) 126 / ১২৬
+**15.** The currency of Myanmar is the:\
+ম্যানমাৰৰ মুদ্ৰা:\
+(A) Kyat / কিয়াট\
+(B) Baht / বাত\
+(C) Riel / ৰিয়েল\
+(D) Dong / ডং
 
-**16.** Who was the first Chief Minister of Assam?\
-অসমৰ প্ৰথম মুখ্যমন্ত্ৰী কোন আছিল?\
-(A) Bishnuram Medhi / বিষ্ণুৰাম মেধি\
-(B) Gopinath Bordoloi / গোপীনাথ বৰদলৈ\
-(C) Bimala Prasad Chaliha / বিমলাপ্ৰসাদ চলিহা\
-(D) Sarat Chandra Sinha / শৰৎচন্দ্ৰ সিংহ
+**16.** Match the neighbours of India with their currencies:\
+ভাৰতৰ চুবুৰীয়া দেশসমূহক সিহঁতৰ মুদ্ৰাৰ সৈতে মিলোৱা:
 
-**17.** National Voters' Day is observed on:\
-ৰাষ্ট্ৰীয় ভোটাৰ দিৱস কেতিয়া পালন কৰা হয়?\
-(A) 26 January / ২৬ জানুৱাৰী\
-(B) 15 August / ১৫ আগষ্ট\
-(C) 25 January / ২৫ জানুৱাৰী\
-(D) 26 November / ২৬ নৱেম্বৰ
+| Country / দেশ | Currency / মুদ্ৰা |
+| --- | --- |
+| P. China / চীন | 1\. Kyat / কিয়াট |
+| Q. Bhutan / ভূটান | 2\. Rufiyaa / ৰুফিয়া |
+| R. Myanmar / ম্যানমাৰ | 3\. Renminbi (yuan) / ৰেনমিনবি (য়ুৱান) |
+| S. Maldives / মালদ্বীপ | 4\. Ngultrum / ঙুলট্ৰাম |
 
-**18.** The Assamese novel *Mrityunjay*, which won the Jnanpith Award, was written by:\
-জ্ঞানপীঠ বঁটা লাভ কৰা অসমীয়া উপন্যাস *মৃত্যুঞ্জয়*ৰ লেখক কোন?\
-(A) Syed Abdul Malik / ছৈয়দ আব্দুল মালিক\
-(B) Birendra Kumar Bhattacharya / বীৰেন্দ্ৰকুমাৰ ভট্টাচাৰ্য\
-(C) Homen Borgohain / হোমেন বৰগোহাঞি\
-(D) Nilmani Phookan / নীলমণি ফুকন
+(A) P-3, Q-1, R-4, S-2\
+(B) P-3, Q-4, R-1, S-2\
+(C) P-4, Q-3, R-1, S-2\
+(D) P-3, Q-4, R-2, S-1
 
-**19.** *Datal Hatir Uye Khowa Howdah* and *Mamore Dhora Tarowal* are works of:\
-*দঁতাল হাতীৰ উঁৱে খোৱা হাওদা* আৰু *মামৰে ধৰা তৰোৱাল* কাৰ ৰচনা?\
-(A) Mamoni Raisom Goswami (Indira Goswami) / মামণি ৰয়ছম গোস্বামী (ইন্দিৰা গোস্বামী)\
-(B) Nirupama Borgohain / নিৰুপমা বৰগোহাঞি\
-(C) Arupa Patangia Kalita / অৰূপা পটংগীয়া কলিতা\
-(D) Mitra Phukan / মিত্ৰ ফুকন
+**17.** The capital of Nigeria is:\
+নাইজেৰিয়াৰ ৰাজধানী:\
+(A) Lagos / লাগোছ\
+(B) Kano / কানো\
+(C) Abuja / আবুজা\
+(D) Ibadan / ইবাদান
 
-**20.** The Food and Agriculture Organization (FAO) has its headquarters in:\
-খাদ্য আৰু কৃষি সংস্থাৰ (এফএঅ') মুখ্য কাৰ্যালয় ক'ত?\
-(A) Paris / পেৰিছ\
-(B) Rome / ৰোম\
-(C) Washington, D.C. / ৱাশ্বিংটন ডি. চি.\
-(D) Nairobi / নাইৰ'বি
+**18.** The capital of New Zealand is:\
+নিউজিলেণ্ডৰ ৰাজধানী:\
+(A) Auckland / অকলেণ্ড\
+(B) Christchurch / ক্ৰাইষ্টচাৰ্চ\
+(C) Hamilton / হেমিল্টন\
+(D) Wellington / ৱেলিংটন
 
-**21.** The secretariat of SAARC is located in:\
-চাৰ্কৰ সচিবালয় ক'ত অৱস্থিত?\
-(A) Kathmandu / কাঠমাণ্ডু\
-(B) New Delhi / নতুন দিল্লী\
-(C) Dhaka / ঢাকা\
-(D) Colombo / কলম্বো
+**19.** The currency of Iran is the:\
+ইৰানৰ মুদ্ৰা:\
+(A) Dinar / দিনাৰ\
+(B) Rial / ৰিয়াল\
+(C) Dirham / দিৰহাম\
+(D) Afghani / আফগানী
 
-**22.** Bagurumba is a folk dance of the:\
-বাগুৰুম্বা কোন জনগোষ্ঠীৰ লোকনৃত্য?\
-(A) Bodo community / বড়ো সম্প্ৰদায়\
-(B) Mising community / মিচিং সম্প্ৰদায়\
-(C) Karbi community / কাৰ্বি সম্প্ৰদায়\
-(D) Tiwa community / তিৱা সম্প্ৰদায়
+**20.** The 38th parallel is the boundary between:\
+৩৮ ডিগ্ৰী অক্ষাংশ কোনদুখন দেশৰ সীমা?\
+(A) USA and Canada / আমেৰিকা আৰু কানাডা\
+(B) North Korea and South Korea / উত্তৰ কোৰিয়া আৰু দক্ষিণ কোৰিয়া\
+(C) North Vietnam and South Vietnam / উত্তৰ আৰু দক্ষিণ ভিয়েতনাম\
+(D) Germany and Poland / জাৰ্মানী আৰু প'লেণ্ড
 
-**23.** The Charaideo Moidams were inscribed as a UNESCO World Heritage Site in:\
-চৰাইদেউৰ মৈদাম কেতিয়া ইউনেস্কো বিশ্ব ঐতিহ্য স্থল হিচাপে অন্তৰ্ভুক্ত হয়?\
-(A) 2020 / ২০২০\
-(B) 2024 / ২০২৪\
-(C) 1985 / ১৯৮৫\
-(D) 2016 / ২০১৬
+**21.** The 49th parallel forms much of the boundary between:\
+৪৯ ডিগ্ৰী অক্ষাংশই কোনদুখন দেশৰ সীমাৰ বৃহৎ অংশ গঠন কৰে?\
+(A) USA and Mexico / আমেৰিকা আৰু মেক্সিকো\
+(B) Russia and China / ৰাছিয়া আৰু চীন\
+(C) France and Spain / ফ্ৰান্স আৰু স্পেইন\
+(D) USA and Canada / আমেৰিকা আৰু কানাডা
 
-**24.** Kolia Bhomora Setu, named after an Ahom general, crosses the Brahmaputra at:\
-আহোম সেনাপতিৰ নামেৰে নামকৰণ কৰা কলিয়া ভোমোৰা সেতু ক'ত ব্ৰহ্মপুত্ৰ পাৰ হৈছে?\
-(A) Guwahati / গুৱাহাটী\
-(B) Tezpur / তেজপুৰ\
-(C) Dibrugarh / ডিব্ৰুগড়\
-(D) Jogighopa / যোগীঘোপা
+**22.** The parliament of Iran is called the:\
+ইৰানৰ সংসদক কি বোলা হয়?\
+(A) Knesset / নেছেট\
+(B) Diet / ডায়েট\
+(C) Majlis / মজলিছ\
+(D) Sejm / চেম
 
-**25.** The 60th Jnanpith Award, for the year 2025, was announced for:\
-২০২৫ চনৰ বাবে ৬০তম জ্ঞানপীঠ বঁটা কাৰ নামত ঘোষণা কৰা হয়?\
-(A) R. Vairamuthu (Tamil) / আৰ. বৈৰামুথু (তামিল)\
-(B) Vinod Kumar Shukla (Hindi) / বিনোদ কুমাৰ শুক্লা (হিন্দী)\
-(C) Gulzar (Urdu) / গুলজাৰ (উৰ্দু)\
-(D) Jagadguru Rambhadracharya (Sanskrit) / জগদগুৰু ৰামভদ্ৰাচাৰ্য (সংস্কৃত)
+**23.** South Africa has three capitals. Which city is the seat of Parliament (legislative capital)?\
+দক্ষিণ আফ্ৰিকাৰ তিনিখন ৰাজধানী আছে। সংসদ (বিধানিক ৰাজধানী) কোনখন চহৰত?\
+(A) Pretoria / প্ৰিটোৰিয়া\
+(B) Johannesburg / জোহানেছবাৰ্গ\
+(C) Bloemfontein / ব্লুমফণ্টেইন\
+(D) Cape Town / কেপ টাউন
+
+**24.** The parliament of Nepal is officially called the:\
+নেপালৰ সংসদৰ চৰকাৰী নাম:\
+(A) Tshogdu / ছোগডু\
+(B) Jatiya Sangsad / জাতীয় সংসদ\
+(C) Federal Parliament (Sansad) / সংঘীয় সংসদ\
+(D) Majlis / মজলিছ
+
+**25.** The Oder–Neisse Line is the border between:\
+অডাৰ–নাইছে ৰেখা কোনদুখন দেশৰ সীমা?\
+(A) Germany and Poland / জাৰ্মানী আৰু প'লেণ্ড\
+(B) France and Germany / ফ্ৰান্স আৰু জাৰ্মানী\
+(C) Russia and Ukraine / ৰাছিয়া আৰু ইউক্ৰেইন\
+(D) Austria and Italy / অষ্ট্ৰিয়া আৰু ইটালী
 
 ---
 
@@ -187,19 +195,19 @@
 
 | Q | Answer / উত্তৰ | Question ID | Q | Answer / উত্তৰ | Question ID |
 | --- | --- | --- | --- | --- | --- |
-| 1 | B | B9-C03-0006 | 14 | C | B9-C09-0004 |
-| 2 | B | B9-C03-0015 | 15 | D | B9-C09-0005 |
-| 3 | D | B9-C03-0021 | 16 | B | B9-C09-0007 |
-| 4 | B | B9-C04-0003 | 17 | C | B9-C03-0002 |
-| 5 | B | B9-C05-0001 | 18 | B | B9-C04-0019 |
-| 6 | D | B9-C05-0007 | 19 | A | B9-C04-0021 |
-| 7 | A | B9-C05-0017 | 20 | B | B9-C07-0003 |
-| 8 | B | B9-C06-0001 | 21 | A | B9-C07-0007 |
-| 9 | D | B9-C06-0005 | 22 | A | B9-C08-0006 |
-| 10 | B | B9-C06-0013 | 23 | B | B9-C08-0016 |
-| 11 | D | B9-C07-0001 | 24 | B | B9-C09-0013 |
-| 12 | D | B9-C07-0016 | 25 | A | B9-C05-0011 |
-| 13 | B | B9-C08-0015 |  |  |  |
+| 1 | A | B9-C02-0002 | 14 | D | B9-C02-0004 |
+| 2 | C | B9-C02-0003 | 15 | A | B9-C02-0005 |
+| 3 | A | B9-C02-0009 | 16 | B | B9-C02-0014 |
+| 4 | D | B9-C02-0021 | 17 | C | B9-C02-0024 |
+| 5 | D | B9-C02-0029 | 18 | D | B9-C02-0033 |
+| 6 | C | B9-C02-0036 | 19 | B | B9-C02-0045 |
+| 7 | B | B9-C02-0054 | 20 | B | B9-C02-0057 |
+| 8 | D | B9-C02-0062 | 21 | D | B9-C02-0058 |
+| 9 | D | B9-C02-0065 | 22 | C | B9-C02-0076 |
+| 10 | D | B9-C02-0067 | 23 | D | B9-C02-0025 |
+| 11 | A | B9-C02-0068 | 24 | C | B9-C02-0056 |
+| 12 | D | B9-C02-0072 | 25 | A | B9-C02-0059 |
+| 13 | B | B9-C02-0075 |  |  |  |
 
 Every question in this paper is from the chapter question banks; its explanation is under the same ID there.\
 এই প্ৰশ্নকাকতৰ প্ৰতিটো প্ৰশ্ন অধ্যায়ৰ প্ৰশ্নৰ ভঁৰালৰ পৰা লোৱা হৈছে; ইয়াৰ ব্যাখ্যা তাত একে ID ৰ তলত পোৱা যাব।

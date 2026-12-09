@@ -19,8 +19,8 @@
 
 ## 14.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 12 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১২টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 27 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২৭টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Bihu / বিহু
 
@@ -158,11 +158,180 @@ Explanation: The Bagurumba dance is a highlight of Bwisagu. [A1]\
 ব্যাখ্যা: বাগুৰুম্বা নৃত্য বৈশাগুৰ মুখ্য আকৰ্ষণ।\
 *B1-C14-0012 · Festivals · Easy · ADRE-III, ADRE-IV, APC, APSI*
 
+<!-- supplement-2026-12 -->
+### C. B. More practice / অধিক অনুশীলন
+
+**13.** How many Bihus are celebrated in a year in Assam?\
+অসমত বছৰত কেইটা বিহু পালন কৰা হয়?\
+(A) Two / দুটা\
+(B) Four / চাৰিটা\
+(C) Seven / সাতটা\
+(D) Three / তিনিটা\
+**Answer / উত্তৰ: (D) Three / তিনিটা**\
+Explanation: Rongali (Bohag), Kongali (Kati) and Bhogali (Magh) Bihu mark stages of the farming year. [X1]\
+ব্যাখ্যা: ৰঙালী (বহাগ), কঙালী (কাতি) আৰু ভোগালী (মাঘ) বিহুৱে খেতিৰ বছৰৰ বিভিন্ন স্তৰ বুজায়।\
+*B1-C14-0013 · Bihu · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**14.** The second day of Rongali Bihu, when people wear new clothes and seek blessings from elders, is called:\
+ৰঙালী বিহুৰ দ্বিতীয় দিনটো, যিদিনা মানুহে নতুন কাপোৰ পিন্ধি ডাঙৰৰ আশীৰ্বাদ লয়, তাক কি বোলা হয়?\
+(A) Goru Bihu / গৰু বিহু\
+(B) Gosai Bihu / গোঁসাই বিহু\
+(C) Uruka / উৰুকা\
+(D) Manuh Bihu / মানুহ বিহু\
+**Answer / উত্তৰ: (D) Manuh Bihu / মানুহ বিহু**\
+Explanation: Goru Bihu comes first; Manuh Bihu falls on the first day of Bohag, the Assamese New Year's Day. [X1]\
+ব্যাখ্যা: প্ৰথমে গৰু বিহু; মানুহ বিহু বহাগৰ প্ৰথম দিনা, অৰ্থাৎ অসমীয়া নৱবৰ্ষৰ দিনা পৰে।\
+*B1-C14-0014 · Bihu · Moderate · ADRE-III, APC, APSI*
+
+**15.** The tall bonfire structure burnt at dawn on Magh Bihu is called:\
+মাঘ বিহুৰ ৰাতিপুৱা জ্বলোৱা ওখ জুইৰ ঘৰটোক কি বোলা হয়?\
+(A) Bhelaghar / ভেলাঘৰ\
+(B) Namghar / নামঘৰ\
+(C) Meji / মেজি\
+(D) Chang ghar / চাংঘৰ\
+**Answer / উত্তৰ: (C) Meji / মেজি**\
+Explanation: The meji is burnt at dawn; the bhelaghar is the makeshift hut where people feast on Uruka night. [X1]\
+ব্যাখ্যা: মেজি ৰাতিপুৱা জ্বলোৱা হয়; ভেলাঘৰ উৰুকাৰ ৰাতি ভোজ খোৱা অস্থায়ী পঁজা।\
+*B1-C14-0015 · Bihu · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**16.** On Kati Bihu, earthen lamps (*saki*) are lit mainly at the foot of the:\
+কাতি বিহুত মাটিৰ চাকি মূলতঃ কিহৰ গুৰিত জ্বলোৱা হয়?\
+(A) Banyan tree at the namghar / নামঘৰৰ বৰগছ\
+(B) Tulsi plant, in the granary and in the paddy fields / তুলসী গছ, ভঁৰাল আৰু ধাননিত\
+(C) River bank / নদীৰ পাৰ\
+(D) Village gate / গাঁৱৰ দুৱাৰ\
+**Answer / উত্তৰ: (B) Tulsi plant, in the granary and in the paddy fields / তুলসী গছ, ভঁৰাল আৰু ধাননিত**\
+Explanation: Lamps are lit at the tulsi, the granary and in the fields for the young paddy; *akash banti* lamps are hung on poles. [X1]\
+ব্যাখ্যা: তুলসী, ভঁৰাল আৰু কেঁচা ধানৰ পথাৰত চাকি জ্বলোৱা হয়; দীঘল বাঁহত *আকাশ বন্তি* ওলোমোৱা হয়।\
+*B1-C14-0016 · Bihu · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**17.** The *pepa*, a Bihu wind instrument, is made from:\
+বিহুৰ ফুৱাই বজোৱা বাদ্য *পেঁপা* কিহেৰে তৈয়াৰ কৰা হয়?\
+(A) Bamboo / বাঁহ\
+(B) Bell-metal / কাঁহ\
+(C) Buffalo horn / ম'হৰ শিং\
+(D) Gourd / লাউ\
+**Answer / উত্তৰ: (C) Buffalo horn / ম'হৰ শিং**\
+Explanation: The pepa is a buffalo-horn pipe whose sound is the signature of Bihu music. [X1]\
+ব্যাখ্যা: পেঁপা ম'হৰ শিঙেৰে সজা বাদ্য; ইয়াৰ সুৰ বিহু সংগীতৰ চিনাকি।\
+*B1-C14-0017 · Bihu music · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**18.** The *gogona*, played mostly by women in Bihu, is a:\
+বিহুত বেছিকৈ মহিলাই বজোৱা *গগনা* কি ধৰণৰ বাদ্য?\
+(A) Mouth harp made of bamboo or reed / বাঁহ বা নলেৰে সজা মুখেৰে বজোৱা বাদ্য\
+(B) Drum made of wood / কাঠৰ ঢোল\
+(C) String instrument / তাঁৰৰ বাদ্য\
+(D) Pair of cymbals / এযোৰ তাল\
+**Answer / উত্তৰ: (A) Mouth harp made of bamboo or reed / বাঁহ বা নলেৰে সজা মুখেৰে বজোৱা বাদ্য**\
+Explanation: The gogona is held to the lips and twanged; the *toka* and *xutuli* are other Bihu instruments. [X1]\
+ব্যাখ্যা: গগনা ওঁঠত লগাই টুকুৰিয়াই বজোৱা হয়; *টকা* আৰু *সুতুলি* আন বিহু বাদ্য।\
+*B1-C14-0018 · Bihu music · Moderate · ADRE-III, APC, APSI*
+
+**19.** In the Guinness World Record event of 13 April 2023, about how many dancers and drummers performed Bihu together?\
+২০২৩ চনৰ ১৩ এপ্ৰিলৰ গিনিজ বিশ্ব অভিলেখৰ অনুষ্ঠানত প্ৰায় কিমান নাচনী-ঢুলীয়াই একেলগে বিহু পৰিৱেশন কৰিছিল?\
+(A) About 11,300 / প্ৰায় ১১,৩০০\
+(B) About 1,130 / প্ৰায় ১,১৩০\
+(C) About 25,000 / প্ৰায় ২৫,০০০\
+(D) About 1,00,000 / প্ৰায় ১,০০,০০০\
+**Answer / উত্তৰ: (A) About 11,300 / প্ৰায় ১১,৩০০**\
+Explanation: Guinness recorded 11,304 performers in the largest Bihu dance, and 2,548 in the largest dhol ensemble. [X1]\
+ব্যাখ্যা: গিনিজে বৃহত্তম বিহু নৃত্যত ১১,৩০৪ জন আৰু বৃহত্তম ঢোল বাদনত ২,৫৪৮ জন শিল্পী অভিলেখ কৰে।\
+*B1-C14-0019 · Bihu · Hard · ADRE-III, APSI*
+
+**20.** Bihu sung and danced by young people in open fields and groves is called:\
+মুকলি পথাৰ আৰু হাবিত ডেকা-গাভৰুৱে গোৱা-নচা বিহুক কি বোলা হয়?\
+(A) Jeng Bihu / জেং বিহু\
+(B) Husori / হুঁচৰি\
+(C) Mukoli Bihu / মুকলি বিহু\
+(D) Gosai Bihu / গোঁসাই বিহু\
+**Answer / উত্তৰ: (C) Mukoli Bihu / মুকলি বিহু**\
+Explanation: *Mukoli* means open; this Bihu is performed in fields and groves away from the village. [X1]\
+ব্যাখ্যা: *মুকলি* মানে খোলা; এই বিহু গাঁৱৰ পৰা আঁতৰৰ পথাৰ আৰু হাবিত পৰিৱেশন কৰা হয়।\
+*B1-C14-0020 · Bihu · Moderate · ADRE-III, APC, APSI*
+
+**21.** *Jeng Bihu* gets its name from:\
+*জেং বিহু*ৰ নামটো কিহৰ পৰা আহিছে?\
+(A) A village named Jeng / জেং নামৰ এখন গাঁও\
+(B) The bamboo-and-thatch screens (*jeng*) behind which women dance / যাৰ আঁৰত মহিলাই নাচে সেই বাঁহ-খেৰৰ বেৰ (*জেং*)\
+(C) A kind of drum / এবিধ ঢোল\
+(D) The month of Jeth / জেঠ মাহ\
+**Answer / উত্তৰ: (B) The bamboo-and-thatch screens (*jeng*) behind which women dance / যাৰ আঁৰত মহিলাই নাচে সেই বাঁহ-খেৰৰ বেৰ (*জেং*)**\
+Explanation: Women danced Bihu screened from view by *jeng*, giving the form its name. [X1]\
+ব্যাখ্যা: মহিলাসকলে *জেং*ৰ আঁৰত বিহু নাচিছিল; সেয়েহে এই নাম।\
+*B1-C14-0021 · Bihu · Moderate · ADRE-III, APC, APSI*
+
+**22.** Women Bihu dancers traditionally wear:\
+মহিলা বিহুনাচনীয়ে পৰম্পৰাগতভাৱে কি পিন্ধে?\
+(A) Saree and blouse of cotton / কপাহী শাৰী আৰু ব্লাউজ\
+(B) Dokhona and jwmgra / দখনা আৰু জ্বমগ্ৰা\
+(C) Muga mekhela-sador with a red-bordered riha / ৰঙা পাৰিৰ ৰিহাৰে সৈতে মুগাৰ মেখেলা-চাদৰ\
+(D) Phanek and innaphi / ফানেক আৰু ইন্নাফি\
+**Answer / উত্তৰ: (C) Muga mekhela-sador with a red-bordered riha / ৰঙা পাৰিৰ ৰিহাৰে সৈতে মুগাৰ মেখেলা-চাদৰ**\
+Explanation: The golden muga mekhela-sador, with kopou flowers in the hair, is the classic Bihu dress; men wear dhoti, gamosa and a cheleng. [X1]\
+ব্যাখ্যা: মূৰত কপৌ ফুলেৰে সোণালী মুগাৰ মেখেলা-চাদৰ বিহুৰ চিনাকি সাজ; পুৰুষে চুৰীয়া, গামোচা আৰু চেলেং পিন্ধে।\
+*B1-C14-0022 · Bihu · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**23.** Kherai Puja, held with dances by a priestess (*doudini*), is a festival of the:\
+পুজাৰিণী (*দেওধানী/দৌদিনী*)য়ে নৃত্য কৰা খেৰাই পূজা কাৰ উৎসৱ?\
+(A) Bodos / বড়ো\
+(B) Misings / মিচিং\
+(C) Karbis / কাৰ্বি\
+(D) Tiwas / তিৱা\
+**Answer / উত্তৰ: (A) Bodos / বড়ো**\
+Explanation: Kherai is the main Bathou religious festival, with the doudini dancing in a trance. [X1]\
+ব্যাখ্যা: খেৰাই বাথৌ ধৰ্মৰ মুখ্য উৎসৱ; ইয়াত দৌদিনীয়ে ভাৱাৱিষ্ট অৱস্থাত নৃত্য কৰে।\
+*B1-C14-0023 · Tribal festivals · Moderate · ADRE-III, APC, APSI*
+
+**24.** The Karbi Youth Festival is held every February at:\
+প্ৰতি বছৰে ফেব্ৰুৱাৰীত কাৰ্বি যুৱ মহোৎসৱ ক'ত অনুষ্ঠিত হয়?\
+(A) Haflong / হাফলং\
+(B) Taralangso, near Diphu / ডিফুৰ ওচৰৰ তাৰালাংছ'\
+(C) Majuli / মাজুলী\
+(D) Kokrajhar / কোকৰাঝাৰ\
+**Answer / উত্তৰ: (B) Taralangso, near Diphu / ডিফুৰ ওচৰৰ তাৰালাংছ'**\
+Explanation: Held since 1974, it is one of the oldest ethnic festivals of the region. [X1]\
+ব্যাখ্যা: ১৯৭৪ চনৰ পৰা অনুষ্ঠিত এই উৎসৱ অঞ্চলটোৰ অন্যতম পুৰণি জনগোষ্ঠীয় উৎসৱ।\
+*B1-C14-0024 · Tribal festivals · Hard · ADRE-III, APSI*
+
+**25.** The Brahmaputra Beach Festival, with sports and cultural events on the river's sands, is held in:\
+ব্ৰহ্মপুত্ৰৰ বালিত খেল আৰু সাংস্কৃতিক অনুষ্ঠানেৰে ব্ৰহ্মপুত্ৰ বীচ উৎসৱ ক'ত অনুষ্ঠিত হয়?\
+(A) Dibrugarh, in summer / ডিব্ৰুগড়, গ্ৰীষ্মকালত\
+(B) Guwahati, in winter / গুৱাহাটী, শীতকালত\
+(C) Dhubri, in the monsoon / ধুবুৰী, বাৰিষাত\
+(D) Majuli, in Bohag / মাজুলী, বহাগত\
+**Answer / উত্তৰ: (B) Guwahati, in winter / গুৱাহাটী, শীতকালত**\
+Explanation: It is held on the riverbank at Guwahati, usually in January, when the river is low. [X1]\
+ব্যাখ্যা: নদীৰ পানী কম থকা সময়ত, সাধাৰণতে জানুৱাৰীত গুৱাহাটীৰ নদীৰ পাৰত ইয়াক অনুষ্ঠিত কৰা হয়।\
+*B1-C14-0025 · Other festivals · Moderate · ADRE-III, APC, APSI*
+
+**26.** Magh Bihu is also called Bhogali Bihu because:\
+মাঘ বিহুক ভোগালী বিহু বুলিও কোৱা হয়, কাৰণ:\
+(A) Granaries are empty / ভঁৰাল খালী থাকে\
+(B) It marks the start of sowing / ই খেতি সিঁচাৰ আৰম্ভণি বুজায়\
+(C) Cattle are worshipped / গৰু পূজা কৰা হয়\
+(D) It is a time of feasting after the harvest / ধান চপোৱাৰ পিছত ই ভোজ-ভাতৰ সময়\
+**Answer / উত্তৰ: (D) It is a time of feasting after the harvest / ধান চপোৱাৰ পিছত ই ভোজ-ভাতৰ সময়**\
+Explanation: *Bhog* means enjoyment or eating; Magh Bihu follows the harvest and is a festival of plenty. [X1]\
+ব্যাখ্যা: *ভোগ* মানে ভোগ বা খোৱা-বোৱা; মাঘ বিহু ধান চপোৱাৰ পিছত আহে আৰু ই প্ৰাচুৰ্যৰ উৎসৱ।\
+*B1-C14-0026 · Bihu · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**27.** *Til pitha*, a favourite Magh Bihu snack, is made of:\
+মাঘ বিহুৰ প্ৰিয় জলপান *তিল পিঠা* কিহেৰে তৈয়াৰ কৰা হয়?\
+(A) Sticky rice powder filled with sesame and jaggery / তিল আৰু গুড় ভৰোৱা বৰা চাউলৰ গুড়ি\
+(B) Wheat flour and sugar / আটা আৰু চেনি\
+(C) Coconut and milk / নাৰিকল আৰু গাখীৰ\
+(D) Black gram and spices / মাটিমাহ আৰু মছলা\
+**Answer / উত্তৰ: (A) Sticky rice powder filled with sesame and jaggery / তিল আৰু গুড় ভৰোৱা বৰা চাউলৰ গুড়ি**\
+Explanation: Rolls of *bora* (glutinous) rice powder are filled with sesame and jaggery and roasted on a pan. [X1]\
+ব্যাখ্যা: বৰা চাউলৰ গুড়িৰ ভিতৰত তিল আৰু গুড় ভৰাই কেৰাহীত সেকি তিল পিঠা বনোৱা হয়।\
+*B1-C14-0027 · Bihu · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
 ## 14.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
 | --- | --- | --- |
 | A1 | Directorate of Cultural Affairs and Assam Tourism; Guinness World Records (largest Bihu dance, 13 Apr 2023); SEBA Social Science | Standard reference facts; page check before print |
 
-All 12 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | Guinness World Records (largest Bihu dance and largest dhol ensemble, 13 April 2023); Geographical Indications Registry (Assam Gamosa, 2022); Government of Assam, Directorate of Cultural Affairs | Checked December 2026 |
+All 27 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

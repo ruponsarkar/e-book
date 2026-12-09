@@ -1,185 +1,185 @@
 # Test Paper 2 / আৰ্হি প্ৰশ্নকাকত ২
 
-**Coverage:** Chapters 4–6 (input/output devices, memory and storage, software and operating systems) · **Time:** 30 minutes · **Total marks:** 25\
-**পাঠ্যক্ৰম:** অধ্যায় ৪–৬ (ইনপুট/আউটপুট, মেমৰি আৰু সঞ্চয়, ছফ্টৱেৰ আৰু অপাৰেটিং চিষ্টেম) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
+**Coverage:** Chapters 1–3 (fundamentals, history and generations, organisation and number systems) · **Time:** 30 minutes · **Total marks:** 25\
+**পাঠ্যক্ৰম:** অধ্যায় ১–৩ (মৌলিক ধাৰণা, ইতিহাস আৰু প্ৰজন্ম, গঠন আৰু সংখ্যা পদ্ধতি) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
 
 **Instructions:** Each question carries 1 mark. Choose the one correct option. For ADRE-style practice, deduct 0.25 mark for each wrong answer. The answer key is at the end.\
 **নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ মূল্য ১ নম্বৰ। এটা শুদ্ধ বিকল্প বাছি উলিওৱা। ADRE ধৰণৰ অনুশীলনৰ বাবে প্ৰতিটো ভুল উত্তৰৰ বাবে ০.২৫ নম্বৰ কাটি লওক। উত্তৰমালা শেষত দিয়া আছে।
 
-**1.** Which of these is an input device?\
-তলৰ কোনটো ইনপুট ডিভাইচ?\
-(A) Monitor / মনিটৰ\
-(B) Printer / প্ৰিণ্টাৰ\
-(C) Keyboard / কীব'ৰ্ড\
-(D) Speaker / স্পীকাৰ
+**1.** Charles Babbage designed which machine, regarded as the first plan for a general-purpose computer?\
+চাৰ্লছ বেবেজে কোনটো যন্ত্ৰৰ নক্সা কৰিছিল, যাক সাধাৰণ-উদ্দেশ্যৰ কম্পিউটাৰৰ প্ৰথম পৰিকল্পনা বুলি ধৰা হয়?\
+(A) Pascaline / পাস্কেলাইন\
+(B) Analytical Engine / এনালিটিকেল ইঞ্জিন\
+(C) Abacus / এবেকাছ\
+(D) ENIAC
 
-**2.** Which of these is NOT an input device?\
-তলৰ কোনটো ইনপুট ডিভাইচ নহয়?\
-(A) Scanner / স্কেনাৰ\
-(B) Mouse / মাউছ\
-(C) Microphone / মাইক্ৰ'ফোন\
-(D) Speaker / স্পীকাৰ
+**2.** The earliest known calculating device is the:\
+জনা মতে আটাইতকৈ পুৰণি গণনা যন্ত্ৰ কোনটো?\
+(A) Pascaline / পাস্কেলাইন\
+(B) ENIAC\
+(C) Slide rule / শ্লাইড ৰুল\
+(D) Abacus / এবেকাছ
 
-**3.** Banks use which device to read the numbers printed on cheques?\
-চেকত ছপা কৰা সংখ্যা পঢ়িবলৈ বেংকে কোন ডিভাইচ ব্যৱহাৰ কৰে?\
-(A) OMR\
-(B) OCR\
-(C) Barcode reader / বাৰক'ড ৰিডাৰ\
-(D) MICR
+**3.** First-generation computers used:\
+প্ৰথম প্ৰজন্মৰ কম্পিউটাৰত কি ব্যৱহাৰ হৈছিল?\
+(A) Vacuum tubes / ভেকুৱাম টিউব\
+(B) Transistors / ট্ৰেনজিষ্টৰ\
+(C) Integrated circuits / ইণ্টিগ্ৰেটেড চাৰ্কিট\
+(D) Microprocessors / মাইক্ৰ'প্ৰচেছৰ
 
-**4.** The smallest unit of a picture on a computer screen is a:\
-কম্পিউটাৰৰ পৰ্দাত ছবিৰ আটাইতকৈ সৰু একক কি?\
-(A) Bit / বিট\
-(B) Dot / ডট\
-(C) Byte / বাইট\
-(D) Pixel / পিক্সেল
+**4.** Transistors replaced vacuum tubes in which generation?\
+কোন প্ৰজন্মত ভেকুৱাম টিউবৰ ঠাইত ট্ৰেনজিষ্টৰ আহিল?\
+(A) Second / দ্বিতীয়\
+(B) First / প্ৰথম\
+(C) Third / তৃতীয়\
+(D) Fourth / চতুৰ্থ
 
-**5.** A device used mainly for playing computer games is the:\
-মূলতঃ কম্পিউটাৰ গেম খেলিবলৈ ব্যৱহাৰ হোৱা ডিভাইচ কোনটো?\
-(A) Plotter / প্লটাৰ\
-(B) Joystick / জয়ষ্টিক\
-(C) Scanner / স্কেনাৰ\
-(D) Modem / মডেম
+**5.** Fifth-generation computers are mainly associated with:\
+পঞ্চম প্ৰজন্মৰ কম্পিউটাৰ মূলতঃ কিহৰ সৈতে জড়িত?\
+(A) Artificial intelligence / কৃত্ৰিম বুদ্ধিমত্তা\
+(B) Vacuum tubes / ভেকুৱাম টিউব\
+(C) Magnetic drums / চুম্বকীয় ড্ৰাম\
+(D) Punched cards / পাঞ্চ কাৰ্ড
 
-**6.** RAM stands for:\
-RAM-ৰ সম্পূৰ্ণ ৰূপ কি?\
-(A) Read Access Memory\
-(B) Random Access Memory\
-(C) Rapid Action Memory\
-(D) Random Allocation Module
+**6.** Integrated circuits (ICs) are the main feature of which generation?\
+ইণ্টিগ্ৰেটেড চাৰ্কিট (IC) কোন প্ৰজন্মৰ মূল বৈশিষ্ট্য?\
+(A) Second / দ্বিতীয়\
+(B) Fourth / চতুৰ্থ\
+(C) Fifth / পঞ্চম\
+(D) Third / তৃতীয়
 
-**7.** CDs and DVDs are examples of:\
-চিডি আৰু ডিভিডি কিহৰ উদাহৰণ?\
-(A) Magnetic storage / চুম্বকীয় সঞ্চয়\
-(B) Primary memory / প্ৰাথমিক মেমৰি\
-(C) Cache memory / কেশ্ব মেমৰি\
-(D) Optical storage / আলোকীয় সঞ্চয়
+**7.** ENIAC, an early electronic computer, was built by:\
+প্ৰাৰম্ভিক ইলেক্ট্ৰনিক কম্পিউটাৰ ENIAC কোনে নিৰ্মাণ কৰিছিল?\
+(A) Charles Babbage and Ada Lovelace / চাৰ্লছ বেবেজ আৰু এডা লাভলেচ\
+(B) J. Presper Eckert and John Mauchly / জে. প্ৰেছপাৰ একাৰ্ট আৰু জন মাউকলি\
+(C) Bill Gates and Paul Allen / বিল গেটছ আৰু পল এলেন\
+(D) Steve Jobs and Steve Wozniak / ষ্টিভ জবছ আৰু ষ্টিভ ৱজনিয়াক
 
-**8.** Which of these is primary memory?\
-তলৰ কোনটো প্ৰাথমিক মেমৰি?\
-(A) Hard disk / হাৰ্ড ডিস্ক\
-(B) Pen drive / পেন ড্ৰাইভ\
-(C) Blu-ray disc / ব্লু-ৰে ডিস্ক\
-(D) RAM / ৰেম
+**8.** The first commercial microprocessor, Intel 4004, was released in:\
+প্ৰথম বাণিজ্যিক মাইক্ৰ'প্ৰচেছৰ Intel 4004 কেতিয়া মুকলি হৈছিল?\
+(A) 1946 / ১৯৪৬\
+(B) 1981 / ১৯৮১\
+(C) 1991 / ১৯৯১\
+(D) 1971 / ১৯৭১
 
-**9.** Saving files on servers that you reach through the internet is called:\
-ইণ্টাৰনেটৰ জৰিয়তে চাৰ্ভাৰত ফাইল সঞ্চয় কৰাক কি বোলে?\
-(A) Cache storage / কেশ্ব ষ্টৰেজ\
-(B) Optical storage / আলোকীয় সঞ্চয়\
-(C) Virtual RAM / ভাৰ্চুৱেল ৰেম\
-(D) Cloud storage / ক্লাউড ষ্টৰেজ
+**9.** India's first supercomputer, PARAM 8000, was built in:\
+ভাৰতৰ প্ৰথম ছুপাৰকম্পিউটাৰ PARAM 8000 কেতিয়া নিৰ্মিত হৈছিল?\
+(A) 1971 / ১৯৭১\
+(B) 2001 / ২০০১\
+(C) 1991 / ১৯৯১\
+(D) 1960 / ১৯৬০
 
-**10.** An operating system is an example of:\
-অপাৰেটিং চিষ্টেম কিহৰ উদাহৰণ?\
-(A) System software / চিষ্টেম ছফ্টৱেৰ\
-(B) Application software / এপ্লিকেচন ছফ্টৱেৰ\
-(C) Hardware / হাৰ্ডৱেৰ\
-(D) Firmware only / কেৱল ফাৰ্মৱেৰ
+**10.** Blaise Pascal invented a mechanical:\
+ব্লেইজ পাস্কেলে কি যান্ত্ৰিক যন্ত্ৰ উদ্ভাৱন কৰিছিল?\
+(A) Printer / প্ৰিণ্টাৰ\
+(B) Adding machine / যোগ কৰা যন্ত্ৰ\
+(C) Typewriter / টাইপৰাইটাৰ\
+(D) Telephone / টেলিফোন
 
-**11.** The only language a computer understands directly is:\
-কম্পিউটাৰে পোনপটীয়াকৈ বুজি পোৱা একমাত্ৰ ভাষা কোনটো?\
-(A) English / ইংৰাজী\
-(B) Python / পাইথন\
+**11.** "Napier's Bones", a calculating aid using rods, was invented by:\
+দণ্ড ব্যৱহাৰ কৰা গণনাৰ সঁজুলি "নেপিয়াৰৰ হাড়" কোনে উদ্ভাৱন কৰিছিল?\
+(A) Blaise Pascal / ব্লেইজ পাস্কেল\
+(B) Charles Babbage / চাৰ্লছ বেবেজ\
+(C) John Napier / জন নেপিয়াৰ\
+(D) Herman Hollerith / হাৰমান হলেৰিথ
+
+**12.** Punched cards were first used to control the patterns woven on the loom of:\
+ফুটা কৰা কাৰ্ড প্ৰথমে কাৰ তাঁতত নক্সা নিয়ন্ত্ৰণ কৰিবলৈ ব্যৱহাৰ কৰা হৈছিল?\
+(A) Ada Lovelace / এডা লাভলেচ\
+(B) John von Neumann / জন ভন নিউমেন\
+(C) Joseph Marie Jacquard / জোচেফ মেৰী জেকাৰ্ড\
+(D) Howard Aiken / হাৱাৰ্ড এইকেন
+
+**13.** Herman Hollerith's punched-card tabulating machine was used to process the 1890 census of:\
+হাৰমান হলেৰিথৰ পাঞ্চ-কাৰ্ড টেবুলেটিং যন্ত্ৰ কোন দেশৰ ১৮৯০ চনৰ লোকপিয়লত ব্যৱহাৰ কৰা হৈছিল?\
+(A) India / ভাৰত\
+(B) Britain / ব্ৰিটেইন\
+(C) Germany / জাৰ্মানী\
+(D) The USA / আমেৰিকা
+
+**14.** The "stored-program" concept, in which instructions and data are kept in memory, is linked with:\
+নিৰ্দেশনা আৰু তথ্য মেমৰিত ৰখা "সঞ্চিত প্ৰ'গ্ৰাম" ধাৰণাটো কাৰ সৈতে জড়িত?\
+(A) Charles Babbage / চাৰ্লছ বেবেজ\
+(B) John von Neumann / জন ভন নিউমেন\
+(C) Tim Berners-Lee / টিম বাৰ্নাৰ্ছ-লী\
+(D) Bill Gates / বিল গেটছ
+
+**15.** UNIVAC I (1951) is remembered as one of the first:\
+ইউনিভাক ১ (১৯৫১)ক কিহৰ অন্যতম প্ৰথম হিচাপে মনত ৰখা হয়?\
+(A) Personal computers / ব্যক্তিগত কম্পিউটাৰ\
+(B) Laptops / লেপটপ\
+(C) Smartphones / স্মাৰ্টফোন\
+(D) Commercial computers in the USA / আমেৰিকাৰ বাণিজ্যিক কম্পিউটাৰ
+
+**16.** Colossus, used in Britain during the Second World War, was built to:\
+দ্বিতীয় বিশ্বযুদ্ধৰ সময়ত ব্ৰিটেইনত ব্যৱহৃত কলোছাছ কিহৰ বাবে নিৰ্মাণ কৰা হৈছিল?\
+(A) Predict weather / বতৰৰ পূৰ্বানুমান কৰিবলৈ\
+(B) Run banks / বেংক চলাবলৈ\
+(C) Play chess / দবা খেলিবলৈ\
+(D) Break enemy codes / শত্ৰুৰ গোপন সংকেত ভাঙিবলৈ
+
+**17.** The transistor was invented in 1947 at:\
+১৯৪৭ চনত ট্ৰেনজিষ্টৰ ক'ত উদ্ভাৱন কৰা হৈছিল?\
+(A) Bell Laboratories / বেল লেবৰেটৰীজ\
+(B) IBM / আই.বি.এম.\
+(C) Intel / ইণ্টেল\
+(D) Microsoft / মাইক্ৰ'ছফ্ট
+
+**18.** The integrated circuit (IC) was invented in 1958 by:\
+১৯৫৮ চনত সংহত বৰ্তনী (আই.চি.) কোনে উদ্ভাৱন কৰিছিল?\
+(A) Charles Babbage / চাৰ্লছ বেবেজ\
+(B) John Mauchly / জন মচলি\
+(C) Steve Jobs / ষ্টিভ জবছ\
+(D) Jack Kilby / জেক কিলবি
+
+**19.** IBM launched its Personal Computer (IBM PC) in:\
+আই.বি.এম.এ ইয়াৰ পাৰ্চনেল কম্পিউটাৰ (আই.বি.এম. পিচি) কেতিয়া আৰম্ভ কৰিছিল?\
+(A) 1981 / ১৯৮১\
+(B) 1971 / ১৯৭১\
+(C) 1991 / ১৯৯১\
+(D) 1965 / ১৯৬৫
+
+**20.** The scientist who led the PARAM supercomputer project is:\
+পাৰাম ছুপাৰকম্পিউটাৰ প্ৰকল্পৰ নেতৃত্ব দিয়া বিজ্ঞানীজন কোন?\
+(A) Raj Reddy / ৰাজ ৰেড্ডী\
+(B) Vijay Bhatkar / বিজয় ভাটকাৰ\
+(C) Sam Pitroda / চেম পিত্ৰোদা\
+(D) Nandan Nilekani / নন্দন নিলেকানি
+
+**21.** First-generation computers were programmed mainly in:\
+প্ৰথম প্ৰজন্মৰ কম্পিউটাৰ মূলতঃ কি ভাষাত প্ৰ'গ্ৰাম কৰা হৈছিল?\
+(A) Python / পাইথন\
+(B) Java / জাভা\
 (C) Machine language / মেচিন ভাষা\
-(D) HTML
+(D) HTML / এইচ.টি.এম.এল.
 
-**12.** Which of these is a function of an operating system?\
-তলৰ কোনটো অপাৰেটিং চিষ্টেমৰ কাম?\
-(A) Memory and file management / মেমৰি আৰু ফাইল পৰিচালনা\
-(B) Typing letters / চিঠি টাইপ কৰা\
-(C) Editing photos / ফটো সম্পাদনা\
-(D) Making presentations / উপস্থাপন প্ৰস্তুত কৰা
+**22.** The first computer built in India was:\
+ভাৰতত নিৰ্মিত প্ৰথম কম্পিউটাৰ কোনটো?\
+(A) PARAM 8000\
+(B) ENIAC\
+(C) TIFRAC\
+(D) Siddharth
 
-**13.** Software that converts a scanned page of printed text into editable text uses:\
-স্কেন কৰা ছপা পৃষ্ঠাক সম্পাদনযোগ্য লিখনিলৈ ৰূপান্তৰ কৰা প্ৰযুক্তি কোনটো?\
-(A) OCR\
-(B) OMR\
-(C) MICR\
-(D) GUI
+**23.** The slide rule was invented by:\
+স্লাইড ৰুল কোনে উদ্ভাৱন কৰিছিল?\
+(A) William Oughtred / উইলিয়াম অট্ৰেড\
+(B) John Napier / জন নেপিয়াৰ\
+(C) Gottfried Leibniz / গটফ্ৰিড লাইবনিজ\
+(D) Alan Turing / এলান ট্যুৰিং
 
-**14.** Which device is both an input and an output device?\
-কোনটো ডিভাইচ ইনপুট আৰু আউটপুট দুয়োটা?\
-(A) Touchscreen / টাচস্ক্ৰীণ\
-(B) Scanner / স্কেনাৰ\
-(C) Printer / প্ৰিণ্টাৰ\
-(D) Joystick / জয়ষ্টিক
+**24.** Leibniz's calculating machine, which could also multiply, is called the:\
+গুণ কৰিবও পৰা লাইবনিজৰ গণনা যন্ত্ৰক কি বোলা হয়?\
+(A) Stepped Reckoner / ষ্টেপড ৰেকনাৰ\
+(B) Pascaline / পাস্কেলাইন\
+(C) Difference Engine / ডিফাৰেন্স ইঞ্জিন\
+(D) Tabulator / টেবুলেটৰ
 
-**15.** Print quality is measured in:\
-ছপাৰ মান কি এককত জোখা হয়?\
-(A) DPI (dots per inch) / DPI (প্ৰতি ইঞ্চিত বিন্দু)\
-(B) RPM\
-(C) MIPS\
-(D) Hz
-
-**16.** Which of these is a non-impact printer?\
-তলৰ কোনটো নন-ইমপেক্ট প্ৰিণ্টাৰ?\
-(A) Dot-matrix printer / ডট-মেট্ৰিক্স প্ৰিণ্টাৰ\
-(B) Daisy-wheel printer / ডেইজী-হুইল প্ৰিণ্টাৰ\
-(C) Line printer (drum) / লাইন প্ৰিণ্টাৰ (ড্ৰাম)\
-(D) Laser printer / লেজাৰ প্ৰিণ্টাৰ
-
-**17.** Which is the fastest of these?\
-তলৰ কোনটো আটাইতকৈ দ্ৰুত?\
-(A) Cache / কেশ্ব\
-(B) RAM / ৰেম\
-(C) Hard disk / হাৰ্ড ডিস্ক\
-(D) DVD / ডিভিডি
-
-**18.** An SSD differs from an HDD mainly because it:\
-SSD আৰু HDD-ৰ মূল পাৰ্থক্য কি?\
-(A) Stores data on paper / কাগজত তথ্য ৰাখে\
-(B) Has no moving parts / ইয়াত কোনো ঘূৰা অংশ নাই\
-(C) Is volatile / ই অস্থায়ী\
-(D) Can only be read / কেৱল পঢ়িব পাৰি
-
-**19.** Which of these is NOT an operating system?\
-তলৰ কোনটো অপাৰেটিং চিষ্টেম নহয়?\
-(A) Google Chrome / গুগল ক্ৰ'ম\
-(B) Windows / উইণ্ড'জ\
-(C) Linux / লিনাক্স\
-(D) Android / এণ্ড্ৰইড
-
-**20.** Linux was first developed by:\
-লিনাক্স প্ৰথমে কোনে বিকশিত কৰিছিল?\
-(A) Bill Gates / বিল গেটছ\
-(B) Steve Jobs / ষ্টিভ জবছ\
-(C) Dennis Ritchie / ডেনিছ ৰিচি\
-(D) Linus Torvalds / লিনাছ টৰ্ভাল্ডছ
-
-**21.** Android is based on the kernel of:\
-এণ্ড্ৰইড কোনটোৰ কাৰ্ণেলৰ ওপৰত আধাৰিত?\
-(A) Windows / উইণ্ড'জ\
-(B) macOS\
-(C) Linux / লিনাক্স\
-(D) MS-DOS
-
-**22.** Restarting a computer that is already on is called:\
-চলি থকা কম্পিউটাৰ পুনৰ আৰম্ভ কৰাক কি বোলে?\
-(A) Cold booting / কোল্ড বুটিং\
-(B) Warm booting / ৱাৰ্ম বুটিং\
-(C) Formatting / ফৰমেটিং\
-(D) Logging off / লগ অফ
-
-**23.** The memory used to build cache is usually:\
-কেশ্ব সাধাৰণতে কোন মেমৰিৰে নিৰ্মিত?\
-(A) DRAM\
-(B) SRAM\
-(C) EPROM\
-(D) Flash
-
-**24.** A single-layer DVD typically holds about:\
-এক-স্তৰৰ ডিভিডিত সাধাৰণতে প্ৰায় কিমান তথ্য ধৰে?\
-(A) 700 MB / ৭০০ MB\
-(B) 4.7 GB / ৪.৭ GB\
-(C) 1.44 MB / ১.৪৪ MB\
-(D) 25 GB / ২৫ GB
-
-**25.** An assembler converts:\
-এছেম্বলাৰে কি ৰূপান্তৰ কৰে?\
-(A) Machine code into English / মেচিন ক'ডক ইংৰাজীলৈ\
-(B) Assembly language into machine code / এছেম্বলী ভাষাক মেচিন ক'ডলৈ\
-(C) High-level language into assembly only / উচ্চ-স্তৰৰ ভাষাক কেৱল এছেম্বলীলৈ\
-(D) Text into images / লিখনিক ছবিলৈ
+**25.** The Harvard Mark I, an electromechanical computer of 1944, was designed by:\
+১৯৪৪ চনৰ বৈদ্যুতিক-যান্ত্ৰিক কম্পিউটাৰ হাৰ্ভাৰ্ড মাৰ্ক ১ কোনে পৰিকল্পনা কৰিছিল?\
+(A) Alan Turing / এলান ট্যুৰিং\
+(B) Howard Aiken / হাৱাৰ্ড এইকেন\
+(C) Steve Wozniak / ষ্টিভ ৱজনিয়াক\
+(D) Jack Kilby / জেক কিলবি
 
 ---
 
@@ -187,19 +187,19 @@ SSD আৰু HDD-ৰ মূল পাৰ্থক্য কি?\
 
 | Q | Answer / উত্তৰ | Question ID | Q | Answer / উত্তৰ | Question ID |
 | --- | --- | --- | --- | --- | --- |
-| 1 | C | B7-C04-0001 | 14 | A | B7-C04-0006 |
-| 2 | D | B7-C04-0002 | 15 | A | B7-C04-0009 |
-| 3 | D | B7-C04-0003 | 16 | D | B7-C04-0014 |
-| 4 | D | B7-C04-0010 | 17 | A | B7-C05-0009 |
-| 5 | B | B7-C04-0012 | 18 | B | B7-C05-0012 |
-| 6 | B | B7-C05-0001 | 19 | A | B7-C06-0003 |
-| 7 | D | B7-C05-0007 | 20 | D | B7-C06-0004 |
-| 8 | D | B7-C05-0011 | 21 | C | B7-C06-0005 |
-| 9 | D | B7-C05-0013 | 22 | B | B7-C06-0010 |
-| 10 | A | B7-C06-0001 | 23 | B | B7-C05-0010 |
-| 11 | C | B7-C06-0008 | 24 | B | B7-C05-0014 |
-| 12 | A | B7-C06-0014 | 25 | B | B7-C06-0007 |
-| 13 | A | B7-C04-0005 |  |  |  |
+| 1 | B | B7-C02-0001 | 14 | B | B7-C02-0019 |
+| 2 | D | B7-C02-0003 | 15 | D | B7-C02-0020 |
+| 3 | A | B7-C02-0004 | 16 | D | B7-C02-0022 |
+| 4 | A | B7-C02-0005 | 17 | A | B7-C02-0023 |
+| 5 | A | B7-C02-0008 | 18 | D | B7-C02-0024 |
+| 6 | D | B7-C02-0006 | 19 | A | B7-C02-0026 |
+| 7 | B | B7-C02-0009 | 20 | B | B7-C02-0027 |
+| 8 | D | B7-C02-0010 | 21 | C | B7-C02-0028 |
+| 9 | C | B7-C02-0012 | 22 | C | B7-C02-0011 |
+| 10 | B | B7-C02-0013 | 23 | A | B7-C02-0015 |
+| 11 | C | B7-C02-0014 | 24 | A | B7-C02-0016 |
+| 12 | C | B7-C02-0017 | 25 | B | B7-C02-0021 |
+| 13 | D | B7-C02-0018 |  |  |  |
 
 Every question in this paper is from the chapter question banks; its explanation is under the same ID there.\
 এই প্ৰশ্নকাকতৰ প্ৰতিটো প্ৰশ্ন অধ্যায়ৰ প্ৰশ্নৰ ভঁৰালৰ পৰা লোৱা হৈছে; ইয়াৰ ব্যাখ্যা তাত একে ID ৰ তলত পোৱা যাব।

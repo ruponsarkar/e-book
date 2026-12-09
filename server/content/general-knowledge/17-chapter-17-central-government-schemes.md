@@ -25,8 +25,8 @@
 
 ## 17.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 14 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১৪টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 29 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২৯টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Financial inclusion and social security / বিত্তীয় অন্তৰ্ভুক্তি আৰু সামাজিক সুৰক্ষা
 
@@ -188,6 +188,174 @@ Explanation: It was launched on Gandhi Jayanti. Make in India began a week earli
 ব্যাখ্যা: গান্ধী জয়ন্তীৰ দিনা আৰম্ভ হয়; মেক ইন ইণ্ডিয়া ২৫ ছেপ্তেম্বৰ ২০১৪ত আৰু জন ধন ২৮ আগষ্ট ২০১৪ত।\
 *B9-C17-0014 · Sanitation · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
 
+<!-- supplement-2026-12 -->
+### D. More practice / অধিক অনুশীলন
+
+**15.** Atal Pension Yojana mainly provides a guaranteed pension to:\
+অটল পেঞ্চন যোজনাই মূলতঃ কাক নিশ্চিত পেঞ্চন দিয়ে?\
+(A) Central government employees / কেন্দ্ৰীয় চৰকাৰী কৰ্মচাৰী\
+(B) Retired soldiers / অৱসৰপ্ৰাপ্ত সৈনিক\
+(C) Workers in the unorganised sector / অসংগঠিত খণ্ডৰ শ্ৰমিক\
+(D) Members of Parliament / সংসদৰ সদস্য\
+**Answer / উত্তৰ: (C) Workers in the unorganised sector / অসংগঠিত খণ্ডৰ শ্ৰমিক**\
+Explanation: It was launched in 2015 and pays ₹1,000 to ₹5,000 a month from age 60. [X1]\
+ব্যাখ্যা: ২০১৫ চনত ইয়াক আৰম্ভ কৰা হয় আৰু ৬০ বছৰ বয়সৰ পৰা মাহে ₹১,০০০ৰ পৰা ₹৫,০০০ দিয়ে।\
+*B9-C17-0015 · Social security · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**16.** Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) offers life cover of:\
+প্ৰধানমন্ত্ৰী জীৱন জ্যোতি বীমা যোজনাই কিমানৰ জীৱন বীমা দিয়ে?\
+(A) ₹50,000 / ₹৫০,০০০\
+(B) ₹2 lakh / ₹২ লাখ\
+(C) ₹5 lakh / ₹৫ লাখ\
+(D) ₹10 lakh / ₹১০ লাখ\
+**Answer / উত্তৰ: (B) ₹2 lakh / ₹২ লাখ**\
+Explanation: The annual premium is ₹436 for those aged 18–50. [X1]\
+ব্যাখ্যা: ১৮-৫০ বছৰ বয়সৰ বাবে বছৰেকীয়া প্ৰিমিয়াম ₹৪৩৬।\
+*B9-C17-0016 · Insurance · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**17.** The Make in India initiative was launched on:\
+মেক ইন ইণ্ডিয়া অভিযান কেতিয়া আৰম্ভ হয়?\
+(A) 15 August 2014 / ১৫ আগষ্ট ২০১৪\
+(B) 1 July 2015 / ১ জুলাই ২০১৫\
+(C) 25 September 2014 / ২৫ ছেপ্তেম্বৰ ২০১৪\
+(D) 26 January 2016 / ২৬ জানুৱাৰী ২০১৬\
+**Answer / উত্তৰ: (C) 25 September 2014 / ২৫ ছেপ্তেম্বৰ ২০১৪**\
+Explanation: Its symbol is a lion made of gear wheels. [X1]\
+ব্যাখ্যা: ইয়াৰ প্ৰতীক গিয়াৰৰ চকাৰে গঠিত এটা সিংহ।\
+*B9-C17-0017 · Industry · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**18.** Stand-Up India gives bank loans of ₹10 lakh to ₹1 crore to:\
+ষ্টেণ্ড-আপ ইণ্ডিয়াই কাক ₹১০ লাখৰ পৰা ₹১ কোটিলৈ বেংক ঋণ দিয়ে?\
+(A) Foreign investors / বিদেশী বিনিয়োগকাৰী\
+(B) Large companies / ডাঙৰ কোম্পানী\
+(C) Retired officers / অৱসৰপ্ৰাপ্ত বিষয়া\
+(D) SC/ST and women entrepreneurs / অনুসূচিত জাতি/জনজাতি আৰু মহিলা উদ্যোগী\
+**Answer / উত্তৰ: (D) SC/ST and women entrepreneurs / অনুসূচিত জাতি/জনজাতি আৰু মহিলা উদ্যোগী**\
+Explanation: The loans are for setting up new (greenfield) enterprises. [X1]\
+ব্যাখ্যা: নতুন উদ্যোগ স্থাপনৰ বাবে এই ঋণ দিয়া হয়।\
+*B9-C17-0018 · Entrepreneurship · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**19.** Pradhan Mantri Fasal Bima Yojana (2016) provides:\
+প্ৰধানমন্ত্ৰী ফচল বীমা যোজনা (২০১৬)য়ে কি দিয়ে?\
+(A) Crop insurance for farmers / কৃষকৰ বাবে শস্য বীমা\
+(B) Free seeds / বিনামূলীয়া বীজ\
+(C) Tractors on loan / ঋণত ট্ৰেক্টৰ\
+(D) Pension to farmers / কৃষকক পেঞ্চন\
+**Answer / উত্তৰ: (A) Crop insurance for farmers / কৃষকৰ বাবে শস্য বীমা**\
+Explanation: Farmers pay low premiums, such as 2% for kharif crops. [X1]\
+ব্যাখ্যা: কৃষকে কম প্ৰিমিয়াম দিয়ে, যেনে খৰিফ শস্যৰ বাবে ২%।\
+*B9-C17-0019 · Agriculture · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**20.** The Soil Health Card scheme, launched in 2015, gives farmers:\
+২০১৫ চনত আৰম্ভ কৰা মাটিৰ স্বাস্থ্য কাৰ্ড আঁচনিয়ে কৃষকক কি দিয়ে?\
+(A) Free land / বিনামূলীয়া মাটি\
+(B) Health insurance / স্বাস্থ্য বীমা\
+(C) Irrigation pumps / জলসিঞ্চন পাম্প\
+(D) Crop-wise nutrient and fertiliser advice for their soil / তেওঁলোকৰ মাটিৰ বাবে শস্য অনুসৰি পুষ্টি আৰু সাৰৰ পৰামৰ্শ\
+**Answer / উত্তৰ: (D) Crop-wise nutrient and fertiliser advice for their soil / তেওঁলোকৰ মাটিৰ বাবে শস্য অনুসৰি পুষ্টি আৰু সাৰৰ পৰামৰ্শ**\
+Explanation: It was launched at Suratgarh, Rajasthan. [X1]\
+ব্যাখ্যা: ৰাজস্থানৰ সুৰতগড়ত ইয়াক আৰম্ভ কৰা হয়।\
+*B9-C17-0020 · Agriculture · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**21.** Under the Smart Cities Mission (2015), how many cities were selected?\
+স্মাৰ্ট চিটি মিছন (২০১৫)ৰ অধীনত কিমানখন নগৰ বাছনি কৰা হৈছিল?\
+(A) 100 / ১০০\
+(B) 50 / ৫০\
+(C) 75 / ৭৫\
+(D) 500 / ৫০০\
+**Answer / উত্তৰ: (A) 100 / ১০০**\
+Explanation: Guwahati is among the selected smart cities. [X1]\
+ব্যাখ্যা: বাছনি কৰা স্মাৰ্ট চিটিৰ ভিতৰত গুৱাহাটীও আছে।\
+*B9-C17-0021 · Urban development · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**22.** PM SVANidhi, launched in 2020, gives small working-capital loans to:\
+২০২০ চনত আৰম্ভ কৰা পি.এম. স্বনিধিয়ে কাক সৰু কাৰ্যকৰী মূলধনৰ ঋণ দিয়ে?\
+(A) Street vendors / পথৰ কাষৰ বেপাৰী\
+(B) Fishermen only / কেৱল মাছমৰীয়া\
+(C) Exporters / ৰপ্তানিকাৰী\
+(D) Students / ছাত্ৰ-ছাত্ৰী\
+**Answer / উত্তৰ: (A) Street vendors / পথৰ কাষৰ বেপাৰী**\
+Explanation: It was started to help vendors recover after the COVID-19 lockdown. [X1]\
+ব্যাখ্যা: ক'ভিড-১৯ লকডাউনৰ পিছত বেপাৰীক পুনৰ থিয় হোৱাত সহায় কৰিবলৈ ইয়াক আৰম্ভ কৰা হয়।\
+*B9-C17-0022 · Livelihood · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**23.** One Nation One Ration Card allows beneficiaries to:\
+এক দেশ এক ৰেচন কাৰ্ডে হিতাধিকাৰীক কি কৰাৰ সুবিধা দিয়ে?\
+(A) Get a free passport / বিনামূলীয়া পাছপ'ৰ্ট লোৱা\
+(B) Vote from any state / যিকোনো ৰাজ্যৰ পৰা ভোট দিয়া\
+(C) Travel free by train / বিনামূলীয়াকৈ ৰেলত যাত্ৰা কৰা\
+(D) Draw subsidised ration from any fair price shop in India / ভাৰতৰ যিকোনো ন্যায্য মূল্যৰ দোকানৰ পৰা ৰাজসাহায্যপ্ৰাপ্ত ৰেচন ল'ব পৰা\
+**Answer / উত্তৰ: (D) Draw subsidised ration from any fair price shop in India / ভাৰতৰ যিকোনো ন্যায্য মূল্যৰ দোকানৰ পৰা ৰাজসাহায্যপ্ৰাপ্ত ৰেচন ল'ব পৰা**\
+Explanation: It helps migrant workers who move between states. [X1]\
+ব্যাখ্যা: ৰাজ্যৰ পৰা ৰাজ্যলৈ যোৱা প্ৰব্ৰজনকাৰী শ্ৰমিকক ই সহায় কৰে।\
+*B9-C17-0023 · Food security · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**24.** The UJALA scheme promotes:\
+উজালা আঁচনিয়ে কিহক প্ৰসাৰিত কৰে?\
+(A) Cooking gas connections / ৰন্ধন গেছ সংযোগ\
+(B) Solar pumps / সৌৰ পাম্প\
+(C) Energy-efficient LED bulbs / শক্তি-সাশ্ৰয়ী এল.ই.ডি. বাল্ব\
+(D) Electric vehicles / বৈদ্যুতিক বাহন\
+**Answer / উত্তৰ: (C) Energy-efficient LED bulbs / শক্তি-সাশ্ৰয়ী এল.ই.ডি. বাল্ব**\
+Explanation: It distributed LED bulbs at low prices to cut electricity use. [X1]\
+ব্যাখ্যা: বিদ্যুৎ ব্যৱহাৰ কমাবলৈ ই কম দামত এল.ই.ডি. বাল্ব বিতৰণ কৰিছিল।\
+*B9-C17-0024 · Energy · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** The Saubhagya scheme (2017) aimed to provide:\
+সৌভাগ্য আঁচনি (২০১৭)ৰ লক্ষ্য কি দিয়া আছিল?\
+(A) Bank accounts / বেংক একাউণ্ট\
+(B) Electricity connections to all households / সকলো ঘৰলৈ বিদ্যুৎ সংযোগ\
+(C) Toilets / শৌচাগাৰ\
+(D) Drinking water / খোৱাপানী\
+**Answer / উত্তৰ: (B) Electricity connections to all households / সকলো ঘৰলৈ বিদ্যুৎ সংযোগ**\
+Explanation: It is formally Pradhan Mantri Sahaj Bijli Har Ghar Yojana. [X1]\
+ব্যাখ্যা: ইয়াৰ আনুষ্ঠানিক নাম প্ৰধানমন্ত্ৰী সহজ বিজলী হৰ ঘৰ যোজনা।\
+*B9-C17-0025 · Energy · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**26.** POSHAN Abhiyaan, launched in 2018, aims to improve:\
+২০১৮ চনত আৰম্ভ কৰা পোষণ অভিযানৰ লক্ষ্য কি উন্নত কৰা?\
+(A) Roads in villages / গাঁৱৰ পথ\
+(B) Internet speed / ইণ্টাৰনেটৰ গতি\
+(C) Sports facilities / ক্ৰীড়া সুবিধা\
+(D) Nutrition of children, pregnant women and mothers / শিশু, গৰ্ভৱতী মহিলা আৰু মাতৃৰ পুষ্টি\
+**Answer / উত্তৰ: (D) Nutrition of children, pregnant women and mothers / শিশু, গৰ্ভৱতী মহিলা আৰু মাতৃৰ পুষ্টি**\
+Explanation: September is observed as Poshan Maah (Nutrition Month). [X1]\
+ব্যাখ্যা: ছেপ্তেম্বৰ মাহক পোষণ মাহ হিচাপে পালন কৰা হয়।\
+*B9-C17-0026 · Nutrition · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**27.** Pradhan Mantri Matru Vandana Yojana gives cash support to:\
+প্ৰধানমন্ত্ৰী মাতৃ বন্দনা যোজনাই কাক নগদ সাহায্য দিয়ে?\
+(A) Elderly widows / বৃদ্ধ বিধৱা\
+(B) Pregnant and breastfeeding women / গৰ্ভৱতী আৰু পিয়াহ খুওৱা মহিলা\
+(C) Unemployed youth / নিবনুৱা যুৱক\
+(D) Small shopkeepers / সৰু দোকানী\
+**Answer / উত্তৰ: (B) Pregnant and breastfeeding women / গৰ্ভৱতী আৰু পিয়াহ খুওৱা মহিলা**\
+Explanation: It gives ₹5,000 for the first child, partly to make up for lost wages. [X1]\
+ব্যাখ্যা: প্ৰথম সন্তানৰ বাবে ই ₹৫,০০০ দিয়ে, আংশিকভাৱে হেৰুওৱা মজুৰিৰ ক্ষতিপূৰণ হিচাপে।\
+*B9-C17-0027 · Women and children · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** The UDAN scheme aims to make which service affordable?\
+উড়ান আঁচনিয়ে কোন সেৱা সুলভ কৰাৰ লক্ষ্য লৈছে?\
+(A) Rail travel / ৰেল যাত্ৰা\
+(B) Regional air travel / আঞ্চলিক বিমান যাত্ৰা\
+(C) Mobile data / ম'বাইল ডাটা\
+(D) Higher education / উচ্চ শিক্ষা\
+**Answer / উত্তৰ: (B) Regional air travel / আঞ্চলিক বিমান যাত্ৰা**\
+Explanation: UDAN stands for "Ude Desh ka Aam Nagrik" and was launched in 2016–17. [X1]\
+ব্যাখ্যা: উড়ানৰ সম্পূৰ্ণ ৰূপ "উড়ে দেশ কা আম নাগৰিক", ২০১৬-১৭ চনত আৰম্ভ।\
+*B9-C17-0028 · Transport · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**29.** Pradhan Mantri Awas Yojana – Gramin aims to provide:\
+প্ৰধানমন্ত্ৰী আৱাস যোজনা - গ্ৰামীণৰ লক্ষ্য কি দিয়া?\
+(A) Loans for cars / গাড়ীৰ বাবে ঋণ\
+(B) Hostels for students / ছাত্ৰ-ছাত্ৰীৰ বাবে হোষ্টেল\
+(C) Pucca houses to the rural poor / গ্ৰাম্য দৰিদ্ৰক পকী ঘৰ\
+(D) Hotels for tourists / পৰ্যটকৰ বাবে হোটেল\
+**Answer / উত্তৰ: (C) Pucca houses to the rural poor / গ্ৰাম্য দৰিদ্ৰক পকী ঘৰ**\
+Explanation: It replaced the earlier Indira Awaas Yojana in 2016. [X1]\
+ব্যাখ্যা: ২০১৬ চনত ই পূৰ্বৰ ইন্দিৰা আৱাস যোজনাৰ স্থান লয়।\
+*B9-C17-0029 · Housing · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
 ## 17.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -195,5 +363,6 @@ Explanation: It was launched on Gandhi Jayanti. Make in India began a week earli
 | G1 | PIB and ministry scheme pages (Finance, Women and Child Development, Health, Petroleum, New and Renewable Energy, Jal Shakti, Agriculture, MSME, Food) | Standard reference facts; page check before print |
 | G2 | PIB note "Historic Operationalisation of the VB-G RAM G Act" (11 May 2026); Act in force from 1 Jul 2026 | Checked online, 19 Nov 2026 |
 
-All 14 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | PIB scheme fact sheets; Ministry websites (Finance, Agriculture, Housing & Urban Affairs, Power, Women & Child Development, Civil Aviation) | Checked December 2026 |
+All 29 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

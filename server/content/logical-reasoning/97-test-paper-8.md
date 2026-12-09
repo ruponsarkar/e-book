@@ -1,185 +1,185 @@
 # Test Paper 8 / আৰ্হি প্ৰশ্নকাকত ৮
 
-**Coverage:** Part B — Analytical and Logical Reasoning (Chapters 12–19) · **Time:** 30 minutes · **Total marks:** 25\
-**পাঠ্যক্ৰম:** খণ্ড খ — বিশ্লেষণাত্মক আৰু তাৰ্কিক যুক্তি (অধ্যায় ১২–১৯) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
+**Coverage:** Part A — Verbal Reasoning (Chapters 4–11) · **Time:** 30 minutes · **Total marks:** 25\
+**পাঠ্যক্ৰম:** খণ্ড ক — মৌখিক যুক্তি (অধ্যায় ৪–১১) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
 
 **Instructions:** Each question carries 1 mark. Choose the one correct option. For ADRE-style practice, deduct 0.25 mark for each wrong answer. The answer key is at the end.\
 **নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ মূল্য ১ নম্বৰ। এটা শুদ্ধ বিকল্প বাছি উলিওৱা। ADRE ধৰণৰ অনুশীলনৰ বাবে প্ৰতিটো ভুল উত্তৰৰ বাবে ০.২৫ নম্বৰ কাটি লওক। উত্তৰমালা শেষত দিয়া আছে।
 
-**1.** Statements: All cats are dogs. Some dogs are rats. Conclusions: I. Some cats are rats.  II. Some rats are dogs.\
-বিবৃতি: সকলো মেকুৰী কুকুৰ। কিছুমান কুকুৰ নিগনি। সিদ্ধান্ত: I. কিছুমান মেকুৰী নিগনি।  II. কিছুমান নিগনি কুকুৰ।\
+**1.** If A = 1, B = 2, …, Z = 26 and **BAG** = 10, what is the value of **PEN**?\
+যদি A = ১, B = ২, …, Z = ২৬ আৰু **BAG** = ১০, তেন্তে **PEN**ৰ মান কিমান?\
+(A) 36 / ৩৬\
+(B) 35 / ৩৫\
+(C) 33 / ৩৩\
+(D) 38 / ৩৮
+
+**2.** If **FED** is coded as **654**, how is **BEAD** coded?\
+যদি **FED** ৰ সংকেত **৬৫৪**, তেন্তে **BEAD** ৰ সংকেত কি?\
+(A) 2514 / ২৫১৪\
+(B) 3625 / ৩৬২৫\
+(C) 4152 / ৪১৫২\
+(D) 5142 / ৫১৪২
+
+**3.** In a certain code, **NOTE** is written as **ETON**. How is **LAMP** written in that code?\
+এটা সংকেত ভাষাত **NOTE**ক **ETON** বুলি লিখা হয়। সেই সংকেতত **LAMP**ক কেনেকৈ লিখা হ'ব?\
+(A) PLAM\
+(B) MALP\
+(C) PAML\
+(D) PMAL
+
+**4.** Rahul walks 5 km South, then turns left and walks 12 km. How far is he from his starting point?\
+ৰাহুলে দক্ষিণ দিশে ৫ কি.মি. খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰে আৰু ১২ কি.মি. খোজ কাঢ়ে। তেওঁ আৰম্ভণিৰ স্থানৰ পৰা কিমান দূৰত আছে?\
+(A) 17 km / ১৭ কি.মি.\
+(B) 18 km / ১৮ কি.মি.\
+(C) 15 km / ১৫ কি.মি.\
+(D) 13 km / ১৩ কি.মি.
+
+**5.** Ravi walks 8 km East, then turns left and walks 6 km. In which direction is he from his starting point?\
+ৰবিয়ে ৮ কি.মি. পূবলৈ খোজকাঢ়ি বাওঁফালে ঘূৰি ৬ কি.মি. যায়। তেওঁ আৰম্ভণিৰ বিন্দুৰ পৰা কোন দিশত?\
+(A) North-West / উত্তৰ-পশ্চিম\
+(B) North-East / উত্তৰ-পূব\
+(C) South-East / দক্ষিণ-পূব\
+(D) North / উত্তৰ
+
+**6.** A man walks 2 km North, then 3 km East, then 2 km South. How far is he from his starting point?\
+এজন মানুহে ২ কি.মি. উত্তৰে, তাৰ পিছত ৩ কি.মি. পূবে, তাৰ পিছত ২ কি.মি. দক্ষিণে যায়। তেওঁ আৰম্ভণিৰ বিন্দুৰ পৰা কিমান দূৰত?\
+(A) 7 km / ৭ km\
+(B) 3 km / ৩ km\
+(C) 5 km / ৫ km\
+(D) 2 km / ২ km
+
+**7.** Statement: **X ≤ Y = Z > A**. Conclusions: I. X ≤ Z  II. Y > A\
+বিবৃতি: **X ≤ Y = Z > A**। সিদ্ধান্ত: I. X ≤ Z  II. Y > A\
 (A) Only conclusion I follows / কেৱল সিদ্ধান্ত I সত্য\
 (B) Only conclusion II follows / কেৱল সিদ্ধান্ত II সত্য\
 (C) Both I and II follow / I আৰু II দুয়োটা সত্য\
 (D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়
 
-**2.** Statements: Some flowers are trees. All trees are leaves. Conclusions: I. Some flowers are leaves.  II. All leaves are flowers.\
-বিবৃতি: কিছুমান ফুল গছ। সকলো গছ পাত। সিদ্ধান্ত: I. কিছুমান ফুল পাত।  II. সকলো পাত ফুল।\
+**8.** Which diagram best shows the relation among: **Elephants, Tigers, Rhinoceroses**?\
+তলৰ কেইটাৰ সম্পৰ্ক কোনটো চিত্ৰই আটাইতকৈ ভালকৈ দেখুৱায়: **হাতী, বাঘ, গঁড়**?\
+(A) Three separate circles / তিনিটা পৃথক বৃত্ত\
+(B) Three circles, one inside another / এটাৰ ভিতৰত আনটো, এনেকৈ তিনিটা বৃত্ত\
+(C) Two separate circles, both inside a third / তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত\
+(D) One circle inside another, the third separate / এটা বৃত্তৰ ভিতৰত আনটো, তৃতীয়টো পৃথক
+
+**9.** Which diagram best shows the relation among: **Rivers, The Brahmaputra, Hills**?\
+তলৰ কেইটাৰ সম্পৰ্ক কোনটো চিত্ৰই আটাইতকৈ ভালকৈ দেখুৱায়: **নদী, ব্ৰহ্মপুত্ৰ, পাহাৰ**?\
+(A) Three circles, one inside another / এটাৰ ভিতৰত আনটো, এনেকৈ তিনিটা বৃত্ত\
+(B) Three circles, each overlapping the other two / তিনিটা বৃত্ত, প্ৰতিটোৱে আন দুটাক আংশিকভাৱে ঢাকে\
+(C) Two separate circles, both inside a third / তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত\
+(D) One circle inside another, the third separate / এটা বৃত্তৰ ভিতৰত আনটো, তৃতীয়টো পৃথক
+
+**10.** In a survey, 55 people like tea, 45 like coffee and 25 like both. How many like only tea?\
+এটা সমীক্ষাত ৫৫জনে চাহ, ৪৫জনে কফি আৰু ২৫জনে দুয়োটা ভাল পায়। কিমানজনে কেৱল চাহ ভাল পায়?\
+(A) 55 / ৫৫\
+(B) 30 / ৩০\
+(C) 20 / ২০\
+(D) 75 / ৭৫
+
+**11.** Which diagram best shows the relation among: **Animals, Mammals, Cows**?\
+তলৰ কেইটাৰ সম্পৰ্ক কোনটো চিত্ৰই আটাইতকৈ ভালকৈ দেখুৱায়: **প্ৰাণী, স্তন্যপায়ী, গৰু**?\
+(A) Two separate circles, both inside a third / তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত\
+(B) One circle inside another, the third separate / এটা বৃত্তৰ ভিতৰত আনটো, তৃতীয়টো পৃথক\
+(C) Three circles, each overlapping the other two / তিনিটা বৃত্ত, প্ৰতিটোৱে আন দুটাক আংশিকভাৱে ঢাকে\
+(D) Three circles, one inside another / এটাৰ ভিতৰত আনটো, এনেকৈ তিনিটা বৃত্ত
+
+**12.** In a survey, 64 people like tea, 48 like coffee and 20 like both. How many like only coffee?\
+এটা সমীক্ষাত ৬৪ জনে চাহ, ৪৮ জনে কফি আৰু ২০ জনে দুয়োটা ভাল পায়। কিমানজনে কেৱল কফি ভাল পায়?\
+(A) 28 / ২৮\
+(B) 48 / ৪৮\
+(C) 44 / ৪৪\
+(D) 92 / ৯২
+
+**13.** If 'water' is called 'food', 'food' is called 'tree', 'tree' is called 'sky' and 'sky' is called 'wall', on which of these do fruits grow?\
+যদি 'পানী'ক 'খাদ্য', 'খাদ্য'ক 'গছ', 'গছ'ক 'আকাশ' আৰু 'আকাশ'ক 'বেৰ' বোলা হয়, তেন্তে ফল কিহত ধৰে?\
+(A) Sky / আকাশ\
+(B) Wall / বেৰ\
+(C) Tree / গছ\
+(D) Food / খাদ্য
+
+**14.** In a code language, 'ta na pa' means 'sky is blue', 'pa ko ri' means 'blue and white', and 'na lo' means 'is good'. What is the code for 'sky'?\
+এটা সংকেত ভাষাত 'ta na pa' মানে 'sky is blue', 'pa ko ri' মানে 'blue and white', আৰু 'na lo' মানে 'is good'। 'sky'ৰ সংকেত কি?\
+(A) ta\
+(B) na\
+(C) pa\
+(D) lo
+
+**15.** If 2 is coded as 6, 3 as 12 and 4 as 20, how is 6 coded?\
+যদি ২ক ৬, ৩ক ১২ আৰু ৪ক ২০ বুলি সংকেত কৰা হয়, তেন্তে ৬ক কি বুলি সংকেত কৰা হ'ব?\
+(A) 30 / ৩০\
+(B) 36 / ৩৬\
+(C) 42 / ৪২\
+(D) 48 / ৪৮
+
+**16.** Raju's father is the only son of Mohan's father. How is Mohan related to Raju?\
+ৰাজুৰ পিতৃ মোহনৰ পিতৃৰ একমাত্ৰ পুত্ৰ। মোহন ৰাজুৰ কি হয়?\
+(A) Paternal uncle / খুৰা বা দদাই (পিতৃৰ ভাতৃ)\
+(B) Father / পিতৃ\
+(C) Grandfather / ককা (পিতামহ)\
+(D) Brother / ভাতৃ
+
+**17.** Priya walks 5 km South, then turns left and walks 12 km. In which direction is she from her starting point?\
+প্ৰিয়াই দক্ষিণ দিশে ৫ কি.মি. খোজ কাঢ়ে, তাৰ পিছত বাওঁফালে ঘূৰে আৰু ১২ কি.মি. খোজ কাঢ়ে। তাই আৰম্ভণিৰ স্থানৰ পৰা কোন দিশত আছে?\
+(A) South-East / দক্ষিণ-পূব\
+(B) South-West / দক্ষিণ-পশ্চিম\
+(C) North-East / উত্তৰ-পূব\
+(D) North-West / উত্তৰ-পশ্চিম
+
+**18.** A man is facing East. He turns 180° clockwise, then 45° anticlockwise. Which direction is he facing now?\
+এজন মানুহ পূব দিশলৈ মুখ কৰি আছে। তেওঁ ১৮০° ঘড়ীৰ কাঁটাৰ দিশত, তাৰ পিছত ৪৫° ঘড়ীৰ কাঁটাৰ বিপৰীত দিশত ঘূৰে। এতিয়া তেওঁ কোন দিশলৈ মুখ কৰি আছে?\
+(A) North-West / উত্তৰ-পশ্চিম\
+(B) North-East / উত্তৰ-পূব\
+(C) South-East / দক্ষিণ-পূব\
+(D) South-West / দক্ষিণ-পশ্চিম
+
+**19.** A man is facing South. He turns 45° anticlockwise. Which direction is he facing now?\
+এজন মানুহ দক্ষিণমুৱা হৈ আছে। তেওঁ ঘড়ীৰ কাঁটাৰ বিপৰীত দিশত ৪৫° ঘূৰে। এতিয়া তেওঁ কোন দিশমুৱা?\
+(A) South-East / দক্ষিণ-পূব\
+(B) South-West / দক্ষিণ-পশ্চিম\
+(C) East / পূব\
+(D) North-East / উত্তৰ-পূব
+
+**20.** If '+' means '÷', '÷' means '×', '×' means '−' and '−' means '+', find the value of **48 + 6 ÷ 3 × 5 − 2**.\
+যদি '+' মানে '÷', '÷' মানে '×', '×' মানে '−' আৰু '−' মানে '+', তেন্তে **৪৮ + ৬ ÷ ৩ × ৫ − ২**ৰ মান উলিওৱা।\
+(A) 19 / ১৯\
+(B) 21 / ২১\
+(C) 23 / ২৩\
+(D) 29 / ২৯
+
+**21.** If 3 * 4 = 15, 5 * 2 = 15 and 6 * 3 = 24, then 7 * 2 = ?\
+যদি ৩ * ৪ = ১৫, ৫ * ২ = ১৫ আৰু ৬ * ৩ = ২৪, তেন্তে ৭ * ২ = ?\
+(A) 21 / ২১\
+(B) 14 / ১৪\
+(C) 18 / ১৮\
+(D) 49 / ৪৯
+
+**22.** Statement: **J < K ≤ L = M**. Conclusions: I. J < M  II. K < M\
+বিবৃতি: **J < K ≤ L = M**। সিদ্ধান্ত: I. J < M  II. K < M\
 (A) Only conclusion I follows / কেৱল সিদ্ধান্ত I সত্য\
 (B) Only conclusion II follows / কেৱল সিদ্ধান্ত II সত্য\
 (C) Both I and II follow / I আৰু II দুয়োটা সত্য\
 (D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়
 
-**3.** Statement: An advertisement says, "Use our toothpaste for whiter teeth." Assumptions: I. People want whiter teeth.  II. People read or watch advertisements.\
-বিবৃতি: এটা বিজ্ঞাপনত কোৱা হৈছে, "বগা দাঁতৰ বাবে আমাৰ টুথপেষ্ট ব্যৱহাৰ কৰক।" অনুমান: I. মানুহে বগা দাঁত বিচাৰে।  II. মানুহে বিজ্ঞাপন পঢ়ে বা চায়।\
-(A) Only assumption I follows / কেৱল অনুমান I সত্য\
-(B) Only assumption II follows / কেৱল অনুমান II সত্য\
-(C) Both I and II follow / I আৰু II দুয়োটা সত্য\
-(D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়
+**23.** Which diagram best shows the relation among: **Boys, Girls, Swimmers**?\
+তলৰ কেইটাৰ সম্পৰ্ক কোনটো চিত্ৰই আটাইতকৈ ভালকৈ দেখুৱায়: **ল'ৰা, ছোৱালী, সাঁতোৰবিদ**?\
+(A) Three circles, each overlapping the other two / তিনিটা বৃত্ত, প্ৰতিটোৱে আন দুটাক আংশিকভাৱে ঢাকে\
+(B) Two separate circles, both inside a third / তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত\
+(C) Two separate circles, each overlapping a third / দুটা পৃথক বৃত্ত, প্ৰতিটোৱে তৃতীয়টোক আংশিকভাৱে ঢাকে\
+(D) One circle inside another, the third separate / এটা বৃত্তৰ ভিতৰত আনটো, তৃতীয়টো পৃথক
 
-**4.** Statement: A mother tells her son, "Take an umbrella; it may rain this evening." Assumptions: I. It always rains in the evening.  II. The son has an umbrella or can get one.\
-বিবৃতি: মাকে পুতেকক ক'লে, "এটা ছাতি লৈ যা; আজি সন্ধিয়া বৰষুণ দিব পাৰে।" অনুমান: I. সন্ধিয়া সদায় বৰষুণ দিয়ে।  II. পুতেকৰ ছাতি আছে বা যোগাৰ কৰিব পাৰে।\
-(A) Only assumption I follows / কেৱল অনুমান I সত্য\
-(B) Only assumption II follows / কেৱল অনুমান II সত্য\
-(C) Both I and II follow / I আৰু II দুয়োটা সত্য\
-(D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়
+**24.** If 3 * 4 = 25, 5 * 2 = 29, 2 * 6 = 40, then 6 * 1 = ?\
+যদি ৩ * ৪ = ২৫, ৫ * ২ = ২৯, ২ * ৬ = ৪০, তেন্তে ৬ * ১ = ?\
+(A) 37 / ৩৭\
+(B) 35 / ৩৫\
+(C) 38 / ৩৮\
+(D) 41 / ৪১
 
-**5.** Statement: A rhinoceros strayed from Kaziranga into a village near the highway. Courses of action: I. Forest officials should be informed so they can guide the animal back safely.  II. Villagers should be asked to keep a safe distance.\
-বিবৃতি: কাজিৰঙাৰ পৰা এটা গঁড় ঘাইপথৰ কাষৰ এখন গাঁৱত সোমাল। কাৰ্যপন্থা: I. বন বিষয়াক জনাব লাগে যাতে তেওঁলোকে প্ৰাণীটোক সুৰক্ষিতভাৱে ঘূৰাই নিব পাৰে।  II. গাঁৱৰ মানুহক সুৰক্ষিত দূৰত্ব ৰাখিবলৈ ক'ব লাগে।\
-(A) Only course of action I follows / কেৱল কাৰ্যপন্থা I সত্য\
-(B) Only course of action II follows / কেৱল কাৰ্যপন্থা II সত্য\
-(C) Both I and II follow / I আৰু II দুয়োটা সত্য\
-(D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়
-
-**6.** Question: What is the value of x?  Statements: I. 3x + 5 = 20  II. x² = 25\
-প্ৰশ্ন: xৰ মান কিমান?  বিবৃতি: I. ৩x + ৫ = ২০  II. x² = ২৫\
-(A) Statement I alone is sufficient, but statement II alone is not / কেৱল বিবৃতি I যথেষ্ট, বিবৃতি II অকলে যথেষ্ট নহয়\
-(B) Statement II alone is sufficient, but statement I alone is not / কেৱল বিবৃতি II যথেষ্ট, বিবৃতি I অকলে যথেষ্ট নহয়\
-(C) Either statement alone is sufficient / যিকোনো এটা বিবৃতিয়েই অকলে যথেষ্ট\
-(D) Both statements together are needed / দুয়োটা বিবৃতি একেলগে লাগিব
-
-**7.** Question: On which day of the week was Ajay born?  Statements: I. Ajay's brother was born on a Friday.  II. Ajay was born after Tuesday but before Thursday of the same week.\
-প্ৰশ্ন: অজয় সপ্তাহৰ কোন দিনা জন্মিছিল?  বিবৃতি: I. অজয়ৰ ভাতৃ শুক্ৰবাৰে জন্মিছিল।  II. অজয় একেটা সপ্তাহৰ মঙ্গলবাৰৰ পিছত কিন্তু বৃহস্পতিবাৰৰ আগতে জন্মিছিল।\
-(A) Statement I alone is sufficient, but statement II alone is not / কেৱল বিবৃতি I যথেষ্ট, বিবৃতি II অকলে যথেষ্ট নহয়\
-(B) Statement II alone is sufficient, but statement I alone is not / কেৱল বিবৃতি II যথেষ্ট, বিবৃতি I অকলে যথেষ্ট নহয়\
-(C) Either statement alone is sufficient / যিকোনো এটা বিবৃতিয়েই অকলে যথেষ্ট\
-(D) Both statements together are needed / দুয়োটা বিবৃতি একেলগে লাগিব
-
-**8.** Question: What is the value of a + b?  Statements: I. a + b + 5 = 12  II. a − b = 1\
-প্ৰশ্ন: a + bৰ মান কিমান?  বিবৃতি: I. a + b + ৫ = ১২  II. a − b = ১\
-(A) Statement I alone is sufficient, but statement II alone is not / কেৱল বিবৃতি I যথেষ্ট, বিবৃতি II অকলে যথেষ্ট নহয়\
-(B) Statement II alone is sufficient, but statement I alone is not / কেৱল বিবৃতি II যথেষ্ট, বিবৃতি I অকলে যথেষ্ট নহয়\
-(C) Either statement alone is sufficient / যিকোনো এটা বিবৃতিয়েই অকলে যথেষ্ট\
-(D) Both statements together are needed / দুয়োটা বিবৃতি একেলগে লাগিব
-
-**9.** Statements: All pens are books. All tables are books. Conclusions: I. Some pens are tables.  II. Some books are tables.\
-বিবৃতি: সকলো কলম কিতাপ। সকলো মেজ কিতাপ। সিদ্ধান্ত: I. কিছুমান কলম মেজ।  II. কিছুমান কিতাপ মেজ।\
+**25.** Statement: **T = U ≥ V > R**. Conclusions: I. T ≥ V  II. R < U\
+বিবৃতি: **T = U ≥ V > R**। সিদ্ধান্ত: I. T ≥ V  II. R < U\
 (A) Only conclusion I follows / কেৱল সিদ্ধান্ত I সত্য\
 (B) Only conclusion II follows / কেৱল সিদ্ধান্ত II সত্য\
 (C) Both I and II follow / I আৰু II দুয়োটা সত্য\
 (D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়
-
-**10.** Statements: All pens are books. All pens are tables. Conclusions: I. Some books are tables.  II. All tables are books.\
-বিবৃতি: সকলো কলম কিতাপ। সকলো কলম মেজ। সিদ্ধান্ত: I. কিছুমান কিতাপ মেজ।  II. সকলো মেজ কিতাপ।\
-(A) Only conclusion I follows / কেৱল সিদ্ধান্ত I সত্য\
-(B) Only conclusion II follows / কেৱল সিদ্ধান্ত II সত্য\
-(C) Both I and II follow / I আৰু II দুয়োটা সত্য\
-(D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়
-
-**11.** Statement: The college will admit students only on the basis of an entrance test. Assumptions: I. An entrance test can judge students' ability to some extent.  II. Every applicant will pass the test.\
-বিবৃতি: কলেজখনে কেৱল প্ৰৱেশ পৰীক্ষাৰ ভিত্তিতহে ছাত্ৰ-ছাত্ৰী ভৰ্তি কৰিব। অনুমান: I. প্ৰৱেশ পৰীক্ষাই ছাত্ৰ-ছাত্ৰীৰ সামৰ্থ্য কিছু পৰিমাণে বিচাৰ কৰিব পাৰে।  II. প্ৰতিজন আবেদনকাৰী পৰীক্ষাত উত্তীৰ্ণ হ'ব।\
-(A) Only assumption I follows / কেৱল অনুমান I সত্য\
-(B) Only assumption II follows / কেৱল অনুমান II সত্য\
-(C) Both I and II follow / I আৰু II দুয়োটা সত্য\
-(D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়
-
-**12.** Statement: The government announced a cash prize for the best village library in each district. Assumptions: I. Every village already has a library.  II. The prize may encourage villages to improve their libraries.\
-বিবৃতি: চৰকাৰে প্ৰতিখন জিলাৰ শ্ৰেষ্ঠ গাঁৱলীয়া পুথিভঁৰালৰ বাবে নগদ বঁটা ঘোষণা কৰিলে। অনুমান: I. প্ৰতিখন গাঁৱত ইতিমধ্যে পুথিভঁৰাল আছে।  II. বঁটাই গাঁওবোৰক পুথিভঁৰাল উন্নত কৰিবলৈ উৎসাহিত কৰিব পাৰে।\
-(A) Only assumption I follows / কেৱল অনুমান I সত্য\
-(B) Only assumption II follows / কেৱল অনুমান II সত্য\
-(C) Both I and II follow / I আৰু II দুয়োটা সত্য\
-(D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়
-
-**13.** Statement: Road accidents on one stretch of the highway have increased. Courses of action: I. Speed limits should be enforced on that stretch.  II. Warning signs should be put up where needed.\
-বিবৃতি: ঘাইপথৰ এটা অংশত পথ দুৰ্ঘটনা বাঢ়িছে। কাৰ্যপন্থা: I. সেই অংশত গতিসীমা কঠোৰভাৱে কাৰ্যকৰী কৰিব লাগে।  II. প্ৰয়োজনীয় ঠাইত সতৰ্কবাণী চিন লগাব লাগে।\
-(A) Only course of action I follows / কেৱল কাৰ্যপন্থা I সত্য\
-(B) Only course of action II follows / কেৱল কাৰ্যপন্থা II সত্য\
-(C) Both I and II follow / I আৰু II দুয়োটা সত্য\
-(D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়
-
-**14.** Five friends V, W, X, Y and Z sit in a row facing North. Y sits second to the right of W. V sits immediately to the right of Y. Z sits second to the right of X. Who sits immediately to the left of Z?\
-৫জন বন্ধু V, W, X, Y আৰু Z উত্তৰমুৱা হৈ এটা শাৰীত বহি আছে। Y, Wৰ সোঁফালৰ দ্বিতীয় স্থানত বহি আছে। V, Yৰ ঠিক সোঁফালে বহি আছে। Z, Xৰ সোঁফালৰ দ্বিতীয় স্থানত বহি আছে। Zৰ ঠিক বাওঁফালে কোন বহি আছে?\
-(A) W\
-(B) X\
-(C) Y\
-(D) V
-
-**15.** Question: How many students are in the class?  Statements: I. Ravi is 10th from the top and 21st from the bottom.  II. There are 12 boys, and there are 6 more girls than boys.\
-প্ৰশ্ন: শ্ৰেণীটোত কিমানজন ছাত্ৰ-ছাত্ৰী আছে?  বিবৃতি: I. ৰবি ওপৰৰ পৰা ১০তম আৰু তলৰ পৰা ২১তম।  II. ল'ৰা ১২জন, আৰু ছোৱালী ল'ৰাতকৈ ৬জন বেছি।\
-(A) Statement I alone is sufficient, but statement II alone is not / কেৱল বিবৃতি I যথেষ্ট, বিবৃতি II অকলে যথেষ্ট নহয়\
-(B) Statement II alone is sufficient, but statement I alone is not / কেৱল বিবৃতি II যথেষ্ট, বিবৃতি I অকলে যথেষ্ট নহয়\
-(C) Either statement alone is sufficient / যিকোনো এটা বিবৃতিয়েই অকলে যথেষ্ট\
-(D) Both statements together are needed / দুয়োটা বিবৃতি একেলগে লাগিব
-
-**16.** Question: What is the area of the rectangle?  Statements: I. Its perimeter is 30 cm.  II. Its length is 10 cm.\
-প্ৰশ্ন: আয়তক্ষেত্ৰটোৰ কালি কিমান?  বিবৃতি: I. ইয়াৰ পৰিসীমা ৩০ চে.মি.।  II. ইয়াৰ দৈৰ্ঘ্য ১০ চে.মি.।\
-(A) Statement I alone is sufficient, but statement II alone is not / কেৱল বিবৃতি I যথেষ্ট, বিবৃতি II অকলে যথেষ্ট নহয়\
-(B) Statement II alone is sufficient, but statement I alone is not / কেৱল বিবৃতি II যথেষ্ট, বিবৃতি I অকলে যথেষ্ট নহয়\
-(C) Either statement alone is sufficient / যিকোনো এটা বিবৃতিয়েই অকলে যথেষ্ট\
-(D) Both statements together are needed / দুয়োটা বিবৃতি একেলগে লাগিব
-
-**17.** Question: What is the radius of the circle?  Statements: I. Its area is 154 cm² (π = 22/7).  II. Its circumference is 44 cm (π = 22/7).\
-প্ৰশ্ন: বৃত্তটোৰ ব্যাসাৰ্ধ কিমান?  বিবৃতি: I. ইয়াৰ কালি ১৫৪ বৰ্গ চে.মি. (π = ২২/৭)।  II. ইয়াৰ পৰিধি ৪৪ চে.মি. (π = ২২/৭)।\
-(A) Statement I alone is sufficient, but statement II alone is not / কেৱল বিবৃতি I যথেষ্ট, বিবৃতি II অকলে যথেষ্ট নহয়\
-(B) Statement II alone is sufficient, but statement I alone is not / কেৱল বিবৃতি II যথেষ্ট, বিবৃতি I অকলে যথেষ্ট নহয়\
-(C) Either statement alone is sufficient / যিকোনো এটা বিবৃতিয়েই অকলে যথেষ্ট\
-(D) Both statements together are needed / দুয়োটা বিবৃতি একেলগে লাগিব
-
-**18.** Statements: Some doctors are teachers. All doctors are singers. Conclusions: I. Some singers are teachers.  II. Some teachers are doctors.\
-বিবৃতি: কিছুমান চিকিৎসক শিক্ষক। সকলো চিকিৎসক গায়ক। সিদ্ধান্ত: I. কিছুমান গায়ক শিক্ষক।  II. কিছুমান শিক্ষক চিকিৎসক।\
-(A) Only conclusion I follows / কেৱল সিদ্ধান্ত I সত্য\
-(B) Only conclusion II follows / কেৱল সিদ্ধান্ত II সত্য\
-(C) Both I and II follow / I আৰু II দুয়োটা সত্য\
-(D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়
-
-**19.** Statements: All doctors are teachers. No singers are doctors. Conclusions: I. No singers are teachers.  II. Some teachers are not singers.\
-বিবৃতি: সকলো চিকিৎসক শিক্ষক। কোনো গায়ক চিকিৎসক নহয়। সিদ্ধান্ত: I. কোনো গায়ক শিক্ষক নহয়।  II. কিছুমান শিক্ষক গায়ক নহয়।\
-(A) Only conclusion I follows / কেৱল সিদ্ধান্ত I সত্য\
-(B) Only conclusion II follows / কেৱল সিদ্ধান্ত II সত্য\
-(C) Both I and II follow / I আৰু II দুয়োটা সত্য\
-(D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়
-
-**20.** Statements: Some flowers are trees. No flowers are leaves. Conclusions: I. Some trees are not leaves.  II. Some leaves are trees.\
-বিবৃতি: কিছুমান ফুল গছ। কোনো ফুল পাত নহয়। সিদ্ধান্ত: I. কিছুমান গছ পাত নহয়।  II. কিছুমান পাত গছ।\
-(A) Only conclusion I follows / কেৱল সিদ্ধান্ত I সত্য\
-(B) Only conclusion II follows / কেৱল সিদ্ধান্ত II সত্য\
-(C) Both I and II follow / I আৰু II দুয়োটা সত্য\
-(D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়
-
-**21.** Six friends A, B, C, D, E and F sit in a row facing North. D sits immediately to the right of A. E sits immediately to the right of C. F does not sit at either end. D does not sit at either end. A sits immediately to the right of B. Who sits immediately to the left of D?\
-৬জন বন্ধু A, B, C, D, E আৰু F উত্তৰমুৱা হৈ এটা শাৰীত বহি আছে। D, Aৰ ঠিক সোঁফালে বহি আছে। E, Cৰ ঠিক সোঁফালে বহি আছে। F কোনো মূৰতে বহা নাই। D কোনো মূৰতে বহা নাই। A, Bৰ ঠিক সোঁফালে বহি আছে। Dৰ ঠিক বাওঁফালে কোন বহি আছে?\
-(A) B\
-(B) A\
-(C) C\
-(D) F
-
-**22.** Six friends A, B, C, D, E and F sit in a row facing North. Exactly 1 person sits between B and E. C sits immediately to the left of E. F sits immediately to the right of A. C sits immediately to the right of F. Who sits immediately to the left of C?\
-৬জন বন্ধু A, B, C, D, E আৰু F উত্তৰমুৱা হৈ এটা শাৰীত বহি আছে। B আৰু Eৰ মাজত ঠিক ১জন বহি আছে। C, Eৰ ঠিক বাওঁফালে বহি আছে। F, Aৰ ঠিক সোঁফালে বহি আছে। C, Fৰ ঠিক সোঁফালে বহি আছে। Cৰ ঠিক বাওঁফালে কোন বহি আছে?\
-(A) A\
-(B) F\
-(C) E\
-(D) D
-
-**23.** Six friends G, H, I, J, K and L sit in a row facing North. K sits immediately to the right of G. Exactly 2 people sit between J and L. Exactly 1 person sits between G and H. I sits at one of the ends. Exactly 1 person sits between I and L. Who sits at the extreme right end?\
-৬জন বন্ধু G, H, I, J, K আৰু L উত্তৰমুৱা হৈ এটা শাৰীত বহি আছে। K, Gৰ ঠিক সোঁফালে বহি আছে। J আৰু Lৰ মাজত ঠিক ২জন বহি আছে। G আৰু Hৰ মাজত ঠিক ১জন বহি আছে। I এটা মূৰত বহি আছে। I আৰু Lৰ মাজত ঠিক ১জন বহি আছে। সোঁফালৰ একেবাৰে মূৰত কোন বহি আছে?\
-(A) I\
-(B) H\
-(C) J\
-(D) L
-
-**24.** Six people K, L, M, N, O and P sit around a round table facing the centre. K sits opposite O. O sits immediately to the right of P. L does not sit next to N. L sits immediately to the right of O. Who sits opposite M?\
-৬জন মানুহ K, L, M, N, O আৰু P কেন্দ্ৰৰ ফালে মুখ কৰি এখন ঘূৰণীয়া মেজৰ চাৰিওফালে বহি আছে। K, Oৰ বিপৰীতে বহি আছে। O, Pৰ ঠিক সোঁফালে বহি আছে। L, Nৰ কাষত বহা নাই। L, Oৰ ঠিক সোঁফালে বহি আছে। Mৰ বিপৰীতে কোন বহি আছে?\
-(A) P\
-(B) K\
-(C) L\
-(D) O
-
-**25.** Eight people A, B, C, D, E, F, G and H sit around a round table facing the centre. H sits immediately to the right of A. D sits opposite B. B sits immediately to the right of F. C does not sit next to F. A sits opposite E. C sits immediately to the right of E. Who sits immediately to the right of D?\
-৮জন মানুহ A, B, C, D, E, F, G আৰু H কেন্দ্ৰৰ ফালে মুখ কৰি এখন ঘূৰণীয়া মেজৰ চাৰিওফালে বহি আছে। H, Aৰ ঠিক সোঁফালে বহি আছে। D, Bৰ বিপৰীতে বহি আছে। B, Fৰ ঠিক সোঁফালে বহি আছে। C, Fৰ কাষত বহা নাই। A, Eৰ বিপৰীতে বহি আছে। C, Eৰ ঠিক সোঁফালে বহি আছে। Dৰ ঠিক সোঁফালে কোন বহি আছে?\
-(A) G\
-(B) E\
-(C) C\
-(D) A
 
 ---
 
@@ -187,19 +187,19 @@
 
 | Q | Answer / উত্তৰ | Question ID | Q | Answer / উত্তৰ | Question ID |
 | --- | --- | --- | --- | --- | --- |
-| 1 | B | B10-C12-0002 | 14 | A | B10-C16-0013 |
-| 2 | A | B10-C12-0003 | 15 | C | B10-C18-0003 |
-| 3 | C | B10-C14-0001 | 16 | D | B10-C18-0006 |
-| 4 | B | B10-C14-0002 | 17 | C | B10-C18-0007 |
-| 5 | C | B10-C14-0008 | 18 | C | B10-C12-0012 |
-| 6 | A | B10-C18-0001 | 19 | B | B10-C12-0016 |
-| 7 | B | B10-C18-0004 | 20 | A | B10-C12-0019 |
-| 8 | A | B10-C18-0012 | 21 | B | B10-C16-0006 |
-| 9 | B | B10-C12-0009 | 22 | B | B10-C16-0010 |
-| 10 | A | B10-C12-0017 | 23 | C | B10-C16-0015 |
-| 11 | A | B10-C14-0003 | 24 | A | B10-C16-0021 |
-| 12 | B | B10-C14-0005 | 25 | D | B10-C16-0024 |
-| 13 | C | B10-C14-0009 |  |  |  |
+| 1 | B | B10-C05-0010 | 14 | A | B10-C05-0027 |
+| 2 | A | B10-C05-0013 | 15 | C | B10-C05-0033 |
+| 3 | D | B10-C05-0021 | 16 | B | B10-C06-0006 |
+| 4 | D | B10-C07-0004 | 17 | A | B10-C07-0005 |
+| 5 | B | B10-C07-0018 | 18 | D | B10-C07-0012 |
+| 6 | B | B10-C07-0030 | 19 | A | B10-C07-0025 |
+| 7 | C | B10-C09-0029 | 20 | B | B10-C09-0020 |
+| 8 | A | B10-C11-0005 | 21 | A | B10-C09-0021 |
+| 9 | D | B10-C11-0008 | 22 | A | B10-C09-0027 |
+| 10 | B | B10-C11-0014 | 23 | C | B10-C11-0020 |
+| 11 | D | B10-C11-0021 | 24 | A | B10-C09-0005 |
+| 12 | A | B10-C11-0026 | 25 | C | B10-C09-0013 |
+| 13 | A | B10-C05-0017 |  |  |  |
 
 Every question in this paper is from the chapter question banks; its explanation is under the same ID there.\
 এই প্ৰশ্নকাকতৰ প্ৰতিটো প্ৰশ্ন অধ্যায়ৰ প্ৰশ্নৰ ভঁৰালৰ পৰা লোৱা হৈছে; ইয়াৰ ব্যাখ্যা তাত একে ID ৰ তলত পোৱা যাব।

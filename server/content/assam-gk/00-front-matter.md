@@ -30,7 +30,7 @@ This book covers that ground in 24 chapters and about 1,830 questions. It favour
 ## How to use this book
 
 1. **Read the revision notes first.** Each chapter opens with short notes and a key-facts box. Use them for a quick revision the week before the exam.
-2. **Practise with the question bank, then test yourself. In the chapter banks, the answer and a short explanation follow each question. For timed practice, use the five Test Papers, which give the answer key only at the end.**
+2. **Practise with the question bank, then test yourself. In the chapter banks, the answer and a short explanation follow each question. For timed practice, use the 28 Test Papers, which give the answer key only at the end.**
 3. **Read every explanation, including those for questions you got right.** Explanations add related facts that often turn up as separate questions.
 4. **Filter by your exam.** Every question carries exam tags. Use them to focus on what your exam actually tests.
 
@@ -53,34 +53,34 @@ All 24 chapters are drafted in this version (Chapter 2 has its first set of ques
 | Ch | Chapter | Target Qs | Status |
 | --- | --- | --- | --- |
 |  | **Part A — History of Assam** |  |  |
-| 1 | Sources and Early Assam | 40 | Drafted |
-| 2 | Ancient Assam: The Three Kamarupa Dynasties | 90 | Drafted (first set) |
-| 3 | Medieval Kingdoms: Chutiya, Kachari, Koch, Bhuyans | 80 | Drafted (13) |
-| 4 | The Ahom Dynasty | 160 | Drafted (19) |
-| 5 | British Assam | 80 | Drafted (13) |
-| 6 | Freedom Movement in Assam | 100 | Drafted (12) |
-| 7 | Post-Independence Assam | 60 | Drafted (12) |
+| 1 | Sources and Early Assam | 40 | Drafted (55) |
+| 2 | Ancient Assam: The Three Kamarupa Dynasties | 90 | Drafted (63) |
+| 3 | Medieval Kingdoms: Chutiya, Kachari, Koch, Bhuyans | 80 | Drafted (28) |
+| 4 | The Ahom Dynasty | 160 | Drafted (34) |
+| 5 | British Assam | 80 | Drafted (28) |
+| 6 | Freedom Movement in Assam | 100 | Drafted (27) |
+| 7 | Post-Independence Assam | 60 | Drafted (27) |
 |  | **Part B — Geography and Environment** |  |  |
-| 8 | Physical Setting | 60 | Drafted (11) |
-| 9 | Rivers, Wetlands and River Islands | 70 | Drafted (12) |
-| 10 | Climate, Soils, Vegetation, Floods | 40 | Drafted (10) |
-| 11 | Districts and Administrative Divisions | 50 | Drafted (11) |
-| 12 | National Parks, Sanctuaries and Biodiversity | 100 | Drafted (12) |
+| 8 | Physical Setting | 60 | Drafted (26) |
+| 9 | Rivers, Wetlands and River Islands | 70 | Drafted (27) |
+| 10 | Climate, Soils, Vegetation, Floods | 40 | Drafted (25) |
+| 11 | Districts and Administrative Divisions | 50 | Drafted (26) |
+| 12 | National Parks, Sanctuaries and Biodiversity | 100 | Drafted (27) |
 |  | **Part C — Society and Culture** |  |  |
-| 13 | People, Tribes and Communities | 60 | Drafted (12) |
-| 14 | Bihu, Festivals and Fairs | 50 | Drafted (12) |
-| 15 | Assamese Language and Literature | 110 | Drafted (12) |
-| 16 | Vaishnavism, Sattras, Arts and Heritage | 100 | Drafted (12) |
-| 17 | Important Personalities | 60 | Drafted (10) |
+| 13 | People, Tribes and Communities | 60 | Drafted (27) |
+| 14 | Bihu, Festivals and Fairs | 50 | Drafted (27) |
+| 15 | Assamese Language and Literature | 110 | Drafted (27) |
+| 16 | Vaishnavism, Sattras, Arts and Heritage | 100 | Drafted (27) |
+| 17 | Important Personalities | 60 | Drafted (25) |
 |  | **Part D — Economy, Polity and Contemporary Assam** |  |  |
-| 18 | Economy and Agriculture | 70 | Drafted (9) |
-| 19 | Industries and Natural Resources | 50 | Drafted (9) |
-| 20 | Polity and Administration | 60 | Drafted (11) |
-| 21 | State Government Schemes | 50 | Drafted (11) |
-| 22 | Important Places and Monuments | 40 | Drafted (11) |
-| 23 | Sports and Achievements | 30 | Drafted (10) |
-| 24 | Assam Year in Review | 20 | Drafted (11) |
-|  | **Test Papers 1–5** (Chapters 1–2) and **Test Papers 6–10** (6: History, Ch 3–7; 7: Geography, Ch 8–12; 8: Society and Culture, Ch 13–17; 9: Economy, Polity and Schemes, Ch 18–21; 10: Places, Sports and Year in Review, Ch 22–24), 25 bilingual questions each with the answer key at the end — drafted. Back matter: full-length mock tests (200 Qs), bibliography, exam-tag index |  | Papers drafted; rest planned |
+| 18 | Economy and Agriculture | 70 | Drafted (24) |
+| 19 | Industries and Natural Resources | 50 | Drafted (24) |
+| 20 | Polity and Administration | 60 | Drafted (26) |
+| 21 | State Government Schemes | 50 | Drafted (26) |
+| 22 | Important Places and Monuments | 40 | Drafted (26) |
+| 23 | Sports and Achievements | 30 | Drafted (25) |
+| 24 | Assam Year in Review | 20 | Drafted (26) |
+|  | **Test Papers 1–28**: 4 on Chapters 1–2, then 5 each on History (Ch 3–7), Geography (Ch 8–12) and Society and Culture (Ch 13–17), 4 on Economy, Polity and Schemes (Ch 18–21), 3 on Places, Sports and Year in Review (Ch 22–24) and 2 full-syllabus papers; 25 bilingual questions each, no question repeated in any paper, answer key at the end — drafted. Back matter: full-length mock tests (200 Qs), bibliography, exam-tag index |  | Papers drafted; rest planned |
 
 ## Exam syllabus map
 

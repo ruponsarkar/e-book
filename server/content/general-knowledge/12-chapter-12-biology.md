@@ -23,8 +23,8 @@
 
 ## 12.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 17 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১৭টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 32 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৩২টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Cell and plants / কোষ আৰু উদ্ভিদ
 
@@ -219,11 +219,180 @@ Explanation: It is protected in the Hoollongapar Gibbon Sanctuary, Jorhat. The g
 ব্যাখ্যা: যোৰহাটৰ হোলোঙাপাৰ গিবন অভয়াৰণ্যত ইয়াক সুৰক্ষা দিয়া হয়। সোণালী বান্দৰ পশ্চিম অসমত পোৱা বান্দৰ।\
 *B9-C12-0017 · Animals · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### D. More practice / অধিক অনুশীলন
+
+**18.** Photosynthesis takes place in which cell organelle?\
+সালোকসংশ্লেষণ কোন কোষ-অংগাণুত হয়?\
+(A) Chloroplast / ক্ল'ৰ'প্লাষ্ট\
+(B) Mitochondrion / মাইট'কণ্ড্ৰিয়া\
+(C) Ribosome / ৰাইব'জ'ম\
+(D) Golgi body / গলগি বস্তু\
+**Answer / উত্তৰ: (A) Chloroplast / ক্ল'ৰ'প্লাষ্ট**\
+Explanation: Chloroplasts contain the pigments that capture light. [X1]\
+ব্যাখ্যা: ক্ল'ৰ'প্লাষ্টত পোহৰ ধৰা ৰঞ্জক থাকে।\
+*B9-C12-0018 · Cell · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**19.** Proteins are made in the cell by:\
+কোষত প্ৰ'টিন কিহে তৈয়াৰ কৰে?\
+(A) Lysosomes / লাইচ'জ'ম\
+(B) Vacuoles / ৰিক্তিকা\
+(C) Centrioles / চেণ্ট্ৰিওল\
+(D) Ribosomes / ৰাইব'জ'ম\
+**Answer / উত্তৰ: (D) Ribosomes / ৰাইব'জ'ম**\
+Explanation: Lysosomes are called the "suicide bags" of the cell. [X1]\
+ব্যাখ্যা: লাইচ'জ'মক কোষৰ "আত্মঘাতী থলি" বোলা হয়।\
+*B9-C12-0019 · Cell · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**20.** The longest bone in the human body is the:\
+মানুহৰ শৰীৰৰ আটাইতকৈ দীঘল হাড় কোনটো?\
+(A) Tibia / টিবিয়া\
+(B) Humerus / হিউমেৰাছ\
+(C) Spine / মেৰুদণ্ড\
+(D) Femur (thigh bone) / ফিমাৰ (উৰুৰ হাড়)\
+**Answer / উত্তৰ: (D) Femur (thigh bone) / ফিমাৰ (উৰুৰ হাড়)**\
+Explanation: The femur runs from the hip to the knee. [X1]\
+ব্যাখ্যা: ফিমাৰ কঁকালৰ পৰা আঁঠুলৈ বিস্তৃত।\
+*B9-C12-0020 · Human body · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**21.** People of which blood group are called universal recipients?\
+কোন তেজৰ গোটৰ লোকক সাৰ্বজনীন গ্ৰাহক বোলা হয়?\
+(A) O\
+(B) A\
+(C) AB\
+(D) B\
+**Answer / উত্তৰ: (C) AB**\
+Explanation: AB blood has no anti-A or anti-B antibodies in the plasma. [X1]\
+ব্যাখ্যা: AB তেজৰ প্লাজমাত এণ্টি-A বা এণ্টি-B এণ্টিবডি নাথাকে।\
+*B9-C12-0021 · Blood · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**22.** The functional unit of the kidney is the:\
+বৃক্কৰ কাৰ্যকৰী একক কি?\
+(A) Nephron / নেফ্ৰন\
+(B) Neuron / নিউৰন\
+(C) Alveolus / বায়ুথলী (এলভিঅ'লাছ)\
+(D) Villus / ভিলাই\
+**Answer / উত্তৰ: (A) Nephron / নেফ্ৰন**\
+Explanation: Neurons are nerve cells and alveoli are air sacs in the lungs. [X1]\
+ব্যাখ্যা: নিউৰন স্নায়ুকোষ আৰু এলভিঅ'লাই হাওঁফাওঁৰ বায়ুথলী।\
+*B9-C12-0022 · Human body · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**23.** A normal human body cell has how many chromosomes?\
+মানুহৰ এটা সাধাৰণ দেহকোষত কেইডাল ক্ৰ'মোজ'ম থাকে?\
+(A) 23 / ২৩\
+(B) 46 / ৪৬\
+(C) 44 / ৪৪\
+(D) 48 / ৪৮\
+**Answer / উত্তৰ: (B) 46 / ৪৬**\
+Explanation: They occur as 23 pairs; sperm and egg cells carry 23 each. [X1]\
+ব্যাখ্যা: এইবোৰ ২৩ যোৰ হিচাপে থাকে; শুক্ৰাণু আৰু ডিম্বাণুত ২৩ ডালকৈ থাকে।\
+*B9-C12-0023 · Genetics · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**24.** Who is known as the father of genetics?\
+কাক বংশগতিবিজ্ঞানৰ পিতৃ বোলা হয়?\
+(A) Charles Darwin / চাৰ্লছ ডাৰউইন\
+(B) Gregor Mendel / গ্ৰেগৰ মেণ্ডেল\
+(C) Louis Pasteur / লুই পাস্তুৰ\
+(D) Robert Hooke / ৰবাৰ্ট হুক\
+**Answer / উত্তৰ: (B) Gregor Mendel / গ্ৰেগৰ মেণ্ডেল**\
+Explanation: Mendel worked out the laws of inheritance using pea plants. [X1]\
+ব্যাখ্যা: মটৰ গছ ব্যৱহাৰ কৰি মেণ্ডেলে বংশগতিৰ সূত্ৰবোৰ উলিয়াইছিল।\
+*B9-C12-0024 · Genetics · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**25.** The theory of evolution by natural selection was proposed by:\
+প্ৰাকৃতিক নিৰ্বাচনৰ দ্বাৰা অভিব্যক্তিৰ তত্ত্ব কোনে আগবঢ়াইছিল?\
+(A) Jean-Baptiste Lamarck / জাঁ-বেপ্টিষ্ট লামাৰ্ক\
+(B) Gregor Mendel / গ্ৰেগৰ মেণ্ডেল\
+(C) Charles Darwin / চাৰ্লছ ডাৰউইন\
+(D) Hugo de Vries / হুগো ডি ভ্ৰিছ\
+**Answer / উত্তৰ: (C) Charles Darwin / চাৰ্লছ ডাৰউইন**\
+Explanation: Darwin published *On the Origin of Species* in 1859. [X1]\
+ব্যাখ্যা: ডাৰউইনে ১৮৫৯ চনত *অন দ্য অৰিজিন অৱ স্পিচিজ* প্ৰকাশ কৰে।\
+*B9-C12-0025 · Evolution · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**26.** Gas exchange in leaves happens mainly through tiny pores called:\
+পাতত গেছৰ বিনিময় মূলতঃ কি নামৰ সৰু ছিদ্ৰৰ জৰিয়তে হয়?\
+(A) Lenticels / লেণ্টিচেল\
+(B) Xylem / জাইলেম\
+(C) Root hairs / মূলৰোম\
+(D) Stomata / পত্ৰৰন্ধ্ৰ (ষ্ট'মাটা)\
+**Answer / উত্তৰ: (D) Stomata / পত্ৰৰন্ধ্ৰ (ষ্ট'মাটা)**\
+Explanation: Stomata also let out water vapour during transpiration. [X1]\
+ব্যাখ্যা: প্ৰস্বেদনৰ সময়ত পত্ৰৰন্ধ্ৰৰ দ্বাৰা জলীয় বাষ্পও ওলাই যায়।\
+*B9-C12-0026 · Plants · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**27.** A spider is not an insect because it has:\
+মকৰা পতংগ নহয়, কাৰণ ইয়াৰ:\
+(A) Six legs / ছখন ভৰি\
+(B) Eight legs / আঠখন ভৰি\
+(C) Wings / ডেউকা\
+(D) A backbone / মেৰুদণ্ড\
+**Answer / উত্তৰ: (B) Eight legs / আঠখন ভৰি**\
+Explanation: Spiders are arachnids; insects have six legs and three body parts. [X1]\
+ব্যাখ্যা: মকৰা এৰাকনিড; পতংগৰ ছখন ভৰি আৰু শৰীৰৰ তিনিটা অংশ থাকে।\
+*B9-C12-0027 · Animals · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**28.** A frog belongs to the class:\
+ভেকুলী কোন শ্ৰেণীৰ প্ৰাণী?\
+(A) Reptilia / সৰীসৃপ\
+(B) Amphibia / উভচৰ\
+(C) Pisces / মীন\
+(D) Aves / পক্ষী\
+**Answer / উত্তৰ: (B) Amphibia / উভচৰ**\
+Explanation: Amphibians live part of their life in water and part on land. [X1]\
+ব্যাখ্যা: উভচৰ প্ৰাণীয়ে জীৱনৰ কিছু অংশ পানীত আৰু কিছু অংশ মাটিত কটায়।\
+*B9-C12-0028 · Animals · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**29.** Which part of the human brain controls balance and posture?\
+মানুহৰ মগজুৰ কোনটো অংশই ভাৰসাম্য আৰু ভংগী নিয়ন্ত্ৰণ কৰে?\
+(A) Cerebellum / লঘুমস্তিষ্ক (চেৰিবেলাম)\
+(B) Cerebrum / গুৰুমস্তিষ্ক (চেৰিব্ৰাম)\
+(C) Medulla oblongata / মেডুলা অবলংগেটা\
+(D) Hypothalamus / হাইপ'থেলামাছ\
+**Answer / উত্তৰ: (A) Cerebellum / লঘুমস্তিষ্ক (চেৰিবেলাম)**\
+Explanation: The cerebrum handles thinking and memory; the medulla controls breathing and heartbeat. [X1]\
+ব্যাখ্যা: গুৰুমস্তিষ্কই চিন্তা আৰু স্মৃতি, মেডুলাই উশাহ আৰু হৃদস্পন্দন নিয়ন্ত্ৰণ কৰে।\
+*B9-C12-0029 · Human body · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**30.** The normal blood pressure of a healthy adult is about:\
+এজন সুস্থ প্ৰাপ্তবয়স্কৰ সাধাৰণ ৰক্তচাপ প্ৰায় কিমান?\
+(A) 80/120 mm Hg / ৮০/১২০ মি.মি. Hg\
+(B) 140/100 mm Hg / ১৪০/১০০ মি.মি. Hg\
+(C) 100/60 mm Hg / ১০০/৬০ মি.মি. Hg\
+(D) 120/80 mm Hg / ১২০/৮০ মি.মি. Hg\
+**Answer / উত্তৰ: (D) 120/80 mm Hg / ১২০/৮০ মি.মি. Hg**\
+Explanation: 120 is the systolic and 80 the diastolic pressure. [X1]\
+ব্যাখ্যা: ১২০ চিষ্টলিক আৰু ৮০ ডায়াষ্টলিক চাপ।\
+*B9-C12-0030 · Human body · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**31.** White blood cells mainly help the body to:\
+শ্বেত ৰক্তকণিকাই শৰীৰক মূলতঃ কিহত সহায় কৰে?\
+(A) Fight infection / সংক্ৰমণৰ বিৰুদ্ধে যুঁজ\
+(B) Carry oxygen / অক্সিজেন বহন\
+(C) Clot blood / তেজ গোট মৰা\
+(D) Digest food / খাদ্য হজম\
+**Answer / উত্তৰ: (A) Fight infection / সংক্ৰমণৰ বিৰুদ্ধে যুঁজ**\
+Explanation: Red cells carry oxygen; platelets help clotting. [X1]\
+ব্যাখ্যা: লোহিত কণিকাই অক্সিজেন বহন কৰে; অণুচক্ৰিকাই তেজ গোট মৰাত সহায় কৰে।\
+*B9-C12-0031 · Blood · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**32.** The rhinoceros, deer and elephant are examples of:\
+গঁড়, হৰিণ আৰু হাতী কি প্ৰকাৰৰ প্ৰাণীৰ উদাহৰণ?\
+(A) Carnivores / মাংসভোজী\
+(B) Omnivores / সৰ্বভোজী\
+(C) Herbivores / তৃণভোজী\
+(D) Decomposers / বিয়োজক\
+**Answer / উত্তৰ: (C) Herbivores / তৃণভোজী**\
+Explanation: Herbivores feed only on plants. [X1]\
+ব্যাখ্যা: তৃণভোজী প্ৰাণীয়ে কেৱল উদ্ভিদ খায়।\
+*B9-C12-0032 · Animals · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
 ## 12.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
 | --- | --- | --- |
 | G1 | NCERT Science, Classes VI–X, and Biology, Class XI (cell, plant physiology, human physiology); SEBA General Science textbooks; Assam Forest Department | Standard reference facts; page check before print |
 
-All 17 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | NCERT Science, Classes 8–10 and Biology Class 11–12 | Checked December 2026 |
+All 32 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

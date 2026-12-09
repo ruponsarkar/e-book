@@ -18,8 +18,8 @@
 
 ## 3.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 23 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২৩টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 38 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৩৮টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. National days / ৰাষ্ট্ৰীয় দিৱস
 
@@ -280,11 +280,180 @@ Explanation: Khargeswar Talukdar, the first martyr of the Assam Movement, died o
 ব্যাখ্যা: অসম আন্দোলনৰ প্ৰথম শ্বহীদ খৰ্গেশ্বৰ তালুকদাৰ ১০ ডিচেম্বৰ ১৯৭৯ত শ্বহীদ হয়।\
 *B9-C03-0023 · Assam days · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### D. More practice / অধিক অনুশীলন
+
+**24.** National Girl Child Day is observed in India on:\
+ভাৰতত ৰাষ্ট্ৰীয় কন্যা শিশু দিৱস কেতিয়া পালন কৰা হয়?\
+(A) 11 October / ১১ অক্টোবৰ\
+(B) 8 March / ৮ মাৰ্চ\
+(C) 24 January / ২৪ জানুৱাৰী\
+(D) 14 November / ১৪ নৱেম্বৰ\
+**Answer / উত্তৰ: (C) 24 January / ২৪ জানুৱাৰী**\
+Explanation: 24 January is the national day; 11 October is the UN's International Day of the Girl Child. [X1]\
+ব্যাখ্যা: ২৪ জানুৱাৰী ৰাষ্ট্ৰীয় দিৱস; ১১ অক্টোবৰ ৰাষ্ট্ৰসংঘৰ আন্তঃৰাষ্ট্ৰীয় কন্যা শিশু দিৱস।\
+*B9-C03-0024 · National days · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** Martyrs' Day (Shaheed Diwas), marking the assassination of Mahatma Gandhi, is observed on:\
+মহাত্মা গান্ধীৰ হত্যাৰ দিনটো সূচোৱা শ্বহীদ দিৱস কেতিয়া পালন কৰা হয়?\
+(A) 2 October / ২ অক্টোবৰ\
+(B) 23 March / ২৩ মাৰ্চ\
+(C) 15 August / ১৫ আগষ্ট\
+(D) 30 January / ৩০ জানুৱাৰী\
+**Answer / উত্তৰ: (D) 30 January / ৩০ জানুৱাৰী**\
+Explanation: Gandhi was shot on 30 January 1948; 23 March also honours Bhagat Singh, Rajguru and Sukhdev. [X1]\
+ব্যাখ্যা: ১৯৪৮ চনৰ ৩০ জানুৱাৰীত গান্ধীক গুলীয়াই হত্যা কৰা হয়; ২৩ মাৰ্চে ভগৎ সিং, ৰাজগুৰু আৰু সুখদেৱক সন্মান জনায়।\
+*B9-C03-0025 · National days · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**26.** National Technology Day, recalling the Pokhran-II tests of 1998, is observed on:\
+১৯৯৮ চনৰ পোখৰান-২ পৰীক্ষা স্মৰণ কৰা ৰাষ্ট্ৰীয় প্ৰযুক্তি দিৱস কেতিয়া পালন কৰা হয়?\
+(A) 11 May / ১১ মে'\
+(B) 28 February / ২৮ ফেব্ৰুৱাৰী\
+(C) 15 September / ১৫ ছেপ্তেম্বৰ\
+(D) 23 August / ২৩ আগষ্ট\
+**Answer / উত্তৰ: (A) 11 May / ১১ মে'**\
+Explanation: The tests of 11 May 1998 are commemorated; 23 August is National Space Day (Chandrayaan-3 landing). [X1]\
+ব্যাখ্যা: ১৯৯৮ চনৰ ১১ মে'ৰ পৰীক্ষা স্মৰণ কৰা হয়; ২৩ আগষ্ট ৰাষ্ট্ৰীয় মহাকাশ দিৱস (চন্দ্ৰযান-৩ৰ অৱতৰণ)।\
+*B9-C03-0026 · National days · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**27.** Engineers' Day in India, on 15 September, is the birth anniversary of:\
+১৫ ছেপ্তেম্বৰত পালন কৰা ভাৰতৰ অভিযন্তা দিৱস কাৰ জন্মবাৰ্ষিকী?\
+(A) A.P.J. Abdul Kalam / এ.পি.জে. আব্দুল কালাম\
+(B) Homi J. Bhabha / হোমী জে. ভাবা\
+(C) M. Visvesvaraya / এম. বিশ্বেশ্বৰায়া\
+(D) Vikram Sarabhai / বিক্ৰম সাৰাভাই\
+**Answer / উত্তৰ: (C) M. Visvesvaraya / এম. বিশ্বেশ্বৰায়া**\
+Explanation: Sir M. Visvesvaraya, a Bharat Ratna, was a famed civil engineer and Diwan of Mysore. [X1]\
+ব্যাখ্যা: ভাৰতৰত্ন চাৰ এম. বিশ্বেশ্বৰায়া এগৰাকী বিখ্যাত অসামৰিক অভিযন্তা আৰু মহীশূৰৰ দেৱান আছিল।\
+*B9-C03-0027 · National days · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**28.** Hindi Diwas is observed on:\
+হিন্দী দিৱস কেতিয়া পালন কৰা হয়?\
+(A) 21 February / ২১ ফেব্ৰুৱাৰী\
+(B) 10 January / ১০ জানুৱাৰী\
+(C) 26 November / ২৬ নৱেম্বৰ\
+(D) 14 September / ১৪ ছেপ্তেম্বৰ\
+**Answer / উত্তৰ: (D) 14 September / ১৪ ছেপ্তেম্বৰ**\
+Explanation: On 14 September 1949 the Constituent Assembly adopted Hindi in Devanagari as the official language; 10 January is World Hindi Day. [X1]\
+ব্যাখ্যা: ১৯৪৯ চনৰ ১৪ ছেপ্তেম্বৰত সংবিধান সভাই দেৱনাগৰী লিপিত হিন্দীক চৰকাৰী ভাষা হিচাপে গ্ৰহণ কৰে; ১০ জানুৱাৰী বিশ্ব হিন্দী দিৱস।\
+*B9-C03-0028 · National days · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**29.** National Education Day, on 11 November, honours:\
+১১ নৱেম্বৰৰ ৰাষ্ট্ৰীয় শিক্ষা দিৱসে কাক সন্মান জনায়?\
+(A) Dr S. Radhakrishnan / ড° এছ. ৰাধাকৃষ্ণন\
+(B) Maulana Abul Kalam Azad / মৌলানা আবুল কালাম আজাদ\
+(C) Jawaharlal Nehru / জৱাহৰলাল নেহৰু\
+(D) Savitribai Phule / সাবিত্ৰীবাই ফুলে\
+**Answer / উত্তৰ: (B) Maulana Abul Kalam Azad / মৌলানা আবুল কালাম আজাদ**\
+Explanation: It is the birth anniversary of India's first Education Minister. [X1]\
+ব্যাখ্যা: ই ভাৰতৰ প্ৰথম শিক্ষামন্ত্ৰীগৰাকীৰ জন্মবাৰ্ষিকী।\
+*B9-C03-0029 · National days · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**30.** Armed Forces Flag Day is observed on:\
+সশস্ত্ৰ সেনা পতাকা দিৱস কেতিয়া পালন কৰা হয়?\
+(A) 15 January / ১৫ জানুৱাৰী\
+(B) 8 October / ৮ অক্টোবৰ\
+(C) 7 December / ৭ ডিচেম্বৰ\
+(D) 4 December / ৪ ডিচেম্বৰ\
+**Answer / উত্তৰ: (C) 7 December / ৭ ডিচেম্বৰ**\
+Explanation: On 7 December funds are collected for the welfare of serving and ex-service personnel; 15 January is Army Day, 8 October Air Force Day and 4 December Navy Day. [X1]\
+ব্যাখ্যা: ৭ ডিচেম্বৰত সেনা আৰু প্ৰাক্তন সৈনিকৰ কল্যাণৰ বাবে ধন সংগ্ৰহ কৰা হয়; ১৫ জানুৱাৰী সেনা দিৱস, ৮ অক্টোবৰ বায়ুসেনা দিৱস আৰু ৪ ডিচেম্বৰ নৌসেনা দিৱস।\
+*B9-C03-0030 · National days · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**31.** National Consumer Day in India is observed on:\
+ভাৰতত ৰাষ্ট্ৰীয় উপভোক্তা দিৱস কেতিয়া পালন কৰা হয়?\
+(A) 15 March / ১৫ মাৰ্চ\
+(B) 1 July / ১ জুলাই\
+(C) 25 December / ২৫ ডিচেম্বৰ\
+(D) 24 December / ২৪ ডিচেম্বৰ\
+**Answer / উত্তৰ: (D) 24 December / ২৪ ডিচেম্বৰ**\
+Explanation: The Consumer Protection Act, 1986 received assent on 24 December; 15 March is World Consumer Rights Day. [X1]\
+ব্যাখ্যা: উপভোক্তা সুৰক্ষা আইন, ১৯৮৬য়ে ২৪ ডিচেম্বৰত সন্মতি লাভ কৰিছিল; ১৫ মাৰ্চ বিশ্ব উপভোক্তা অধিকাৰ দিৱস।\
+*B9-C03-0031 · National days · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**32.** Good Governance Day, on 25 December, marks the birth anniversary of:\
+২৫ ডিচেম্বৰৰ সুশাসন দিৱসে কাৰ জন্মবাৰ্ষিকী সূচায়?\
+(A) Lal Bahadur Shastri / লালবাহাদুৰ শাস্ত্ৰী\
+(B) Atal Bihari Vajpayee / অটল বিহাৰী বাজপেয়ী\
+(C) Sardar Patel / চৰ্দাৰ পেটেল\
+(D) Rajendra Prasad / ৰাজেন্দ্ৰ প্ৰসাদ\
+**Answer / উত্তৰ: (B) Atal Bihari Vajpayee / অটল বিহাৰী বাজপেয়ী**\
+Explanation: It has been observed since 2014 on former PM Vajpayee's birthday. [X1]\
+ব্যাখ্যা: ২০১৪ চনৰ পৰা প্ৰাক্তন প্ৰধানমন্ত্ৰী বাজপেয়ীৰ জন্মদিনত ইয়াক পালন কৰা হৈছে।\
+*B9-C03-0032 · National days · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**33.** International Women's Day is observed on:\
+আন্তঃৰাষ্ট্ৰীয় মহিলা দিৱস কেতিয়া পালন কৰা হয়?\
+(A) 8 March / ৮ মাৰ্চ\
+(B) 8 May / ৮ মে'\
+(C) 24 January / ২৪ জানুৱাৰী\
+(D) 25 November / ২৫ নৱেম্বৰ\
+**Answer / উত্তৰ: (A) 8 March / ৮ মাৰ্চ**\
+Explanation: 8 March is marked worldwide; 25 November is the day for the elimination of violence against women. [X1]\
+ব্যাখ্যা: ৮ মাৰ্চ বিশ্বজুৰি পালন কৰা হয়; ২৫ নৱেম্বৰ মহিলাৰ ওপৰত হিংসা নিৰ্মূলৰ দিৱস।\
+*B9-C03-0033 · International days · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**34.** World Earth Day is observed on:\
+বিশ্ব পৃথিৱী দিৱস কেতিয়া পালন কৰা হয়?\
+(A) 22 April / ২২ এপ্ৰিল\
+(B) 5 June / ৫ জুন\
+(C) 22 March / ২২ মাৰ্চ\
+(D) 16 September / ১৬ ছেপ্তেম্বৰ\
+**Answer / উত্তৰ: (A) 22 April / ২২ এপ্ৰিল**\
+Explanation: Earth Day began in 1970; 5 June is World Environment Day. [X1]\
+ব্যাখ্যা: পৃথিৱী দিৱস ১৯৭০ চনত আৰম্ভ হয়; ৫ জুন বিশ্ব পৰিৱেশ দিৱস।\
+*B9-C03-0034 · International days · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**35.** International Mother Language Day is observed on:\
+আন্তঃৰাষ্ট্ৰীয় মাতৃভাষা দিৱস কেতিয়া পালন কৰা হয়?\
+(A) 14 September / ১৪ ছেপ্তেম্বৰ\
+(B) 8 September / ৮ ছেপ্তেম্বৰ\
+(C) 21 February / ২১ ফেব্ৰুৱাৰী\
+(D) 19 May / ১৯ মে'\
+**Answer / উত্তৰ: (C) 21 February / ২১ ফেব্ৰুৱাৰী**\
+Explanation: UNESCO chose 21 February to honour the 1952 Bengali language movement martyrs of Dhaka. [X1]\
+ব্যাখ্যা: ১৯৫২ চনৰ ঢাকাৰ বাংলা ভাষা আন্দোলনৰ শ্বহীদসকলক সন্মান জনাবলৈ ইউনেস্কোৱে ২১ ফেব্ৰুৱাৰী বাছি লয়।\
+*B9-C03-0035 · International days · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**36.** International Literacy Day is observed on:\
+আন্তঃৰাষ্ট্ৰীয় সাক্ষৰতা দিৱস কেতিয়া পালন কৰা হয়?\
+(A) 8 September / ৮ ছেপ্তেম্বৰ\
+(B) 5 September / ৫ ছেপ্তেম্বৰ\
+(C) 11 November / ১১ নৱেম্বৰ\
+(D) 21 February / ২১ ফেব্ৰুৱাৰী\
+**Answer / উত্তৰ: (A) 8 September / ৮ ছেপ্তেম্বৰ**\
+Explanation: UNESCO declared 8 September as International Literacy Day in 1966. [X1]\
+ব্যাখ্যা: ১৯৬৬ চনত ইউনেস্কোৱে ৮ ছেপ্তেম্বৰক আন্তঃৰাষ্ট্ৰীয় সাক্ষৰতা দিৱস ঘোষণা কৰে।\
+*B9-C03-0036 · International days · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**37.** World AIDS Day is observed on:\
+বিশ্ব এইডছ দিৱস কেতিয়া পালন কৰা হয়?\
+(A) 7 April / ৭ এপ্ৰিল\
+(B) 1 December / ১ ডিচেম্বৰ\
+(C) 31 May / ৩১ মে'\
+(D) 24 March / ২৪ মাৰ্চ\
+**Answer / উত্তৰ: (B) 1 December / ১ ডিচেম্বৰ**\
+Explanation: 7 April is World Health Day, 31 May World No Tobacco Day and 24 March World TB Day. [X1]\
+ব্যাখ্যা: ৭ এপ্ৰিল বিশ্ব স্বাস্থ্য দিৱস, ৩১ মে' বিশ্ব তামাকবিহীন দিৱস আৰু ২৪ মাৰ্চ বিশ্ব যক্ষ্মা দিৱস।\
+*B9-C03-0037 · International days · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**38.** World Wetlands Day is observed on:\
+বিশ্ব জলাভূমি দিৱস কেতিয়া পালন কৰা হয়?\
+(A) 22 May / ২২ মে'\
+(B) 5 June / ৫ জুন\
+(C) 2 February / ২ ফেব্ৰুৱাৰী\
+(D) 29 July / ২৯ জুলাই\
+**Answer / উত্তৰ: (C) 2 February / ২ ফেব্ৰুৱাৰী**\
+Explanation: It marks the signing of a wetlands treaty in Iran on 2 February 1971; 22 May is Biodiversity Day and 29 July Tiger Day. [X1]\
+ব্যাখ্যা: ১৯৭১ চনৰ ২ ফেব্ৰুৱাৰীত ইৰানত জলাভূমি সম্পৰ্কীয় চুক্তি স্বাক্ষৰৰ দিনটো ই সূচায়; ২২ মে' জৈৱবৈচিত্ৰ্য দিৱস আৰু ২৯ জুলাই বাঘ দিৱস।\
+*B9-C03-0038 · International days · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
 ## 3.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
 | --- | --- | --- |
 | G1 | United Nations list of International Days; Government of India and Government of Assam calendars of observances; *Manorama Yearbook* | Standard reference facts; page check before print |
 
-All 23 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | United Nations list of International Days; Government of India (national days) | Checked December 2026 |
+All 38 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

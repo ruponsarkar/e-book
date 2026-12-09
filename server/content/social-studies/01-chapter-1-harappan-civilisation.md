@@ -75,8 +75,8 @@ By **c. 1800 BCE** most mature Harappan sites, such as those in Cholistan, were 
 
 ## 1.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 40 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৪০টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 55 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৫৫টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Period and discovery / সময় আৰু আৱিষ্কাৰ
 
@@ -552,6 +552,174 @@ Explanation: NCERT: one section was smaller but higher (the Citadel), the other 
 ব্যাখ্যা: NCERT অনুসৰি এটা অংশ সৰু কিন্তু ওখ (দুৰ্গ) আৰু আনটো বহু ডাঙৰ কিন্তু নিম্ন (নিম্ন নগৰ) আছিল।\
 *B8-C01-0040 · Town planning · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC*
 
+<!-- supplement-2026-12 -->
+### G. More practice / অধিক অনুশীলন
+
+**41.** The Harappan script was generally written from:\
+হৰপ্পীয় লিপি সাধাৰণতে কোন দিশৰ পৰা লিখা হৈছিল?\
+(A) Left to right / বাওঁফালৰ পৰা সোঁফাললৈ\
+(B) Right to left / সোঁফালৰ পৰা বাওঁফাললৈ\
+(C) Top to bottom / ওপৰৰ পৰা তললৈ\
+(D) Bottom to top / তলৰ পৰা ওপৰলৈ\
+**Answer / উত্তৰ: (B) Right to left / সোঁফালৰ পৰা বাওঁফাললৈ**\
+Explanation: Some seals show wider spacing on the right and cramped signs on the left, suggesting right-to-left writing. [X1]\
+ব্যাখ্যা: কিছুমান মোহৰত সোঁফালে বহল আৰু বাওঁফালে ঠেক ব্যৱধান দেখা যায়, যিয়ে সোঁফালৰ পৰা লিখাৰ ইংগিত দিয়ে।\
+*B8-C01-0041 · Script · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**42.** The stone sculpture called the "Priest-King" was found at:\
+"পুৰোহিত-ৰজা" নামৰ শিল-মূৰ্তিটো ক'ত পোৱা গৈছিল?\
+(A) Harappa / হৰপ্পা\
+(B) Mohenjodaro / মহেঞ্জোদাৰো\
+(C) Lothal / লোথাল\
+(D) Kalibangan / কালিবংগান\
+**Answer / উত্তৰ: (B) Mohenjodaro / মহেঞ্জোদাৰো**\
+Explanation: The bearded figure wears a trefoil-patterned robe; the name is a modern label. [X1]\
+ব্যাখ্যা: দাড়িযুক্ত মূৰ্তিটোৱে ত্ৰিপত্ৰ নক্সাৰ চোলা পিন্ধিছে; নামটো আধুনিক কালত দিয়া।\
+*B8-C01-0042 · Art · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**43.** The so-called "Pashupati" seal shows a seated figure surrounded by:\
+তথাকথিত "পশুপতি" মোহৰত বহি থকা এটা মূৰ্তিৰ চাৰিওফালে কি দেখা যায়?\
+(A) Animals such as an elephant, tiger, rhinoceros and buffalo / হাতী, বাঘ, গঁড় আৰু ম'হৰ দৰে জন্তু\
+(B) Ships and fish / নাও আৰু মাছ\
+(C) Warriors on horseback / ঘোঁৰাত উঠা যোদ্ধা\
+(D) Women carrying pots / কলহ লৈ যোৱা মহিলা\
+**Answer / উত্তৰ: (A) Animals such as an elephant, tiger, rhinoceros and buffalo / হাতী, বাঘ, গঁড় আৰু ম'হৰ দৰে জন্তু**\
+Explanation: Early scholars saw it as a "proto-Shiva", though this reading is debated. [X1]\
+ব্যাখ্যা: প্ৰাৰম্ভিক পণ্ডিতসকলে ইয়াক "আদি-শিৱ" বুলি ভাবিছিল, যদিও এই ব্যাখ্যা বিতৰ্কিত।\
+*B8-C01-0043 · Religion · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**44.** Which animal is NOT clearly depicted on Harappan seals?\
+কোনবিধ জন্তু হৰপ্পীয় মোহৰত স্পষ্টকৈ অংকিত নহয়?\
+(A) Bull / ষাঁড়\
+(B) Elephant / হাতী\
+(C) Rhinoceros / গঁড়\
+(D) Horse / ঘোঁৰা\
+**Answer / উত্তৰ: (D) Horse / ঘোঁৰা**\
+Explanation: The horse becomes prominent only in the later Vedic tradition. [X1]\
+ব্যাখ্যা: ঘোঁৰা কেৱল পিছৰ বৈদিক পৰম্পৰাতহে গুৰুত্বপূৰ্ণ হৈ পৰে।\
+*B8-C01-0044 · Seals · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**45.** The Harappans were among the earliest people to grow:\
+হৰপ্পাবাসীসকল কিহৰ প্ৰাচীনতম খেতিয়কসকলৰ অন্যতম আছিল?\
+(A) Cotton / কপাহ\
+(B) Tea / চাহ\
+(C) Coffee / কফি\
+(D) Potato / আলু\
+**Answer / উত্তৰ: (A) Cotton / কপাহ**\
+Explanation: Cotton cloth traces have been found at Mohenjodaro. [X1]\
+ব্যাখ্যা: মহেঞ্জোদাৰোত কপাহী কাপোৰৰ চিন পোৱা গৈছে।\
+*B8-C01-0045 · Agriculture · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, SSC*
+
+**46.** Alamgirpur, the easternmost Harappan site, is in present-day:\
+আটাইতকৈ পূবৰ হৰপ্পীয় স্থল আলমগীৰপুৰ বৰ্তমানৰ ক'ত?\
+(A) Bihar / বিহাৰ\
+(B) Gujarat / গুজৰাট\
+(C) Punjab / পঞ্জাব\
+(D) Uttar Pradesh / উত্তৰ প্ৰদেশ\
+**Answer / উত্তৰ: (D) Uttar Pradesh / উত্তৰ প্ৰদেশ**\
+Explanation: It lies near the Hindon river, a tributary of the Yamuna, in Meerut district. [X1]\
+ব্যাখ্যা: ই মীৰাট জিলাত যমুনাৰ উপনদী হিণ্ডনৰ ওচৰত অৱস্থিত।\
+*B8-C01-0046 · Sites · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**47.** Sutkagen Dor, the westernmost Harappan site, is in:\
+আটাইতকৈ পশ্চিমৰ হৰপ্পীয় স্থল চুটকাগেন ডোৰ ক'ত?\
+(A) Sindh / ছিন্ধ\
+(B) Afghanistan / আফগানিস্তান\
+(C) Baluchistan, near the Iran border / ইৰান সীমান্তৰ ওচৰত বেলুচিস্তান\
+(D) Kutch / কচ্ছ\
+**Answer / উত্তৰ: (C) Baluchistan, near the Iran border / ইৰান সীমান্তৰ ওচৰত বেলুচিস্তান**\
+Explanation: It lies near the Makran coast of present-day Pakistan. [X1]\
+ব্যাখ্যা: ই বৰ্তমান পাকিস্তানৰ মাকৰান উপকূলৰ ওচৰত।\
+*B8-C01-0047 · Sites · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**48.** Manda, the northernmost Harappan site, lies on the river:\
+আটাইতকৈ উত্তৰৰ হৰপ্পীয় স্থল মাণ্ডা কোন নদীৰ পাৰত?\
+(A) Sutlej, in Punjab / পঞ্জাবৰ শতদ্ৰু\
+(B) Ravi, in Punjab / পঞ্জাবৰ ইৰাৱতী\
+(C) Indus, in Ladakh / লাডাখৰ সিন্ধু\
+(D) Chenab, in Jammu / জম্মুৰ চেনাব\
+**Answer / উত্তৰ: (D) Chenab, in Jammu / জম্মুৰ চেনাব**\
+Explanation: It is in the foothills near Akhnoor. [X1]\
+ব্যাখ্যা: ই আখনুৰৰ ওচৰৰ পাহাৰৰ নামনিত অৱস্থিত।\
+*B8-C01-0048 · Sites · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**49.** Daimabad, a southern late-Harappan site known for bronze sculptures including a chariot, is in:\
+ৰথসহ ব্ৰঞ্জৰ মূৰ্তিৰ বাবে জনাজাত দক্ষিণৰ পলমৰ হৰপ্পীয় স্থল দাইমাবাদ ক'ত?\
+(A) Karnataka / কৰ্ণাটক\
+(B) Maharashtra / মহাৰাষ্ট্ৰ\
+(C) Gujarat / গুজৰাট\
+(D) Madhya Pradesh / মধ্যপ্ৰদেশ\
+**Answer / উত্তৰ: (B) Maharashtra / মহাৰাষ্ট্ৰ**\
+Explanation: It lies on the Pravara river in Ahmednagar district. [X1]\
+ব্যাখ্যা: ই আহমেদনগৰ জিলাৰ প্ৰৱৰা নদীৰ পাৰত।\
+*B8-C01-0049 · Sites · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**50.** Houses in the major Harappan cities were mostly built of:\
+প্ৰধান হৰপ্পীয় নগৰৰ ঘৰবোৰ বেছিভাগ কিহেৰে নিৰ্মিত আছিল?\
+(A) Baked (burnt) bricks / পোৰা ইটা\
+(B) Wood and bamboo / কাঠ আৰু বাঁহ\
+(C) Dressed stone only / কেৱল কটা শিল\
+(D) Iron sheets / লোৰ পাত\
+**Answer / উত্তৰ: (A) Baked (burnt) bricks / পোৰা ইটা**\
+Explanation: Standardised bricks were used across a vast area. [X1]\
+ব্যাখ্যা: এক বিশাল অঞ্চলত মানক ইটা ব্যৱহৃত হৈছিল।\
+*B8-C01-0050 · Architecture · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, SSC*
+
+**51.** Many terracotta female figurines found at Harappan sites are usually linked with the worship of:\
+হৰপ্পীয় স্থলত পোৱা বহু পোৰামাটিৰ নাৰী মূৰ্তি সাধাৰণতে কাৰ উপাসনাৰ সৈতে জড়িত বুলি ধৰা হয়?\
+(A) Agni / অগ্নি\
+(B) Indra / ইন্দ্ৰ\
+(C) A Mother Goddess / মাতৃদেৱী\
+(D) The Buddha / বুদ্ধ\
+**Answer / উত্তৰ: (C) A Mother Goddess / মাতৃদেৱী**\
+Explanation: Many wear heavy jewellery and elaborate headdresses. [X1]\
+ব্যাখ্যা: বহুতেই গধুৰ অলংকাৰ আৰু জটিল মূৰৰ সাজ পিন্ধিছে।\
+*B8-C01-0051 · Religion · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, SSC*
+
+**52.** Lower denominations of Harappan weights followed a:\
+হৰপ্পীয় ওজনৰ নিম্ন এককবোৰে কি পদ্ধতি অনুসৰণ কৰিছিল?\
+(A) Binary system (1, 2, 4, 8, 16, 32…) / দ্বিমিক পদ্ধতি (১, ২, ৪, ৮, ১৬, ৩২…)\
+(B) Sexagesimal system / ষষ্ঠিক পদ্ধতি\
+(C) Roman numeral system / ৰোমান সংখ্যা পদ্ধতি\
+(D) Random sizes / ইচ্ছামতে আকাৰ\
+**Answer / উত্তৰ: (A) Binary system (1, 2, 4, 8, 16, 32…) / দ্বিমিক পদ্ধতি (১, ২, ৪, ৮, ১৬, ৩২…)**\
+Explanation: Higher denominations followed the decimal system. [X1]\
+ব্যাখ্যা: উচ্চ এককবোৰে দশমিক পদ্ধতি অনুসৰণ কৰিছিল।\
+*B8-C01-0052 · Weights · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**53.** Banawali, a Harappan site, is in present-day:\
+হৰপ্পীয় স্থল বনৱালী বৰ্তমানৰ ক'ত?\
+(A) Rajasthan / ৰাজস্থান\
+(B) Gujarat / গুজৰাট\
+(C) Sindh / ছিন্ধ\
+(D) Haryana / হাৰিয়ানা\
+**Answer / উত্তৰ: (D) Haryana / হাৰিয়ানা**\
+Explanation: It is in Fatehabad district. [X1]\
+ব্যাখ্যা: ই ফতেহাবাদ জিলাত অৱস্থিত।\
+*B8-C01-0053 · Sites · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**54.** Kot Diji, which shows pre-Harappan and Harappan layers, is in:\
+প্ৰাক্-হৰপ্পীয় আৰু হৰপ্পীয় স্তৰ থকা কোট ডিজি ক'ত?\
+(A) Punjab, India / পঞ্জাব, ভাৰত\
+(B) Sindh, Pakistan / ছিন্ধ, পাকিস্তান\
+(C) Gujarat, India / গুজৰাট, ভাৰত\
+(D) Afghanistan / আফগানিস্তান\
+**Answer / উত্তৰ: (B) Sindh, Pakistan / ছিন্ধ, পাকিস্তান**\
+Explanation: It lies on the left bank of the Indus. [X1]\
+ব্যাখ্যা: ই সিন্ধুৰ বাওঁ পাৰত অৱস্থিত।\
+*B8-C01-0054 · Sites · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**55.** NCERT suggests the Harappans may have obtained gold from:\
+এন.চি.ই.আৰ.টি.ৰ মতে হৰপ্পাবাসীয়ে সম্ভৱতঃ ক'ৰ পৰা সোণ আনিছিল?\
+(A) Assam / অসম\
+(B) Sri Lanka / শ্ৰীলংকা\
+(C) South India (Karnataka) / দক্ষিণ ভাৰত (কৰ্ণাটক)\
+(D) Egypt / ইজিপ্ত\
+**Answer / উত্তৰ: (C) South India (Karnataka) / দক্ষিণ ভাৰত (কৰ্ণাটক)**\
+Explanation: Expeditions were sent to distant areas for raw materials. [X1]\
+ব্যাখ্যা: কেঁচামালৰ বাবে দূৰ অঞ্চললৈ অভিযান পঠোৱা হৈছিল।\
+*B8-C01-0055 · Trade · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
 ## 1.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -564,5 +732,6 @@ Explanation: NCERT: one section was smaller but higher (the Citadel), the other 
 | R6 | UNESCO World Heritage List, "Archaeological Ruins at Moenjodaro" (inscribed 1980) | Standard reference fact; site page check before print |
 | R7 | Dholavira layout and stone walls ([summary](https://iasscore.in/current-affairs/prelims/dholavira-the-40th-unescos-world-heritage-site-of-india)) | **Tier-3 source** — confirm against the UNESCO nomination dossier (affects Q39) |
 
-All 40 questions are **\[Practice\]**. Questions relying on R3–R7 stay at status Fact-checked (not Verified) until those checks are done.\
+| X1 | NCERT, *Themes in Indian History* Part I (Class 12), Theme 1; NCERT *Our Pasts* I (Class 6); Archaeological Survey of India | Checked December 2026 |
+All 55 questions are **\[Practice\]**. Questions relying on R3–R7 stay at status Fact-checked (not Verified) until those checks are done.\
 R3–R5ৰ ওপৰত নিৰ্ভৰশীল প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

@@ -23,8 +23,8 @@
 
 ## 7.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and the rule it tests follow each question. All 20 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সংশ্লিষ্ট নিয়ম দিয়া হৈছে। আটাইকেইটা (২০টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন। প্ৰশ্ন আৰু বিকল্প পৰীক্ষাৰ দৰে ইংৰাজীত ৰখা হৈছে।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and the rule it tests follow each question. All 35 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সংশ্লিষ্ট নিয়ম দিয়া হৈছে। আটাইকেইটা (৩৫টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন। প্ৰশ্ন আৰু বিকল্প পৰীক্ষাৰ দৰে ইংৰাজীত ৰখা হৈছে।
 
 ### A. Time and place / সময় আৰু স্থান
 
@@ -250,6 +250,174 @@ Explanation: Rule: 'Prevent someone from doing' something.\
 ব্যাখ্যা: নিয়ম: 'prevent someone from doing'।\
 *B11-C07-0020 · Fixed prepositions · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### C. More practice / অধিক অনুশীলন
+
+**21.** Choose the correct option to fill in the blank: **He is proud ___ his success.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) for\
+(B) with\
+(C) of\
+(D) on\
+**Answer / উত্তৰ: (C) of**\
+Explanation: Rule: 'Proud' takes 'of'.\
+ব্যাখ্যা: নিয়ম: 'Proud'ৰ পিছত 'of' বহে।\
+*B11-C07-0021 · Prepositions with adjectives · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**22.** Choose the correct option to fill in the blank: **She is fond ___ music.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) with\
+(B) for\
+(C) of\
+(D) in\
+**Answer / উত্তৰ: (C) of**\
+Explanation: Rule: 'Fond' takes 'of'.\
+ব্যাখ্যা: নিয়ম: 'Fond'ৰ পিছত 'of' বহে।\
+*B11-C07-0022 · Prepositions with adjectives · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**23.** Choose the correct option to fill in the blank: **He was accused ___ theft.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) of\
+(B) with\
+(C) for\
+(D) on\
+**Answer / উত্তৰ: (A) of**\
+Explanation: Rule: 'Accuse' takes 'of'; compare 'charge with'.\
+ব্যাখ্যা: নিয়ম: 'Accuse'ৰ পিছত 'of' বহে; তুলনা কৰক 'charge with'।\
+*B11-C07-0023 · Prepositions with verbs · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**24.** Choose the correct option to fill in the blank: **He was absorbed ___ his book.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) on\
+(B) in\
+(C) with\
+(D) at\
+**Answer / উত্তৰ: (B) in**\
+Explanation: Rule: 'Absorbed' (deeply interested) takes 'in'.\
+ব্যাখ্যা: নিয়ম: 'Absorbed' (গভীৰভাৱে মগ্ন)ৰ পিছত 'in' বহে।\
+*B11-C07-0024 · Prepositions with verbs · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** Choose the correct option to fill in the blank: **He sat ___ the shade of a tree.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) on\
+(B) at\
+(C) under of\
+(D) in\
+**Answer / উত্তৰ: (D) in**\
+Explanation: Rule: We say 'in the shade' and 'in the sun'.\
+ব্যাখ্যা: নিয়ম: 'in the shade', 'in the sun' বুলি কোৱা হয়।\
+*B11-C07-0025 · Prepositions of place · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**26.** Choose the correct option to fill in the blank: **We reached Jorhat ___ night.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) at\
+(B) in\
+(C) on\
+(D) by the\
+**Answer / উত্তৰ: (A) at**\
+Explanation: Rule: We say 'at night' but 'in the morning', 'in the afternoon' and 'in the evening'.\
+ব্যাখ্যা: নিয়ম: 'at night' কিন্তু 'in the morning', 'in the afternoon', 'in the evening' বুলি কোৱা হয়।\
+*B11-C07-0026 · Prepositions of time · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**27.** Choose the correct option to fill in the blank: **He has no objection ___ your proposal.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) for\
+(B) against\
+(C) on\
+(D) to\
+**Answer / উত্তৰ: (D) to**\
+Explanation: Rule: 'Objection' takes 'to'.\
+ব্যাখ্যা: নিয়ম: 'Objection'ৰ পিছত 'to' বহে।\
+*B11-C07-0027 · Prepositions with nouns · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** Choose the correct option to fill in the blank: **Write the answers ___ ink, not with a pencil.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) by\
+(B) with\
+(C) on\
+(D) in\
+**Answer / উত্তৰ: (D) in**\
+Explanation: Rule: We write 'in ink' (the medium) but 'with a pen' (the instrument).\
+ব্যাখ্যা: নিয়ম: মাধ্যম বুজাবলৈ 'in ink' কিন্তু সঁজুলি বুজাবলৈ 'with a pen' লিখা হয়।\
+*B11-C07-0028 · Prepositions · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** Choose the correct option to fill in the blank: **She has been absent ___ school since Monday.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) in\
+(B) from\
+(C) at\
+(D) of\
+**Answer / উত্তৰ: (B) from**\
+Explanation: Rule: 'Absent' takes 'from'.\
+ব্যাখ্যা: নিয়ম: 'Absent'ৰ পিছত 'from' বহে।\
+*B11-C07-0029 · Prepositions with adjectives · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**30.** Choose the correct option to fill in the blank: **The book is worthy ___ praise.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) for\
+(B) to\
+(C) of\
+(D) in\
+**Answer / উত্তৰ: (C) of**\
+Explanation: Rule: 'Worthy' takes 'of'.\
+ব্যাখ্যা: নিয়ম: 'Worthy'ৰ পিছত 'of' বহে।\
+*B11-C07-0030 · Prepositions with adjectives · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**31.** Choose the correct option to fill in the blank: **He walked ___ the road to reach the other side.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) across\
+(B) along\
+(C) through\
+(D) over to\
+**Answer / উত্তৰ: (A) across**\
+Explanation: Rule: 'Across' means from one side to the other.\
+ব্যাখ্যা: নিয়ম: 'Across' মানে এফালৰ পৰা আনফাললৈ।\
+*B11-C07-0031 · Prepositions of movement · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**32.** Choose the correct option to fill in the blank: **The murderer was sentenced ___ death.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) for\
+(B) to\
+(C) with\
+(D) at\
+**Answer / উত্তৰ: (B) to**\
+Explanation: Rule: 'Sentence' takes 'to' before the punishment.\
+ব্যাখ্যা: নিয়ম: শাস্তিৰ আগত 'sentence'ৰ পিছত 'to' বহে।\
+*B11-C07-0032 · Prepositions with verbs · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**33.** Choose the correct option to fill in the blank: **He is blind ___ one eye.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) in\
+(B) from\
+(C) by\
+(D) of\
+**Answer / উত্তৰ: (D) of**\
+Explanation: Rule: 'Blind of one eye' is the accepted expression.\
+ব্যাখ্যা: নিয়ম: 'Blind of one eye' প্ৰচলিত অভিব্যক্তি।\
+*B11-C07-0033 · Prepositions with adjectives · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**34.** Choose the correct option to fill in the blank: **Do not laugh ___ the poor.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) at\
+(B) on\
+(C) to\
+(D) with\
+**Answer / উত্তৰ: (A) at**\
+Explanation: Rule: 'Laugh at' means to mock someone.\
+ব্যাখ্যা: নিয়ম: 'Laugh at' মানে কাৰোবাক উপহাস কৰা।\
+*B11-C07-0034 · Prepositions with verbs · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**35.** Choose the correct option to fill in the blank: **He travelled to Silchar ___ bus.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) by\
+(B) in\
+(C) on\
+(D) with\
+**Answer / উত্তৰ: (A) by**\
+Explanation: Rule: 'By' is used for a means of transport without an article: by bus, by train, by air.\
+ব্যাখ্যা: নিয়ম: আৰ্টিকেল নথকা যাতায়াতৰ মাধ্যমৰ আগত 'by' বহে: by bus, by train, by air।\
+*B11-C07-0035 · Prepositions of means · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
 ## 7.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -258,5 +426,5 @@ Explanation: Rule: 'Prevent someone from doing' something.\
 | E2 | NCERT/SEBA English grammar textbooks (Classes VI–X) | **Book check pending** |
 | E3 | Cambridge / Oxford learner's dictionaries (meanings, spellings, usage) | **Check pending** |
 
-All 20 questions are **\[Practice\]** questions written for this book; none is a previous-year question. They stay at status Fact-checked (not Verified) until the checks above are done.\
-আটাইকেইটা (২০টা) প্ৰশ্ন এই কিতাপৰ বাবে লিখা **\[অনুশীলনী\]** প্ৰশ্ন; কোনোটোৱেই পূৰ্বৰ বছৰৰ প্ৰশ্ন নহয়। ওপৰৰ পৰীক্ষাসমূহ নোহোৱালৈকে এইবোৰ "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।
+All 35 questions are **\[Practice\]** questions written for this book; none is a previous-year question. They stay at status Fact-checked (not Verified) until the checks above are done.\
+আটাইকেইটা (৩৫টা) প্ৰশ্ন এই কিতাপৰ বাবে লিখা **\[অনুশীলনী\]** প্ৰশ্ন; কোনোটোৱেই পূৰ্বৰ বছৰৰ প্ৰশ্ন নহয়। ওপৰৰ পৰীক্ষাসমূহ নোহোৱালৈকে এইবোৰ "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

@@ -20,6 +20,7 @@ async function publicUser(user) {
   return {
     id: user._id,
     name: user.name,
+    code: user.code || '',
     email: user.email,
     phone: user.phone || '',
     role: user.role,

@@ -18,8 +18,8 @@
 
 ## 5.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 19 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১৯টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 34 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৩৪টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. National awards / ৰাষ্ট্ৰীয় বঁটা
 
@@ -238,6 +238,174 @@ Explanation: Ratan Tata was honoured in 2021 for his contribution to cancer care
 ব্যাখ্যা: অসমত কৰ্কট ৰোগৰ চিকিৎসাত অৱদানৰ বাবে ২০২১ত ৰতন টাটাক সন্মানিত কৰা হয়।\
 *B9-C05-0019 · Assam awards · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### E. More practice / অধিক অনুশীলন
+
+**20.** The highest of the three Padma awards is the:\
+তিনিটা পদ্ম বঁটাৰ ভিতৰত সৰ্বোচ্চ কোনটো?\
+(A) Padma Bhushan / পদ্মভূষণ\
+(B) Padma Vibhushan / পদ্মবিভূষণ\
+(C) Padma Shri / পদ্মশ্ৰী\
+(D) Padma Ratna / পদ্মৰত্ন\
+**Answer / উত্তৰ: (B) Padma Vibhushan / পদ্মবিভূষণ**\
+Explanation: The order is Padma Vibhushan, Padma Bhushan, then Padma Shri; there is no "Padma Ratna". [X1]\
+ব্যাখ্যা: ক্ৰম হ'ল পদ্মবিভূষণ, পদ্মভূষণ, তাৰ পিছত পদ্মশ্ৰী; "পদ্মৰত্ন" নামৰ বঁটা নাই।\
+*B9-C05-0020 · Civilian awards · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**21.** India's highest peacetime gallantry award is the:\
+ভাৰতৰ শান্তিকালীন সৰ্বোচ্চ সাহসিকতা বঁটা কোনটো?\
+(A) Param Vir Chakra / পৰমবীৰ চক্ৰ\
+(B) Kirti Chakra / কীৰ্তি চক্ৰ\
+(C) Vir Chakra / বীৰ চক্ৰ\
+(D) Ashoka Chakra / অশোক চক্ৰ\
+**Answer / উত্তৰ: (D) Ashoka Chakra / অশোক চক্ৰ**\
+Explanation: The Param Vir Chakra is the highest wartime award; Kirti Chakra is second in peacetime. [X1]\
+ব্যাখ্যা: পৰমবীৰ চক্ৰ যুদ্ধকালীন সৰ্বোচ্চ বঁটা; শান্তিকালত কীৰ্তি চক্ৰ দ্বিতীয়।\
+*B9-C05-0021 · Gallantry awards · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**22.** The first sportsperson to receive the Bharat Ratna (2014) was:\
+ভাৰতৰত্ন লাভ কৰা প্ৰথম খেলুৱৈ (২০১৪) কোন?\
+(A) Milkha Singh / মিলখা সিং\
+(B) Sachin Tendulkar / শচীন তেণ্ডুলকাৰ\
+(C) Sunil Gavaskar / সুনীল গাভাস্কাৰ\
+(D) Kapil Dev / কপিল দেৱ\
+**Answer / উত্তৰ: (B) Sachin Tendulkar / শচীন তেণ্ডুলকাৰ**\
+Explanation: The rules were changed in 2011 to allow any field of human endeavour, including sport. [X1]\
+ব্যাখ্যা: ২০১১ চনত নিয়ম সলনি কৰি খেলকে ধৰি মানৱ প্ৰচেষ্টাৰ যিকোনো ক্ষেত্ৰ সামৰি লোৱা হয়।\
+*B9-C05-0022 · Civilian awards · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**23.** Which South African leader received the Bharat Ratna in 1990?\
+১৯৯০ চনত কোনজন দক্ষিণ আফ্ৰিকাৰ নেতাই ভাৰতৰত্ন লাভ কৰিছিল?\
+(A) Nelson Mandela / নেলছন মেণ্ডেলা\
+(B) Desmond Tutu / ডেছমণ্ড টুটু\
+(C) Thabo Mbeki / থাবো এমবেকী\
+(D) F.W. de Klerk / এফ.ডব্লিউ. ডি ক্লাৰ্ক\
+**Answer / উত্তৰ: (A) Nelson Mandela / নেলছন মেণ্ডেলা**\
+Explanation: Mandela is one of only two non-Indians to get the award; the other is Khan Abdul Ghaffar Khan (1987). [X1]\
+ব্যাখ্যা: মেণ্ডেলা এই বঁটা পোৱা মাত্ৰ দুজন অভাৰতীয়ৰ এজন; আনজন খান আব্দুল গফ্ফাৰ খান (১৯৮৭)।\
+*B9-C05-0023 · Civilian awards · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**24.** The Arjuna Award is given for:\
+অৰ্জুন বঁটা কিহৰ বাবে দিয়া হয়?\
+(A) Outstanding performance by sportspersons / খেলুৱৈৰ উৎকৃষ্ট প্ৰদৰ্শন\
+(B) Bravery by soldiers / সৈনিকৰ সাহসিকতা\
+(C) Contribution to literature / সাহিত্যত অৱদান\
+(D) Excellence in science / বিজ্ঞানত উৎকৰ্ষ\
+**Answer / উত্তৰ: (A) Outstanding performance by sportspersons / খেলুৱৈৰ উৎকৃষ্ট প্ৰদৰ্শন**\
+Explanation: Instituted in 1961, it is one of India's national sports awards. [X1]\
+ব্যাখ্যা: ১৯৬১ চনত প্ৰৱৰ্তিত এই বঁটা ভাৰতৰ ৰাষ্ট্ৰীয় ক্ৰীড়া বঁটাসমূহৰ এটা।\
+*B9-C05-0024 · Sports awards · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**25.** The Shanti Swarup Bhatnagar Prize is awarded in the field of:\
+শান্তি স্বৰূপ ভাটনগৰ বঁটা কোন ক্ষেত্ৰত দিয়া হয়?\
+(A) Journalism / সাংবাদিকতা\
+(B) Classical music / শাস্ত্ৰীয় সংগীত\
+(C) Science and technology / বিজ্ঞান আৰু প্ৰযুক্তি\
+(D) Social work / সমাজসেৱা\
+**Answer / উত্তৰ: (C) Science and technology / বিজ্ঞান আৰু প্ৰযুক্তি**\
+Explanation: It is given by the CSIR and is named after its founder-director. [X1]\
+ব্যাখ্যা: ইয়াক চি.এছ.আই.আৰ.এ প্ৰদান কৰে আৰু ইয়াৰ প্ৰতিষ্ঠাপক সঞ্চালকৰ নামেৰে নামকৰণ কৰা হৈছে।\
+*B9-C05-0025 · National awards · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**26.** The Pulitzer Prize, awarded in the USA, is mainly for:\
+আমেৰিকাত দিয়া পুলিৎজাৰ বঁটা মূলতঃ কিহৰ বাবে?\
+(A) Journalism, literature and music / সাংবাদিকতা, সাহিত্য আৰু সংগীত\
+(B) Space research / মহাকাশ গৱেষণা\
+(C) Military service / সামৰিক সেৱা\
+(D) Environmental protection / পৰিৱেশ সুৰক্ষা\
+**Answer / উত্তৰ: (A) Journalism, literature and music / সাংবাদিকতা, সাহিত্য আৰু সংগীত**\
+Explanation: It is administered by Columbia University and was first given in 1917. [X1]\
+ব্যাখ্যা: কলম্বিয়া বিশ্ববিদ্যালয়ে ইয়াক পৰিচালনা কৰে আৰু ১৯১৭ চনত প্ৰথম প্ৰদান কৰা হয়।\
+*B9-C05-0026 · International awards · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**27.** The Grammy Awards are given for achievement in:\
+গ্ৰেমী বঁটা কোন ক্ষেত্ৰৰ কৃতিত্বৰ বাবে দিয়া হয়?\
+(A) Films / চলচ্চিত্ৰ\
+(B) Television / দূৰদৰ্শন\
+(C) Theatre / নাট্য\
+(D) Music / সংগীত\
+**Answer / উত্তৰ: (D) Music / সংগীত**\
+Explanation: Films get the Oscars, television the Emmys and theatre the Tonys. [X1]\
+ব্যাখ্যা: চলচ্চিত্ৰই অস্কাৰ, দূৰদৰ্শনে এমী আৰু নাট্যই টনি বঁটা পায়।\
+*B9-C05-0027 · International awards · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**28.** The Fields Medal, given every four years to mathematicians under 40, is awarded by the:\
+৪০ বছৰৰ তলৰ গণিতজ্ঞক প্ৰতি চাৰি বছৰত দিয়া ফিল্ডছ পদক কোনে প্ৰদান কৰে?\
+(A) Nobel Foundation / নোবেল ফাউণ্ডেচন\
+(B) UNESCO / ইউনেস্কো\
+(C) International Mathematical Union / আন্তঃৰাষ্ট্ৰীয় গণিত সংঘ\
+(D) Royal Society / ৰয়েল ছ'চাইটি\
+**Answer / উত্তৰ: (C) International Mathematical Union / আন্তঃৰাষ্ট্ৰীয় গণিত সংঘ**\
+Explanation: There is no Nobel Prize for mathematics; the Fields Medal is among its top honours. [X1]\
+ব্যাখ্যা: গণিতৰ বাবে নোবেল বঁটা নাই; ফিল্ডছ পদক ইয়াৰ শীৰ্ষ সন্মানসমূহৰ এটা।\
+*B9-C05-0028 · International awards · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**29.** The Saraswati Samman, a literary award, is given by the:\
+সাহিত্য বঁটা সৰস্বতী সন্মান কোনে প্ৰদান কৰে?\
+(A) Sahitya Akademi / সাহিত্য অকাদেমি\
+(B) Bharatiya Jnanpith / ভাৰতীয় জ্ঞানপীঠ\
+(C) Ministry of Culture / সংস্কৃতি মন্ত্ৰালয়\
+(D) K.K. Birla Foundation / কে.কে. বিড়লা ফাউণ্ডেচন\
+**Answer / উত্তৰ: (D) K.K. Birla Foundation / কে.কে. বিড়লা ফাউণ্ডেচন**\
+Explanation: Instituted in 1991, it honours an outstanding work in any of the Indian languages in the Eighth Schedule. [X1]\
+ব্যাখ্যা: ১৯৯১ চনত প্ৰৱৰ্তিত এই বঁটাই অষ্টম অনুসূচীৰ যিকোনো ভাৰতীয় ভাষাৰ এখন উৎকৃষ্ট গ্ৰন্থক সন্মান জনায়।\
+*B9-C05-0029 · Literary awards · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**30.** The Kalinga Prize of UNESCO is awarded for:\
+ইউনেস্কোৰ কলিংগ বঁটা কিহৰ বাবে দিয়া হয়?\
+(A) Popularisation of science / বিজ্ঞান জনপ্ৰিয়কৰণ\
+(B) World peace / বিশ্ব শান্তি\
+(C) Sports / খেল-ধেমালি\
+(D) Classical dance / শাস্ত্ৰীয় নৃত্য\
+**Answer / উত্তৰ: (A) Popularisation of science / বিজ্ঞান জনপ্ৰিয়কৰণ**\
+Explanation: It was set up in 1951 with a donation from Biju Patnaik of Odisha. [X1]\
+ব্যাখ্যা: ওড়িশাৰ বিজু পট্টনায়কৰ দানেৰে ১৯৫১ চনত ইয়াক স্থাপন কৰা হয়।\
+*B9-C05-0030 · International awards · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**31.** The Nobel Prize in Economic Sciences was first awarded in:\
+অৰ্থনীতিত নোবেল বঁটা প্ৰথমবাৰৰ বাবে কেতিয়া দিয়া হৈছিল?\
+(A) 1901 / ১৯০১\
+(B) 1945 / ১৯৪৫\
+(C) 1980 / ১৯৮০\
+(D) 1969 / ১৯৬৯\
+**Answer / উত্তৰ: (D) 1969 / ১৯৬৯**\
+Explanation: The other Nobel Prizes began in 1901; the economics prize was set up by Sweden's central bank. [X1]\
+ব্যাখ্যা: আন নোবেল বঁটাবোৰ ১৯০১ চনত আৰম্ভ হয়; অৰ্থনীতিৰ বঁটাটো চুইডেনৰ কেন্দ্ৰীয় বেংকে স্থাপন কৰে।\
+*B9-C05-0031 · Nobel Prize · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**32.** Amartya Sen won the Nobel Prize in 1998 in:\
+অমৰ্ত্য সেনে ১৯৯৮ চনত কোন বিষয়ত নোবেল বঁটা লাভ কৰিছিল?\
+(A) Literature / সাহিত্য\
+(B) Economic Sciences / অৰ্থনীতি\
+(C) Peace / শান্তি\
+(D) Physics / পদাৰ্থ বিজ্ঞান\
+**Answer / উত্তৰ: (B) Economic Sciences / অৰ্থনীতি**\
+Explanation: He was honoured for his work on welfare economics. [X1]\
+ব্যাখ্যা: কল্যাণমূলক অৰ্থনীতিৰ ওপৰত কৰা কামৰ বাবে তেওঁক সন্মানিত কৰা হয়।\
+*B9-C05-0032 · Nobel Prize · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**33.** The Gandhi Peace Prize, given by the Government of India, was instituted in:\
+ভাৰত চৰকাৰে প্ৰদান কৰা গান্ধী শান্তি বঁটা কেতিয়া প্ৰৱৰ্তন কৰা হৈছিল?\
+(A) 1948 / ১৯৪৮\
+(B) 1969 / ১৯৬৯\
+(C) 1995 / ১৯৯৫\
+(D) 2001 / ২০০১\
+**Answer / উত্তৰ: (C) 1995 / ১৯৯৫**\
+Explanation: It was started on the 125th birth anniversary of Mahatma Gandhi. [X1]\
+ব্যাখ্যা: মহাত্মা গান্ধীৰ ১২৫তম জন্মবাৰ্ষিকীত ইয়াক আৰম্ভ কৰা হয়।\
+*B9-C05-0033 · National awards · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**34.** The Dhyan Chand Award (now the Major Dhyan Chand Award for Lifetime Achievement) honours:\
+ধ্যানচাঁদ বঁটা (এতিয়া জীৱনজোৰা কৃতিত্বৰ বাবে মেজৰ ধ্যানচাঁদ বঁটা)য়ে কাক সন্মান জনায়?\
+(A) The best coach of the year / বছৰৰ শ্ৰেষ্ঠ প্ৰশিক্ষক\
+(B) The best university in sport / খেলত শ্ৰেষ্ঠ বিশ্ববিদ্যালয়\
+(C) Young scientists / যুৱ বিজ্ঞানী\
+(D) Lifetime contribution to sport / খেলত জীৱনজোৰা অৱদান\
+**Answer / উত্তৰ: (D) Lifetime contribution to sport / খেলত জীৱনজোৰা অৱদান**\
+Explanation: It recognises sportspersons for their contribution during and after their active careers. [X1]\
+ব্যাখ্যা: সক্ৰিয় জীৱনকালত আৰু তাৰ পিছতো কৰা অৱদানৰ বাবে ই খেলুৱৈক স্বীকৃতি দিয়ে।\
+*B9-C05-0034 · Sports awards · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
 ## 5.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -245,5 +413,6 @@ Explanation: Ratan Tata was honoured in 2021 for his contribution to cancer care
 | G1 | Ministry of Home Affairs (awards); Bharatiya Jnanpith; Sahitya Akademi; Ministry of Youth Affairs and Sports; Government of Assam notifications on state awards | Standard reference facts; page check before print |
 | G2 | NobelPrize.org laureate pages (2026 prizes, announced 5–12 Oct 2026); Padma Awards 2026 press note (25 Jan 2026); Bharatiya Jnanpith announcement of the 60th award (14 Mar 2026) | Checked online, 19 Nov 2026 |
 
-All 19 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | Ministry of Home Affairs (Padma and gallantry awards); Ministry of Youth Affairs & Sports (sports awards); Nobel Prize official site | Checked December 2026 |
+All 34 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

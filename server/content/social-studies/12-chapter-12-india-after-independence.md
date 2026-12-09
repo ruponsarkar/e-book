@@ -38,8 +38,8 @@
 
 ## 12.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 42 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৪২টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 57 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৫৭টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Partition and integration / বিভাজন আৰু সংযুক্তি
 
@@ -539,6 +539,174 @@ Explanation: The Green Revolution spread from the late 1960s, and Indira Gandhi 
 ব্যাখ্যা: ১৯৬০ৰ দশকৰ শেষৰ পৰা সেউজ বিপ্লৱ বিস্তাৰ লাভ কৰে, আৰু ১৯৭১ৰ নিৰ্বাচনত ইন্দিৰা গান্ধীয়ে "গৰিবী হটাও" শ্লোগান ব্যৱহাৰ কৰিছিল।\
 *B8-C12-0042 · Politics · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### G. More practice / অধিক অনুশীলন
+
+**43.** Junagadh joined India in 1948 after:\
+জুনাগড় ১৯৪৮ চনত কিহৰ পিছত ভাৰতত যোগ দিছিল?\
+(A) A war with Portugal / পৰ্তুগালৰ সৈতে যুদ্ধ\
+(B) A treaty with China / চীনৰ সৈতে সন্ধি\
+(C) A Supreme Court order / উচ্চতম ন্যায়ালয়ৰ আদেশ\
+(D) A plebiscite / এক গণভোট\
+**Answer / উত্তৰ: (D) A plebiscite / এক গণভোট**\
+Explanation: Its Nawab had tried to join Pakistan, but the mostly Hindu population voted for India. [X1]\
+ব্যাখ্যা: ইয়াৰ নবাবে পাকিস্তানত যোগ দিবলৈ চেষ্টা কৰিছিল, কিন্তু অধিকাংশ হিন্দু জনসংখ্যাই ভাৰতৰ পক্ষে ভোট দিয়ে।\
+*B8-C12-0043 · Integration · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**44.** The ruler of Jammu and Kashmir who acceded to India in October 1947 was:\
+১৯৪৭ চনৰ অক্টোবৰত ভাৰতত যোগ দিয়া জম্মু-কাশ্মীৰৰ শাসকজন কোন?\
+(A) Sheikh Abdullah / শ্বেখ আব্দুল্লা\
+(B) Karan Singh / কৰণ সিং\
+(C) Maharaja Hari Singh / মহাৰাজা হৰি সিং\
+(D) Gulab Singh / গুলাব সিং\
+**Answer / উত্তৰ: (C) Maharaja Hari Singh / মহাৰাজা হৰি সিং**\
+Explanation: He acceded after tribal raiders from Pakistan invaded. [X1]\
+ব্যাখ্যা: পাকিস্তানৰ পৰা জনজাতীয় আক্ৰমণকাৰী সোমোৱাৰ পিছত তেওঁ যোগদান কৰে।\
+*B8-C12-0044 · Integration · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**45.** India's First Five Year Plan began in:\
+ভাৰতৰ প্ৰথম পঞ্চবাৰ্ষিক পৰিকল্পনা কেতিয়া আৰম্ভ হৈছিল?\
+(A) 1951 / ১৯৫১\
+(B) 1947 / ১৯৪৭\
+(C) 1956 / ১৯৫৬\
+(D) 1961 / ১৯৬১\
+**Answer / উত্তৰ: (A) 1951 / ১৯৫১**\
+Explanation: It gave priority to agriculture and irrigation. [X1]\
+ব্যাখ্যা: ই কৃষি আৰু জলসিঞ্চনক অগ্ৰাধিকাৰ দিছিল।\
+*B8-C12-0045 · Planning · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**46.** The Bhakra Nangal dam, which Nehru called a "temple of modern India", is on the river:\
+নেহৰুৱে "আধুনিক ভাৰতৰ মন্দিৰ" বুলি কোৱা ভাকৰা নাংগাল বান্ধ কোন নদীত?\
+(A) Mahanadi / মহানদী\
+(B) Sutlej / শতদ্ৰু\
+(C) Beas / বিপাছা\
+(D) Narmada / নৰ্মদা\
+**Answer / উত্তৰ: (B) Sutlej / শতদ্ৰু**\
+Explanation: It lies on the Punjab–Himachal border. [X1]\
+ব্যাখ্যা: ই পঞ্জাব-হিমাচল সীমান্তত অৱস্থিত।\
+*B8-C12-0046 · Development · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**47.** The Bhoodan (land-gift) movement began in 1951 at Pochampalli, in present-day:\
+ভূদান (ভূমিদান) আন্দোলন ১৯৫১ চনত বৰ্তমানৰ কোন ৰাজ্যৰ পোচামপল্লীত আৰম্ভ হৈছিল?\
+(A) Bihar / বিহাৰ\
+(B) Gujarat / গুজৰাট\
+(C) Telangana / তেলেংগানা\
+(D) Kerala / কেৰেলা\
+**Answer / উত্তৰ: (C) Telangana / তেলেংগানা**\
+Explanation: Landowners were urged to give land voluntarily to the landless. [X1]\
+ব্যাখ্যা: ভূমিহীনক স্বেচ্ছাই মাটি দান কৰিবলৈ ভূস্বামীসকলক আহ্বান জনোৱা হৈছিল।\
+*B8-C12-0047 · Development · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**48.** The Green Revolution in India in the 1960s was based mainly on:\
+১৯৬০ৰ দশকৰ ভাৰতৰ সেউজ বিপ্লৱ মূলতঃ কিহৰ ওপৰত আধাৰিত আছিল?\
+(A) High-yielding varieties of seeds, fertilisers and irrigation / উচ্চ ফলনশীল বীজ, সাৰ আৰু জলসিঞ্চন\
+(B) Collective farms run by the state / ৰাজ্যই চলোৱা সমূহীয়া খেতি\
+(C) Shifting cultivation / স্থানান্তৰিত খেতি\
+(D) Organic farming only / কেৱল জৈৱিক খেতি\
+**Answer / উত্তৰ: (A) High-yielding varieties of seeds, fertilisers and irrigation / উচ্চ ফলনশীল বীজ, সাৰ আৰু জলসিঞ্চন**\
+Explanation: Wheat output in Punjab, Haryana and western Uttar Pradesh rose sharply. [X1]\
+ব্যাখ্যা: পঞ্জাব, হাৰিয়ানা আৰু পশ্চিম উত্তৰ প্ৰদেশত ঘেঁহুৰ উৎপাদন দ্ৰুতগতিত বৃদ্ধি পায়।\
+*B8-C12-0048 · Development · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**49.** Mizoram became a full state of India in:\
+মিজোৰাম কেতিয়া ভাৰতৰ পূৰ্ণ ৰাজ্য হৈছিল?\
+(A) 1972 / ১৯৭২\
+(B) 1987 / ১৯৮৭\
+(C) 1963 / ১৯৬৩\
+(D) 1975 / ১৯৭৫\
+**Answer / উত্তৰ: (B) 1987 / ১৯৮৭**\
+Explanation: The Mizo Accord of 1986 ended two decades of insurgency. [X1]\
+ব্যাখ্যা: ১৯৮৬ চনৰ মিজো চুক্তিয়ে দুটা দশকৰ বিদ্ৰোহৰ অন্ত পেলায়।\
+*B8-C12-0049 · North-East · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**50.** Operation Blue Star (June 1984) was an army action at the:\
+অপাৰেশ্যন ব্লু ষ্টাৰ (জুন ১৯৮৪) ক'ত হোৱা সেনা অভিযান আছিল?\
+(A) Red Fort, Delhi / দিল্লীৰ লালকিল্লা\
+(B) Siachen Glacier / ছিয়াচেন হিমবাহ\
+(C) Golden Temple, Amritsar / অমৃতসৰৰ স্বৰ্ণ মন্দিৰ\
+(D) Kargil / কাৰ্গিল\
+**Answer / উত্তৰ: (C) Golden Temple, Amritsar / অমৃতসৰৰ স্বৰ্ণ মন্দিৰ**\
+Explanation: Prime Minister Indira Gandhi was assassinated later that year, on 31 October. [X1]\
+ব্যাখ্যা: সেই বছৰতে ৩১ অক্টোবৰত প্ৰধানমন্ত্ৰী ইন্দিৰা গান্ধীক হত্যা কৰা হয়।\
+*B8-C12-0050 · Punjab · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**51.** The Shah Bano case (1985), which led to a major debate on personal law, concerned:\
+ব্যক্তিগত আইনৰ ওপৰত ডাঙৰ বিতৰ্কৰ সৃষ্টি কৰা শ্বাহ বানো গোচৰ (১৯৮৫) কিহৰ সৈতে জড়িত আছিল?\
+(A) Maintenance for a divorced Muslim woman / তালাকপ্ৰাপ্ত মুছলমান মহিলাৰ খোৰপোষ\
+(B) Land reform in Kerala / কেৰেলাৰ ভূমি সংস্কাৰ\
+(C) Reservation in jobs / চাকৰিত সংৰক্ষণ\
+(D) Freedom of the press / সংবাদ মাধ্যমৰ স্বাধীনতা\
+**Answer / উত্তৰ: (A) Maintenance for a divorced Muslim woman / তালাকপ্ৰাপ্ত মুছলমান মহিলাৰ খোৰপোষ**\
+Explanation: The Supreme Court upheld her claim under the Criminal Procedure Code; Parliament later passed a 1986 Act on the issue. [X1]\
+ব্যাখ্যা: উচ্চতম ন্যায়ালয়ে ফৌজদাৰী কাৰ্যবিধিৰ অধীনত তেওঁৰ দাবী সমৰ্থন কৰে; পিছত সংসদে এই বিষয়ত ১৯৮৬ চনত এখন আইন গৃহীত কৰে।\
+*B8-C12-0051 · Democracy · Hard · ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**52.** The Mandal Commission's recommendation of reservations for OBCs in central jobs was implemented in 1990 by PM:\
+কেন্দ্ৰীয় চাকৰিত অন্য পিছপৰা শ্ৰেণীৰ সংৰক্ষণৰ মণ্ডল আয়োগৰ পৰামৰ্শ ১৯৯০ চনত কোনজন প্ৰধানমন্ত্ৰীয়ে কাৰ্যকৰী কৰিছিল?\
+(A) Chandra Shekhar / চন্দ্ৰশেখৰ\
+(B) V.P. Singh / ভি.পি. সিং\
+(C) Rajiv Gandhi / ৰাজীৱ গান্ধী\
+(D) Atal Bihari Vajpayee / অটল বিহাৰী বাজপেয়ী\
+**Answer / উত্তৰ: (B) V.P. Singh / ভি.পি. সিং**\
+Explanation: It provided 27% reservation for OBCs. [X1]\
+ব্যাখ্যা: ই অন্য পিছপৰা শ্ৰেণীৰ বাবে ২৭% সংৰক্ষণ দিয়ে।\
+*B8-C12-0052 · Social justice · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**53.** India's first nuclear test at Pokhran in May 1974 was code-named:\
+১৯৭৪ চনৰ মে'ত পোখৰানত হোৱা ভাৰতৰ প্ৰথম পাৰমাণৱিক পৰীক্ষাৰ সংকেত নাম কি আছিল?\
+(A) Operation Vijay / অপাৰেশ্যন বিজয়\
+(B) Operation Meghdoot / অপাৰেশ্যন মেঘদূত\
+(C) Trishul / ত্ৰিশূল\
+(D) Smiling Buddha / স্মাইলিং বুদ্ধ\
+**Answer / উত্তৰ: (D) Smiling Buddha / স্মাইলিং বুদ্ধ**\
+Explanation: It was described as a "peaceful nuclear explosion". [X1]\
+ব্যাখ্যা: ইয়াক "শান্তিপূৰ্ণ পাৰমাণৱিক বিস্ফোৰণ" বুলি বৰ্ণনা কৰা হৈছিল।\
+*B8-C12-0053 · Defence · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**54.** Article 370, which gave special status to Jammu and Kashmir, was made inoperative in:\
+জম্মু-কাশ্মীৰক বিশেষ মৰ্যাদা দিয়া অনুচ্ছেদ ৩৭০ কেতিয়া অকাৰ্যকৰী কৰা হৈছিল?\
+(A) January 2015 / জানুৱাৰী ২০১৫\
+(B) November 2016 / নৱেম্বৰ ২০১৬\
+(C) March 2020 / মাৰ্চ ২০২০\
+(D) August 2019 / আগষ্ট ২০১৯\
+**Answer / উত্তৰ: (D) August 2019 / আগষ্ট ২০১৯**\
+Explanation: The state was reorganised into two Union Territories: Jammu & Kashmir and Ladakh. [X1]\
+ব্যাখ্যা: ৰাজ্যখনক দুটা কেন্দ্ৰীয় শাসিত অঞ্চলত পুনৰ্গঠন কৰা হয়: জম্মু-কাশ্মীৰ আৰু লাডাখ।\
+*B8-C12-0054 · Recent history · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**55.** The privy purses paid to former princely rulers were abolished in 1971 by the:\
+পূৰ্বৰ দেশীয় ৰাজ্যৰ শাসকসকলক দিয়া প্ৰিভি পাৰ্চ ১৯৭১ চনত কিহৰ দ্বাৰা উঠাই দিয়া হৈছিল?\
+(A) 42nd Constitutional Amendment / ৪২তম সংবিধান সংশোধনী\
+(B) 26th Constitutional Amendment / ২৬তম সংবিধান সংশোধনী\
+(C) 1st Constitutional Amendment / ১ম সংবিধান সংশোধনী\
+(D) 73rd Constitutional Amendment / ৭৩তম সংবিধান সংশোধনী\
+**Answer / উত্তৰ: (B) 26th Constitutional Amendment / ২৬তম সংবিধান সংশোধনী**\
+Explanation: It was passed during Indira Gandhi's government. [X1]\
+ব্যাখ্যা: ইন্দিৰা গান্ধীৰ চৰকাৰৰ সময়ত ইয়াক গৃহীত কৰা হয়।\
+*B8-C12-0055 · Democracy · Hard · ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**56.** The Bodoland Territorial Council was created in 2003 under the:\
+২০০৩ চনত বড়োলেণ্ড আঞ্চলিক পৰিষদ কিহৰ অধীনত গঠন কৰা হৈছিল?\
+(A) Fifth Schedule / পঞ্চম অনুসূচী\
+(B) Article 370 / অনুচ্ছেদ ৩৭০\
+(C) Sixth Schedule of the Constitution / সংবিধানৰ ষষ্ঠ অনুসূচী\
+(D) Panchayati Raj Act / পঞ্চায়তী ৰাজ আইন\
+**Answer / উত্তৰ: (C) Sixth Schedule of the Constitution / সংবিধানৰ ষষ্ঠ অনুসূচী**\
+Explanation: It followed an accord between the Centre, Assam and the Bodo Liberation Tigers. [X1]\
+ব্যাখ্যা: কেন্দ্ৰ, অসম চৰকাৰ আৰু বড়ো লিবাৰেচন টাইগাৰ্ছৰ মাজত হোৱা চুক্তিৰ পিছত ইয়াক গঠন কৰা হয়।\
+*B8-C12-0056 · Assam · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**57.** Assamese was made the official language of Assam by the Assam Official Language Act of:\
+অসম ৰাজ্যিক ভাষা আইনে কোন চনত অসমীয়াক অসমৰ ৰাজ্যিক ভাষা কৰিছিল?\
+(A) 1950 / ১৯৫০\
+(B) 1960 / ১৯৬০\
+(C) 1972 / ১৯৭২\
+(D) 1985 / ১৯৮৫\
+**Answer / উত্তৰ: (B) 1960 / ১৯৬০**\
+Explanation: Bengali was later given official status in the Barak Valley after the 1961 language movement there. [X1]\
+ব্যাখ্যা: ১৯৬১ চনৰ ভাষা আন্দোলনৰ পিছত বৰাক উপত্যকাত বাংলাক চৰকাৰী মৰ্যাদা দিয়া হয়।\
+*B8-C12-0057 · Assam · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
 ## 12.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -550,5 +718,6 @@ Explanation: The Green Revolution spread from the late 1960s, and Indira Gandhi 
 | I5 | Constitution of India (Articles 352, 356, 360); Constituent Assembly records | **Source check pending** |
 | I6 | NCERT, *Indian Economic Development* (Class XI), chapter "Liberalisation, Privatisation and Globalisation" | **Book check pending** |
 
-All 42 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | NCERT *Politics in India since Independence* (Class 12); Bipan Chandra et al., *India since Independence*; Government of India and Government of Assam records | Checked December 2026 |
+All 57 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

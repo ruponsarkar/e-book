@@ -1,185 +1,185 @@
 # Test Paper 3 / আৰ্হি প্ৰশ্নকাকত ৩
 
-**Coverage:** Chapters 7–9 (MS Word, MS Excel, MS PowerPoint) · **Time:** 30 minutes · **Total marks:** 25\
-**পাঠ্যক্ৰম:** অধ্যায় ৭–৯ (এমএছ ৱৰ্ড, এক্সেল, পাৱাৰপইণ্ট) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
+**Coverage:** Chapters 1–3 (fundamentals, history and generations, organisation and number systems) · **Time:** 30 minutes · **Total marks:** 25\
+**পাঠ্যক্ৰম:** অধ্যায় ১–৩ (মৌলিক ধাৰণা, ইতিহাস আৰু প্ৰজন্ম, গঠন আৰু সংখ্যা পদ্ধতি) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
 
 **Instructions:** Each question carries 1 mark. Choose the one correct option. For ADRE-style practice, deduct 0.25 mark for each wrong answer. The answer key is at the end.\
 **নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ মূল্য ১ নম্বৰ। এটা শুদ্ধ বিকল্প বাছি উলিওৱা। ADRE ধৰণৰ অনুশীলনৰ বাবে প্ৰতিটো ভুল উত্তৰৰ বাবে ০.২৫ নম্বৰ কাটি লওক। উত্তৰমালা শেষত দিয়া আছে।
 
-**1.** Text that appears at the top of every page is placed in the:\
-প্ৰতিটো পৃষ্ঠাৰ ওপৰত দেখা লিখনি ক'ত ৰখা হয়?\
-(A) Footer / ফুটাৰ\
-(B) Footnote / পাদটীকা\
-(C) Margin / মাৰ্জিন\
-(D) Header / হেডাৰ
+**1.** CPU stands for:\
+CPU-ৰ সম্পূৰ্ণ ৰূপ কি?\
+(A) Central Program Unit\
+(B) Computer Processing Unit\
+(C) Control Processing Unit\
+(D) Central Processing Unit
 
-**2.** A page that is wider than it is tall is in:\
-উচ্চতাতকৈ প্ৰস্থ বেছি হোৱা পৃষ্ঠাক কি অভিমুখ বোলে?\
-(A) Landscape orientation / লেণ্ডস্কেপ অভিমুখ\
-(B) Portrait orientation / পৰ্ট্ৰেইট অভিমুখ\
-(C) Margin view / মাৰ্জিন ভিউ\
-(D) Draft view / ড্ৰাফ্ট ভিউ
+**2.** Which part of the CPU performs arithmetic and logical operations?\
+চিপিইউৰ কোন অংশই গাণিতিক আৰু যুক্তিমূলক কাম কৰে?\
+(A) CU\
+(B) Register\
+(C) RAM\
+(D) ALU
 
-**3.** The meeting point of a row and a column in Excel is called a:\
-এক্সেলত ৰ' আৰু কলমৰ মিলন বিন্দুক কি বোলে?\
-(A) Cell / চেল\
-(B) Box / বাকচ\
-(C) Grid / গ্ৰিড\
-(D) Range / ৰেঞ্জ
+**3.** Which part of the CPU directs and coordinates the other parts of the computer?\
+চিপিইউৰ কোন অংশই কম্পিউটাৰৰ আন অংশবোৰক নিৰ্দেশ আৰু সমন্বয় কৰে?\
+(A) Control Unit / নিয়ন্ত্ৰণ একক (CU)\
+(B) ALU\
+(C) Cache\
+(D) Power supply / পাৱাৰ চাপ্লাই
 
-**4.** An Excel file is called a:\
-এক্সেলৰ ফাইলক কি বোলে?\
-(A) Document / ডকুমেণ্ট\
-(B) Presentation / প্ৰেজেণ্টেচন\
-(C) Workbook / ৱৰ্কবুক\
-(D) Database / ডাটাবেছ
+**4.** 1 gigabyte (GB) equals:\
+১ গিগাবাইট (GB) কিমানৰ সমান?\
+(A) 1000 KB / ১০০০ KB\
+(B) 1024 KB / ১০২৪ KB\
+(C) 1024 MB / ১০২৪ MB\
+(D) 100 MB / ১০০ MB
 
-**5.** Columns in an Excel worksheet are labelled with:\
-এক্সেল ৱৰ্কশ্বীটৰ কলমবোৰ কিহেৰে চিহ্নিত?\
-(A) Letters (A, B, C…) / আখৰ (A, B, C…)\
-(B) Numbers (1, 2, 3…) / সংখ্যা (১, ২, ৩…)\
-(C) Roman numerals / ৰোমান সংখ্যা\
-(D) Symbols / চিহ্ন
+**5.** 1 kilobyte (KB) equals:\
+১ কিলোবাইট (KB) কিমানৰ সমান?\
+(A) 1000 bits / ১০০০ বিট\
+(B) 1024 bytes / ১০২৪ বাইট\
+(C) 1024 bits / ১০২৪ বিট\
+(D) 100 bytes / ১০০ বাইট
 
-**6.** Which function adds the numbers in cells A1 to A10?\
-A1 ৰ পৰা A10 লৈ চেলৰ সংখ্যা কোন ফাংচনে যোগ কৰে?\
-(A) =ADD(A1:A10)\
-(B) =SUM(A1:A10)\
-(C) =TOTAL(A1:A10)\
-(D) =COUNT(A1:A10)
+**6.** Which is the largest unit among these?\
+তলৰ কোনটো আটাইতকৈ ডাঙৰ একক?\
+(A) Terabyte / টেৰাবাইট\
+(B) Gigabyte / গিগাবাইট\
+(C) Megabyte / মেগাবাইট\
+(D) Kilobyte / কিলোবাইট
 
-**7.** The result of =MAX(4, 9, 2, 7) is:\
-=MAX(4, 9, 2, 7)-ৰ ফলাফল কিমান?\
-(A) 2 / ২\
-(B) 9 / ৯\
-(C) 22 / ২২\
-(D) 4 / ৪
+**7.** The octal number system has base:\
+অষ্টক সংখ্যা পদ্ধতিৰ ভিত্তি কিমান?\
+(A) 8 / ৮\
+(B) 2 / ২\
+(C) 10 / ১০\
+(D) 16 / ১৬
 
-**8.** The file extension of a PowerPoint 2007 (or later) presentation is:\
-পাৱাৰপইণ্ট ২০০৭ (বা পৰৱৰ্তী) উপস্থাপনৰ ফাইল এক্সটেনচন কি?\
-(A) .docx\
-(B) .xlsx\
-(C) .pdf\
-(D) .pptx
+**8.** The hexadecimal number system has base:\
+ষোড়শিক সংখ্যা পদ্ধতিৰ ভিত্তি কিমান?\
+(A) 8 / ৮\
+(B) 16 / ১৬\
+(C) 12 / ১২\
+(D) 2 / ২
 
-**9.** Each page of a PowerPoint presentation is called a:\
-পাৱাৰপইণ্ট উপস্থাপনৰ প্ৰতিটো পৃষ্ঠাক কি বোলে?\
-(A) Sheet / শ্বীট\
-(B) Cell / চেল\
-(C) Slide / স্লাইড\
-(D) Frame / ফ্ৰেম
+**9.** The binary form of decimal 7 is:\
+দশমিক ৭ৰ দ্বিমিক ৰূপ কি?\
+(A) 101 / ১০১\
+(B) 110 / ১১০\
+(C) 1001 / ১০০১\
+(D) 111 / ১১১
 
-**10.** Which key starts a slide show from the first slide?\
-কোন কী-য়ে প্ৰথম স্লাইডৰ পৰা স্লাইড শ্ব' আৰম্ভ কৰে?\
-(A) F5\
-(B) F7\
-(C) F2\
-(D) F12
+**10.** The decimal value of binary 1111 is:\
+দ্বিমিক ১১১১ৰ দশমিক মান কিমান?\
+(A) 16 / ১৬\
+(B) 14 / ১৪\
+(C) 15 / ১৫\
+(D) 11 / ১১
 
-**11.** Which shortcut centres the selected text?\
-কোন শ্বৰ্টকাটে বাছনি কৰা লিখনি মাজত (centre) ৰাখে?\
-(A) Ctrl + E\
-(B) Ctrl + C\
-(C) Ctrl + J\
-(D) Ctrl + R
+**11.** In hexadecimal, the letter A stands for decimal:\
+ষোড়শিকত A আখৰে দশমিক কিমান বুজায়?\
+(A) 1 / ১\
+(B) 10 / ১০\
+(C) 11 / ১১\
+(D) 16 / ১৬
 
-**12.** Sending the same letter to many people using a list of names and addresses is done with:\
-নাম আৰু ঠিকনাৰ তালিকা ব্যৱহাৰ কৰি বহু লোকলৈ একেখন চিঠি পঠাবলৈ কি ব্যৱহাৰ কৰা হয়?\
-(A) Track Changes / ট্ৰেক চেঞ্জেছ\
-(B) Mail Merge / মেইল মাৰ্জ\
-(C) Thesaurus / থেছাৰাছ\
-(D) Word Art / ৱৰ্ড আৰ্ট
+**12.** One byte consists of:\
+এক বাইটত কিমান বিট থাকে?\
+(A) 8 bits / ৮ বিট\
+(B) 4 bits / ৪ বিট\
+(C) 16 bits / ১৬ বিট\
+(D) 2 bits / ২ বিট
 
-**13.** Ctrl + Enter in MS Word inserts a:\
-এমএছ ৱৰ্ডত Ctrl + Enter-এ কি সুমুৱায়?\
-(A) New line only / কেৱল নতুন শাৰী\
-(B) Table / টেবুল\
-(C) Picture / ছবি\
-(D) Page break / পৃষ্ঠা ব্ৰেক
+**13.** The encoding standard that can represent the scripts of almost all languages, including Assamese, is:\
+অসমীয়াকে ধৰি প্ৰায় সকলো ভাষাৰ লিপি প্ৰকাশ কৰিব পৰা এনক'ডিং মানদণ্ড কোনটো?\
+(A) ASCII / এছকি\
+(B) BCD / বি.চি.ডি.\
+(C) Unicode / ইউনিক'ড\
+(D) EBCDIC / ই.বি.চি.ডি.আই.চি.
 
-**14.** A large capital letter at the start of a paragraph that drops down several lines is a:\
-অনুচ্ছেদৰ আৰম্ভণিত কেইবাশাৰীলৈ নামি অহা ডাঙৰ আখৰক কি বোলে?\
-(A) Word Art / ৱৰ্ড আৰ্ট\
-(B) Watermark / ৱাটাৰমাৰ্ক\
-(C) Drop Cap / ড্ৰপ কেপ\
-(D) Bullet / বুলেট
+**14.** The fastest storage locations, found inside the CPU itself, are:\
+চিপিইউৰ ভিতৰত থকা আটাইতকৈ দ্ৰুত সঞ্চয় স্থান কোনবোৰ?\
+(A) RAM / ৰেম\
+(B) Hard disk / হাৰ্ড ডিস্ক\
+(C) Registers / ৰেজিষ্টাৰ\
+(D) Pen drive / পেন ড্ৰাইভ
 
-**15.** The tool that suggests words with similar meanings is the:\
-একে অৰ্থৰ শব্দৰ পৰামৰ্শ দিয়া সঁজুলি কোনটো?\
-(A) Spell check / বানান পৰীক্ষা\
-(B) Mail Merge / মেইল মাৰ্জ\
-(C) Thesaurus / থেছাৰাছ\
-(D) Format Painter / ফৰমেট পেইণ্টাৰ
+**15.** The decimal value of binary 1101 is:\
+বাইনেৰী 1101-ৰ দশমিক মান কিমান?\
+(A) 11 / ১১\
+(B) 13 / ১৩\
+(C) 14 / ১৪\
+(D) 9 / ৯
 
-**16.** Faint text or a picture behind the main text, such as "CONFIDENTIAL", is a:\
-মূল লিখনিৰ পিছফালে "CONFIDENTIAL"-ৰ দৰে অস্পষ্ট লিখনি বা ছবিক কি বোলে?\
-(A) Header / হেডাৰ\
-(B) Border / বৰ্ডাৰ\
-(C) Shading / শ্বেডিং\
-(D) Watermark / ৱাটাৰমাৰ্ক
+**16.** In the hexadecimal system, the letter F stands for:\
+হেক্সাডেচিমেল পদ্ধতিত F আখৰে কিমান বুজায়?\
+(A) 15 / ১৫\
+(B) 16 / ১৬\
+(C) 14 / ১৪\
+(D) 10 / ১০
 
-**17.** The error #DIV/0! appears when a formula:\
-কোনো ফৰ্মুলাত #DIV/0! ভুল কেতিয়া দেখা যায়?\
-(A) Has a misspelt function name / ফাংচনৰ নামৰ বানান ভুল হ'লে\
-(B) Divides by zero or an empty cell / শূন্য বা খালী চেলেৰে হৰণ কৰিলে\
-(C) Refers to a deleted cell / মচি পেলোৱা চেল উল্লেখ কৰিলে\
-(D) Is too long / ফৰ্মুলা বহু দীঘল হ'লে
+**17.** Octal 17 equals decimal:\
+অষ্টক ১৭ দশমিকত কিমান?\
+(A) 17 / ১৭\
+(B) 15 / ১৫\
+(C) 9 / ৯\
+(D) 23 / ২৩
 
-**18.** "####" in a cell usually means:\
-চেলত "####" দেখা গ'লে সাধাৰণতে কি বুজায়?\
-(A) The formula is wrong / ফৰ্মুলা ভুল\
-(B) The file is damaged / ফাইল নষ্ট হৈছে\
-(C) The cell is locked / চেল লক কৰা আছে\
-(D) The column is too narrow to show the number / সংখ্যাটো দেখুৱাবলৈ কলম বহু ঠেক
+**18.** Standard ASCII uses 7 bits and can represent how many characters?\
+মানক ASCIIয়ে ৭ বিট ব্যৱহাৰ কৰে আৰু কিমান আখৰ প্ৰকাশ কৰিব পাৰে?\
+(A) 256 / ২৫৬\
+(B) 64 / ৬৪\
+(C) 128 / ১২৮\
+(D) 1,024 / ১,০২৪
 
-**19.** Which shortcut adds a new slide?\
-কোন শ্বৰ্টকাটে নতুন স্লাইড যোগ কৰে?\
-(A) Ctrl + M\
-(B) Ctrl + N\
-(C) Ctrl + S\
-(D) Ctrl + D
+**19.** The set of wires that carries data, addresses and control signals between computer parts is called a:\
+কম্পিউটাৰৰ অংশবোৰৰ মাজত তথ্য, ঠিকনা আৰু নিয়ন্ত্ৰণ সংকেত কঢ়িওৱা তাঁৰৰ গোটক কি বোলা হয়?\
+(A) Port / প'ৰ্ট\
+(B) Cache / কেশ্ব\
+(C) Socket / চকেট\
+(D) Bus / বাছ
 
-**20.** The effect seen when moving from one slide to the next is a:\
-এখন স্লাইডৰ পৰা পৰৱৰ্তী স্লাইডলৈ যাওঁতে দেখা প্ৰভাৱক কি বোলে?\
-(A) Animation / এনিমেচন\
-(B) Theme / থীম\
-(C) Layout / লে'আউট\
-(D) Transition / ট্ৰেনজিচন
+**20.** The order of the machine (instruction) cycle is:\
+মেচিন (নিৰ্দেশনা) চক্ৰৰ ক্ৰম কি?\
+(A) Execute → Fetch → Decode / এক্সিকিউট → ফেচ → ডিক'ড\
+(B) Decode → Execute → Fetch / ডিক'ড → এক্সিকিউট → ফেচ\
+(C) Store → Print → Fetch / ষ্ট'ৰ → প্ৰিণ্ট → ফেচ\
+(D) Fetch → Decode → Execute / ফেচ → ডিক'ড → এক্সিকিউট
 
-**21.** Which view shows small pictures of all slides so they can be rearranged easily?\
-কোন ভিউত সকলো স্লাইডৰ সৰু ছবি দেখা যায় আৰু সহজে ক্ৰম সলনি কৰিব পাৰি?\
-(A) Normal view / নৰ্মেল ভিউ\
-(B) Reading view / ৰিডিং ভিউ\
-(C) Notes Page view / ন'টছ পেজ ভিউ\
-(D) Slide Sorter view / স্লাইড ছৰ্টাৰ ভিউ
+**21.** The 1's complement of binary 1010 is:\
+দ্বিমিক ১০১০ৰ ১'ছ কমপ্লিমেণ্ট কি?\
+(A) 0101 / ০১০১\
+(B) 1010 / ১০১০\
+(C) 1011 / ১০১১\
+(D) 0110 / ০১১০
 
-**22.** Speaker's notes for each slide are best seen and printed in:\
-প্ৰতিখন স্লাইডৰ বক্তাৰ টোকা ক'ত ভালকৈ দেখা আৰু ছপা কৰিব পাৰি?\
-(A) Slide Show view / স্লাইড শ্ব' ভিউ\
-(B) Notes Page view / ন'টছ পেজ ভিউ\
-(C) Slide Sorter view / স্লাইড ছৰ্টাৰ ভিউ\
-(D) Master view / মাষ্টাৰ ভিউ
+**22.** The binary product 11 × 10 equals:\
+দ্বিমিক গুণফল ১১ × ১০ কিমান?\
+(A) 101 / ১০১\
+(B) 110 / ১১০\
+(C) 111 / ১১১\
+(D) 1001 / ১০০১
 
-**23.** The tool that copies formatting from one piece of text to another is:\
-এটা লিখনিৰ ফৰমেটিং আন লিখনিলৈ কপি কৰা সঁজুলি কোনটো?\
-(A) Clipboard / ক্লিপব'ৰ্ড\
-(B) Format Painter / ফৰমেট পেইণ্টাৰ\
-(C) Styles / ষ্টাইল\
-(D) Zoom / জুম
+**23.** The binary sum 1 + 1 equals:\
+বাইনেৰীত ১ + ১ কিমান?\
+(A) 2\
+(B) 10\
+(C) 11\
+(D) 0
 
-**24.** Which shortcut enters today's date in a cell?\
-কোন শ্বৰ্টকাটে চেলত আজিৰ তাৰিখ সুমুৱায়?\
-(A) Ctrl + D\
-(B) Ctrl + ;\
-(C) Ctrl + T\
-(D) Shift + D
+**24.** The CPU register that holds the address of the next instruction is the:\
+পৰৱৰ্তী নিৰ্দেশনাৰ ঠিকনা ৰখা চি.পি.ইউ.ৰ ৰেজিষ্টাৰটো কোনটো?\
+(A) Program Counter / প্ৰ'গ্ৰাম কাউণ্টাৰ\
+(B) Accumulator / একুমুলেটৰ\
+(C) Instruction Register / ইনষ্ট্ৰাকচন ৰেজিষ্টাৰ\
+(D) Memory Buffer Register / মেমৰি বাফাৰ ৰেজিষ্টাৰ
 
-**25.** To change the design of all slides at once, edit the:\
-সকলো স্লাইডৰ ডিজাইন একেবাৰতে সলনি কৰিবলৈ কি সম্পাদনা কৰিব?\
-(A) Slide Sorter / স্লাইড ছৰ্টাৰ\
-(B) Notes Master only / কেৱল ন'টছ মাষ্টাৰ\
-(C) Slide Master / স্লাইড মাষ্টাৰ\
-(D) Outline / আউটলাইন
+**25.** In BCD (Binary Coded Decimal), each decimal digit is written using:\
+বি.চি.ডি.ত (দ্বিমিক সংকেতযুক্ত দশমিক) প্ৰতিটো দশমিক অংক কিহৰ সহায়ত লিখা হয়?\
+(A) 2 bits / ২ বিট\
+(B) 4 bits / ৪ বিট\
+(C) 8 bits / ৮ বিট\
+(D) 3 bits / ৩ বিট
 
 ---
 
@@ -187,19 +187,19 @@ A1 ৰ পৰা A10 লৈ চেলৰ সংখ্যা কোন ফাং�
 
 | Q | Answer / উত্তৰ | Question ID | Q | Answer / উত্তৰ | Question ID |
 | --- | --- | --- | --- | --- | --- |
-| 1 | D | B7-C07-0008 | 14 | C | B7-C07-0010 |
-| 2 | A | B7-C07-0014 | 15 | C | B7-C07-0011 |
-| 3 | A | B7-C08-0001 | 16 | D | B7-C07-0012 |
-| 4 | C | B7-C08-0002 | 17 | B | B7-C08-0008 |
-| 5 | A | B7-C08-0004 | 18 | D | B7-C08-0014 |
-| 6 | B | B7-C08-0005 | 19 | A | B7-C09-0005 |
-| 7 | B | B7-C08-0009 | 20 | D | B7-C09-0006 |
-| 8 | D | B7-C09-0001 | 21 | D | B7-C09-0007 |
-| 9 | C | B7-C09-0002 | 22 | B | B7-C09-0010 |
-| 10 | A | B7-C09-0003 | 23 | B | B7-C07-0013 |
-| 11 | A | B7-C07-0003 | 24 | B | B7-C08-0013 |
-| 12 | B | B7-C07-0007 | 25 | C | B7-C09-0008 |
-| 13 | D | B7-C07-0009 |  |  |  |
+| 1 | D | B7-C03-0001 | 14 | C | B7-C03-0004 |
+| 2 | D | B7-C03-0002 | 15 | B | B7-C03-0013 |
+| 3 | A | B7-C03-0003 | 16 | A | B7-C03-0014 |
+| 4 | C | B7-C03-0007 | 17 | B | B7-C03-0022 |
+| 5 | B | B7-C03-0009 | 18 | C | B7-C03-0024 |
+| 6 | A | B7-C03-0010 | 19 | D | B7-C03-0026 |
+| 7 | A | B7-C03-0017 | 20 | D | B7-C03-0028 |
+| 8 | B | B7-C03-0018 | 21 | A | B7-C03-0030 |
+| 9 | D | B7-C03-0019 | 22 | B | B7-C03-0031 |
+| 10 | C | B7-C03-0020 | 23 | B | B7-C03-0016 |
+| 11 | B | B7-C03-0021 | 24 | A | B7-C03-0027 |
+| 12 | A | B7-C03-0023 | 25 | B | B7-C03-0029 |
+| 13 | C | B7-C03-0025 |  |  |  |
 
 Every question in this paper is from the chapter question banks; its explanation is under the same ID there.\
 এই প্ৰশ্নকাকতৰ প্ৰতিটো প্ৰশ্ন অধ্যায়ৰ প্ৰশ্নৰ ভঁৰালৰ পৰা লোৱা হৈছে; ইয়াৰ ব্যাখ্যা তাত একে ID ৰ তলত পোৱা যাব।

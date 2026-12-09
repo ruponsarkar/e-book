@@ -45,37 +45,37 @@ Labels, exam tags and difficulty levels follow the same scheme as the other book
 | Ch | Chapter / অধ্যায় | Target Qs | Status |
 | --- | --- | --- | --- |
 |  | **Part A — Verbal Reasoning / মৌখিক যুক্তি** |  |  |
-| 1 | Analogy / সাদৃশ্য | 60 | Drafted (45) |
-| 2 | Classification (Odd One Out) / শ্ৰেণীবিভাজন (বেলেগটো বাছক) | 50 | Drafted (40) |
-| 3 | Number Series / সংখ্যা শৃংখলা | 60 | Drafted (40) |
-| 4 | Alphabet and Letter Series / বৰ্ণ শৃংখলা | 50 | Drafted (26) |
-| 5 | Coding–Decoding / সংকেত আৰু সংকেত-উদ্ধাৰ | 60 | Drafted (18) |
-| 6 | Blood Relations / তেজৰ সম্পৰ্ক | 50 | Drafted (17) |
-| 7 | Direction and Distance / দিশ আৰু দূৰত্ব | 50 | Drafted (16) |
-| 8 | Ranking and Order / স্থান আৰু ক্ৰম | 40 | Drafted (15) |
-| 9 | Mathematical Operations and Inequalities / গাণিতিক প্ৰক্ৰিয়া আৰু অসমতা | 50 | Drafted (18) |
-| 10 | Calendar and Clock / কেলেণ্ডাৰ আৰু ঘড়ী | 50 | Drafted (19) |
-| 11 | Venn Diagrams / ভেন চিত্ৰ | 40 | Drafted (14) |
+| 1 | Analogy / সাদৃশ্য | 60 | Drafted (60) |
+| 2 | Classification (Odd One Out) / শ্ৰেণীবিভাজন (বেলেগটো বাছক) | 50 | Drafted (55) |
+| 3 | Number Series / সংখ্যা শৃংখলা | 60 | Drafted (55) |
+| 4 | Alphabet and Letter Series / বৰ্ণ শৃংখলা | 50 | Drafted (41) |
+| 5 | Coding–Decoding / সংকেত আৰু সংকেত-উদ্ধাৰ | 60 | Drafted (33) |
+| 6 | Blood Relations / তেজৰ সম্পৰ্ক | 50 | Drafted (32) |
+| 7 | Direction and Distance / দিশ আৰু দূৰত্ব | 50 | Drafted (31) |
+| 8 | Ranking and Order / স্থান আৰু ক্ৰম | 40 | Drafted (30) |
+| 9 | Mathematical Operations and Inequalities / গাণিতিক প্ৰক্ৰিয়া আৰু অসমতা | 50 | Drafted (33) |
+| 10 | Calendar and Clock / কেলেণ্ডাৰ আৰু ঘড়ী | 50 | Drafted (34) |
+| 11 | Venn Diagrams / ভেন চিত্ৰ | 40 | Drafted (29) |
 |  | **Part B — Analytical and Logical Reasoning / বিশ্লেষণাত্মক আৰু তাৰ্কিক যুক্তি** |  |  |
-| 12 | Syllogism / ন্যায়বাক্য | 60 | Drafted (20) |
-| 13 | Statement and Conclusion / বিবৃতি আৰু সিদ্ধান্ত | 40 | Drafted (12) |
-| 14 | Statement and Assumption, Course of Action / বিবৃতি আৰু অনুমান, কাৰ্যপন্থা | 40 | Drafted (11) |
-| 15 | Cause and Effect, Assertion and Reason / কাৰণ আৰু প্ৰভাৱ, উক্তি আৰু কাৰণ | 40 | Drafted (16) |
-| 16 | Seating Arrangement / আসন ব্যৱস্থা | 50 | Drafted (24) |
-| 17 | Puzzles / সাঁথৰ | 50 | Drafted (18) |
-| 18 | Data Sufficiency / তথ্যৰ পৰ্যাপ্ততা | 30 | Drafted (12) |
-| 19 | Dice and Cubes / লুডুগুটি আৰু ঘনক | 40 | Drafted (17) |
+| 12 | Syllogism / ন্যায়বাক্য | 60 | Drafted (35) |
+| 13 | Statement and Conclusion / বিবৃতি আৰু সিদ্ধান্ত | 40 | Drafted (27) |
+| 14 | Statement and Assumption, Course of Action / বিবৃতি আৰু অনুমান, কাৰ্যপন্থা | 40 | Drafted (26) |
+| 15 | Cause and Effect, Assertion and Reason / কাৰণ আৰু প্ৰভাৱ, উক্তি আৰু কাৰণ | 40 | Drafted (31) |
+| 16 | Seating Arrangement / আসন ব্যৱস্থা | 50 | Drafted (39) |
+| 17 | Puzzles / সাঁথৰ | 50 | Drafted (33) |
+| 18 | Data Sufficiency / তথ্যৰ পৰ্যাপ্ততা | 30 | Drafted (27) |
+| 19 | Dice and Cubes / লুডুগুটি আৰু ঘনক | 40 | Drafted (32) |
 |  | **Part C — Non-Verbal Reasoning / অমৌখিক যুক্তি** |  |  |
-| 20 | Figure Series and Analogy / চিত্ৰ শৃংখলা আৰু সাদৃশ্য | 50 | Drafted (14) |
-| 21 | Mirror and Water Images / দাপোণ আৰু পানীৰ প্ৰতিবিম্ব | 40 | Drafted (15) |
-| 22 | Paper Folding and Cutting / কাগজ ভাঁজ আৰু কটা | 30 | Drafted (10) |
-| 23 | Embedded Figures and Figure Completion / লুকাই থকা চিত্ৰ আৰু চিত্ৰ সম্পূৰ্ণকৰণ | 30 | Drafted (10) |
-| 24 | Counting Figures / চিত্ৰ গণনা | 40 | Drafted (19) |
-|  | **Back matter:** 10 test papers (25 Qs each); full ADRE-pattern reasoning sections | — | Papers drafted; rest planned |
-|  | **Total** | **1,150** | **Drafted: 466** |
+| 20 | Figure Series and Analogy / চিত্ৰ শৃংখলা আৰু সাদৃশ্য | 50 | Drafted (29) |
+| 21 | Mirror and Water Images / দাপোণ আৰু পানীৰ প্ৰতিবিম্ব | 40 | Drafted (30) |
+| 22 | Paper Folding and Cutting / কাগজ ভাঁজ আৰু কটা | 30 | Drafted (25) |
+| 23 | Embedded Figures and Figure Completion / লুকাই থকা চিত্ৰ আৰু চিত্ৰ সম্পূৰ্ণকৰণ | 30 | Drafted (25) |
+| 24 | Counting Figures / চিত্ৰ গণনা | 40 | Drafted (34) |
+|  | **Back matter:** 33 test papers (25 Qs each); full ADRE-pattern reasoning sections | — | Papers drafted; rest planned |
+|  | **Total** | **1,150** | **Drafted: 826** |
 
-**Test Papers 1–5** (Chapters 1–3) and **Test Papers 6–10** (6–7: Part A, Verbal Reasoning, Ch 4–11; 8–9: Part B, Analytical and Logical Reasoning, Ch 12–19; 10: Part C, Non-Verbal Reasoning, Ch 20–24). Each has 25 questions with the answer key at the end, and no question repeats across papers — drafted.\
-**আৰ্হি প্ৰশ্নকাকত ১–৫** (অধ্যায় ১–৩) আৰু **আৰ্হি প্ৰশ্নকাকত ৬–১০** (৬–৭: খণ্ড ক, মৌখিক যুক্তি, অধ্যায় ৪–১১; ৮–৯: খণ্ড খ, বিশ্লেষণাত্মক আৰু তাৰ্কিক যুক্তি, অধ্যায় ১২–১৯; ১০: খণ্ড গ, অমৌখিক যুক্তি, অধ্যায় ২০–২৪)। প্ৰতিখনত ২৫টা প্ৰশ্ন আৰু শেষত উত্তৰমালা আছে; কোনো প্ৰশ্ন দুবাৰ নাই — প্ৰস্তুত।
+**Test Papers 1–6** (Chapters 1–3), **7–16** (Part A, Verbal Reasoning, Ch 4–11), **17–26** (Part B, Analytical and Logical Reasoning, Ch 12–19), **27–31** (Part C, Non-Verbal Reasoning, Ch 20–24) and **32–33** (full mixed practice, Ch 1–24). Each has 25 questions with the answer key at the end; no question repeats within a paper or across papers — drafted.\
+**আৰ্হি প্ৰশ্নকাকত ১–৬** (অধ্যায় ১–৩), **৭–১৬** (খণ্ড ক, মৌখিক যুক্তি, অধ্যায় ৪–১১), **১৭–২৬** (খণ্ড খ, বিশ্লেষণাত্মক আৰু তাৰ্কিক যুক্তি, অধ্যায় ১২–১৯), **২৭–৩১** (খণ্ড গ, অমৌখিক যুক্তি, অধ্যায় ২০–২৪) আৰু **৩২–৩৩** (সম্পূৰ্ণ মিশ্ৰিত অনুশীলন, অধ্যায় ১–২৪)। প্ৰতিখনত ২৫টা প্ৰশ্ন আৰু শেষত উত্তৰমালা আছে; কোনো প্ৰশ্ন এখন প্ৰশ্নকাকতত বা বেলেগ প্ৰশ্নকাকতত দুবাৰ নাই — প্ৰস্তুত।
 
 *Non-verbal chapters (20–24) use text symbols and described figures in this edition; picture-based items will be added for print.*\
 *অমৌখিক অধ্যায়বোৰত (২০–২৪) এই সংস্কৰণত পাঠ্য চিহ্ন আৰু বৰ্ণনা কৰা চিত্ৰ ব্যৱহাৰ কৰা হৈছে; ছপাৰ বাবে ছবিভিত্তিক প্ৰশ্ন যোগ কৰা হ'ব।*

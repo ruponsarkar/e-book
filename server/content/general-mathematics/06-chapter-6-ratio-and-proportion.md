@@ -21,8 +21,8 @@ A : B আৰু B : C একত্ৰিত কৰিবলৈ B পদ সম�
 
 ## 6.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 22 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (২২টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 37 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (৩৭টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** Divide ₹1,350 between A and B in the ratio 4 : 5. What is A's share?\
 ₹১,৩৫০ A আৰু Bৰ মাজত ৪ : ৫ অনুপাতত ভগোৱা হ'ল। Aৰ ভাগ কিমান?\
@@ -265,6 +265,174 @@ Solution: √(4 × 25) = √100 = 10.\
 Solution: √(8 × 18) = √144 = 12.\
 সমাধান: √(৮ × ১৮) = √১৪৪ = ১২।\
 *B12-C06-0022 · Proportion · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**23.** Divide ₹2,400 between A and B in the ratio 3 : 5. What is B's share?\
+₹২,৪০০ক A আৰু B-ৰ মাজত ৩ : ৫ অনুপাতত ভাগ কৰা। B-ৰ অংশ কিমান?\
+(A) ₹900 / ₹৯০০\
+(B) ₹1,200 / ₹১,২০০\
+(C) ₹1,500 / ₹১,৫০০\
+(D) ₹1,600 / ₹১,৬০০\
+**Answer / উত্তৰ: (C) ₹1,500 / ₹১,৫০০**\
+Solution: B's share = 5/8 × 2400 = ₹1,500.\
+সমাধান: B-ৰ অংশ = ৫/৮ × ২৪০০ = ₹১,৫০০।\
+*B12-C06-0023 · Division in a ratio · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**24.** If A : B = 3 : 4 and B : C = 6 : 7, then A : B : C is:\
+A : B = ৩ : ৪ আৰু B : C = ৬ : ৭ হ'লে A : B : C কিমান?\
+(A) 9 : 12 : 14 / ৯ : ১২ : ১৪\
+(B) 3 : 4 : 7 / ৩ : ৪ : ৭\
+(C) 9 : 12 : 16 / ৯ : ১২ : ১৬\
+(D) 3 : 6 : 7 / ৩ : ৬ : ৭\
+**Answer / উত্তৰ: (A) 9 : 12 : 14 / ৯ : ১২ : ১৪**\
+Solution: Make B equal: A : B = 9 : 12 and B : C = 12 : 14, so A : B : C = 9 : 12 : 14.\
+সমাধান: B সমান কৰি: A : B = ৯ : ১২ আৰু B : C = ১২ : ১৪, গতিকে A : B : C = ৯ : ১২ : ১৪।\
+*B12-C06-0024 · Combining ratios · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** Find the fourth proportional to 7, 21 and 15.\
+৭, ২১ আৰু ১৫ৰ চতুৰ্থ সমানুপাতী উলিওৱা।\
+(A) 35 / ৩৫\
+(B) 5 / ৫\
+(C) 63 / ৬৩\
+(D) 45 / ৪৫\
+**Answer / উত্তৰ: (D) 45 / ৪৫**\
+Solution: 7 : 21 = 15 : x, so x = 21 × 15 / 7 = 45.\
+সমাধান: ৭ : ২১ = ১৫ : x, গতিকে x = ২১ × ১৫ / ৭ = ৪৫।\
+*B12-C06-0025 · Proportion · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**26.** Find the mean proportional between 12 and 27.\
+১২ আৰু ২৭ৰ মধ্যসমানুপাতী উলিওৱা।\
+(A) 19.5 / ১৯.৫\
+(B) 15 / ১৫\
+(C) 18 / ১৮\
+(D) 24 / ২৪\
+**Answer / উত্তৰ: (C) 18 / ১৮**\
+Solution: Mean proportional = √(12 × 27) = √324 = 18.\
+সমাধান: মধ্যসমানুপাতী = √(১২ × ২৭) = √৩২৪ = ১৮।\
+*B12-C06-0026 · Proportion · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**27.** Find the third proportional to 9 and 12.\
+৯ আৰু ১২ৰ তৃতীয় সমানুপাতী উলিওৱা।\
+(A) 15 / ১৫\
+(B) 18 / ১৮\
+(C) 108 / ১০৮\
+(D) 16 / ১৬\
+**Answer / উত্তৰ: (D) 16 / ১৬**\
+Solution: 9 : 12 = 12 : x, so x = 144 / 9 = 16.\
+সমাধান: ৯ : ১২ = ১২ : x, গতিকে x = ১৪৪ / ৯ = ১৬।\
+*B12-C06-0027 · Proportion · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** What number must be subtracted from each of 15 and 23 so that the ratio becomes 3 : 5?\
+১৫ আৰু ২৩ দুয়োটাৰ পৰা কোন সংখ্যা বিয়োগ কৰিলে অনুপাত ৩ : ৫ হ'ব?\
+(A) 3 / ৩\
+(B) 2 / ২\
+(C) 4 / ৪\
+(D) 5 / ৫\
+**Answer / উত্তৰ: (A) 3 / ৩**\
+Solution: (15 − x)/(23 − x) = 3/5 gives 75 − 5x = 69 − 3x, so x = 3.\
+সমাধান: (১৫ − x)/(২৩ − x) = ৩/৫ ৰ পৰা ৭৫ − ৫x = ৬৯ − ৩x, গতিকে x = ৩।\
+*B12-C06-0028 · Ratio problems · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** What is the triplicate ratio of 2 : 3?\
+২ : ৩ৰ ত্ৰিঘাত অনুপাত কি?\
+(A) 4 : 9 / ৪ : ৯\
+(B) 8 : 27 / ৮ : ২৭\
+(C) 6 : 9 / ৬ : ৯\
+(D) √2 : √3 / √২ : √৩\
+**Answer / উত্তৰ: (B) 8 : 27 / ৮ : ২৭**\
+Solution: Triplicate ratio = cubes of the terms: 2³ : 3³ = 8 : 27.\
+সমাধান: ত্ৰিঘাত অনুপাত = পদবোৰৰ ঘন: ২³ : ৩³ = ৮ : ২৭।\
+*B12-C06-0029 · Kinds of ratio · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**30.** If a : b = 5 : 3, find (2a − b) : (a + b).\
+a : b = ৫ : ৩ হ'লে (২a − b) : (a + b) উলিওৱা।\
+(A) 7 : 8 / ৭ : ৮\
+(B) 7 : 5 / ৭ : ৫\
+(C) 1 : 1 / ১ : ১\
+(D) 13 : 8 / ১৩ : ৮\
+**Answer / উত্তৰ: (A) 7 : 8 / ৭ : ৮**\
+Solution: Put a = 5, b = 3: (10 − 3) : (5 + 3) = 7 : 8.\
+সমাধান: a = ৫, b = ৩ বহুৱাই: (১০ − ৩) : (৫ + ৩) = ৭ : ৮।\
+*B12-C06-0030 · Ratio problems · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**31.** A 60-litre mixture has milk and water in the ratio 7 : 3. How much water must be added to make the ratio 3 : 2?\
+৬০ লিটাৰৰ এটা মিশ্ৰণত গাখীৰ আৰু পানীৰ অনুপাত ৭ : ৩। অনুপাত ৩ : ২ কৰিবলৈ কিমান লিটাৰ পানী মিহলাব লাগিব?\
+(A) 8 litres / ৮ litres\
+(B) 12 litres / ১২ litres\
+(C) 15 litres / ১৫ litres\
+(D) 10 litres / ১০ litres\
+**Answer / উত্তৰ: (D) 10 litres / ১০ litres**\
+Solution: Milk 42 L, water 18 L. 42/(18 + x) = 3/2 gives 84 = 54 + 3x, so x = 10.\
+সমাধান: গাখীৰ ৪২ লি., পানী ১৮ লি.। ৪২/(১৮ + x) = ৩/২ ৰ পৰা ৮৪ = ৫৪ + ৩x, গতিকে x = ১০।\
+*B12-C06-0031 · Mixtures · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**32.** The salaries of A and B are in the ratio 2 : 3. If each gets a rise of ₹4,000, the ratio becomes 3 : 4. What is B's present salary?\
+A আৰু B-ৰ দৰমহাৰ অনুপাত ২ : ৩। দুয়োৰে ₹৪,০০০ বৃদ্ধি হ'লে অনুপাত ৩ : ৪ হয়। B-ৰ বৰ্তমান দৰমহা কিমান?\
+(A) ₹8,000 / ₹৮,০০০\
+(B) ₹16,000 / ₹১৬,০০০\
+(C) ₹12,000 / ₹১২,০০০\
+(D) ₹10,000 / ₹১০,০০০\
+**Answer / উত্তৰ: (C) ₹12,000 / ₹১২,০০০**\
+Solution: (2k + 4000)/(3k + 4000) = 3/4 gives 8k + 16000 = 9k + 12000, so k = 4000 and B = 3k = ₹12,000.\
+সমাধান: (২k + ৪০০০)/(৩k + ৪০০০) = ৩/৪ ৰ পৰা ৮k + ১৬০০০ = ৯k + ১২০০০, গতিকে k = ৪০০০ আৰু B = ৩k = ₹১২,০০০।\
+*B12-C06-0032 · Ratio problems · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**33.** A box has ₹5, ₹2 and ₹1 coins in the ratio 2 : 3 : 5 by number, worth ₹210 in all. How many ₹2 coins are there?\
+এটা বাকচত ₹৫, ₹২ আৰু ₹১ৰ মুদ্ৰা সংখ্যাত ২ : ৩ : ৫ অনুপাতত আছে আৰু মুঠ মূল্য ₹২১০। ₹২ৰ মুদ্ৰা কেইটা আছে?\
+(A) 20 / ২০\
+(B) 30 / ৩০\
+(C) 50 / ৫০\
+(D) 60 / ৬০\
+**Answer / উত্তৰ: (B) 30 / ৩০**\
+Solution: Value per set = 2×5 + 3×2 + 5×1 = 21; 210/21 = 10 sets, so ₹2 coins = 3 × 10 = 30.\
+সমাধান: প্ৰতি গোটৰ মূল্য = ২×৫ + ৩×২ + ৫×১ = ২১; ২১০/২১ = ১০ গোট, গতিকে ₹২ৰ মুদ্ৰা = ৩ × ১০ = ৩০।\
+*B12-C06-0033 · Coins · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**34.** ₹2,700 is divided among A, B and C in the ratio 1/3 : 1/4 : 1/6. What is B's share?\
+₹২,৭০০ক A, B আৰু C-ৰ মাজত ১/৩ : ১/৪ : ১/৬ অনুপাতত ভাগ কৰা হ'ল। B-ৰ অংশ কিমান?\
+(A) ₹1,200 / ₹১,২০০\
+(B) ₹900 / ₹৯০০\
+(C) ₹600 / ₹৬০০\
+(D) ₹675 / ₹৬৭৫\
+**Answer / উত্তৰ: (B) ₹900 / ₹৯০০**\
+Solution: Multiply by 12: the ratio is 4 : 3 : 2. B's share = 3/9 × 2700 = ₹900.\
+সমাধান: ১২ৰে পূৰণ কৰিলে অনুপাত ৪ : ৩ : ২। B-ৰ অংশ = ৩/৯ × ২৭০০ = ₹৯০০।\
+*B12-C06-0034 · Division in a ratio · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**35.** If 8 kg of rice costs ₹360, what will 15 kg cost?\
+৮ কি.গ্ৰা. চাউলৰ দাম ₹৩৬০ হ'লে ১৫ কি.গ্ৰা.ৰ দাম কিমান হ'ব?\
+(A) ₹600 / ₹৬০০\
+(B) ₹720 / ₹৭২০\
+(C) ₹675 / ₹৬৭৫\
+(D) ₹640 / ₹৬৪০\
+**Answer / উত্তৰ: (C) ₹675 / ₹৬৭৫**\
+Solution: Cost per kg = 360/8 = ₹45; 15 × 45 = ₹675.\
+সমাধান: প্ৰতি কি.গ্ৰা.ৰ দাম = ৩৬০/৮ = ₹৪৫; ১৫ × ৪৫ = ₹৬৭৫।\
+*B12-C06-0035 · Direct proportion · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**36.** What is the compounded ratio of 2 : 3 and 9 : 4?\
+২ : ৩ আৰু ৯ : ৪ৰ মিশ্ৰ অনুপাত কি?\
+(A) 3 : 2 / ৩ : ২\
+(B) 11 : 7 / ১১ : ৭\
+(C) 2 : 3 / ২ : ৩\
+(D) 9 : 8 / ৯ : ৮\
+**Answer / উত্তৰ: (A) 3 : 2 / ৩ : ২**\
+Solution: Multiply the terms: (2 × 9) : (3 × 4) = 18 : 12 = 3 : 2.\
+সমাধান: পদবোৰ পূৰণ কৰি: (২ × ৯) : (৩ × ৪) = ১৮ : ১২ = ৩ : ২।\
+*B12-C06-0036 · Kinds of ratio · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**37.** Two numbers are in the ratio 4 : 7. If 6 is added to each, the ratio becomes 2 : 3. What is the larger number?\
+দুটা সংখ্যাৰ অনুপাত ৪ : ৭। প্ৰত্যেকৰ লগত ৬ যোগ কৰিলে অনুপাত ২ : ৩ হয়। ডাঙৰ সংখ্যাটো কি?\
+(A) 14 / ১৪\
+(B) 28 / ২৮\
+(C) 35 / ৩৫\
+(D) 21 / ২১\
+**Answer / উত্তৰ: (D) 21 / ২১**\
+Solution: (4k + 6)/(7k + 6) = 2/3 gives 12k + 18 = 14k + 12, so k = 3; the numbers are 12 and 21.\
+সমাধান: (৪k + ৬)/(৭k + ৬) = ২/৩ ৰ পৰা ১২k + ১৮ = ১৪k + ১২, গতিকে k = ৩; সংখ্যা দুটা ১২ আৰু ২১।\
+*B12-C06-0037 · Ratio problems · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
 ## 6.3 References and verification status / উৎস আৰু সত্যাপন
 

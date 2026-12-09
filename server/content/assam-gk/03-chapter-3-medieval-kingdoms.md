@@ -21,8 +21,8 @@ After Kamarupa broke up (12th century), several powers ruled different parts of 
 
 ## 3.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 13 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১৩টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 28 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২৮টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Chutiyas and Kacharis / চুতীয়া আৰু কছাৰী
 
@@ -171,11 +171,180 @@ Explanation: The inscription says the Turks who came were destroyed. [A1]\
 ব্যাখ্যা: শিলালিপিত কোৱা হৈছে যে অহা তুৰ্কীসকল ধ্বংস হৈছিল।\
 *B1-C03-0013 · Invasions · Hard · ADRE-III, APSI*
 
+<!-- supplement-2026-12 -->
+### C. C. More practice / অধিক অনুশীলন
+
+**14.** The Koch kingdom was founded by Biswa Singha in about:\
+বিশ্বসিংহই কোচ ৰাজ্য প্ৰায় কেতিয়া প্ৰতিষ্ঠা কৰে?\
+(A) 1228 / ১২২৮\
+(B) 1515 / ১৫১৫\
+(C) 1498 / ১৪৯৮\
+(D) 1581 / ১৫৮১\
+**Answer / উত্তৰ: (B) 1515 / ১৫১৫**\
+Explanation: Biswa Singha rose after the fall of the Khen kings of Kamata and founded the Koch kingdom around 1515. [X1]\
+ব্যাখ্যা: কমতাৰ খেন ৰজাসকলৰ পতনৰ পিছত বিশ্বসিংহই প্ৰায় ১৫১৫ চনত কোচ ৰাজ্য প্ৰতিষ্ঠা কৰে।\
+*B1-C03-0014 · Koch kingdom · Moderate · ADRE-III, APC, APSI*
+
+**15.** Biswa Singha's original name was:\
+বিশ্বসিংহৰ আচল নাম কি আছিল?\
+(A) Bisu / বিশু\
+(B) Malladeva / মল্লদেৱ\
+(C) Chandan / চন্দন\
+(D) Raghu / ৰঘু\
+**Answer / উত্তৰ: (A) Bisu / বিশু**\
+Explanation: Bisu, son of Haria Mandal, took the name Biswa Singha when he became king. [X1]\
+ব্যাখ্যা: হাৰিয়া মণ্ডলৰ পুত্ৰ বিশুৱে ৰজা হোৱাৰ পিছত বিশ্বসিংহ নাম লয়।\
+*B1-C03-0015 · Koch kingdom · Hard · ADRE-III, APSI*
+
+**16.** The Koch king Naranarayan was originally named:\
+কোচ ৰজা নৰনাৰায়ণৰ আচল নাম কি আছিল?\
+(A) Shukladhwaj / শুক্লধ্বজ\
+(B) Bisu / বিশু\
+(C) Raghudev / ৰঘুদেৱ\
+(D) Malladeva / মল্লদেৱ\
+**Answer / উত্তৰ: (D) Malladeva / মল্লদেৱ**\
+Explanation: Malladeva ruled as Naranarayan; his brother Shukladhwaj was the general Chilarai. [X1]\
+ব্যাখ্যা: মল্লদেৱে নৰনাৰায়ণ নামেৰে শাসন কৰে; তেওঁৰ ভাতৃ শুক্লধ্বজেই সেনাপতি চিলাৰায়।\
+*B1-C03-0016 · Koch kingdom · Moderate · ADRE-III, APC, APSI*
+
+**17.** The silver coins issued by the Koch kings are known as:\
+কোচ ৰজাসকলে উলিওৱা ৰূপৰ মুদ্ৰাক কি বোলা হয়?\
+(A) Tankas / টংকা\
+(B) Narayani coins / নাৰায়ণী মুদ্ৰা\
+(C) Mohurs / মোহৰ\
+(D) Kauris / কড়ি\
+**Answer / উত্তৰ: (B) Narayani coins / নাৰায়ণী মুদ্ৰা**\
+Explanation: The coins carried the names of kings ending in "Narayan", hence "Narayani". [X1]\
+ব্যাখ্যা: মুদ্ৰাবোৰত "নাৰায়ণ"ৰে শেষ হোৱা ৰজাৰ নাম আছিল; সেয়েহে "নাৰায়ণী" মুদ্ৰা।\
+*B1-C03-0017 · Koch kingdom · Moderate · ADRE-III, APC, APSI*
+
+**18.** During whose reign did Chilarai's Koch army occupy the Ahom capital Garhgaon (1562–63)?\
+কোনজন আহোম ৰজাৰ দিনত চিলাৰায়ৰ কোচ সৈন্যই আহোম ৰাজধানী গড়গাঁও দখল কৰিছিল (১৫৬২–৬৩)?\
+(A) Suhungmung (Dihingia Raja) / চুহুংমুং (দিহিঙীয়া ৰজা)\
+(B) Pratap Singha / প্ৰতাপ সিংহ\
+(C) Sukhampha (Khora Raja) / চুখামফা (খোৰা ৰজা)\
+(D) Jayadhwaj Singha / জয়ধ্বজ সিংহ\
+**Answer / উত্তৰ: (C) Sukhampha (Khora Raja) / চুখামফা (খোৰা ৰজা)**\
+Explanation: Sukhampha withdrew to the hills and later made peace with the Koches. [X1]\
+ব্যাখ্যা: চুখামফাই পাহাৰলৈ আঁতৰি যায় আৰু পিছত কোচৰ সৈতে সন্ধি কৰে।\
+*B1-C03-0018 · Koch kingdom · Hard · ADRE-III, APSI*
+
+**19.** Chilarai, the Koch general, died in 1571 of:\
+কোচ সেনাপতি চিলাৰায়ৰ ১৫৭১ চনত কিহৰ ফলত মৃত্যু হয়?\
+(A) A battle wound / যুদ্ধৰ আঘাত\
+(B) Drowning / পানীত ডুবি\
+(C) A snake bite / সাপৰ কামোৰ\
+(D) Smallpox / বসন্ত ৰোগ\
+**Answer / উত্তৰ: (D) Smallpox / বসন্ত ৰোগ**\
+Explanation: He died of smallpox on the bank of the Ganga during a campaign. [X1]\
+ব্যাখ্যা: অভিযানৰ সময়ত গংগাৰ পাৰত বসন্ত ৰোগত তেওঁৰ মৃত্যু হয়।\
+*B1-C03-0019 · Koch kingdom · Moderate · ADRE-III, APC, APSI*
+
+**20.** The Koch kingdom was divided into Koch Behar and Koch Hajo in:\
+কোচ ৰাজ্য কোচবিহাৰ আৰু কোচ হাজোত কেতিয়া বিভক্ত হয়?\
+(A) 1515 / ১৫১৫\
+(B) 1581 / ১৫৮১\
+(C) 1613 / ১৬১৩\
+(D) 1639 / ১৬৩৯\
+**Answer / উত্তৰ: (B) 1581 / ১৫৮১**\
+Explanation: Naranarayan kept the west (Koch Behar) and his nephew Raghudev, son of Chilarai, got the east (Koch Hajo). [X1]\
+ব্যাখ্যা: নৰনাৰায়ণে পশ্চিম অংশ (কোচবিহাৰ) ৰাখে আৰু চিলাৰায়ৰ পুত্ৰ ভতিজা ৰঘুদেৱে পূব অংশ (কোচ হাজো) পায়।\
+*B1-C03-0020 · Koch kingdom · Moderate · ADRE-III, APC, APSI*
+
+**21.** The Hayagriva Madhava temple at Hajo was rebuilt in 1583 by:\
+হাজোৰ হয়গ্ৰীৱ মাধৱ মন্দিৰ ১৫৮৩ চনত কোনে পুনৰ নিৰ্মাণ কৰে?\
+(A) Raghudev Narayan / ৰঘুদেৱ নাৰায়ণ\
+(B) Naranarayan / নৰনাৰায়ণ\
+(C) Rudra Singha / ৰুদ্ৰ সিংহ\
+(D) Parikshit Narayan / পৰীক্ষিত নাৰায়ণ\
+**Answer / উত্তৰ: (A) Raghudev Narayan / ৰঘুদেৱ নাৰায়ণ**\
+Explanation: Raghudev, ruler of Koch Hajo, rebuilt it; the temple is sacred to Hindus and Buddhists. [X1]\
+ব্যাখ্যা: কোচ হাজোৰ শাসক ৰঘুদেৱে ইয়াক পুনৰ নিৰ্মাণ কৰে; মন্দিৰটো হিন্দু আৰু বৌদ্ধ দুয়োৰে বাবে পবিত্ৰ।\
+*B1-C03-0021 · Koch kingdom · Moderate · ADRE-III, APC, APSI*
+
+**22.** Parikshit Narayan, the last independent ruler of Koch Hajo, lost his kingdom in 1613 to the:\
+কোচ হাজোৰ শেষ স্বাধীন শাসক পৰীক্ষিত নাৰায়ণে ১৬১৩ চনত কাৰ হাতত ৰাজ্য হেৰুৱায়?\
+(A) Ahoms / আহোম\
+(B) Burmese / মান (বৰ্মী)\
+(C) Mughals / মোগল\
+(D) British / ব্ৰিটিছ\
+**Answer / উত্তৰ: (C) Mughals / মোগল**\
+Explanation: The Mughals took Koch Hajo, which led to long Ahom–Mughal wars over Lower Assam. [X1]\
+ব্যাখ্যা: মোগলে কোচ হাজো দখল কৰে; ইয়াৰ ফলত নামনি অসমক লৈ দীঘলীয়া আহোম-মোগল যুদ্ধ আৰম্ভ হয়।\
+*B1-C03-0022 · Koch kingdom · Moderate · ADRE-III, APC, APSI*
+
+**23.** The Khen dynasty of Kamata was founded by:\
+কমতাৰ খেন ৰাজবংশ কোনে প্ৰতিষ্ঠা কৰে?\
+(A) Nilambar / নীলাম্বৰ\
+(B) Sandhya / সন্ধ্যা\
+(C) Durlabhnarayan / দুৰ্লভনাৰায়ণ\
+(D) Niladhwaj / নীলধ্বজ\
+**Answer / উত্তৰ: (D) Niladhwaj / নীলধ্বজ**\
+Explanation: Niladhwaj, Chakradhwaj and Nilambar were the three Khen kings. [X1]\
+ব্যাখ্যা: নীলধ্বজ, চক্ৰধ্বজ আৰু নীলাম্বৰ—এই তিনিজন খেন ৰজা।\
+*B1-C03-0023 · Kamata kingdom · Moderate · ADRE-III, APC, APSI*
+
+**24.** The ruins of Kamatapur, capital of the Kamata kingdom, are at Gosanimari in present-day:\
+কমতা ৰাজ্যৰ ৰাজধানী কমতাপুৰৰ ধ্বংসাৱশেষ বৰ্তমান কোনখন জিলাৰ গোসানীমাৰীত আছে?\
+(A) Dhubri district, Assam / ধুবুৰী জিলা, অসম\
+(B) Goalpara district, Assam / গোৱালপাৰা জিলা, অসম\
+(C) Rangpur district, Bangladesh / ৰংপুৰ জিলা, বাংলাদেশ\
+(D) Cooch Behar district, West Bengal / কোচবিহাৰ জিলা, পশ্চিমবংগ\
+**Answer / উত্তৰ: (D) Cooch Behar district, West Bengal / কোচবিহাৰ জিলা, পশ্চিমবংগ**\
+Explanation: Gosanimari in Dinhata subdivision of Cooch Behar has the mound of Kamatapur. [X1]\
+ব্যাখ্যা: কোচবিহাৰৰ দিনহাটা মহকুমাৰ গোসানীমাৰীত কমতাপুৰৰ ঢিপটো আছে।\
+*B1-C03-0024 · Kamata kingdom · Hard · ADRE-III, APSI*
+
+**25.** After the Ahoms sacked Dimapur in 1536, the Dimasa Kacharis moved their capital to:\
+১৫৩৬ চনত আহোমে ডিমাপুৰ ধ্বংস কৰাৰ পিছত ডিমাছা কছাৰীসকলে ৰাজধানী ক'লৈ স্থানান্তৰ কৰে?\
+(A) Khaspur / খাসপুৰ\
+(B) Sadiya / শদিয়া\
+(C) Maibang / মাইবাং\
+(D) Garhgaon / গড়গাঁও\
+**Answer / উত্তৰ: (C) Maibang / মাইবাং**\
+Explanation: Maibang in the North Cachar hills became the capital; later the capital moved to Khaspur in the plains. [X1]\
+ব্যাখ্যা: উত্তৰ কাছাৰ পাহাৰৰ মাইবাং ৰাজধানী হয়; পিছত ৰাজধানী সমতলৰ খাসপুৰলৈ যায়।\
+*B1-C03-0025 · Kachari kingdom · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**26.** The last Dimasa Kachari king, after whose death the British annexed Cachar in 1832, was:\
+শেষজন ডিমাছা কছাৰী ৰজা কোন, যাৰ মৃত্যুৰ পিছত ১৮৩২ চনত ব্ৰিটিছে কাছাৰ অধিকাৰ কৰে?\
+(A) Govinda Chandra / গোবিন্দচন্দ্ৰ\
+(B) Detsung / দেৎচুং\
+(C) Tamradhwaj / তাম্ৰধ্বজ\
+(D) Krishna Chandra / কৃষ্ণচন্দ্ৰ\
+**Answer / উত্তৰ: (A) Govinda Chandra / গোবিন্দচন্দ্ৰ**\
+Explanation: Govinda Chandra was murdered in 1830 and left no heir, so the British took Cachar in 1832. [X1]\
+ব্যাখ্যা: ১৮৩০ চনত গোবিন্দচন্দ্ৰক হত্যা কৰা হয় আৰু তেওঁৰ উত্তৰাধিকাৰী নাছিল; সেয়েহে ১৮৩২ চনত ব্ৰিটিছে কাছাৰ লয়।\
+*B1-C03-0026 · Kachari kingdom · Moderate · ADRE-III, APC, APSI*
+
+**27.** The Tamreswari ("copper temple") near Sadiya is associated with the:\
+শদিয়াৰ ওচৰৰ তাম্ৰেশ্বৰী ("তামৰ মন্দিৰ") কাৰ সৈতে জড়িত?\
+(A) Koches / কোচ\
+(B) Chutiyas / চুতীয়া\
+(C) Kacharis / কছাৰী\
+(D) Jaintias / জয়ন্তীয়া\
+**Answer / উত্তৰ: (B) Chutiyas / চুতীয়া**\
+Explanation: It was the shrine of the goddess Kechaikhati of the Chutiyas; its roof is said to have been covered with copper. [X1]\
+ব্যাখ্যা: ই চুতীয়াসকলৰ কেচাইখাতী দেৱীৰ থান আছিল; ইয়াৰ চালখন তামেৰে ঢকা আছিল বুলি কোৱা হয়।\
+*B1-C03-0027 · Chutiya kingdom · Moderate · ADRE-III, APC, APSI*
+
+**28.** After annexing the Chutiya kingdom (1523), the Ahoms placed Sadiya under a new officer called the:\
+চুতীয়া ৰাজ্য অধিকাৰ কৰাৰ পিছত (১৫২৩) আহোমে শদিয়াৰ দায়িত্ব কোন নতুন বিষয়াক দিয়ে?\
+(A) Borphukan / বৰফুকন\
+(B) Borbarua / বৰবৰুৱা\
+(C) Marangi Khowa Gohain / মৰঙীখোৱা গোহাঁই\
+(D) Sadiya Khowa Gohain / শদিয়াখোৱা গোহাঁই\
+**Answer / উত্তৰ: (D) Sadiya Khowa Gohain / শদিয়াখোৱা গোহাঁই**\
+Explanation: Suhungmung created the post of Sadiya Khowa Gohain to govern the new frontier province. [X1]\
+ব্যাখ্যা: নতুন সীমান্ত অঞ্চল শাসন কৰিবলৈ চুহুংমুঙে শদিয়াখোৱা গোহাঁইৰ পদ সৃষ্টি কৰে।\
+*B1-C03-0028 · Chutiya kingdom · Hard · ADRE-III, APSI*
+
 ## 3.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
 | --- | --- | --- |
 | A1 | E.A. Gait, *A History of Assam*; H.K. Barpujari (ed.), *The Comprehensive History of Assam*, Vol. II; SEBA Social Science (history of Assam) | Standard reference facts; page check before print |
 
-All 13 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | E.A. Gait, *A History of Assam*; H.K. Barpujari (ed.), *Comprehensive History of Assam*, Vol. II; SEBA Social Science | Standard reference facts |
+All 28 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

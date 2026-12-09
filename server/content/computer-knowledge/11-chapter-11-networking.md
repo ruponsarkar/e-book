@@ -21,8 +21,8 @@
 
 ## 11.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 14 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১৪টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 29 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২৯টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** A network covering a single building or campus is a:\
 এটা ঘৰ বা চৌহদ সামৰা নেটৱৰ্কক কি বোলে?\
@@ -178,6 +178,174 @@ Explanation: Repeaters regenerate signals over long cables. [C1]\
 ব্যাখ্যা: দীঘল কেবলত ৰিপিটাৰে সংকেত পুনৰ শক্তিশালী কৰে।\
 *B7-C11-0014 · Devices · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
 
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**15.** A network that covers a city is a:\
+এখন চহৰ সামৰা নেটৱৰ্কক কি বোলা হয়?\
+(A) MAN / এম.এ.এন. (MAN)\
+(B) LAN / এল.এ.এন. (LAN)\
+(C) PAN / পি.এ.এন. (PAN)\
+(D) SAN / এছ.এ.এন. (SAN)\
+**Answer / উত্তৰ: (A) MAN / এম.এ.এন. (MAN)**\
+Explanation: MAN stands for Metropolitan Area Network. [X1]\
+ব্যাখ্যা: এম.এ.এন.ৰ সম্পূৰ্ণ ৰূপ মেট্ৰ'পলিটান এৰিয়া নেটৱৰ্ক।\
+*B7-C11-0015 · Network types · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**16.** In which topology are all devices connected to a single main cable?\
+কোন ট'প'লজীত সকলো ডিভাইচ এডাল মূল কেবলৰ সৈতে সংযুক্ত থাকে?\
+(A) Star / ষ্টাৰ\
+(B) Ring / ৰিং\
+(C) Bus / বাছ\
+(D) Mesh / মেশ্ব\
+**Answer / উত্তৰ: (C) Bus / বাছ**\
+Explanation: If the main cable fails, the whole network stops. [X1]\
+ব্যাখ্যা: মূল কেবল বিকল হ'লে গোটেই নেটৱৰ্ক বন্ধ হয়।\
+*B7-C11-0016 · Topology · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**17.** In which topology is every device connected to every other device?\
+কোন ট'প'লজীত প্ৰতিটো ডিভাইচ আন সকলো ডিভাইচৰ সৈতে সংযুক্ত?\
+(A) Bus / বাছ\
+(B) Star / ষ্টাৰ\
+(C) Mesh / মেশ্ব\
+(D) Tree / ট্ৰি\
+**Answer / উত্তৰ: (C) Mesh / মেশ্ব**\
+Explanation: It is very reliable but needs a lot of cabling. [X1]\
+ব্যাখ্যা: ই অতি নিৰ্ভৰযোগ্য, কিন্তু বহুত কেবলৰ প্ৰয়োজন।\
+*B7-C11-0017 · Topology · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**18.** A topology with a hierarchy of star networks joined to a main line is a:\
+মূল ৰেখাৰ সৈতে যুক্ত ষ্টাৰ নেটৱৰ্কৰ স্তৰবিন্যাস থকা ট'প'লজী কোনটো?\
+(A) Ring topology / ৰিং ট'প'লজী\
+(B) Tree topology / ট্ৰি ট'প'লজী\
+(C) Mesh topology / মেশ্ব ট'প'লজী\
+(D) Point-to-point / পইণ্ট-টু-পইণ্ট\
+**Answer / উত্তৰ: (B) Tree topology / ট্ৰি ট'প'লজী**\
+Explanation: It combines bus and star features. [X1]\
+ব্যাখ্যা: ই বাছ আৰু ষ্টাৰৰ বৈশিষ্ট্য একত্ৰিত কৰে।\
+*B7-C11-0018 · Topology · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**19.** A device that connects networks using different protocols is a:\
+বেলেগ বেলেগ প্ৰ'ট'কল ব্যৱহাৰ কৰা নেটৱৰ্ক সংযোগ কৰা ডিভাইচটো কি?\
+(A) Hub / হাব\
+(B) Gateway / গেটৱে\
+(C) Repeater / ৰিপিটাৰ\
+(D) Cable / কেবল\
+**Answer / উত্তৰ: (B) Gateway / গেটৱে**\
+Explanation: It translates between the protocols. [X1]\
+ব্যাখ্যা: ই প্ৰ'ট'কলবোৰৰ মাজত অনুবাদ কৰে।\
+*B7-C11-0019 · Devices · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**20.** A device that joins two segments of the same LAN and filters traffic between them is a:\
+একেটা লেনৰ দুটা অংশ সংযোগ কৰি সেইবোৰৰ মাজৰ ডাটা ছাঁকি দিয়া ডিভাইচটো কি?\
+(A) Modem / মডেম\
+(B) Gateway / গেটৱে\
+(C) Printer / প্ৰিণ্টাৰ\
+(D) Bridge / ব্ৰিজ\
+**Answer / উত্তৰ: (D) Bridge / ব্ৰিজ**\
+Explanation: It works at the data link layer. [X1]\
+ব্যাখ্যা: ই ডাটা লিংক স্তৰত কাম কৰে।\
+*B7-C11-0020 · Devices · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**21.** The card that lets a computer connect to a network is the:\
+কম্পিউটাৰক নেটৱৰ্কৰ সৈতে সংযোগ কৰিবলৈ দিয়া কাৰ্ডটো কি?\
+(A) Graphics card / গ্ৰাফিক্স কাৰ্ড\
+(B) Sound card / ছাউণ্ড কাৰ্ড\
+(C) NIC (Network Interface Card) / এন.আই.চি. (নেটৱৰ্ক ইণ্টাৰফেচ কাৰ্ড)\
+(D) SIM card / ছিম কাৰ্ড\
+**Answer / উত্তৰ: (C) NIC (Network Interface Card) / এন.আই.চি. (নেটৱৰ্ক ইণ্টাৰফেচ কাৰ্ড)**\
+Explanation: Each NIC has its own hardware address. [X1]\
+ব্যাখ্যা: প্ৰতিখন এন.আই.চি.ৰ নিজা হাৰ্ডৱেৰ ঠিকনা থাকে।\
+*B7-C11-0021 · Devices · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**22.** Wi-Fi is based on which family of IEEE standards?\
+ৱাই-ফাই আই.ই.ই.ই.ৰ কোন মানদণ্ড পৰিয়ালৰ ওপৰত আধাৰিত?\
+(A) 802.11 / ৮০২.১১\
+(B) 802.3 / ৮০২.৩\
+(C) 802.15 / ৮০২.১৫\
+(D) 1394 / ১৩৯৪\
+**Answer / উত্তৰ: (A) 802.11 / ৮০২.১১**\
+Explanation: 802.3 is Ethernet. [X1]\
+ব্যাখ্যা: ৮০২.৩ হ'ল ইথাৰনেট।\
+*B7-C11-0022 · Wireless · Hard · ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**23.** Network bandwidth or data speed is measured in:\
+নেটৱৰ্কৰ বেণ্ডৱিথ বা ডাটাৰ গতি কিহেৰে জোখা হয়?\
+(A) Pixels per inch / প্ৰতি ইঞ্চিত পিক্সেল\
+(B) Bits per second (bps, Mbps) / প্ৰতি ছেকেণ্ডত বিট (বি.পি.এছ., এম.বি.পি.এছ.)\
+(C) Hertz only / কেৱল হাৰ্টজ\
+(D) Bytes per page / প্ৰতি পৃষ্ঠাত বাইট\
+**Answer / উত্তৰ: (B) Bits per second (bps, Mbps) / প্ৰতি ছেকেণ্ডত বিট (বি.পি.এছ., এম.বি.পি.এছ.)**\
+Explanation: Broadband plans are usually sold in Mbps. [X1]\
+ব্যাখ্যা: ব্ৰডবেণ্ড প্লেন সাধাৰণতে এম.বি.পি.এছ.ত বিক্ৰী কৰা হয়।\
+*B7-C11-0023 · Transmission · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**24.** Cable TV connections traditionally use:\
+কেবল টিভি সংযোগত পৰম্পৰাগতভাৱে কি ব্যৱহাৰ হয়?\
+(A) Twisted-pair cable only / কেৱল টুইষ্টেড-পেয়াৰ কেবল\
+(B) Bluetooth / ব্লুটুথ\
+(C) Infrared / ইনফ্ৰাৰেড\
+(D) Coaxial cable / ক'এক্সিয়েল কেবল\
+**Answer / উত্তৰ: (D) Coaxial cable / ক'এক্সিয়েল কেবল**\
+Explanation: It has a central copper core surrounded by shielding. [X1]\
+ব্যাখ্যা: ইয়াৰ মাজত তামৰ কেন্দ্ৰ আৰু চাৰিওফালে আৱৰণ থাকে।\
+*B7-C11-0024 · Transmission · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**25.** A walkie-talkie, where only one side can talk at a time, uses:\
+এবাৰত এফালেহে কথা ক'ব পৰা ৱাকী-টকীয়ে কি পদ্ধতি ব্যৱহাৰ কৰে?\
+(A) Full-duplex communication / ফুল-ডুপ্লেক্স যোগাযোগ\
+(B) Simplex communication / ছিমপ্লেক্স যোগাযোগ\
+(C) Half-duplex communication / হাফ-ডুপ্লেক্স যোগাযোগ\
+(D) No communication / কোনো যোগাযোগ নাই\
+**Answer / উত্তৰ: (C) Half-duplex communication / হাফ-ডুপ্লেক্স যোগাযোগ**\
+Explanation: A phone call is full-duplex; TV broadcasting is simplex. [X1]\
+ব্যাখ্যা: ফোন কল ফুল-ডুপ্লেক্স; টিভি সম্প্ৰচাৰ ছিমপ্লেক্স।\
+*B7-C11-0025 · Transmission · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**26.** The protocol that automatically gives IP addresses to devices joining a network is:\
+নেটৱৰ্কত যোগ দিয়া ডিভাইচক স্বয়ংক্ৰিয়ভাৱে আই.পি. ঠিকনা দিয়া প্ৰ'ট'কলটো কি?\
+(A) DHCP / ডি.এইচ.চি.পি.\
+(B) FTP / এফ.টি.পি.\
+(C) SMTP / এছ.এম.টি.পি.\
+(D) HTML / এইচ.টি.এম.এল.\
+**Answer / উত্তৰ: (A) DHCP / ডি.এইচ.চি.পি.**\
+Explanation: Home Wi-Fi routers usually run DHCP. [X1]\
+ব্যাখ্যা: ঘৰুৱা ৱাই-ফাই ৰাউটাৰে সাধাৰণতে ডি.এইচ.চি.পি. চলায়।\
+*B7-C11-0026 · Protocols · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**27.** The topmost (seventh) layer of the OSI model is the:\
+অ'.এছ.আই. মডেলৰ শীৰ্ষ (সপ্তম) স্তৰটো কি?\
+(A) Application layer / এপ্লিকেচন স্তৰ\
+(B) Network layer / নেটৱৰ্ক স্তৰ\
+(C) Transport layer / ট্ৰেন্সপ'ৰ্ট স্তৰ\
+(D) Session layer / চেছন স্তৰ\
+**Answer / উত্তৰ: (A) Application layer / এপ্লিকেচন স্তৰ**\
+Explanation: It is closest to the user's software, such as browsers. [X1]\
+ব্যাখ্যা: ই ব্ৰাউজাৰৰ দৰে ব্যৱহাৰকাৰীৰ ছফ্টৱেৰৰ আটাইতকৈ ওচৰত।\
+*B7-C11-0027 · OSI model · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**28.** A network in which every computer can act as both client and server is a:\
+প্ৰতিটো কম্পিউটাৰে ক্লায়েণ্ট আৰু চাৰ্ভাৰ দুয়োটা হিচাপে কাম কৰিব পৰা নেটৱৰ্কক কি বোলা হয়?\
+(A) Client–server network / ক্লায়েণ্ট-চাৰ্ভাৰ নেটৱৰ্ক\
+(B) Peer-to-peer network / পিয়াৰ-টু-পিয়াৰ নেটৱৰ্ক\
+(C) Mainframe network / মেইনফ্ৰেম নেটৱৰ্ক\
+(D) Star network / ষ্টাৰ নেটৱৰ্ক\
+**Answer / উত্তৰ: (B) Peer-to-peer network / পিয়াৰ-টু-পিয়াৰ নেটৱৰ্ক**\
+Explanation: Small home networks often work this way. [X1]\
+ব্যাখ্যা: সৰু ঘৰুৱা নেটৱৰ্ক প্ৰায়ে এনেদৰে কাম কৰে।\
+*B7-C11-0028 · Network types · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**29.** A private network that uses internet technology but is open only to an organisation's staff is an:\
+ইণ্টাৰনেট প্ৰযুক্তি ব্যৱহাৰ কৰা, কিন্তু কেৱল প্ৰতিষ্ঠানৰ কৰ্মচাৰীৰ বাবে মুকলি ব্যক্তিগত নেটৱৰ্কক কি বোলা হয়?\
+(A) Internet / ইণ্টাৰনেট\
+(B) Extranet for the public / ৰাইজৰ বাবে এক্সট্ৰানেট\
+(C) Darknet / ডাৰ্কনেট\
+(D) Intranet / ইণ্ট্ৰানেট\
+**Answer / উত্তৰ: (D) Intranet / ইণ্ট্ৰানেট**\
+Explanation: An extranet gives limited access to outside partners. [X1]\
+ব্যাখ্যা: এক্সট্ৰানেটে বাহিৰৰ অংশীদাৰক সীমিত প্ৰৱেশ দিয়ে।\
+*B7-C11-0029 · Network types · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
 ## 11.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -186,5 +354,6 @@ Explanation: Repeaters regenerate signals over long cables. [C1]\
 | C2 | Vendor documentation (Microsoft Support for Office and Windows) and standards bodies (IETF, W3C) | **Page check pending** |
 | C3 | Government sources: MeitY, CERT-In, NPCI, UIDAI, Digital India and Sewa Setu portals | Checked online 19 November 2026 where marked |
 
-All 14 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | NCERT Computer Science (Class 12), "Computer Networks"; IEEE 802.11 standard overview | Checked December 2026 |
+All 29 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

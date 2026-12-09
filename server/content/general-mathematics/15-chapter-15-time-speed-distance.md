@@ -21,8 +21,8 @@
 
 ## 15.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 17 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (১৭টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 32 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (৩২টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** Convert 72 km/h into metres per second.\
 ৭২ কি.মি./ঘণ্টাক মিটাৰ/ছেকেণ্ডলৈ ৰূপান্তৰ কৰা।\
@@ -210,6 +210,174 @@ Solution: Relative speed = 90 km/h; time = 450/90 = 5 hours.\
 Solution: Relative speed = 60 km/h; time = 300/60 = 5 hours.\
 সমাধান: আপেক্ষিক দ্ৰুতি = ৬০ কি.মি./ঘণ্টা; সময় = ৩০০/৬০ = ৫ ঘণ্টা।\
 *B12-C15-0017 · Relative speed · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**18.** Convert 54 km/h into metres per second.\
+৫৪ কি.মি./ঘণ্টাক মিটাৰ/ছেকেণ্ডলৈ ৰূপান্তৰ কৰা।\
+(A) 12 m/s / ১২ m/s\
+(B) 15 m/s / ১৫ m/s\
+(C) 18 m/s / ১৮ m/s\
+(D) 20 m/s / ২০ m/s\
+**Answer / উত্তৰ: (B) 15 m/s / ১৫ m/s**\
+Solution: 54 × 5/18 = 15 m/s.\
+সমাধান: ৫৪ × ৫/১৮ = ১৫ মি./ছে.।\
+*B12-C15-0018 · Unit conversion · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**19.** Convert 25 m/s into km/h.\
+২৫ মি./ছে.ক কি.মি./ঘণ্টালৈ ৰূপান্তৰ কৰা।\
+(A) 72 km/h / ৭২ km/h\
+(B) 90 km/h / ৯০ km/h\
+(C) 80 km/h / ৮০ km/h\
+(D) 100 km/h / ১০০ km/h\
+**Answer / উত্তৰ: (B) 90 km/h / ৯০ km/h**\
+Solution: 25 × 18/5 = 90 km/h.\
+সমাধান: ২৫ × ১৮/৫ = ৯০ কি.মি./ঘণ্টা।\
+*B12-C15-0019 · Unit conversion · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**20.** A bus covers 225 km in 3 hours 45 minutes. What is its speed?\
+এখন বাছে ২২৫ কি.মি. ৩ ঘণ্টা ৪৫ মিনিটত অতিক্ৰম কৰে। ইয়াৰ বেগ কিমান?\
+(A) 60 km/h / ৬০ km/h\
+(B) 55 km/h / ৫৫ km/h\
+(C) 65 km/h / ৬৫ km/h\
+(D) 75 km/h / ৭৫ km/h\
+**Answer / উত্তৰ: (A) 60 km/h / ৬০ km/h**\
+Solution: 225 ÷ 3.75 = 60 km/h.\
+সমাধান: ২২৫ ÷ ৩.৭৫ = ৬০ কি.মি./ঘণ্টা।\
+*B12-C15-0020 · Speed · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**21.** Walking at 6 km/h a girl reaches school 10 minutes late; at 8 km/h she is 5 minutes early. How far is the school?\
+৬ কি.মি./ঘণ্টাত খোজকাঢ়ি গ'লে এজনী ছোৱালী বিদ্যালয় ১০ মিনিট পলমকৈ পায়; ৮ কি.মি./ঘণ্টাত গ'লে ৫ মিনিট আগতে পায়। বিদ্যালয় কিমান দূৰত?\
+(A) 5 km / ৫ km\
+(B) 8 km / ৮ km\
+(C) 4.8 km / ৪.৮ km\
+(D) 6 km / ৬ km\
+**Answer / উত্তৰ: (D) 6 km / ৬ km**\
+Solution: The time difference is 15 min = 1/4 h: d/6 − d/8 = 1/4, so d/24 = 1/4 and d = 6 km.\
+সমাধান: সময়ৰ পাৰ্থক্য ১৫ মিনিট = ১/৪ ঘণ্টা: d/৬ − d/৮ = ১/৪, গতিকে d/২৪ = ১/৪ আৰু d = ৬ কি.মি.।\
+*B12-C15-0021 · Late and early · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**22.** Two towns are 420 km apart. Two cars start from them at the same time towards each other at 55 km/h and 65 km/h. After how long will they meet?\
+দুখন নগৰৰ মাজৰ দূৰত্ব ৪২০ কি.মি.। দুখন গাড়ী একে সময়তে ইখনে সিখনৰ ফালে ৫৫ আৰু ৬৫ কি.মি./ঘণ্টাত যাত্ৰা আৰম্ভ কৰে। কিমান সময়ৰ পিছত সিহঁত লগ হ'ব?\
+(A) 3.5 hours / ৩.৫ hours\
+(B) 3 hours / ৩ hours\
+(C) 4 hours / ৪ hours\
+(D) 7 hours / ৭ hours\
+**Answer / উত্তৰ: (A) 3.5 hours / ৩.৫ hours**\
+Solution: Relative speed = 120 km/h; 420/120 = 3.5 hours.\
+সমাধান: আপেক্ষিক বেগ = ১২০ কি.মি./ঘণ্টা; ৪২০/১২০ = ৩.৫ ঘণ্টা।\
+*B12-C15-0022 · Relative speed · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**23.** A thief running at 10 km/h is chased by a policeman running at 12 km/h, who starts 200 m behind. How long will the policeman take to catch him?\
+১০ কি.মি./ঘণ্টাত দৌৰি থকা এজন চোৰক ২০০ মিটাৰ পিছৰ পৰা ১২ কি.মি./ঘণ্টাত এজন আৰক্ষীয়ে খেদি যায়। চোৰক ধৰিবলৈ আৰক্ষীজনক কিমান সময় লাগিব?\
+(A) 5 minutes / ৫ minutes\
+(B) 10 minutes / ১০ minutes\
+(C) 12 minutes / ১২ minutes\
+(D) 6 minutes / ৬ minutes\
+**Answer / উত্তৰ: (D) 6 minutes / ৬ minutes**\
+Solution: Relative speed 2 km/h; 0.2 km ÷ 2 = 0.1 h = 6 minutes.\
+সমাধান: আপেক্ষিক বেগ ২ কি.মি./ঘণ্টা; ০.২ কি.মি. ÷ ২ = ০.১ ঘণ্টা = ৬ মিনিট।\
+*B12-C15-0023 · Relative speed · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**24.** Walking at 4/5 of his usual speed, a man is 15 minutes late. What is his usual time for the journey?\
+সাধাৰণ বেগৰ ৪/৫ অংশ বেগত খোজকাঢ়ি গ'লে এজন মানুহ ১৫ মিনিট পলম হয়। যাত্ৰাটোৰ বাবে তেওঁৰ সাধাৰণ সময় কিমান?\
+(A) 45 minutes / ৪৫ minutes\
+(B) 75 minutes / ৭৫ minutes\
+(C) 60 minutes / ৬০ minutes\
+(D) 50 minutes / ৫০ minutes\
+**Answer / উত্তৰ: (C) 60 minutes / ৬০ minutes**\
+Solution: Time becomes 5/4 of usual, so 1/4 of usual = 15 minutes and usual = 60 minutes.\
+সমাধান: সময় সাধাৰণৰ ৫/৪ গুণ হয়, গতিকে সাধাৰণৰ ১/৪ = ১৫ মিনিট আৰু সাধাৰণ সময় = ৬০ মিনিট।\
+*B12-C15-0024 · Changed speed · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** A cyclist rides 30 km at 15 km/h and then 40 km at 20 km/h. What is the average speed for the whole journey?\
+এজন চাইকেল আৰোহীয়ে ৩০ কি.মি. ১৫ কি.মি./ঘণ্টাত আৰু তাৰ পিছত ৪০ কি.মি. ২০ কি.মি./ঘণ্টাত যায়। গোটেই যাত্ৰাৰ গড় বেগ কিমান?\
+(A) 17 km/h / ১৭ km/h\
+(B) 18 km/h / ১৮ km/h\
+(C) 17.25 km/h / ১৭.২৫ km/h\
+(D) 17.5 km/h / ১৭.৫ km/h\
+**Answer / উত্তৰ: (D) 17.5 km/h / ১৭.৫ km/h**\
+Solution: Total distance 70 km; time = 2 + 2 = 4 h; average = 70/4 = 17.5 km/h.\
+সমাধান: মুঠ দূৰত্ব ৭০ কি.মি.; সময় = ২ + ২ = ৪ ঘণ্টা; গড় = ৭০/৪ = ১৭.৫ কি.মি./ঘণ্টা।\
+*B12-C15-0025 · Average speed · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**26.** In a 100 m race, A beats B by 10 m or by 2 seconds. How long does A take to run the race?\
+১০০ মিটাৰৰ এখন দৌৰত A-ই B-ক ১০ মিটাৰ বা ২ ছেকেণ্ডত হৰুৱায়। দৌৰটো সম্পূৰ্ণ কৰিবলৈ A-ক কিমান সময় লাগে?\
+(A) 18 seconds / ১৮ seconds\
+(B) 20 seconds / ২০ seconds\
+(C) 16 seconds / ১৬ seconds\
+(D) 15 seconds / ১৫ seconds\
+**Answer / উত্তৰ: (A) 18 seconds / ১৮ seconds**\
+Solution: B runs 10 m in 2 s, i.e. 5 m/s, so B takes 20 s for 100 m; A takes 20 − 2 = 18 s.\
+সমাধান: B-এ ২ ছেকেণ্ডত ১০ মি. দৌৰে, অৰ্থাৎ ৫ মি./ছে., গতিকে B-ক ১০০ মি.ৰ বাবে ২০ ছেকেণ্ড লাগে; A-ক ২০ − ২ = ১৮ ছেকেণ্ড।\
+*B12-C15-0026 · Races · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**27.** How far does a car travel in 40 minutes at 45 km/h?\
+৪৫ কি.মি./ঘণ্টা বেগত এখন গাড়ীয়ে ৪০ মিনিটত কিমান দূৰত্ব অতিক্ৰম কৰে?\
+(A) 18 km / ১৮ km\
+(B) 30 km / ৩০ km\
+(C) 24 km / ২৪ km\
+(D) 36 km / ৩৬ km\
+**Answer / উত্তৰ: (B) 30 km / ৩০ km**\
+Solution: 45 × 40/60 = 30 km.\
+সমাধান: ৪৫ × ৪০/৬০ = ৩০ কি.মি.।\
+*B12-C15-0027 · Distance · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**28.** A car covers a distance in 8 hours at 60 km/h. At what speed must it travel to cover the same distance in 6 hours?\
+এখন গাড়ীয়ে ৬০ কি.মি./ঘণ্টাত এটা দূৰত্ব ৮ ঘণ্টাত অতিক্ৰম কৰে। একে দূৰত্ব ৬ ঘণ্টাত অতিক্ৰম কৰিবলৈ কিমান বেগত যাব লাগিব?\
+(A) 75 km/h / ৭৫ km/h\
+(B) 90 km/h / ৯০ km/h\
+(C) 80 km/h / ৮০ km/h\
+(D) 70 km/h / ৭০ km/h\
+**Answer / উত্তৰ: (C) 80 km/h / ৮০ km/h**\
+Solution: Distance = 480 km; 480/6 = 80 km/h.\
+সমাধান: দূৰত্ব = ৪৮০ কি.মি.; ৪৮০/৬ = ৮০ কি.মি./ঘণ্টা।\
+*B12-C15-0028 · Speed · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**29.** Two people start from the same point and walk in opposite directions at 4 km/h and 5 km/h. How far apart are they after 3 hours?\
+দুজন মানুহে একে ঠাইৰ পৰা বিপৰীত দিশত ৪ আৰু ৫ কি.মি./ঘণ্টাত খোজকাঢ়ি যায়। ৩ ঘণ্টাৰ পিছত তেওঁলোকৰ মাজৰ দূৰত্ব কিমান?\
+(A) 3 km / ৩ km\
+(B) 27 km / ২৭ km\
+(C) 9 km / ৯ km\
+(D) 15 km / ১৫ km\
+**Answer / উত্তৰ: (B) 27 km / ২৭ km**\
+Solution: Opposite directions: speeds add to 9 km/h; 9 × 3 = 27 km.\
+সমাধান: বিপৰীত দিশত বেগ যোগ হয়: ৯ কি.মি./ঘণ্টা; ৯ × ৩ = ২৭ কি.মি.।\
+*B12-C15-0029 · Relative speed · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**30.** Two people start from the same point and walk in the same direction at 4 km/h and 5 km/h. How far apart are they after 3 hours?\
+দুজন মানুহে একে ঠাইৰ পৰা একে দিশত ৪ আৰু ৫ কি.মি./ঘণ্টাত খোজকাঢ়ি যায়। ৩ ঘণ্টাৰ পিছত তেওঁলোকৰ মাজৰ দূৰত্ব কিমান?\
+(A) 27 km / ২৭ km\
+(B) 9 km / ৯ km\
+(C) 3 km / ৩ km\
+(D) 1 km / ১ km\
+**Answer / উত্তৰ: (C) 3 km / ৩ km**\
+Solution: Same direction: the gap grows at 5 − 4 = 1 km/h; 1 × 3 = 3 km.\
+সমাধান: একে দিশত ব্যৱধান ৫ − ৪ = ১ কি.মি./ঘণ্টাত বাঢ়ে; ১ × ৩ = ৩ কি.মি.।\
+*B12-C15-0030 · Relative speed · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**31.** The speeds of two cars are in the ratio 3 : 4. What is the ratio of the times they take to cover the same distance?\
+দুখন গাড়ীৰ বেগৰ অনুপাত ৩ : ৪। একে দূৰত্ব অতিক্ৰম কৰিবলৈ লগা সময়ৰ অনুপাত কিমান?\
+(A) 4 : 3 / ৪ : ৩\
+(B) 3 : 4 / ৩ : ৪\
+(C) 9 : 16 / ৯ : ১৬\
+(D) 16 : 9 / ১৬ : ৯\
+**Answer / উত্তৰ: (A) 4 : 3 / ৪ : ৩**\
+Solution: For a fixed distance, time is inversely proportional to speed: 4 : 3.\
+সমাধান: নিৰ্দিষ্ট দূৰত্বৰ বাবে সময় বেগৰ ব্যস্তানুপাতিক: ৪ : ৩।\
+*B12-C15-0031 · Ratios · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**32.** A man covers half of a journey at 30 km/h and the other half at 20 km/h. The whole journey takes 5 hours. What is the total distance?\
+এজন মানুহে যাত্ৰাৰ আধা ৩০ কি.মি./ঘণ্টাত আৰু বাকী আধা ২০ কি.মি./ঘণ্টাত অতিক্ৰম কৰে। গোটেই যাত্ৰাত ৫ ঘণ্টা লাগে। মুঠ দূৰত্ব কিমান?\
+(A) 100 km / ১০০ km\
+(B) 125 km / ১২৫ km\
+(C) 120 km / ১২০ km\
+(D) 150 km / ১৫০ km\
+**Answer / উত্তৰ: (C) 120 km / ১২০ km**\
+Solution: (d/2)/30 + (d/2)/20 = 5, so d/60 + d/40 = 5, d/24 = 5 and d = 120 km.\
+সমাধান: (d/২)/৩০ + (d/২)/২০ = ৫, গতিকে d/৬০ + d/৪০ = ৫, d/২৪ = ৫ আৰু d = ১২০ কি.মি.।\
+*B12-C15-0032 · Distance · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
 ## 15.3 References and verification status / উৎস আৰু সত্যাপন
 

@@ -63,8 +63,8 @@ Around 3,000 years ago, people in the Deccan, south India, the **North-East** an
 
 ## 2.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 40 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৪০টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 55 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৫৫টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Vedic literature / বৈদিক সাহিত্য
 
@@ -534,6 +534,174 @@ Explanation: Rigvedic polity was tribal: the rajan led the jana in war and was c
 ব্যাখ্যা: ঋগ্বৈদিক শাসন কোমভিত্তিক আছিল: ৰাজনে যুদ্ধত জনক নেতৃত্ব দিছিল আৰু সভা-সমিতিয়ে তেওঁক নিয়ন্ত্ৰণ কৰিছিল। আঞ্চলিক ৰাজ্য পিছতহে গঢ় লৈছিল।\
 *B8-C02-0040 · Polity · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
 
+<!-- supplement-2026-12 -->
+### E. More practice / অধিক অনুশীলন
+
+**41.** According to NCERT, the Rigveda was composed about:\
+এন.চি.ই.আৰ.টি.ৰ মতে ঋগ্বেদ প্ৰায় কিমান বছৰ আগতে ৰচিত হৈছিল?\
+(A) 3,500 years ago / ৩,৫০০ বছৰ আগতে\
+(B) 1,500 years ago / ১,৫০০ বছৰ আগতে\
+(C) 6,000 years ago / ৬,০০০ বছৰ আগতে\
+(D) 2,000 years ago / ২,০০০ বছৰ আগতে\
+**Answer / উত্তৰ: (A) 3,500 years ago / ৩,৫০০ বছৰ আগতে**\
+Explanation: It was composed in Vedic Sanskrit and passed on orally. [X1]\
+ব্যাখ্যা: ইয়াক বৈদিক সংস্কৃতত ৰচনা কৰা হৈছিল আৰু মুখে মুখে প্ৰচলিত আছিল।\
+*B8-C02-0041 · Vedic literature · Moderate · ADRE-IV-P2, ADRE-III-P3, SSC*
+
+**42.** The Veda that contains sacrificial formulae used by priests is the:\
+পুৰোহিতে ব্যৱহাৰ কৰা যজ্ঞৰ মন্ত্ৰ থকা বেদখন কোনখন?\
+(A) Rigveda / ঋগ্বেদ\
+(B) Samaveda / সামবেদ\
+(C) Atharvaveda / অথৰ্ববেদ\
+(D) Yajurveda / যজুৰ্বেদ\
+**Answer / উত্তৰ: (D) Yajurveda / যজুৰ্বেদ**\
+Explanation: It has prose formulae as well as verses. [X1]\
+ব্যাখ্যা: ইয়াত পদ্যৰ লগতে গদ্য মন্ত্ৰও আছে।\
+*B8-C02-0042 · Vedic literature · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**43.** Texts meant to be studied in the forest, between the Brahmanas and the Upanishads, are called:\
+ব্ৰাহ্মণ আৰু উপনিষদৰ মাজৰ, অৰণ্যত অধ্যয়নৰ বাবে লিখা গ্ৰন্থবোৰক কি বোলা হয়?\
+(A) Aranyakas / আৰণ্যক\
+(B) Puranas / পুৰাণ\
+(C) Sutras / সূত্ৰ\
+(D) Jatakas / জাতক\
+**Answer / উত্তৰ: (A) Aranyakas / আৰণ্যক**\
+Explanation: The name comes from *aranya*, meaning forest. [X1]\
+ব্যাখ্যা: নামটো *অৰণ্য* অৰ্থাৎ বনৰ পৰা আহিছে।\
+*B8-C02-0043 · Vedic literature · Moderate · ADRE-IV-P2, ADRE-III-P3, SSC*
+
+**44.** In the Rigveda, the god regarded as the upholder of *rita* (cosmic order) is:\
+ঋগ্বেদত *ঋত* (বিশ্বজনীন শৃংখলা)ৰ ৰক্ষক হিচাপে গণ্য কৰা দেৱতা কোন?\
+(A) Indra / ইন্দ্ৰ\
+(B) Agni / অগ্নি\
+(C) Varuna / বৰুণ\
+(D) Soma / সোম\
+**Answer / উত্তৰ: (C) Varuna / বৰুণ**\
+Explanation: Varuna was linked with water and moral law. [X1]\
+ব্যাখ্যা: বৰুণ পানী আৰু নৈতিক নিয়মৰ সৈতে জড়িত আছিল।\
+*B8-C02-0044 · Religion · Moderate · ADRE-IV-P2, ADRE-III-P3, SSC*
+
+**45.** In the Rigveda, Soma is both a god and:\
+ঋগ্বেদত সোম এগৰাকী দেৱতা আৰু লগতে:\
+(A) A river / এখন নদী\
+(B) A plant from which a sacred drink was made / এবিধ গছ, যাৰ পৰা পবিত্ৰ পানীয় প্ৰস্তুত কৰা হৈছিল\
+(C) A mountain / এটা পৰ্বত\
+(D) A king / এগৰাকী ৰজা\
+**Answer / উত্তৰ: (B) A plant from which a sacred drink was made / এবিধ গছ, যাৰ পৰা পবিত্ৰ পানীয় প্ৰস্তুত কৰা হৈছিল**\
+Explanation: The whole ninth mandala is devoted to Soma. [X1]\
+ব্যাখ্যা: নৱম মণ্ডলটো সম্পূৰ্ণৰূপে সোমৰ বাবে উচৰ্গিত।\
+*B8-C02-0045 · Religion · Moderate · ADRE-IV-P2, ADRE-III-P3, SSC*
+
+**46.** In the Rigvedic period, *bali* was:\
+ঋগ্বেদৰ যুগত *বলি* কি আছিল?\
+(A) A fixed land tax / নিৰ্দিষ্ট ভূমি কৰ\
+(B) A type of chariot / এবিধ ৰথ\
+(C) An iron tool / লোৰ এবিধ সঁজুলি\
+(D) A voluntary offering made to the chief / মুখিয়ালক দিয়া স্বেচ্ছামূলক উপহাৰ\
+**Answer / উত্তৰ: (D) A voluntary offering made to the chief / মুখিয়ালক দিয়া স্বেচ্ছামূলক উপহাৰ**\
+Explanation: Regular taxes developed only in later times. [X1]\
+ব্যাখ্যা: নিয়মীয়া কৰ পিছৰ কালতহে গঢ় লৈছিল।\
+*B8-C02-0046 · Polity · Moderate · ADRE-IV-P2, ADRE-III-P3, SSC*
+
+**47.** The Rigvedic word *gavishti*, used for war, literally means:\
+যুদ্ধৰ বাবে ব্যৱহৃত ঋগ্বৈদিক শব্দ *গবিষ্টি*ৰ আক্ষৰিক অৰ্থ কি?\
+(A) Search for cows / গৰুৰ সন্ধান\
+(B) Victory of kings / ৰজাৰ জয়\
+(C) Rain of arrows / কাঁড়ৰ বৰষুণ\
+(D) Gift of land / মাটিৰ দান\
+**Answer / উত্তৰ: (A) Search for cows / গৰুৰ সন্ধান**\
+Explanation: Many conflicts were over cattle. [X1]\
+ব্যাখ্যা: বহু সংঘাত গৰু-ম'হৰ বাবে হৈছিল।\
+*B8-C02-0047 · Society · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**48.** The first of the four *ashramas* (stages of life) was:\
+চাৰিটা *আশ্ৰম* (জীৱনৰ স্তৰ)ৰ প্ৰথমটো আছিল:\
+(A) Grihastha (householder) / গাৰ্হস্থ্য (গৃহস্থ)\
+(B) Vanaprastha (forest-dweller) / বানপ্ৰস্থ (বনবাসী)\
+(C) Sannyasa (renunciation) / সন্ন্যাস (ত্যাগ)\
+(D) Brahmacharya (student life) / ব্ৰহ্মচৰ্য (ছাত্ৰ জীৱন)\
+**Answer / উত্তৰ: (D) Brahmacharya (student life) / ব্ৰহ্মচৰ্য (ছাত্ৰ জীৱন)**\
+Explanation: The order was brahmacharya, grihastha, vanaprastha and sannyasa. [X1]\
+ব্যাখ্যা: ক্ৰম আছিল ব্ৰহ্মচৰ্য, গাৰ্হস্থ্য, বানপ্ৰস্থ আৰু সন্ন্যাস।\
+*B8-C02-0048 · Society · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**49.** The *purohita* in the Vedic period was the:\
+বৈদিক যুগত *পুৰোহিত* কোন আছিল?\
+(A) Commander of the army / সেনাৰ সেনাপতি\
+(B) Village headman / গাঁওবুঢ়া\
+(C) Priest who advised and performed rituals for the chief / মুখিয়ালক পৰামৰ্শ দিয়া আৰু যজ্ঞ সম্পন্ন কৰা পুৰোহিত\
+(D) Tax collector / কৰ সংগ্ৰাহক\
+**Answer / উত্তৰ: (C) Priest who advised and performed rituals for the chief / মুখিয়ালক পৰামৰ্শ দিয়া আৰু যজ্ঞ সম্পন্ন কৰা পুৰোহিত**\
+Explanation: Vasishtha and Vishvamitra were famous purohitas. [X1]\
+ব্যাখ্যা: বশিষ্ঠ আৰু বিশ্বামিত্ৰ বিখ্যাত পুৰোহিত আছিল।\
+*B8-C02-0049 · Polity · Moderate · ADRE-IV-P2, ADRE-III-P3, SSC*
+
+**50.** The word *Samhita*, used for the basic Vedic texts, means:\
+মূল বৈদিক গ্ৰন্থৰ বাবে ব্যৱহৃত *সংহিতা* শব্দৰ অৰ্থ কি?\
+(A) Commentary / ভাষ্য\
+(B) Collection / সংকলন\
+(C) Story / কাহিনী\
+(D) Law / আইন\
+**Answer / উত্তৰ: (B) Collection / সংকলন**\
+Explanation: Each Veda has a Samhita, a collection of hymns or formulae. [X1]\
+ব্যাখ্যা: প্ৰতিখন বেদৰ এখন সংহিতা আছে, অৰ্থাৎ সূক্ত বা মন্ত্ৰৰ সংকলন।\
+*B8-C02-0050 · Vedic literature · Moderate · ADRE-IV-P2, ADRE-III-P3, SSC*
+
+**51.** Ayurveda is traditionally regarded as the *upaveda* of the:\
+আয়ুৰ্বেদক পৰম্পৰাগতভাৱে কোন বেদৰ *উপবেদ* বুলি ধৰা হয়?\
+(A) Rigveda / ঋগ্বেদ\
+(B) Atharvaveda / অথৰ্ববেদ\
+(C) Samaveda / সামবেদ\
+(D) Yajurveda / যজুৰ্বেদ\
+**Answer / উত্তৰ: (B) Atharvaveda / অথৰ্ববেদ**\
+Explanation: The Atharvaveda's charms against illness relate to medicine. [X1]\
+ব্যাখ্যা: ৰোগৰ বিৰুদ্ধে অথৰ্ববেদৰ মন্ত্ৰবোৰ চিকিৎসাৰ সৈতে জড়িত।\
+*B8-C02-0051 · Vedic literature · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**52.** The famous saying *Tat tvam asi* ("That thou art") comes from the:\
+বিখ্যাত বাণী *তত্ত্বমসি* ("সেয়াই তুমি") ক'ৰ পৰা আহিছে?\
+(A) Katha Upanishad / কঠ উপনিষদ\
+(B) Mundaka Upanishad / মুণ্ডক উপনিষদ\
+(C) Chandogya Upanishad / ছান্দোগ্য উপনিষদ\
+(D) Isha Upanishad / ঈশ উপনিষদ\
+**Answer / উত্তৰ: (C) Chandogya Upanishad / ছান্দোগ্য উপনিষদ**\
+Explanation: It is taught by Uddalaka Aruni to his son Shvetaketu. [X1]\
+ব্যাখ্যা: উদ্দালক আৰুণিয়ে পুত্ৰ শ্বেতকেতুক এই শিক্ষা দিছিল।\
+*B8-C02-0052 · Upanishads · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**53.** The Rigveda was edited and printed in the 19th century by the scholar:\
+ঊনবিংশ শতিকাত কোনজন পণ্ডিতে ঋগ্বেদ সম্পাদনা আৰু মুদ্ৰণ কৰিছিল?\
+(A) Friedrich Max Müller / ফ্ৰেডৰিখ মেক্স মুলাৰ\
+(B) William Jones / উইলিয়াম জোন্স\
+(C) James Prinsep / জেমছ প্ৰিন্সেপ\
+(D) Alexander Cunningham / আলেকজেণ্ডাৰ কানিংহাম\
+**Answer / উত্তৰ: (A) Friedrich Max Müller / ফ্ৰেডৰিখ মেক্স মুলাৰ**\
+Explanation: He edited it with Sayana's commentary between 1849 and 1874. [X1]\
+ব্যাখ্যা: ১৮৪৯ৰ পৰা ১৮৭৪ৰ ভিতৰত তেওঁ সায়ণৰ ভাষ্যৰ সৈতে ইয়াক সম্পাদনা কৰে।\
+*B8-C02-0053 · Modern study · Moderate · ADRE-IV-P2, ADRE-III-P3, SSC*
+
+**54.** The Rigvedic hymn that praises a list of rivers is known as the:\
+কেইবাখনো নদীৰ প্ৰশংসা কৰা ঋগ্বৈদিক সূক্তটোক কি বোলা হয়?\
+(A) Purusha Sukta / পুৰুষ সূক্ত\
+(B) Nadistuti Sukta / নদীস্তুতি সূক্ত\
+(C) Nasadiya Sukta / নাসদীয় সূক্ত\
+(D) Shri Sukta / শ্ৰী সূক্ত\
+**Answer / উত্তৰ: (B) Nadistuti Sukta / নদীস্তুতি সূক্ত**\
+Explanation: The Nasadiya Sukta is the hymn of creation. [X1]\
+ব্যাখ্যা: নাসদীয় সূক্তটো সৃষ্টিৰ সূক্ত।\
+*B8-C02-0054 · Vedic literature · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**55.** The *Shatapatha Brahmana* is attached to the:\
+*শতপথ ব্ৰাহ্মণ* কোন বেদৰ সৈতে জড়িত?\
+(A) Rigveda / ঋগ্বেদ\
+(B) Samaveda / সামবেদ\
+(C) Yajurveda / যজুৰ্বেদ\
+(D) Atharvaveda / অথৰ্ববেদ\
+**Answer / উত্তৰ: (C) Yajurveda / যজুৰ্বেদ**\
+Explanation: It is one of the largest Brahmanas and describes rituals in detail. [X1]\
+ব্যাখ্যা: ই আটাইতকৈ ডাঙৰ ব্ৰাহ্মণসমূহৰ এখন আৰু ইয়াত যজ্ঞৰ বিশদ বিৱৰণ আছে।\
+*B8-C02-0055 · Vedic literature · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
 ## 2.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -544,5 +712,6 @@ Explanation: Rigvedic polity was tribal: the rajan led the jana in war and was c
 | V4 | Government of India, National Portal — State Emblem ("Satyameva Jayate", from the Mundaka Upanishad) ([india.gov.in](https://www.india.gov.in/india-glance/national-symbols)) | Check online before print |
 | V5 | Meghalaya Tourism / ASI notes on Khasi–Jaintia monoliths | **Source check pending** (affects Q39) |
 
-All 40 questions are **\[Practice\]**. They stay at status Fact-checked (not Verified) until the book checks above are done.\
+| X1 | NCERT *Our Pasts* I (Class 6), ch. "What Books and Burials Tell Us"; R.S. Sharma, *India's Ancient Past*; standard references on Vedic literature | Checked December 2026 |
+All 55 questions are **\[Practice\]**. They stay at status Fact-checked (not Verified) until the book checks above are done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। ওপৰৰ উৎসৰ সৈতে মিলাই চোৱা নোহোৱালৈকে প্ৰশ্নবোৰ "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

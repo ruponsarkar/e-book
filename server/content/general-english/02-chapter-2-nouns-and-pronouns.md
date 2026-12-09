@@ -32,8 +32,8 @@
 
 ## 2.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and the rule it tests follow each question. All 46 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সংশ্লিষ্ট নিয়ম দিয়া হৈছে। আটাইকেইটা (৪৬টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন। প্ৰশ্ন আৰু বিকল্প পৰীক্ষাৰ দৰে ইংৰাজীত ৰখা হৈছে।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and the rule it tests follow each question. All 61 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সংশ্লিষ্ট নিয়ম দিয়া হৈছে। আটাইকেইটা (৬১টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন। প্ৰশ্ন আৰু বিকল্প পৰীক্ষাৰ দৰে ইংৰাজীত ৰখা হৈছে।
 
 **1.** Which of these is a proper noun?\
 (A) river\
@@ -536,6 +536,174 @@ Explanation: Rule: After 'of', use the object form: both of them.\
 ব্যাখ্যা: নিয়ম: 'Of'-ৰ পিছত কৰ্ম ৰূপ বহে: both of them।\
 *B11-C02-0046 · Pronouns · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
 
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**47.** Choose the correct collective noun: **A ___ of wolves**\
+শুদ্ধ সমষ্টিবাচক বিশেষ্যটো বাছি উলিওৱা:\
+(A) pack\
+(B) bunch\
+(C) flock\
+(D) swarm\
+**Answer / উত্তৰ: (A) pack**\
+Explanation: Rule: Wolves hunt in a pack.\
+ব্যাখ্যা: নিয়ম: wolf-ৰ দলক 'pack' বোলে।\
+*B11-C02-0047 · Collective nouns · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**48.** Choose the correct collective noun: **A ___ of grapes**\
+শুদ্ধ সমষ্টিবাচক বিশেষ্যটো বাছি উলিওৱা:\
+(A) pack\
+(B) herd\
+(C) bunch\
+(D) pride\
+**Answer / উত্তৰ: (C) bunch**\
+Explanation: Rule: Grapes, bananas and keys come in a bunch.\
+ব্যাখ্যা: নিয়ম: আঙুৰ, কল আৰু চাবিৰ থোপাক 'bunch' বোলে।\
+*B11-C02-0048 · Collective nouns · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**49.** Choose the correct collective noun: **A ___ of sheep**\
+শুদ্ধ সমষ্টিবাচক বিশেষ্যটো বাছি উলিওৱা:\
+(A) school\
+(B) fleet\
+(C) bunch\
+(D) flock\
+**Answer / উত্তৰ: (D) flock**\
+Explanation: Rule: Sheep and birds move in a flock.\
+ব্যাখ্যা: নিয়ম: ভেড়া আৰু চৰাইৰ জাকক 'flock' বোলে।\
+*B11-C02-0049 · Collective nouns · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**50.** Choose the correct plural form: **thesis**\
+শুদ্ধ বহুবচন ৰূপটো বাছি উলিওৱা:\
+(A) thesises\
+(B) thesis\
+(C) theses\
+(D) thesi\
+**Answer / উত্তৰ: (C) theses**\
+Explanation: Rule: Nouns ending in -is from Greek change -is to -es (crisis–crises, thesis–theses).\
+ব্যাখ্যা: নিয়ম: গ্ৰীক উৎসৰ -is-ত শেষ হোৱা বিশেষ্যত -is-ৰ ঠাইত -es হয় (crisis–crises, thesis–theses)।\
+*B11-C02-0050 · Plurals · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**51.** Choose the correct plural form: **man-of-war**\
+শুদ্ধ বহুবচন ৰূপটো বাছি উলিওৱা:\
+(A) man-of-wars\
+(B) men-of-wars\
+(C) mans-of-war\
+(D) men-of-war\
+**Answer / উত্তৰ: (D) men-of-war**\
+Explanation: Rule: In compound nouns, the main word takes the plural.\
+ব্যাখ্যা: নিয়ম: যৌগিক বিশেষ্যত মূল শব্দটোহে বহুবচন হয়।\
+*B11-C02-0051 · Plurals · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**52.** Choose the correct plural form: **tooth**\
+শুদ্ধ বহুবচন ৰূপটো বাছি উলিওৱা:\
+(A) teeth\
+(B) tooths\
+(C) toothes\
+(D) teeths\
+**Answer / উত্তৰ: (A) teeth**\
+Explanation: Rule: Some nouns form the plural by changing the vowel (foot–feet, goose–geese, tooth–teeth).\
+ব্যাখ্যা: নিয়ম: কিছুমান বিশেষ্যৰ স্বৰবৰ্ণ সলনি কৰি বহুবচন হয় (foot–feet, goose–geese, tooth–teeth)।\
+*B11-C02-0052 · Plurals · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**53.** Choose the correct plural form: **hero**\
+শুদ্ধ বহুবচন ৰূপটো বাছি উলিওৱা:\
+(A) heros\
+(B) heroes\
+(C) heroies\
+(D) hero\
+**Answer / উত্তৰ: (B) heroes**\
+Explanation: Rule: Many nouns ending in a consonant + -o add -es (hero–heroes, mango–mangoes).\
+ব্যাখ্যা: নিয়ম: ব্যঞ্জনবৰ্ণ + -o-ত শেষ হোৱা বহু বিশেষ্যত -es যোগ হয় (hero–heroes, mango–mangoes)।\
+*B11-C02-0053 · Plurals · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**54.** Choose the correct word of the opposite gender: **monk**\
+বিপৰীত লিংগৰ শুদ্ধ শব্দটো বাছি উলিওৱা:\
+(A) nun\
+(B) monkess\
+(C) abbot\
+(D) priestess\
+**Answer / উত্তৰ: (A) nun**\
+Explanation: Rule: Some pairs use entirely different words: monk–nun.\
+ব্যাখ্যা: নিয়ম: কিছুমান যোৰত সম্পূৰ্ণ বেলেগ শব্দ ব্যৱহাৰ হয়: monk–nun।\
+*B11-C02-0054 · Gender · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**55.** Choose the correct word of the opposite gender: **gander**\
+বিপৰীত লিংগৰ শুদ্ধ শব্দটো বাছি উলিওৱা:\
+(A) duck\
+(B) hen\
+(C) ganderess\
+(D) goose\
+**Answer / উত্তৰ: (D) goose**\
+Explanation: Rule: A gander is a male goose; the female is a goose.\
+ব্যাখ্যা: নিয়ম: পুৰুষ ৰাজহাঁহক 'gander' বোলে; মাইকীটোক 'goose' বোলে।\
+*B11-C02-0055 · Gender · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**56.** Choose the correct word of the opposite gender: **lad**\
+বিপৰীত লিংগৰ শুদ্ধ শব্দটো বাছি উলিওৱা:\
+(A) lady\
+(B) lass\
+(C) ladess\
+(D) maid\
+**Answer / উত্তৰ: (B) lass**\
+Explanation: Rule: Lad (a boy) pairs with lass (a girl).\
+ব্যাখ্যা: নিয়ম: Lad (ল'ৰা)ৰ বিপৰীত lass (ছোৱালী)।\
+*B11-C02-0056 · Gender · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**57.** Choose the grammatically correct sentence:\
+ব্যাকৰণগতভাৱে শুদ্ধ বাক্যটো বাছি উলিওৱা:\
+(A) The laboratory has bought new equipments.\
+(B) The laboratory has bought a new equipments.\
+(C) The laboratory has bought an equipments.\
+(D) The laboratory has bought new equipment.\
+**Answer / উত্তৰ: (D) The laboratory has bought new equipment.**\
+Explanation: Rule: 'Equipment' is uncountable: it has no plural form and takes no 'a/an'.\
+ব্যাখ্যা: নিয়ম: 'Equipment' অগণনীয়: ইয়াৰ বহুবচন ৰূপ নাই আৰু আগত 'a/an' নবহে।\
+*B11-C02-0057 · Countable and uncountable nouns · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**58.** Choose the grammatically correct sentence:\
+ব্যাকৰণগতভাৱে শুদ্ধ বাক্যটো বাছি উলিওৱা:\
+(A) I have a lot of works to do today.\
+(B) I have a lot of work to do today.\
+(C) I have many work to do today.\
+(D) I have a work to do today.\
+**Answer / উত্তৰ: (B) I have a lot of work to do today.**\
+Explanation: Rule: 'Work' meaning a task or job to be done is uncountable, so it takes no -s and no 'a'.\
+ব্যাখ্যা: নিয়ম: কৰিবলগীয়া কাম অৰ্থত 'work' অগণনীয়; ইয়াত -s বা 'a' নবহে।\
+*B11-C02-0058 · Countable and uncountable nouns · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**59.** Choose the correct option to fill in the blank: **Neither of the girls has brought ___ book.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) her\
+(B) their\
+(C) them\
+(D) hers\
+**Answer / উত্তৰ: (A) her**\
+Explanation: Rule: 'Neither of' takes a singular verb and a singular pronoun; for girls, use 'her'.\
+ব্যাখ্যা: নিয়ম: 'Neither of'-এ একবচন ক্ৰিয়া আৰু একবচন সৰ্বনাম লয়; ছোৱালীৰ বাবে 'her'।\
+*B11-C02-0059 · Pronouns · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**60.** Choose the correct option to fill in the blank: **She and ___ are going to Tezpur.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) me\
+(B) myself\
+(C) I\
+(D) mine\
+**Answer / উত্তৰ: (C) I**\
+Explanation: Rule: The blank is part of the subject, so the subject form 'I' is needed.\
+ব্যাখ্যা: নিয়ম: খালী ঠাইখন কৰ্তাৰ অংশ, গতিকে কৰ্তৃ ৰূপ 'I' লাগিব।\
+*B11-C02-0060 · Pronouns · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**61.** Choose the correct option to fill in the blank: **The students enjoyed ___ at the picnic.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) them\
+(B) themselves\
+(C) theirselves\
+(D) their\
+**Answer / উত্তৰ: (B) themselves**\
+Explanation: Rule: 'Enjoy' needs an object; when the object is the subject itself, use a reflexive pronoun. 'Theirselves' is not a word.\
+ব্যাখ্যা: নিয়ম: 'Enjoy'-এ কৰ্ম লয়; কৰ্ম আৰু কৰ্তা একে হ'লে আত্মবাচক সৰ্বনাম বহে। 'Theirselves' শুদ্ধ শব্দ নহয়।\
+*B11-C02-0061 · Pronouns · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
 ## 2.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -544,4 +712,4 @@ Explanation: Rule: After 'of', use the object form: both of them.\
 | E2 | NCERT/SEBA English grammar textbooks (Classes VI–X) | **Book check pending** |
 | E3 | Cambridge / Oxford learner's dictionaries (plurals, irregular verb forms, uncountable nouns) | **Check pending** |
 
-All 46 questions are **\[Practice\]**. They stay at status Fact-checked (not Verified) until the checks above are done.
+All 61 questions are **\[Practice\]**. They stay at status Fact-checked (not Verified) until the checks above are done.

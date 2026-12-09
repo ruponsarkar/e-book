@@ -74,8 +74,8 @@
 
 ## 2.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 65 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৬৫টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 80 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৮০টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. India's neighbours / ভাৰতৰ চুবুৰীয়া দেশ
 
@@ -828,6 +828,174 @@ Explanation: Kabul is the capital and largest city of Afghanistan. \[C1\]\
 ব্যাখ্যা: কাবুল আফগানিস্তানৰ ৰাজধানী আৰু আটাইতকৈ ডাঙৰ চহৰ।\
 *B9-C02-0065 · Neighbours · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P5, APC, SSC*
 
+<!-- supplement-2026-12 -->
+### F. More practice / অধিক অনুশীলন
+
+**66.** The capital of Mongolia is:\
+মংগোলিয়াৰ ৰাজধানী কি?\
+(A) Astana / আস্তানা\
+(B) Ulaanbaatar / উলানবাতাৰ\
+(C) Bishkek / বিশ্বকেক\
+(D) Tashkent / তাছকেণ্ট\
+**Answer / উত্তৰ: (B) Ulaanbaatar / উলানবাতাৰ**\
+Explanation: Ulaanbaatar is Mongolia's capital and largest city. [X1]\
+ব্যাখ্যা: উলানবাতাৰ মংগোলিয়াৰ ৰাজধানী আৰু আটাইতকৈ ডাঙৰ নগৰ।\
+*B9-C02-0066 · Capitals · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**67.** The capital of Kenya is:\
+কেনিয়াৰ ৰাজধানী কি?\
+(A) Mombasa / মোম্বাছা\
+(B) Kampala / কাম্পালা\
+(C) Dodoma / ডোডোমা\
+(D) Nairobi / নাইৰোবি\
+**Answer / উত্তৰ: (D) Nairobi / নাইৰোবি**\
+Explanation: Nairobi hosts the UN Environment Programme (UNEP) headquarters. [X1]\
+ব্যাখ্যা: নাইৰোবিত ৰাষ্ট্ৰসংঘৰ পৰিৱেশ কাৰ্যসূচী (ইউ.এন.ই.পি.)ৰ মুখ্য কাৰ্যালয় আছে।\
+*B9-C02-0067 · Capitals · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**68.** The capital of Argentina is:\
+আৰ্জেণ্টিনাৰ ৰাজধানী কি?\
+(A) Buenos Aires / বুয়েনচ এয়াৰছ\
+(B) Santiago / ছান্টিয়াগো\
+(C) Montevideo / মণ্টেভিডিঅ'\
+(D) Lima / লিমা\
+**Answer / উত্তৰ: (A) Buenos Aires / বুয়েনচ এয়াৰছ**\
+Explanation: Santiago is Chile's capital, Montevideo Uruguay's and Lima Peru's. [X1]\
+ব্যাখ্যা: ছান্টিয়াগো চিলিৰ, মণ্টেভিডিঅ' উৰুগুৱেৰ আৰু লিমা পেৰুৰ ৰাজধানী।\
+*B9-C02-0068 · Capitals · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**69.** The capital of Vietnam is:\
+ভিয়েটনামৰ ৰাজধানী কি?\
+(A) Ho Chi Minh City / হো চি মিন চহৰ\
+(B) Phnom Penh / নম পেন\
+(C) Hanoi / হেনয়\
+(D) Vientiane / ভিয়েনতিয়েন\
+**Answer / উত্তৰ: (C) Hanoi / হেনয়**\
+Explanation: Ho Chi Minh City is the largest city; Phnom Penh is Cambodia's capital and Vientiane is Laos's. [X1]\
+ব্যাখ্যা: হো চি মিন চহৰ আটাইতকৈ ডাঙৰ নগৰ; নম পেন কম্বোডিয়াৰ আৰু ভিয়েনতিয়েন লাওছৰ ৰাজধানী।\
+*B9-C02-0069 · Capitals · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**70.** The capital of Ukraine is:\
+ইউক্ৰেইনৰ ৰাজধানী কি?\
+(A) Minsk / মিন্স্ক\
+(B) Kyiv / কিয়েভ\
+(C) Odesa / ওডেছা\
+(D) Warsaw / ৱাৰ্ছ'\
+**Answer / উত্তৰ: (B) Kyiv / কিয়েভ**\
+Explanation: Kyiv lies on the Dnipro river; Minsk is the capital of Belarus. [X1]\
+ব্যাখ্যা: কিয়েভ ডিনিপ্ৰো নদীৰ পাৰত; মিন্স্ক বেলাৰুছৰ ৰাজধানী।\
+*B9-C02-0070 · Capitals · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**71.** The currency of Saudi Arabia is the:\
+ছৌদি আৰবৰ মুদ্ৰা কি?\
+(A) Riyal / ৰিয়াল\
+(B) Dinar / দিনাৰ\
+(C) Dirham / দিৰহাম\
+(D) Lira / লিৰা\
+**Answer / উত্তৰ: (A) Riyal / ৰিয়াল**\
+Explanation: The Saudi riyal is pegged to the US dollar. [X1]\
+ব্যাখ্যা: ছৌদি ৰিয়ালক আমেৰিকান ডলাৰৰ সৈতে বান্ধি ৰখা হৈছে।\
+*B9-C02-0071 · Currencies · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**72.** The currency of Indonesia is the:\
+ইণ্ডোনেছিয়াৰ মুদ্ৰা কি?\
+(A) Ringgit / ৰিংগিট\
+(B) Baht / বাত\
+(C) Peso / পেছো\
+(D) Rupiah / ৰুপিয়া\
+**Answer / উত্তৰ: (D) Rupiah / ৰুপিয়া**\
+Explanation: The ringgit is Malaysia's currency and the baht Thailand's. [X1]\
+ব্যাখ্যা: ৰিংগিট মালয়েছিয়াৰ আৰু বাত থাইলেণ্ডৰ মুদ্ৰা।\
+*B9-C02-0072 · Currencies · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**73.** The currency of Vietnam is the:\
+ভিয়েটনামৰ মুদ্ৰা কি?\
+(A) Won / ৱন\
+(B) Kip / কিপ\
+(C) Dong / ডং\
+(D) Riel / ৰিয়েল\
+**Answer / উত্তৰ: (C) Dong / ডং**\
+Explanation: The won is used in the Koreas, the kip in Laos and the riel in Cambodia. [X1]\
+ব্যাখ্যা: ৱন দুয়োখন কোৰিয়াত, কিপ লাওছত আৰু ৰিয়েল কম্বোডিয়াত ব্যৱহাৰ হয়।\
+*B9-C02-0073 · Currencies · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**74.** The currency of South Korea is the:\
+দক্ষিণ কোৰিয়াৰ মুদ্ৰা কি?\
+(A) Yen / য়েন\
+(B) Yuan / ইউৱান\
+(C) Dong / ডং\
+(D) Won / ৱন\
+**Answer / উত্তৰ: (D) Won / ৱন**\
+Explanation: Seoul is the capital of South Korea, whose currency is the won. [X1]\
+ব্যাখ্যা: দক্ষিণ কোৰিয়াৰ ৰাজধানী ছিউল আৰু মুদ্ৰা ৱন।\
+*B9-C02-0074 · Currencies · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**75.** The currency of Mexico is the:\
+মেক্সিকোৰ মুদ্ৰা কি?\
+(A) Dollar / ডলাৰ\
+(B) Peso / পেছো\
+(C) Real / ৰিয়েল\
+(D) Bolívar / বলিভাৰ\
+**Answer / উত্তৰ: (B) Peso / পেছো**\
+Explanation: Several Latin American countries, including Mexico, Argentina and Chile, use pesos. [X1]\
+ব্যাখ্যা: মেক্সিকো, আৰ্জেণ্টিনা আৰু চিলিকে ধৰি কেইবাখনো লেটিন আমেৰিকান দেশে পেছো ব্যৱহাৰ কৰে।\
+*B9-C02-0075 · Currencies · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**76.** The parliament of Iran is called the:\
+ইৰানৰ সংসদক কি বোলা হয়?\
+(A) Knesset / নেছেট\
+(B) Diet / ডায়েট\
+(C) Majlis / মজলিছ\
+(D) Sejm / চেম\
+**Answer / উত্তৰ: (C) Majlis / মজলিছ**\
+Explanation: Iran's Islamic Consultative Assembly is known as the Majlis; the Sejm is Poland's lower house. [X1]\
+ব্যাখ্যা: ইৰানৰ ইছলামিক পৰামৰ্শ সভাক মজলিছ বোলা হয়; চেম পোলেণ্ডৰ নিম্ন সদন।\
+*B9-C02-0076 · Legislatures · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**77.** The Folketing is the parliament of:\
+ফ'কেটিং কোন দেশৰ সংসদ?\
+(A) Finland / ফিনলেণ্ড\
+(B) Denmark / ডেনমাৰ্ক\
+(C) Sweden / চুইডেন\
+(D) Netherlands / নেডাৰলেণ্ডছ\
+**Answer / উত্তৰ: (B) Denmark / ডেনমাৰ্ক**\
+Explanation: Sweden's parliament is the Riksdag and Finland's the Eduskunta. [X1]\
+ব্যাখ্যা: চুইডেনৰ সংসদ ৰিক্সডাগ আৰু ফিনলেণ্ডৰ এডুছকুণ্টা।\
+*B9-C02-0077 · Legislatures · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**78.** The Cortes Generales is the legislature of:\
+কৰ্টেছ জেনেৰেলেছ কোন দেশৰ বিধানমণ্ডল?\
+(A) Portugal / পৰ্তুগাল\
+(B) Mexico / মেক্সিকো\
+(C) Spain / স্পেইন\
+(D) Italy / ইটালী\
+**Answer / উত্তৰ: (C) Spain / স্পেইন**\
+Explanation: Spain's Cortes Generales has the Congress of Deputies and the Senate. [X1]\
+ব্যাখ্যা: স্পেইনৰ কৰ্টেছ জেনেৰেলেছত কংগ্ৰেছ অৱ ডেপুটিজ আৰু ছিনেট আছে।\
+*B9-C02-0078 · Legislatures · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**79.** The Bering Strait separates:\
+বেৰিং প্ৰণালীয়ে কাক পৃথক কৰিছে?\
+(A) Europe and Africa / ইউৰোপ আৰু আফ্ৰিকা\
+(B) India and Sri Lanka / ভাৰত আৰু শ্ৰীলংকা\
+(C) Australia and New Guinea / অষ্ট্ৰেলিয়া আৰু নিউ গিনি\
+(D) Asia and North America / এছিয়া আৰু উত্তৰ আমেৰিকা\
+**Answer / উত্তৰ: (D) Asia and North America / এছিয়া আৰু উত্তৰ আমেৰিকা**\
+Explanation: It lies between Russia's Chukotka and the US state of Alaska. [X1]\
+ব্যাখ্যা: ই ৰাছিয়াৰ চুকোটকা আৰু আমেৰিকাৰ আলাস্কাৰ মাজত অৱস্থিত।\
+*B9-C02-0079 · Boundaries · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**80.** The largest country in Africa by area is:\
+আয়তনৰ ফালৰ পৰা আফ্ৰিকাৰ আটাইতকৈ ডাঙৰ দেশ কোনখন?\
+(A) Algeria / আলজেৰিয়া\
+(B) Nigeria / নাইজেৰিয়া\
+(C) Egypt / ইজিপ্ত\
+(D) Sudan / চুডান\
+**Answer / উত্তৰ: (A) Algeria / আলজেৰিয়া**\
+Explanation: Algeria became Africa's largest country after South Sudan split from Sudan in 2011. [X1]\
+ব্যাখ্যা: ২০১১ চনত চুডানৰ পৰা দক্ষিণ চুডান পৃথক হোৱাৰ পিছত আলজেৰিয়া আফ্ৰিকাৰ আটাইতকৈ ডাঙৰ দেশ হয়।\
+*B9-C02-0080 · Records · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
 ## 2.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -837,5 +1005,6 @@ Explanation: Kabul is the capital and largest city of Afghanistan. \[C1\]\
 | C3 | Land border lengths: Bangladesh 4,096.7 km, China 3,488, Pakistan 3,323, Nepal 1,751, Myanmar 1,643, Bhutan 699, Afghanistan 106 (total 15,106.7 km), as published by the MHA Department of Border Management and repeated in standard references | Checked online, 18 Nov 2026 |
 | C4 | UN *World Population Prospects* (India most populous, 2023); UN Statistics Division (areas) | **Source check pending** |
 
-All 65 questions are **\[Practice\]**. They stay at status Fact-checked (not Verified) until the checks above are done.\
+| X1 | CIA *World Factbook* and UN member-state profiles (capitals, currencies, legislatures) | Checked December 2026 |
+All 80 questions are **\[Practice\]**. They stay at status Fact-checked (not Verified) until the checks above are done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। ওপৰৰ উৎসৰ সৈতে মিলাই চোৱা নোহোৱালৈকে প্ৰশ্নবোৰ "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

@@ -6,173 +6,173 @@
 **Instructions:** Each question carries 1 mark. Choose the one correct option. For ADRE-style practice, deduct 0.25 mark for each wrong answer. The answer key is at the end.\
 **নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ মূল্য ১ নম্বৰ। এটা শুদ্ধ বিকল্প বাছি উলিওৱা। ADRE ধৰণৰ অনুশীলনৰ বাবে প্ৰতিটো ভুল উত্তৰৰ বাবে ০.২৫ নম্বৰ কাটি লওক। উত্তৰমালা শেষত দিয়া আছে।
 
-**1.** National Sports Day, 29 August, is the birth anniversary of:\
-২৯ আগষ্ট, ৰাষ্ট্ৰীয় ক্ৰীড়া দিৱস, কাৰ জন্ম জয়ন্তী?\
-(A) Milkha Singh / মিলখা সিং\
-(B) Sachin Tendulkar / শচীন তেণ্ডুলকাৰ\
-(C) P.T. Usha / পি. টি. উষা\
-(D) Major Dhyan Chand / মেজৰ ধ্যানচাঁদ
+**1.** Constitution Day (Samvidhan Divas) is observed on:\
+সংবিধান দিৱস কেতিয়া পালন কৰা হয়?\
+(A) 26 January / ২৬ জানুৱাৰী\
+(B) 15 August / ১৫ আগষ্ট\
+(C) 26 November / ২৬ নৱেম্বৰ\
+(D) 2 October / ২ অক্টোবৰ
 
-**2.** National Mathematics Day (22 December) celebrates the birth anniversary of:\
-ৰাষ্ট্ৰীয় গণিত দিৱস (২২ ডিচেম্বৰ) কাৰ জন্ম জয়ন্তী?\
-(A) Srinivasa Ramanujan / শ্ৰীনিবাস ৰামানুজন\
-(B) Aryabhata / আৰ্যভট্ট\
-(C) C.R. Rao / চি. আৰ. ৰাও\
-(D) Homi J. Bhabha / হোমী জে. ভাবা
+**2.** World Environment Day is observed on:\
+বিশ্ব পৰিৱেশ দিৱস কেতিয়া পালন কৰা হয়?\
+(A) 22 April / ২২ এপ্ৰিল\
+(B) 5 June / ৫ জুন\
+(C) 22 March / ২২ মাৰ্চ\
+(D) 16 September / ১৬ ছেপ্তেম্বৰ
 
-**3.** *Gitanjali*, for which Tagore won the Nobel Prize in 1913, is a collection of:\
-ৰবীন্দ্ৰনাথে ১৯১৩ত ন'বেল বঁটা পোৱা *গীতাঞ্জলি* কিহৰ সংকলন?\
-(A) Short stories / চুটিগল্প\
-(B) Plays / নাটক\
-(C) Poems (song offerings) / কবিতা (গীতিকবিতা)\
-(D) Essays / প্ৰবন্ধ
+**3.** Engineers' Day in India, on 15 September, is the birth anniversary of:\
+১৫ ছেপ্তেম্বৰত পালন কৰা ভাৰতৰ অভিযন্তা দিৱস কাৰ জন্মবাৰ্ষিকী?\
+(A) A.P.J. Abdul Kalam / এ.পি.জে. আব্দুল কালাম\
+(B) Homi J. Bhabha / হোমী জে. ভাবা\
+(C) M. Visvesvaraya / এম. বিশ্বেশ্বৰায়া\
+(D) Vikram Sarabhai / বিক্ৰম সাৰাভাই
 
-**4.** The Davis Cup is associated with:\
-ডেভিছ কাপ কোন খেলৰ সৈতে জড়িত?\
-(A) Golf / গল্ফ\
-(B) Tennis / টেনিছ\
-(C) Badminton / বেডমিণ্টন\
-(D) Hockey / হকী
+**4.** Good Governance Day, on 25 December, marks the birth anniversary of:\
+২৫ ডিচেম্বৰৰ সুশাসন দিৱসে কাৰ জন্মবাৰ্ষিকী সূচায়?\
+(A) Lal Bahadur Shastri / লালবাহাদুৰ শাস্ত্ৰী\
+(B) Atal Bihari Vajpayee / অটল বিহাৰী বাজপেয়ী\
+(C) Sardar Patel / চৰ্দাৰ পেটেল\
+(D) Rajendra Prasad / ৰাজেন্দ্ৰ প্ৰসাদ
 
-**5.** Neeraj Chopra won India's first Olympic gold in athletics at Tokyo 2020 in:\
-টকিঅ' ২০২০ত নীৰজ চোপ্ৰাই কোন বিভাগত এথলেটিক্সত ভাৰতৰ প্ৰথম অলিম্পিক সোণ জিকে?\
-(A) Javelin throw / বৰশী নিক্ষেপ\
-(B) Shot put / গোলক নিক্ষেপ\
-(C) Long jump / দীঘল জাপ\
-(D) 400 m race / ৪০০ মিটাৰ দৌৰ
+**5.** The song *Vande Mataram* was taken from the novel *Anandamath*, written by:\
+*বন্দে মাতৰম্* গীতটো *আনন্দমঠ* উপন্যাসৰ পৰা লোৱা; ইয়াৰ লেখক কোন?\
+(A) Rabindranath Tagore / ৰবীন্দ্ৰনাথ ঠাকুৰ\
+(B) Bankim Chandra Chattopadhyay / বংকিমচন্দ্ৰ চট্টোপাধ্যায়\
+(C) Sarat Chandra Chattopadhyay / শৰৎচন্দ্ৰ চট্টোপাধ্যায়\
+(D) Aurobindo Ghosh / অৰবিন্দ ঘোষ
 
-**6.** The 2028 Summer Olympics will be held in:\
-২০২৮ চনৰ গ্ৰীষ্মকালীন অলিম্পিক ক'ত অনুষ্ঠিত হ'ব?\
-(A) Brisbane / ব্ৰিছবেন\
-(B) Paris / পেৰিছ\
-(C) Los Angeles / লছ এঞ্জেলছ\
-(D) Tokyo / টকিঅ'
+**6.** *Glimpses of World History*, written as letters to his daughter from prison, is by:\
+কাৰাগাৰৰ পৰা কন্যালৈ লিখা চিঠিৰ ৰূপত *গ্লিম্পছেছ অৱ ৱৰ্ল্ড হিষ্ট্ৰি* কাৰ ৰচনা?\
+(A) Mahatma Gandhi / মহাত্মা গান্ধী\
+(B) Jawaharlal Nehru / জৱাহৰলাল নেহৰু\
+(C) Rabindranath Tagore / ৰবীন্দ্ৰনাথ ঠাকুৰ\
+(D) Sarojini Naidu / সৰোজিনী নাইডু
 
-**7.** Which country won the FIFA World Cup 2026?\
-২০২৬ চনৰ ফিফা বিশ্বকাপ কোন দেশে জিকিলে?\
-(A) Argentina / আৰ্জেণ্টিনা\
-(B) Spain / স্পেইন\
-(C) France / ফ্ৰান্স\
-(D) England / ইংলেণ্ড
+**7.** The Ramon Magsaysay Award, often called "Asia's Nobel Prize", is given by a foundation in:\
+"এছিয়াৰ ন'বেল বঁটা" বুলি কোৱা ৰেমন মেগছেছে বঁটা কোন দেশৰ এটা প্ৰতিষ্ঠানে দিয়ে?\
+(A) The Philippines / ফিলিপাইনছ\
+(B) Japan / জাপান\
+(C) Singapore / ছিংগাপুৰ\
+(D) Thailand / থাইলেণ্ড
 
-**8.** The International Monetary Fund and the World Bank are both headquartered in:\
-আন্তৰ্জাতিক মুদ্ৰা ভঁড়াল আৰু বিশ্ব বেংক দুয়োটাৰে মুখ্য কাৰ্যালয় ক'ত?\
-(A) New York / নিউয়ৰ্ক\
-(B) Geneva / জেনেভা\
-(C) London / লণ্ডন\
-(D) Washington, D.C. / ৱাশ্বিংটন ডি. চি.
+**8.** Who won the ICC Men's T20 World Cup 2026?\
+২০২৬ চনৰ আইচিচি পুৰুষ টি-২০ বিশ্বকাপ কোনে জিকিলে?\
+(A) New Zealand / নিউজিলেণ্ড\
+(B) England / ইংলেণ্ড\
+(C) South Africa / দক্ষিণ আফ্ৰিকা\
+(D) India / ভাৰত
 
-**9.** Ustad Bismillah Khan, a Bharat Ratna awardee, was a master of:\
-ভাৰতৰত্ন উস্তাদ বিছমিল্লা খান কোন বাদ্যযন্ত্ৰৰ গুৰু আছিল?\
-(A) Sarod / চৰোদ\
-(B) Shehnai / চেহনাই\
-(C) Sitar / চেতাৰ\
-(D) Santoor / চন্তুৰ
+**9.** In tennis, a score of zero is called:\
+টেনিছত শূন্য স্ক'ৰক কি বোলা হয়?\
+(A) Deuce / ডিউচ\
+(B) Love / লাভ\
+(C) Nil / নিল\
+(D) Duck / ডাক
 
-**10.** The pepa, an essential instrument in Bihu music, is made from:\
-বিহু সংগীতৰ অপৰিহাৰ্য বাদ্য পেঁপা কিহেৰে তৈয়াৰ কৰা হয়?\
-(A) A buffalo horn / ম'হৰ শিং\
-(B) Bamboo only / কেৱল বাঁহ\
-(C) Brass / পিতল\
-(D) Coconut shell / নাৰিকলৰ খোলা
+**10.** The headquarters of UNESCO is in:\
+ইউনেস্কোৰ মুখ্য কাৰ্যালয় ক'ত?\
+(A) Geneva / জেনেভা\
+(B) New York / নিউয়ৰ্ক\
+(C) Rome / ৰোম\
+(D) Paris / পেৰিছ
 
-**11.** The state tree of Assam is the:\
-অসমৰ ৰাজ্যিক বৃক্ষ কি?\
-(A) Hollong / হোলোং\
-(B) Sal / চাল\
-(C) Sonaru / সোণাৰু\
-(D) Agar / আগৰ
+**11.** Who is known as the "Sudhakantha" of Assam?\
+অসমৰ "সুধাকণ্ঠ" কোন?\
+(A) Zubeen Garg / জুবিন গাৰ্গ\
+(B) Khagen Mahanta / খগেন মহন্ত\
+(C) Pratima Barua Pandey / প্ৰতিমা বৰুৱা পাণ্ডে\
+(D) Bhupen Hazarika / ভূপেন হাজৰিকা
 
-**12.** Sualkuchi, called the "Manchester of the East", is famous for:\
-"প্ৰাচ্যৰ মেনচেষ্টাৰ" বুলি কোৱা শুৱালকুছি কিহৰ বাবে বিখ্যাত?\
-(A) Tea processing / চাহ প্ৰস্তুতি\
-(B) Brass utensils / কাঁহ-পিতলৰ বাচন\
-(C) Silk weaving / ৰেচম বোৱা\
-(D) Mask making / মুখা নিৰ্মাণ
+**12.** Who was the first Chief Minister of Assam?\
+অসমৰ প্ৰথম মুখ্যমন্ত্ৰী কোন আছিল?\
+(A) Bishnuram Medhi / বিষ্ণুৰাম মেধি\
+(B) Gopinath Bordoloi / গোপীনাথ বৰদলৈ\
+(C) Bimala Prasad Chaliha / বিমলাপ্ৰসাদ চলিহা\
+(D) Sarat Chandra Sinha / শৰৎচন্দ্ৰ সিংহ
 
-**13.** World Population Day is observed on:\
-বিশ্ব জনসংখ্যা দিৱস কেতিয়া পালন কৰা হয়?\
-(A) 11 June / ১১ জুন\
-(B) 11 July / ১১ জুলাই\
-(C) 1 July / ১ জুলাই\
-(D) 8 March / ৮ মাৰ্চ
+**13.** How many Lok Sabha seats does Assam have?\
+অসমৰ লোকসভাৰ আসন কেইটা?\
+(A) 7 / ৭\
+(B) 12 / ১২\
+(C) 16 / ১৬\
+(D) 14 / ১৪
 
-**14.** World Ozone Day (International Day for the Preservation of the Ozone Layer) is observed on:\
-বিশ্ব অ'জ'ন দিৱস কেতিয়া পালন কৰা হয়?\
-(A) 5 June / ৫ জুন\
-(B) 16 September / ১৬ ছেপ্তেম্বৰ\
-(C) 22 April / ২২ এপ্ৰিল\
-(D) 27 September / ২৭ ছেপ্তেম্বৰ
-
-**15.** *Tuzuk-i-Baburi* (*Baburnama*), an autobiography, was written by:\
-আত্মজীৱনী *তুজুক-ই-বাবুৰী* (*বাবুৰনামা*) কোনে লিখিছিল?\
-(A) Humayun / হুমায়ুন\
-(B) Gulbadan Begum / গুলবদন বেগম\
-(C) Babur / বাবৰ\
-(D) Jahangir / জাহাংগীৰ
-
-**16.** *Poverty and Un-British Rule in India*, which set out the "drain of wealth" theory, was written by:\
-"সম্পদ নিষ্কাশন" তত্ত্ব দিয়া *পভাৰ্টি এণ্ড আন-ব্ৰিটিছ ৰুল ইন ইণ্ডিয়া*ৰ লেখক কোন?\
-(A) R.C. Dutt / আৰ. চি. দত্ত\
-(B) Gopal Krishna Gokhale / গোপালকৃষ্ণ গোখলে\
-(C) Bal Gangadhar Tilak / বাল গংগাধৰ তিলক\
-(D) Dadabhai Naoroji / দাদাভাই নৌৰজী
-
-**17.** Gandhi's autobiography *The Story of My Experiments with Truth* was first written in:\
+**14.** Gandhi's autobiography *The Story of My Experiments with Truth* was first written in:\
 গান্ধীৰ আত্মজীৱনী *দ্য ষ্ট'ৰী অৱ মাই এক্সপেৰিমেণ্টছ উইথ ট্ৰুথ* প্ৰথমে কোন ভাষাত লিখা হৈছিল?\
 (A) English / ইংৰাজী\
 (B) Hindi / হিন্দী\
 (C) Marathi / মাৰাঠী\
 (D) Gujarati / গুজৰাটী
 
-**18.** The first recipient of the Param Vir Chakra was:\
-পৰমবীৰ চক্ৰৰ প্ৰথম প্ৰাপক কোন আছিল?\
-(A) Major Somnath Sharma / মেজৰ সোমনাথ শৰ্মা\
-(B) Captain Vikram Batra / কেপ্তেইন বিক্ৰম বাত্ৰা\
-(C) Abdul Hamid / আব্দুল হামিদ\
-(D) Major Shaitan Singh / মেজৰ শ্বৈতান সিং
+**15.** How many Padma awards were announced for 2026?\
+২০২৬ চনৰ বাবে কিমানটা পদ্ম বঁটা ঘোষণা কৰা হৈছিল?\
+(A) 139 / ১৩৯\
+(B) 106 / ১০৬\
+(C) 150 / ১৫০\
+(D) 131 / ১৩১
 
-**19.** The first Jnanpith Award (1965) went to:\
-প্ৰথম জ্ঞানপীঠ বঁটা (১৯৬৫) কোনে লাভ কৰিছিল?\
-(A) Tarashankar Bandyopadhyay / তাৰাশংকৰ বন্দ্যোপাধ্যায়\
-(B) Ashapurna Devi / আশাপূৰ্ণা দেৱী\
-(C) G. Sankara Kurup / জি. শংকৰ কুৰুপ\
-(D) Amrita Pritam / অমৃতা প্ৰীতম
+**16.** The highest civilian award of the Government of Assam is:\
+অসম চৰকাৰৰ সৰ্বোচ্চ অসামৰিক বঁটা কোনটো?\
+(A) Asom Baibhav / অসম বৈভৱ\
+(B) Asom Saurav / অসম সৌৰভ\
+(C) Asom Gaurav / অসম গৌৰৱ\
+(D) Asom Ratna / অসম ৰত্ন
 
-**20.** Who won the Nobel Peace Prize 2026?\
-২০২৬ চনৰ ন'বেল শান্তি বঁটা কোনে লাভ কৰে?\
-(A) María Corina Machado / মাৰিয়া কৰিনা মাচাডো\
-(B) Narges Mohammadi / নাৰ্গিছ মহম্মদী\
-(C) Nihon Hidankyo / নিহন হিদাংকিও\
-(D) Navanethem (Navi) Pillay / নৱনীথম (নাভি) পিল্লাই
+**17.** The Indira Gandhi Athletic Stadium is located at:\
+ইন্দিৰা গান্ধী এথলেটিক ষ্টেডিয়াম ক'ত অৱস্থিত?\
+(A) Barsapara, Guwahati / বৰসাপাৰা, গুৱাহাটী\
+(B) Nehru Stadium, Delhi / নেহৰু ষ্টেডিয়াম, দিল্লী\
+(C) Sarusajai, Guwahati / চৰুসজাই, গুৱাহাটী\
+(D) Salt Lake, Kolkata / ছল্টলেক, কলিকতা
 
-**21.** The International Atomic Energy Agency (IAEA) is headquartered in:\
-আন্তৰ্জাতিক পৰমাণু শক্তি সংস্থাৰ মুখ্য কাৰ্যালয় ক'ত?\
-(A) Geneva / জেনেভা\
-(B) Paris / পেৰিছ\
-(C) Vienna / ভিয়েনা\
-(D) London / লণ্ডন
+**18.** Interpol has its headquarters in:\
+ইণ্টাৰপোলৰ মুখ্য কাৰ্যালয় ক'ত?\
+(A) Brussels, Belgium / ব্ৰাছেলছ, বেলজিয়াম\
+(B) The Hague, Netherlands / হেগ, নেদাৰলেণ্ড\
+(C) Lyon, France / লিঅ', ফ্ৰান্স\
+(D) Geneva, Switzerland / জেনেভা, ছুইজাৰলেণ্ড
 
-**22.** The Sun Temple at Konark, Odisha, was built by:\
-ওড়িশাৰ কোণাৰ্কৰ সূৰ্য মন্দিৰ কোনে নিৰ্মাণ কৰিছিল?\
-(A) Rajaraja Chola / ৰাজৰাজ চোল\
-(B) Narasimhadeva I (Eastern Ganga dynasty) / নৰসিংহদেৱ প্ৰথম (পূব গংগা বংশ)\
-(C) Krishnadevaraya / কৃষ্ণদেৱৰায়\
-(D) Harsha / হৰ্ষ
+**19.** The International Labour Organization (ILO) is headquartered in:\
+আন্তঃৰাষ্ট্ৰীয় শ্ৰম সংস্থা (আই.এল.অ')ৰ মুখ্য কাৰ্যালয় ক'ত?\
+(A) Rome / ৰোম\
+(B) Geneva / জেনেভা\
+(C) The Hague / দ্য হেগ\
+(D) Paris / পেৰিছ
 
-**23.** The Charminar in Hyderabad was built by:\
-হায়দৰাবাদৰ চাৰমিনাৰ কোনে নিৰ্মাণ কৰিছিল?\
-(A) Muhammad Quli Qutb Shah / মহম্মদ কুলী কুতুব শ্বাহ\
-(B) Shah Jahan / শ্বাহজাহান\
-(C) Tipu Sultan / টিপু চুলতান\
-(D) Aurangzeb / ঔৰংগজেব
+**20.** Bagurumba is a folk dance of the:\
+বাগুৰুম্বা কোন জনগোষ্ঠীৰ লোকনৃত্য?\
+(A) Bodo community / বড়ো সম্প্ৰদায়\
+(B) Mising community / মিচিং সম্প্ৰদায়\
+(C) Karbi community / কাৰ্বি সম্প্ৰদায়\
+(D) Tiwa community / তিৱা সম্প্ৰদায়
 
-**24.** Kaziranga was first given protection as a "proposed reserve forest" in:\
-কাজিৰঙাক প্ৰথম "প্ৰস্তাৱিত সংৰক্ষিত বনাঞ্চল" হিচাপে কেতিয়া সুৰক্ষা দিয়া হৈছিল?\
-(A) 1974 / ১৯৭৪\
-(B) 1905 / ১৯০৫\
-(C) 1985 / ১৯৮৫\
-(D) 1950 / ১৯৫০
+**21.** The Great Stupa at Sanchi in Madhya Pradesh was first built under:\
+মধ্যপ্ৰদেশৰ সাঁচীৰ মহাস্তূপ প্ৰথমে কাৰ শাসনকালত নিৰ্মাণ কৰা হৈছিল?\
+(A) Kanishka / কনিষ্ক\
+(B) Harsha / হৰ্ষ\
+(C) Samudragupta / সমুদ্ৰগুপ্ত\
+(D) Ashoka / অশোক
+
+**22.** The first woman Chief Minister of Assam was:\
+অসমৰ প্ৰথম মহিলা মুখ্যমন্ত্ৰী কোন আছিল?\
+(A) Pushpalata Das / পুষ্পলতা দাস\
+(B) Syeda Anwara Taimur / ছৈয়দা আনোৱাৰা টাইমুৰ\
+(C) Chandraprabha Saikiani / চন্দ্ৰপ্ৰভা শইকীয়ানী\
+(D) Bijoya Chakravarty / বিজয়া চক্ৰৱৰ্তী
+
+**23.** *Orunodoi* (1846), the first Assamese periodical, was published by:\
+প্ৰথম অসমীয়া আলোচনী *অৰুণোদই* (১৮৪৬) কোনে প্ৰকাশ কৰিছিল?\
+(A) American Baptist missionaries at Sivasagar / শিৱসাগৰৰ আমেৰিকান বেপ্টিষ্ট মিছনেৰীসকল\
+(B) The Ahom royal court / আহোম ৰাজসভা\
+(C) The British Government at Shillong / শ্বিলঙৰ ব্ৰিটিছ চৰকাৰ\
+(D) The Assam Sahitya Sabha / অসম সাহিত্য সভা
+
+**24.** The Saraswati Samman, a literary award, is given by the:\
+সাহিত্য বঁটা সৰস্বতী সন্মান কোনে প্ৰদান কৰে?\
+(A) Sahitya Akademi / সাহিত্য অকাদেমি\
+(B) Bharatiya Jnanpith / ভাৰতীয় জ্ঞানপীঠ\
+(C) Ministry of Culture / সংস্কৃতি মন্ত্ৰালয়\
+(D) K.K. Birla Foundation / কে.কে. বিড়লা ফাউণ্ডেচন
 
 **25.** The New Development Bank, set up by the BRICS countries, is headquartered in:\
 ব্ৰিক্‌ছ দেশসমূহে স্থাপন কৰা নিউ ডেভেলপমেণ্ট বেংকৰ মুখ্য কাৰ্যালয় ক'ত?\
@@ -187,19 +187,19 @@
 
 | Q | Answer / উত্তৰ | Question ID | Q | Answer / উত্তৰ | Question ID |
 | --- | --- | --- | --- | --- | --- |
-| 1 | D | B9-C03-0004 | 14 | B | B9-C03-0019 |
-| 2 | A | B9-C03-0008 | 15 | C | B9-C04-0005 |
-| 3 | C | B9-C04-0011 | 16 | D | B9-C04-0007 |
-| 4 | B | B9-C06-0004 | 17 | D | B9-C04-0009 |
-| 5 | A | B9-C06-0007 | 18 | A | B9-C05-0005 |
-| 6 | C | B9-C06-0011 | 19 | C | B9-C05-0009 |
-| 7 | B | B9-C06-0015 | 20 | D | B9-C05-0013 |
-| 8 | D | B9-C07-0006 | 21 | C | B9-C07-0005 |
-| 9 | B | B9-C08-0007 | 22 | B | B9-C08-0011 |
-| 10 | A | B9-C08-0009 | 23 | A | B9-C08-0012 |
-| 11 | A | B9-C09-0003 | 24 | B | B9-C09-0016 |
-| 12 | C | B9-C09-0014 | 25 | A | B9-C07-0010 |
-| 13 | B | B9-C03-0017 |  |  |  |
+| 1 | C | B9-C03-0007 | 14 | D | B9-C04-0009 |
+| 2 | B | B9-C03-0011 | 15 | D | B9-C05-0003 |
+| 3 | C | B9-C03-0027 | 16 | A | B9-C05-0018 |
+| 4 | B | B9-C03-0032 | 17 | C | B9-C06-0012 |
+| 5 | B | B9-C04-0006 | 18 | C | B9-C07-0009 |
+| 6 | B | B9-C04-0029 | 19 | B | B9-C07-0023 |
+| 7 | A | B9-C05-0017 | 20 | A | B9-C08-0006 |
+| 8 | D | B9-C06-0014 | 21 | D | B9-C08-0030 |
+| 9 | B | B9-C06-0031 | 22 | B | B9-C09-0006 |
+| 10 | D | B9-C07-0001 | 23 | A | B9-C09-0022 |
+| 11 | D | B9-C08-0010 | 24 | D | B9-C05-0029 |
+| 12 | B | B9-C09-0007 | 25 | A | B9-C07-0010 |
+| 13 | D | B9-C09-0019 |  |  |  |
 
 Every question in this paper is from the chapter question banks; its explanation is under the same ID there.\
 এই প্ৰশ্নকাকতৰ প্ৰতিটো প্ৰশ্ন অধ্যায়ৰ প্ৰশ্নৰ ভঁৰালৰ পৰা লোৱা হৈছে; ইয়াৰ ব্যাখ্যা তাত একে ID ৰ তলত পোৱা যাব।

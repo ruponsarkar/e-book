@@ -23,8 +23,8 @@
 
 ## 17.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and the rule it tests follow each question. All 17 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সংশ্লিষ্ট নিয়ম দিয়া হৈছে। আটাইকেইটা (১৭টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন। প্ৰশ্ন আৰু বিকল্প পৰীক্ষাৰ দৰে ইংৰাজীত ৰখা হৈছে।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and the rule it tests follow each question. All 32 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সংশ্লিষ্ট নিয়ম দিয়া হৈছে। আটাইকেইটা (৩২টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন। প্ৰশ্ন আৰু বিকল্প পৰীক্ষাৰ দৰে ইংৰাজীত ৰখা হৈছে।
 
 **1.** Choose the word opposite in meaning (antonym) to: **Ancient**\
 তলৰ শব্দটোৰ বিপৰীত অৰ্থৰ শব্দটো বাছি উলিওৱা:\
@@ -213,6 +213,174 @@ Explanation: 'Diligent' (hard-working) is opposite to 'indolent' (lazy).\
 ব্যাখ্যা: 'Diligent' (পৰিশ্ৰমী) — বিপৰীত 'indolent' (এলাহী)।\
 *B11-C17-0017 · Antonyms · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**18.** Choose the word opposite in meaning (antonym) to: **Accept**\
+তলৰ শব্দটোৰ বিপৰীত অৰ্থৰ শব্দটো বাছি উলিওৱা:\
+(A) Reject\
+(B) Receive\
+(C) Agree\
+(D) Allow\
+**Answer / উত্তৰ: (A) Reject**\
+Explanation: 'Accept' means to take or agree to; its opposite is 'Reject'.\
+ব্যাখ্যা: 'Accept' মানে গ্ৰহণ কৰা; ইয়াৰ বিপৰীত 'Reject'।\
+*B11-C17-0018 · Antonyms · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**19.** Choose the word opposite in meaning (antonym) to: **Barren**\
+তলৰ শব্দটোৰ বিপৰীত অৰ্থৰ শব্দটো বাছি উলিওৱা:\
+(A) Dry\
+(B) Empty\
+(C) Fertile\
+(D) Bare\
+**Answer / উত্তৰ: (C) Fertile**\
+Explanation: 'Barren' means unable to produce crops; its opposite is 'Fertile'.\
+ব্যাখ্যা: 'Barren' মানে শস্য উৎপাদন কৰিব নোৱাৰা; ইয়াৰ বিপৰীত 'Fertile'।\
+*B11-C17-0019 · Antonyms · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**20.** Choose the word opposite in meaning (antonym) to: **Victory**\
+তলৰ শব্দটোৰ বিপৰীত অৰ্থৰ শব্দটো বাছি উলিওৱা:\
+(A) Defeat\
+(B) Success\
+(C) Triumph\
+(D) Win\
+**Answer / উত্তৰ: (A) Defeat**\
+Explanation: 'Victory' means a win; its opposite is 'Defeat'.\
+ব্যাখ্যা: 'Victory' মানে জয়; ইয়াৰ বিপৰীত 'Defeat'।\
+*B11-C17-0020 · Antonyms · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**21.** Choose the word opposite in meaning (antonym) to: **Shallow**\
+তলৰ শব্দটোৰ বিপৰীত অৰ্থৰ শব্দটো বাছি উলিওৱা:\
+(A) Thin\
+(B) Deep\
+(C) Narrow\
+(D) Low\
+**Answer / উত্তৰ: (B) Deep**\
+Explanation: 'Shallow' means not deep; its opposite is 'Deep'.\
+ব্যাখ্যা: 'Shallow' মানে অগভীৰ; ইয়াৰ বিপৰীত 'Deep'।\
+*B11-C17-0021 · Antonyms · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**22.** Choose the word opposite in meaning (antonym) to: **Compulsory**\
+তলৰ শব্দটোৰ বিপৰীত অৰ্থৰ শব্দটো বাছি উলিওৱা:\
+(A) Necessary\
+(B) Optional\
+(C) Required\
+(D) Forced\
+**Answer / উত্তৰ: (B) Optional**\
+Explanation: 'Compulsory' means required by rule; its opposite is 'Optional'.\
+ব্যাখ্যা: 'Compulsory' মানে বাধ্যতামূলক; ইয়াৰ বিপৰীত 'Optional'।\
+*B11-C17-0022 · Antonyms · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**23.** Choose the word opposite in meaning (antonym) to: **Gradual**\
+তলৰ শব্দটোৰ বিপৰীত অৰ্থৰ শব্দটো বাছি উলিওৱা:\
+(A) Slow\
+(B) Steady\
+(C) Gentle\
+(D) Sudden\
+**Answer / উত্তৰ: (D) Sudden**\
+Explanation: 'Gradual' means happening slowly over time; its opposite is 'Sudden'.\
+ব্যাখ্যা: 'Gradual' মানে লাহে লাহে হোৱা; ইয়াৰ বিপৰীত 'Sudden'।\
+*B11-C17-0023 · Antonyms · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**24.** Choose the word opposite in meaning (antonym) to: **Hope**\
+তলৰ শব্দটোৰ বিপৰীত অৰ্থৰ শব্দটো বাছি উলিওৱা:\
+(A) Wish\
+(B) Faith\
+(C) Despair\
+(D) Trust\
+**Answer / উত্তৰ: (C) Despair**\
+Explanation: 'Hope' means a feeling of expectation; its opposite is 'Despair'.\
+ব্যাখ্যা: 'Hope' মানে আশা; ইয়াৰ বিপৰীত 'Despair'।\
+*B11-C17-0024 · Antonyms · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** Choose the word opposite in meaning (antonym) to: **Include**\
+তলৰ শব্দটোৰ বিপৰীত অৰ্থৰ শব্দটো বাছি উলিওৱা:\
+(A) Exclude\
+(B) Contain\
+(C) Involve\
+(D) Add\
+**Answer / উত্তৰ: (A) Exclude**\
+Explanation: 'Include' means to make part of a whole; its opposite is 'Exclude'.\
+ব্যাখ্যা: 'Include' মানে অন্তৰ্ভুক্ত কৰা; ইয়াৰ বিপৰীত 'Exclude'।\
+*B11-C17-0025 · Antonyms · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**26.** Choose the word opposite in meaning (antonym) to: **Maximum**\
+তলৰ শব্দটোৰ বিপৰীত অৰ্থৰ শব্দটো বাছি উলিওৱা:\
+(A) Most\
+(B) Highest\
+(C) Utmost\
+(D) Minimum\
+**Answer / উত্তৰ: (D) Minimum**\
+Explanation: 'Maximum' means the greatest amount; its opposite is 'Minimum'.\
+ব্যাখ্যা: 'Maximum' মানে সৰ্বাধিক; ইয়াৰ বিপৰীত 'Minimum'।\
+*B11-C17-0026 · Antonyms · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**27.** Choose the word opposite in meaning (antonym) to: **Rigid**\
+তলৰ শব্দটোৰ বিপৰীত অৰ্থৰ শব্দটো বাছি উলিওৱা:\
+(A) Flexible\
+(B) Stiff\
+(C) Firm\
+(D) Hard\
+**Answer / উত্তৰ: (A) Flexible**\
+Explanation: 'Rigid' means stiff and not able to bend; its opposite is 'Flexible'.\
+ব্যাখ্যা: 'Rigid' মানে কঠিন, বেঁকা নোহোৱা; ইয়াৰ বিপৰীত 'Flexible'।\
+*B11-C17-0027 · Antonyms · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** Choose the word opposite in meaning (antonym) to: **Vague**\
+তলৰ শব্দটোৰ বিপৰীত অৰ্থৰ শব্দটো বাছি উলিওৱা:\
+(A) Unclear\
+(B) Dim\
+(C) Loose\
+(D) Precise\
+**Answer / উত্তৰ: (D) Precise**\
+Explanation: 'Vague' means not clear or definite; its opposite is 'Precise'.\
+ব্যাখ্যা: 'Vague' মানে অস্পষ্ট; ইয়াৰ বিপৰীত 'Precise'।\
+*B11-C17-0028 · Antonyms · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**29.** Choose the word opposite in meaning (antonym) to: **Prosperity**\
+তলৰ শব্দটোৰ বিপৰীত অৰ্থৰ শব্দটো বাছি উলিওৱা:\
+(A) Wealth\
+(B) Success\
+(C) Adversity\
+(D) Comfort\
+**Answer / উত্তৰ: (C) Adversity**\
+Explanation: 'Prosperity' means a state of success and wealth; its opposite is 'Adversity'.\
+ব্যাখ্যা: 'Prosperity' মানে সমৃদ্ধি; ইয়াৰ বিপৰীত 'Adversity'।\
+*B11-C17-0029 · Antonyms · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**30.** Choose the word opposite in meaning (antonym) to: **Ascend**\
+তলৰ শব্দটোৰ বিপৰীত অৰ্থৰ শব্দটো বাছি উলিওৱা:\
+(A) Climb\
+(B) Rise\
+(C) Descend\
+(D) Mount\
+**Answer / উত্তৰ: (C) Descend**\
+Explanation: 'Ascend' means to go up; its opposite is 'Descend'.\
+ব্যাখ্যা: 'Ascend' মানে ওপৰলৈ উঠা; ইয়াৰ বিপৰীত 'Descend'।\
+*B11-C17-0030 · Antonyms · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**31.** Choose the word opposite in meaning (antonym) to: **Encourage**\
+তলৰ শব্দটোৰ বিপৰীত অৰ্থৰ শব্দটো বাছি উলিওৱা:\
+(A) Support\
+(B) Inspire\
+(C) Urge\
+(D) Discourage\
+**Answer / উত্তৰ: (D) Discourage**\
+Explanation: 'Encourage' means to give support and confidence; its opposite is 'Discourage'.\
+ব্যাখ্যা: 'Encourage' মানে উৎসাহ দিয়া; ইয়াৰ বিপৰীত 'Discourage'।\
+*B11-C17-0031 · Antonyms · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**32.** Choose the word opposite in meaning (antonym) to: **Guilty**\
+তলৰ শব্দটোৰ বিপৰীত অৰ্থৰ শব্দটো বাছি উলিওৱা:\
+(A) Wrong\
+(B) Innocent\
+(C) Ashamed\
+(D) Sorry\
+**Answer / উত্তৰ: (B) Innocent**\
+Explanation: 'Guilty' means responsible for a crime; its opposite is 'Innocent'.\
+ব্যাখ্যা: 'Guilty' মানে অপৰাধী; ইয়াৰ বিপৰীত 'Innocent'।\
+*B11-C17-0032 · Antonyms · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
 ## 17.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -221,5 +389,5 @@ Explanation: 'Diligent' (hard-working) is opposite to 'indolent' (lazy).\
 | E2 | NCERT/SEBA English grammar textbooks (Classes VI–X) | **Book check pending** |
 | E3 | Cambridge / Oxford learner's dictionaries (meanings, spellings, usage) | **Check pending** |
 
-All 17 questions are **\[Practice\]** questions written for this book; none is a previous-year question. They stay at status Fact-checked (not Verified) until the checks above are done.\
-আটাইকেইটা (১৭টা) প্ৰশ্ন এই কিতাপৰ বাবে লিখা **\[অনুশীলনী\]** প্ৰশ্ন; কোনোটোৱেই পূৰ্বৰ বছৰৰ প্ৰশ্ন নহয়। ওপৰৰ পৰীক্ষাসমূহ নোহোৱালৈকে এইবোৰ "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।
+All 32 questions are **\[Practice\]** questions written for this book; none is a previous-year question. They stay at status Fact-checked (not Verified) until the checks above are done.\
+আটাইকেইটা (৩২টা) প্ৰশ্ন এই কিতাপৰ বাবে লিখা **\[অনুশীলনী\]** প্ৰশ্ন; কোনোটোৱেই পূৰ্বৰ বছৰৰ প্ৰশ্ন নহয়। ওপৰৰ পৰীক্ষাসমূহ নোহোৱালৈকে এইবোৰ "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

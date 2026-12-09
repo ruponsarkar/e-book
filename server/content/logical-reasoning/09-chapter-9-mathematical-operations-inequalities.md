@@ -20,8 +20,8 @@
 
 ## 9.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a step-by-step solution follow each question. All 18 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু ধাপে ধাপে সমাধান দিয়া হৈছে। আটাইকেইটা (১৮টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a step-by-step solution follow each question. All 33 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু ধাপে ধাপে সমাধান দিয়া হৈছে। আটাইকেইটা (৩৩টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** If '+' means '×', '×' means '−', '−' means '÷', '÷' means '+', find the value of **18 − 3 + 4 × 6 ÷ 2**.\
 যদি '+' মানে '×', '×' মানে '−', '−' মানে '÷', '÷' মানে '+', তেন্তে **১৮ − ৩ + ৪ × ৬ ÷ ২**ৰ মান উলিওৱা।\
@@ -220,6 +220,174 @@ Solution: I: E ≥ B is true (relation E ≥ B). II: C < E does not follow (rela
 Solution: I: X < Z does not follow (the signs between them point opposite ways). II: Y ≥ V is true (relation Y > V). Answer: **Only conclusion II follows**.\
 সমাধান: I: X < Z সত্য নহয় (মাজৰ চিনবোৰ বিপৰীত দিশৰ)। II: Y ≥ V সত্য (সম্পৰ্ক Y > V)। উত্তৰ: **কেৱল সিদ্ধান্ত II সত্য**।\
 *B10-C09-0018 · Inequalities · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**19.** If '+' means '×', '−' means '+', '×' means '÷' and '÷' means '−', find the value of **12 + 3 − 6 × 2 ÷ 4**.\
+যদি '+' মানে '×', '−' মানে '+', '×' মানে '÷' আৰু '÷' মানে '−', তেন্তে **১২ + ৩ − ৬ × ২ ÷ ৪**ৰ মান উলিওৱা।\
+(A) 35 / ৩৫\
+(B) 33 / ৩৩\
+(C) 37 / ৩৭\
+(D) 39 / ৩৯\
+**Answer / উত্তৰ: (A) 35 / ৩৫**\
+Solution: Replacing the signs: 12 × 3 + 6 ÷ 2 − 4 = 36 + 3 − 4 = 35.\
+সমাধান: চিহ্ন সলনি কৰি: ১২ × ৩ + ৬ ÷ ২ − ৪ = ৩৬ + ৩ − ৪ = ৩৫।\
+*B10-C09-0019 · Sign substitution · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**20.** If '+' means '÷', '÷' means '×', '×' means '−' and '−' means '+', find the value of **48 + 6 ÷ 3 × 5 − 2**.\
+যদি '+' মানে '÷', '÷' মানে '×', '×' মানে '−' আৰু '−' মানে '+', তেন্তে **৪৮ + ৬ ÷ ৩ × ৫ − ২**ৰ মান উলিওৱা।\
+(A) 19 / ১৯\
+(B) 21 / ২১\
+(C) 23 / ২৩\
+(D) 29 / ২৯\
+**Answer / উত্তৰ: (B) 21 / ২১**\
+Solution: 48 ÷ 6 × 3 − 5 + 2 = 8 × 3 − 5 + 2 = 24 − 5 + 2 = 21.\
+সমাধান: ৪৮ ÷ ৬ × ৩ − ৫ + ২ = ৮ × ৩ − ৫ + ২ = ২৪ − ৫ + ২ = ২১।\
+*B10-C09-0020 · Sign substitution · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**21.** If 3 * 4 = 15, 5 * 2 = 15 and 6 * 3 = 24, then 7 * 2 = ?\
+যদি ৩ * ৪ = ১৫, ৫ * ২ = ১৫ আৰু ৬ * ৩ = ২৪, তেন্তে ৭ * ২ = ?\
+(A) 21 / ২১\
+(B) 14 / ১৪\
+(C) 18 / ১৮\
+(D) 49 / ৪৯\
+**Answer / উত্তৰ: (A) 21 / ২১**\
+Solution: a * b = a × b + a: 3 × 4 + 3 = 15, 6 × 3 + 6 = 24, so 7 × 2 + 7 = 21.\
+সমাধান: a * b = a × b + a: ৩ × ৪ + ৩ = ১৫, ৬ × ৩ + ৬ = ২৪, গতিকে ৭ × ২ + ৭ = ২১।\
+*B10-C09-0021 · Number operations · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**22.** If 9 # 3 = 4, 12 # 4 = 4 and 20 # 5 = 5, then 18 # 6 = ?\
+যদি ৯ # ৩ = ৪, ১২ # ৪ = ৪ আৰু ২০ # ৫ = ৫, তেন্তে ১৮ # ৬ = ?\
+(A) 3 / ৩\
+(B) 4 / ৪\
+(C) 5 / ৫\
+(D) 108 / ১০৮\
+**Answer / উত্তৰ: (B) 4 / ৪**\
+Solution: a # b = a ÷ b + 1: 18 ÷ 6 + 1 = 4.\
+সমাধান: a # b = a ÷ b + ১: ১৮ ÷ ৬ + ১ = ৪।\
+*B10-C09-0022 · Number operations · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**23.** Statement: **A > B = C ≥ D**. Conclusions: I. A > D  II. B ≥ D\
+বিবৃতি: **A > B = C ≥ D**। সিদ্ধান্ত: I. A > D  II. B ≥ D\
+(A) Only conclusion I follows / কেৱল সিদ্ধান্ত I সত্য\
+(B) Only conclusion II follows / কেৱল সিদ্ধান্ত II সত্য\
+(C) Both I and II follow / I আৰু II দুয়োটা সত্য\
+(D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়\
+**Answer / উত্তৰ: (C) Both I and II follow / I আৰু II দুয়োটা সত্য**\
+Solution: A > B = C ≥ D gives A > D, and B = C ≥ D gives B ≥ D. Both follow.\
+সমাধান: A > B = C ≥ D ৰ পৰা A > D, আৰু B = C ≥ D ৰ পৰা B ≥ D। দুয়োটা সত্য।\
+*B10-C09-0023 · Inequalities · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**24.** Statement: **P ≤ Q < R > S**. Conclusions: I. P < R  II. Q > S\
+বিবৃতি: **P ≤ Q < R > S**। সিদ্ধান্ত: I. P < R  II. Q > S\
+(A) Only conclusion I follows / কেৱল সিদ্ধান্ত I সত্য\
+(B) Only conclusion II follows / কেৱল সিদ্ধান্ত II সত্য\
+(C) Both I and II follow / I আৰু II দুয়োটা সত্য\
+(D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়\
+**Answer / উত্তৰ: (A) Only conclusion I follows / কেৱল সিদ্ধান্ত I সত্য**\
+Solution: P ≤ Q < R gives P < R. Q and S are both below R, so they cannot be compared.\
+সমাধান: P ≤ Q < R ৰ পৰা P < R। Q আৰু S দুয়ো R-তকৈ সৰু, গতিকে তুলনা কৰিব নোৱাৰি।\
+*B10-C09-0024 · Inequalities · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** Statement: **M = N > O ≤ P**. Conclusions: I. M > O  II. N > P\
+বিবৃতি: **M = N > O ≤ P**। সিদ্ধান্ত: I. M > O  II. N > P\
+(A) Only conclusion I follows / কেৱল সিদ্ধান্ত I সত্য\
+(B) Only conclusion II follows / কেৱল সিদ্ধান্ত II সত্য\
+(C) Both I and II follow / I আৰু II দুয়োটা সত্য\
+(D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়\
+**Answer / উত্তৰ: (A) Only conclusion I follows / কেৱল সিদ্ধান্ত I সত্য**\
+Solution: M = N > O gives M > O. N and P are on opposite sides of O, so they cannot be compared.\
+সমাধান: M = N > O ৰ পৰা M > O। N আৰু P, O-ৰ দুয়োফালে, গতিকে তুলনা কৰিব নোৱাৰি।\
+*B10-C09-0025 · Inequalities · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**26.** Statement: **E ≥ F > G = H**. Conclusions: I. E > H  II. F ≥ H\
+বিবৃতি: **E ≥ F > G = H**। সিদ্ধান্ত: I. E > H  II. F ≥ H\
+(A) Only conclusion I follows / কেৱল সিদ্ধান্ত I সত্য\
+(B) Only conclusion II follows / কেৱল সিদ্ধান্ত II সত্য\
+(C) Both I and II follow / I আৰু II দুয়োটা সত্য\
+(D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়\
+**Answer / উত্তৰ: (C) Both I and II follow / I আৰু II দুয়োটা সত্য**\
+Solution: E ≥ F > G = H gives E > H, and F > H means F ≥ H is also true.\
+সমাধান: E ≥ F > G = H ৰ পৰা E > H, আৰু F > H হোৱাৰ বাবে F ≥ Hো সত্য।\
+*B10-C09-0026 · Inequalities · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**27.** Statement: **J < K ≤ L = M**. Conclusions: I. J < M  II. K < M\
+বিবৃতি: **J < K ≤ L = M**। সিদ্ধান্ত: I. J < M  II. K < M\
+(A) Only conclusion I follows / কেৱল সিদ্ধান্ত I সত্য\
+(B) Only conclusion II follows / কেৱল সিদ্ধান্ত II সত্য\
+(C) Both I and II follow / I আৰু II দুয়োটা সত্য\
+(D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়\
+**Answer / উত্তৰ: (A) Only conclusion I follows / কেৱল সিদ্ধান্ত I সত্য**\
+Solution: J < K ≤ M gives J < M. But K ≤ M allows K = M, so 'K < M' is not certain.\
+সমাধান: J < K ≤ M ৰ পৰা J < M। কিন্তু K ≤ M ত K = M হ'ব পাৰে, গতিকে 'K < M' নিশ্চিত নহয়।\
+*B10-C09-0027 · Inequalities · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** Statement: **T > U < V ≥ W**. Conclusions: I. T > W  II. U < W\
+বিবৃতি: **T > U < V ≥ W**। সিদ্ধান্ত: I. T > W  II. U < W\
+(A) Only conclusion I follows / কেৱল সিদ্ধান্ত I সত্য\
+(B) Only conclusion II follows / কেৱল সিদ্ধান্ত II সত্য\
+(C) Both I and II follow / I আৰু II দুয়োটা সত্য\
+(D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়\
+**Answer / উত্তৰ: (D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়**\
+Solution: U is below both T and V, but T and W (and U and W) have no definite relation. Neither follows.\
+সমাধান: U, T আৰু V দুয়োটাতকৈ সৰু, কিন্তু T আৰু W (আৰু U আৰু W)-ৰ নিশ্চিত সম্পৰ্ক নাই। কোনোটোৱেই সত্য নহয়।\
+*B10-C09-0028 · Inequalities · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** Statement: **X ≤ Y = Z > A**. Conclusions: I. X ≤ Z  II. Y > A\
+বিবৃতি: **X ≤ Y = Z > A**। সিদ্ধান্ত: I. X ≤ Z  II. Y > A\
+(A) Only conclusion I follows / কেৱল সিদ্ধান্ত I সত্য\
+(B) Only conclusion II follows / কেৱল সিদ্ধান্ত II সত্য\
+(C) Both I and II follow / I আৰু II দুয়োটা সত্য\
+(D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়\
+**Answer / উত্তৰ: (C) Both I and II follow / I আৰু II দুয়োটা সত্য**\
+Solution: X ≤ Y = Z gives X ≤ Z, and Y = Z > A gives Y > A.\
+সমাধান: X ≤ Y = Z ৰ পৰা X ≤ Z, আৰু Y = Z > A ৰ পৰা Y > A।\
+*B10-C09-0029 · Inequalities · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**30.** Statement: **B ≥ C ≥ D > E**. Conclusions: I. B > E  II. C > D\
+বিবৃতি: **B ≥ C ≥ D > E**। সিদ্ধান্ত: I. B > E  II. C > D\
+(A) Only conclusion I follows / কেৱল সিদ্ধান্ত I সত্য\
+(B) Only conclusion II follows / কেৱল সিদ্ধান্ত II সত্য\
+(C) Both I and II follow / I আৰু II দুয়োটা সত্য\
+(D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়\
+**Answer / উত্তৰ: (A) Only conclusion I follows / কেৱল সিদ্ধান্ত I সত্য**\
+Solution: B ≥ C ≥ D > E gives B > E. But C ≥ D allows C = D, so 'C > D' is not certain.\
+সমাধান: B ≥ C ≥ D > E ৰ পৰা B > E। কিন্তু C ≥ D ত C = D হ'ব পাৰে, গতিকে 'C > D' নিশ্চিত নহয়।\
+*B10-C09-0030 · Inequalities · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**31.** Statement: **F < G > H < I**. Conclusions: I. G > I  II. F < H\
+বিবৃতি: **F < G > H < I**। সিদ্ধান্ত: I. G > I  II. F < H\
+(A) Only conclusion I follows / কেৱল সিদ্ধান্ত I সত্য\
+(B) Only conclusion II follows / কেৱল সিদ্ধান্ত II সত্য\
+(C) Both I and II follow / I আৰু II দুয়োটা সত্য\
+(D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়\
+**Answer / উত্তৰ: (D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়**\
+Solution: G and I are separated by H with signs in opposite directions, and so are F and H. Neither follows.\
+সমাধান: G আৰু I-ৰ মাজত H, আৰু চিহ্ন বিপৰীত দিশৰ; F আৰু H-ৰো একে অৱস্থা। কোনোটোৱেই সত্য নহয়।\
+*B10-C09-0031 · Inequalities · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**32.** Statement: **Q = R ≥ S < T**. Conclusions: I. R > T  II. Q ≥ S\
+বিবৃতি: **Q = R ≥ S < T**। সিদ্ধান্ত: I. R > T  II. Q ≥ S\
+(A) Only conclusion I follows / কেৱল সিদ্ধান্ত I সত্য\
+(B) Only conclusion II follows / কেৱল সিদ্ধান্ত II সত্য\
+(C) Both I and II follow / I আৰু II দুয়োটা সত্য\
+(D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়\
+**Answer / উত্তৰ: (B) Only conclusion II follows / কেৱল সিদ্ধান্ত II সত্য**\
+Solution: Q = R ≥ S gives Q ≥ S. R and T are on opposite sides of S, so R > T is not certain.\
+সমাধান: Q = R ≥ S ৰ পৰা Q ≥ S। R আৰু T, S-ৰ দুয়োফালে, গতিকে R > T নিশ্চিত নহয়।\
+*B10-C09-0032 · Inequalities · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**33.** Statement: **K > L ≥ M = N**. Conclusions: I. L > N  II. N < K\
+বিবৃতি: **K > L ≥ M = N**। সিদ্ধান্ত: I. L > N  II. N < K\
+(A) Only conclusion I follows / কেৱল সিদ্ধান্ত I সত্য\
+(B) Only conclusion II follows / কেৱল সিদ্ধান্ত II সত্য\
+(C) Both I and II follow / I আৰু II দুয়োটা সত্য\
+(D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়\
+**Answer / উত্তৰ: (B) Only conclusion II follows / কেৱল সিদ্ধান্ত II সত্য**\
+Solution: K > L ≥ M = N gives K > N, so II follows. L ≥ N allows L = N, so I is not certain.\
+সমাধান: K > L ≥ M = N ৰ পৰা K > N, গতিকে II সত্য। L ≥ N ত L = N হ'ব পাৰে, গতিকে I নিশ্চিত নহয়।\
+*B10-C09-0033 · Inequalities · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
 
 ## 9.3 References and verification status / উৎস আৰু সত্যাপন
 

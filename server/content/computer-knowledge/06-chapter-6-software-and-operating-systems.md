@@ -19,8 +19,8 @@
 
 ## 6.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 14 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১৪টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 29 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২৯টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** An operating system is an example of:\
 অপাৰেটিং চিষ্টেম কিহৰ উদাহৰণ?\
@@ -176,6 +176,174 @@ Explanation: The OS manages memory, files, processes and devices; the others are
 ব্যাখ্যা: অপাৰেটিং চিষ্টেমে মেমৰি, ফাইল, প্ৰচেছ আৰু ডিভাইচ পৰিচালনা কৰে।\
 *B7-C06-0014 · OS functions · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
 
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**15.** iOS is the operating system used on:\
+আই.অ'.এছ. কিহত ব্যৱহৃত অপাৰেটিং চিষ্টেম?\
+(A) Samsung TVs only / কেৱল চেমচাং টিভি\
+(B) Apple iPhones / এপলৰ আইফোন\
+(C) Windows laptops / উইণ্ড'জ লেপটপ\
+(D) Supercomputers / ছুপাৰকম্পিউটাৰ\
+**Answer / উত্তৰ: (B) Apple iPhones / এপলৰ আইফোন**\
+Explanation: Apple's computers use macOS. [X1]\
+ব্যাখ্যা: এপলৰ কম্পিউটাৰত মেক অ'.এছ. ব্যৱহাৰ হয়।\
+*B7-C06-0015 · Operating systems · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**16.** A program that translates and runs a high-level program one line at a time is a/an:\
+উচ্চস্তৰৰ প্ৰ'গ্ৰাম এটা এশাৰীকৈ অনুবাদ কৰি চলোৱা প্ৰ'গ্ৰামটো কি?\
+(A) Compiler / কম্পাইলাৰ\
+(B) Assembler / এছেম্বলাৰ\
+(C) Loader / ল'ডাৰ\
+(D) Interpreter / ইণ্টাৰপ্ৰিটাৰ\
+**Answer / উত্তৰ: (D) Interpreter / ইণ্টাৰপ্ৰিটাৰ**\
+Explanation: It stops at the first error it meets. [X1]\
+ব্যাখ্যা: ই প্ৰথম ভুল পোৱাৰ লগে লগে ৰৈ যায়।\
+*B7-C06-0016 · Translators · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**17.** Antivirus and disk-cleanup programs are examples of:\
+এণ্টিভাইৰাছ আৰু ডিস্ক-ক্লিনআপ প্ৰ'গ্ৰাম কিহৰ উদাহৰণ?\
+(A) Application software only / কেৱল এপ্লিকেচন ছফ্টৱেৰ\
+(B) Programming languages / প্ৰ'গ্ৰামিং ভাষা\
+(C) Firmware / ফাৰ্মৱেৰ\
+(D) Utility software / ইউটিলিটি ছফ্টৱেৰ\
+**Answer / উত্তৰ: (D) Utility software / ইউটিলিটি ছফ্টৱেৰ**\
+Explanation: Utilities help maintain and protect the computer. [X1]\
+ব্যাখ্যা: ইউটিলিটিয়ে কম্পিউটাৰৰ ৰক্ষণাবেক্ষণ আৰু সুৰক্ষাত সহায় কৰে।\
+*B7-C06-0017 · Software types · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**18.** Software that can be used free of cost for as long as you like is called:\
+যিমান দিনলৈ ইচ্ছা বিনামূলীয়াকৈ ব্যৱহাৰ কৰিব পৰা ছফ্টৱেৰক কি বোলা হয়?\
+(A) Shareware / শ্বেয়াৰৱেৰ\
+(B) Malware / মেলৱেৰ\
+(C) Freeware / ফ্ৰীৱেৰ\
+(D) Firmware / ফাৰ্মৱেৰ\
+**Answer / উত্তৰ: (C) Freeware / ফ্ৰীৱেৰ**\
+Explanation: Freeware is free to use but its source code may not be open. [X1]\
+ব্যাখ্যা: ফ্ৰীৱেৰ বিনামূলীয়া, কিন্তু ইয়াৰ ছ'ৰ্চ ক'ড মুকলি নহ'বও পাৰে।\
+*B7-C06-0018 · Software types · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**19.** An operating system's ability to run several programs at the same time is called:\
+একেসময়তে কেইবাটাও প্ৰ'গ্ৰাম চলাব পৰা অপাৰেটিং চিষ্টেমৰ ক্ষমতাক কি বোলা হয়?\
+(A) Multitasking / মাল্টিটাস্কিং\
+(B) Booting / বুটিং\
+(C) Formatting / ফৰমেটিং\
+(D) Compiling / কম্পাইলিং\
+**Answer / উত্তৰ: (A) Multitasking / মাল্টিটাস্কিং**\
+Explanation: You can listen to music while typing a document. [X1]\
+ব্যাখ্যা: নথি টাইপ কৰাৰ সময়তে আপুনি গান শুনিব পাৰে।\
+*B7-C06-0019 · Operating systems · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**20.** The core part of an operating system that manages memory, CPU and devices is the:\
+মেমৰি, চি.পি.ইউ. আৰু ডিভাইচ পৰিচালনা কৰা অপাৰেটিং চিষ্টেমৰ মূল অংশটো কি?\
+(A) Shell / শ্বেল\
+(B) Desktop / ডেস্কটপ\
+(C) Kernel / কাৰ্নেল\
+(D) Taskbar / টাস্কবাৰ\
+**Answer / উত্তৰ: (C) Kernel / কাৰ্নেল**\
+Explanation: The shell is the layer that takes commands from the user. [X1]\
+ব্যাখ্যা: শ্বেল হ'ল ব্যৱহাৰকাৰীৰ পৰা আদেশ লোৱা স্তৰ।\
+*B7-C06-0020 · Operating systems · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**21.** Starting a computer that was fully switched off is called:\
+সম্পূৰ্ণ বন্ধ হৈ থকা কম্পিউটাৰ এটা আৰম্ভ কৰাক কি বোলা হয়?\
+(A) Hibernating / হাইবাৰনেটিং\
+(B) Logging off / লগ অফ\
+(C) Formatting / ফৰমেটিং\
+(D) Cold booting / কোল্ড বুটিং\
+**Answer / উত্তৰ: (D) Cold booting / কোল্ড বুটিং**\
+Explanation: The computer runs its start-up self-test (POST) first. [X1]\
+ব্যাখ্যা: কম্পিউটাৰে প্ৰথমে ইয়াৰ আৰম্ভণিৰ আত্মপৰীক্ষা (পি.অ'.এছ.টি.) চলায়।\
+*B7-C06-0021 · Booting · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**22.** MS-DOS is an example of an operating system with a:\
+এম.এছ.-ড'ছ কেনেকুৱা অপাৰেটিং চিষ্টেমৰ উদাহৰণ?\
+(A) Graphical user interface / গ্ৰাফিকেল ইউজাৰ ইণ্টাৰফেচ\
+(B) Touch-only interface / কেৱল স্পৰ্শ ইণ্টাৰফেচ\
+(C) Command-line interface / কমাণ্ড-লাইন ইণ্টাৰফেচ\
+(D) Voice-only interface / কেৱল কণ্ঠস্বৰ ইণ্টাৰফেচ\
+**Answer / উত্তৰ: (C) Command-line interface / কমাণ্ড-লাইন ইণ্টাৰফেচ**\
+Explanation: Users type text commands such as DIR. [X1]\
+ব্যাখ্যা: ব্যৱহাৰকাৰীয়ে DIRৰ দৰে লিখিত আদেশ টাইপ কৰে।\
+*B7-C06-0022 · Interfaces · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**23.** Finding and correcting errors in a program is called:\
+প্ৰ'গ্ৰামৰ ভুল বিচাৰি শুধৰোৱাক কি বোলা হয়?\
+(A) Compiling / কম্পাইলিং\
+(B) Debugging / ডিবাগিং\
+(C) Booting / বুটিং\
+(D) Encoding / এনক'ডিং\
+**Answer / উত্তৰ: (B) Debugging / ডিবাগিং**\
+Explanation: Program errors are called bugs. [X1]\
+ব্যাখ্যা: প্ৰ'গ্ৰামৰ ভুলবোৰক বাগ বোলা হয়।\
+*B7-C06-0023 · Programming · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**24.** Which of these is a high-level programming language?\
+তলৰ কোনটো উচ্চস্তৰৰ প্ৰ'গ্ৰামিং ভাষা?\
+(A) Python / পাইথন\
+(B) Machine code / মেচিন ক'ড\
+(C) Assembly language / এছেম্বলি ভাষা\
+(D) Binary / বাইনেৰী\
+**Answer / উত্তৰ: (A) Python / পাইথন**\
+Explanation: High-level languages are close to human language and need translation. [X1]\
+ব্যাখ্যা: উচ্চস্তৰৰ ভাষা মানুহৰ ভাষাৰ ওচৰ আৰু অনুবাদৰ প্ৰয়োজন হয়।\
+*B7-C06-0024 · Programming · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**25.** A diagram that shows the steps of a solution using standard symbols is a:\
+মানক চিহ্ন ব্যৱহাৰ কৰি সমাধানৰ পদক্ষেপ দেখুওৱা চিত্ৰক কি বোলা হয়?\
+(A) Spreadsheet / স্প্ৰেডশ্বীট\
+(B) Pie chart / পাই চাৰ্ট\
+(C) Flowchart / ফ্ল'চাৰ্ট\
+(D) Source code / ছ'ৰ্চ ক'ড\
+**Answer / উত্তৰ: (C) Flowchart / ফ্ল'চাৰ্ট**\
+Explanation: A diamond-shaped box shows a decision. [X1]\
+ব্যাখ্যা: হীৰাৰ আকৃতিৰ বাকচে সিদ্ধান্ত দেখুৱায়।\
+*B7-C06-0025 · Programming · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**26.** The UNIX operating system was developed at:\
+ইউনিক্স অপাৰেটিং চিষ্টেম ক'ত বিকশিত হৈছিল?\
+(A) Microsoft / মাইক্ৰ'ছফ্ট\
+(B) Apple / এপল\
+(C) Google / গুগল\
+(D) Bell Labs (AT&T) / বেল লেবছ (এ.টি.এণ্ড.টি.)\
+**Answer / উত্তৰ: (D) Bell Labs (AT&T) / বেল লেবছ (এ.টি.এণ্ড.টি.)**\
+Explanation: It later inspired Linux and other Unix-like systems. [X1]\
+ব্যাখ্যা: পিছত ই লিনাক্স আৰু আন ইউনিক্স-সদৃশ ব্যৱস্থাক অনুপ্ৰাণিত কৰে।\
+*B7-C06-0026 · Operating systems · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**27.** The default file system of modern Windows hard disks is:\
+আধুনিক উইণ্ড'জ হাৰ্ড ডিস্কৰ ডিফল্ট ফাইল চিষ্টেম কোনটো?\
+(A) FAT12 / এফ.এ.টি.১২\
+(B) NTFS / এন.টি.এফ.এছ.\
+(C) ext4\
+(D) HFS / এইচ.এফ.এছ.\
+**Answer / উত্তৰ: (B) NTFS / এন.টি.এফ.এছ.**\
+Explanation: ext4 is common on Linux. [X1]\
+ব্যাখ্যা: লিনাক্সত ext4 প্ৰচলিত।\
+*B7-C06-0027 · Operating systems · Hard · ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**28.** An operating system that must respond instantly, as in air-traffic control, is a:\
+বিমান চলাচল নিয়ন্ত্ৰণৰ দৰে তৎক্ষণাৎ সঁহাৰি দিব লগা অপাৰেটিং চিষ্টেম কি?\
+(A) Real-time operating system / ৰিয়েল-টাইম অপাৰেটিং চিষ্টেম\
+(B) Batch operating system / বেচ অপাৰেটিং চিষ্টেম\
+(C) Single-user OS / একক-ব্যৱহাৰকাৰী অ'.এছ.\
+(D) Gaming OS / গেমিং অ'.এছ.\
+**Answer / উত্তৰ: (A) Real-time operating system / ৰিয়েল-টাইম অপাৰেটিং চিষ্টেম**\
+Explanation: Batch systems process jobs in groups without user interaction. [X1]\
+ব্যাখ্যা: বেচ ব্যৱস্থাই ব্যৱহাৰকাৰীৰ হস্তক্ষেপ অবিহনে কামবোৰ গোট হিচাপে কৰে।\
+*B7-C06-0028 · Operating systems · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**29.** C, a widely used programming language, was developed by:\
+বহুলভাৱে ব্যৱহৃত প্ৰ'গ্ৰামিং ভাষা চি কোনে বিকশিত কৰিছিল?\
+(A) James Gosling / জেমছ গছলিং\
+(B) Guido van Rossum / গুইডো ভেন ৰছাম\
+(C) Linus Torvalds / লাইনাছ টৰভাল্ডছ\
+(D) Dennis Ritchie / ডেনিছ ৰিচি\
+**Answer / উত্তৰ: (D) Dennis Ritchie / ডেনিছ ৰিচি**\
+Explanation: Gosling created Java and van Rossum created Python. [X1]\
+ব্যাখ্যা: গছলিঙে জাভা আৰু ভেন ৰছামে পাইথন সৃষ্টি কৰিছিল।\
+*B7-C06-0029 · Programming · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
 ## 6.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -184,5 +352,6 @@ Explanation: The OS manages memory, files, processes and devices; the others are
 | C2 | Vendor documentation (Microsoft Support for Office and Windows) and standards bodies (IETF, W3C) | **Page check pending** |
 | C3 | Government sources: MeitY, CERT-In, NPCI, UIDAI, Digital India and Sewa Setu portals | Checked online 19 November 2026 where marked |
 
-All 14 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | NIELIT CCC study material; NCERT Computer Science (Class 11), "Computer System" and "Introduction to Problem Solving" | Checked December 2026 |
+All 29 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।
