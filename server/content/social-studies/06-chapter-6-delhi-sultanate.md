@@ -38,8 +38,8 @@ The **Delhi Sultanate (1206–1526)** was ruled by five dynasties: **Mamluk (Sla
 
 ## 6.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 46 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৪৬টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 61 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৬১টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Foundation and the Mamluks / প্ৰতিষ্ঠা আৰু মামলুক বংশ
 
@@ -591,6 +591,174 @@ Explanation: Amir Khusrau was a devoted follower of the Chishti saint Nizamuddin
 ব্যাখ্যা: আমিৰ খছৰু দিল্লীৰ চিস্তী সাধু নিজামুদ্দিন আউলিয়াৰ অনুগামী আছিল; মইনুদ্দিন চিস্তীৰ দৰগাহ আজমীৰত।\
 *B8-C06-0046 · Culture · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### G. More practice / অধিক অনুশীলন
+
+**47.** In the First Battle of Tarain (1191), Muhammad Ghori was defeated by:\
+তৰাইনৰ প্ৰথম যুদ্ধত (১১৯১) মহম্মদ ঘোৰীক কোনে পৰাস্ত কৰিছিল?\
+(A) Jaichand / জয়চান্দ\
+(B) Rana Sanga / ৰাণা সংগ্ৰাম সিংহ\
+(C) Prithviraj Chauhan / পৃথ্বীৰাজ চৌহান\
+(D) Bhima II / দ্বিতীয় ভীম\
+**Answer / উত্তৰ: (C) Prithviraj Chauhan / পৃথ্বীৰাজ চৌহান**\
+Explanation: Ghori returned the next year and won the second battle. [X1]\
+ব্যাখ্যা: ঘোৰী পিছৰ বছৰ উভতি আহি দ্বিতীয় যুদ্ধত জয়ী হয়।\
+*B8-C06-0047 · Turkish conquest · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**48.** Mahmud of Ghazni plundered the famous temple of Somnath in:\
+গজনীৰ মামুদে বিখ্যাত চোমনাথ মন্দিৰ কেতিয়া লুণ্ঠন কৰিছিল?\
+(A) 1192 CE / ১১৯২ খ্ৰীষ্টাব্দ\
+(B) 1001 CE / ১০০১ খ্ৰীষ্টাব্দ\
+(C) 1206 CE / ১২০৬ খ্ৰীষ্টাব্দ\
+(D) 1025 CE / ১০২৫ খ্ৰীষ্টাব্দ\
+**Answer / উত্তৰ: (D) 1025 CE / ১০২৫ খ্ৰীষ্টাব্দ**\
+Explanation: Somnath is in Gujarat; Mahmud raided India many times from 1000 CE. [X1]\
+ব্যাখ্যা: চোমনাথ গুজৰাটত; মামুদে ১০০০ খ্ৰীষ্টাব্দৰ পৰা বহুবাৰ ভাৰত আক্ৰমণ কৰিছিল।\
+*B8-C06-0048 · Turkish conquest · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**49.** The scholar who came with Mahmud of Ghazni and wrote *Kitab-ul-Hind* was:\
+গজনীৰ মামুদৰ লগত আহি *কিতাব-উল-হিন্দ* লিখা পণ্ডিতজন কোন?\
+(A) Al-Biruni / আল-বিৰুণী\
+(B) Ibn Battuta / ইবন বতুতা\
+(C) Amir Khusrau / আমিৰ খুছৰু\
+(D) Minhaj-us-Siraj / মিনহাজ-উছ-ছিৰাজ\
+**Answer / উত্তৰ: (A) Al-Biruni / আল-বিৰুণী**\
+Explanation: He studied Sanskrit and described Indian science and society. [X1]\
+ব্যাখ্যা: তেওঁ সংস্কৃত অধ্যয়ন কৰিছিল আৰু ভাৰতীয় বিজ্ঞান আৰু সমাজৰ বৰ্ণনা দিছিল।\
+*B8-C06-0049 · Sources · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**50.** Iltutmish's position as Sultan was strengthened in 1229 when he received recognition (investiture) from the:\
+১২২৯ চনত কাৰ স্বীকৃতি লাভ কৰি ইলতুৎমিছৰ চুলতানৰ স্থান সুদৃঢ় হৈছিল?\
+(A) Ottoman Sultan / অটোমান চুলতান\
+(B) Abbasid Caliph of Baghdad / বাগদাদৰ আব্বাছীয় খলিফা\
+(C) Mongol Khan / মংগল খান\
+(D) Shah of Persia / পাৰস্যৰ শ্বাহ\
+**Answer / উত্তৰ: (B) Abbasid Caliph of Baghdad / বাগদাদৰ আব্বাছীয় খলিফা**\
+Explanation: This gave the Delhi Sultanate legitimacy in the Islamic world. [X1]\
+ব্যাখ্যা: ইয়াৰ ফলত ইছলামিক বিশ্বত দিল্লী চুলতানীয়ে বৈধতা লাভ কৰে।\
+*B8-C06-0050 · Mamluks · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**51.** Which Sultan described the king as *zil-i-ilahi*, "the shadow of God" on earth?\
+কোনজন চুলতানে ৰজাক *জিল-ই-ইলাহী*, অৰ্থাৎ পৃথিৱীত "ঈশ্বৰৰ ছাঁ" বুলি বৰ্ণনা কৰিছিল?\
+(A) Iltutmish / ইলতুৎমিছ\
+(B) Firoz Shah Tughlaq / ফিৰোজ শ্বাহ তুঘলক\
+(C) Sikandar Lodi / চিকান্দাৰ লোদী\
+(D) Balban / বলবন\
+**Answer / উত্তৰ: (D) Balban / বলবন**\
+Explanation: He stressed the majesty and absolute power of the Sultan. [X1]\
+ব্যাখ্যা: তেওঁ চুলতানৰ মহিমা আৰু নিৰংকুশ ক্ষমতাৰ ওপৰত গুৰুত্ব দিছিল।\
+*B8-C06-0051 · Mamluks · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**52.** The Khalji dynasty was founded in 1290 by:\
+১২৯০ চনত খিলজী বংশ কোনে প্ৰতিষ্ঠা কৰিছিল?\
+(A) Alauddin Khalji / আলাউদ্দিন খিলজী\
+(B) Bakhtiyar Khalji / বখতিয়াৰ খিলজী\
+(C) Mubarak Khalji / মুবাৰক খিলজী\
+(D) Jalaluddin Khalji / জালালুদ্দিন খিলজী\
+**Answer / উত্তৰ: (D) Jalaluddin Khalji / জালালুদ্দিন খিলজী**\
+Explanation: His nephew and son-in-law Alauddin later killed him and seized the throne. [X1]\
+ব্যাখ্যা: তেওঁৰ ভতিজা আৰু জোঁৱাই আলাউদ্দিনে পিছত তেওঁক হত্যা কৰি সিংহাসন দখল কৰে।\
+*B8-C06-0052 · Khaljis · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**53.** Alauddin Khalji captured the fort of Chittor in:\
+আলাউদ্দিন খিলজীয়ে চিতোৰ দুৰ্গ কেতিয়া দখল কৰিছিল?\
+(A) 1303 / ১৩০৩\
+(B) 1206 / ১২০৬\
+(C) 1398 / ১৩৯৮\
+(D) 1526 / ১৫২৬\
+**Answer / উত্তৰ: (A) 1303 / ১৩০৩**\
+Explanation: The siege later became the subject of the poem *Padmavat* by Malik Muhammad Jayasi. [X1]\
+ব্যাখ্যা: পিছত এই অৱৰোধ মালিক মহম্মদ জায়সীৰ কাব্য *পদ্মাৱত*ৰ বিষয়বস্তু হৈ পৰে।\
+*B8-C06-0053 · Khaljis · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**54.** Muhammad bin Tughlaq set up the *Diwan-i-Kohi*, a department for:\
+মহম্মদ বিন তুঘলকে কিহৰ বাবে *দিৱান-ই-কোহী* বিভাগ স্থাপন কৰিছিল?\
+(A) The army / সেনাবাহিনী\
+(B) Agriculture / কৃষি\
+(C) Foreign affairs / বৈদেশিক পৰিক্ৰমা\
+(D) Justice / ন্যায়\
+**Answer / উত্তৰ: (B) Agriculture / কৃষি**\
+Explanation: It aimed to extend cultivation, but the scheme largely failed. [X1]\
+ব্যাখ্যা: ইয়াৰ লক্ষ্য খেতিৰ মাটি বঢ়োৱা আছিল, কিন্তু আঁচনিখন বহুলাংশে বিফল হয়।\
+*B8-C06-0054 · Tughlaqs · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**55.** Firoz Shah Tughlaq created the *Diwan-i-Khairat* to:\
+ফিৰোজ শ্বাহ তুঘলকে কিহৰ বাবে *দিৱান-ই-খয়ৰাত* সৃষ্টি কৰিছিল?\
+(A) Collect land revenue / ভূমি ৰাজহ সংগ্ৰহ কৰিবলৈ\
+(B) Manage the royal mint / ৰাজকীয় টকশাল চলাবলৈ\
+(C) Help the poor, including with marriages of their daughters / কন্যাৰ বিয়াকে ধৰি দৰিদ্ৰক সহায় কৰিবলৈ\
+(D) Train soldiers / সৈনিক প্ৰশিক্ষণ দিবলৈ\
+**Answer / উত্তৰ: (C) Help the poor, including with marriages of their daughters / কন্যাৰ বিয়াকে ধৰি দৰিদ্ৰক সহায় কৰিবলৈ**\
+Explanation: He also dug canals and built new towns such as Hisar. [X1]\
+ব্যাখ্যা: তেওঁ খাল খন্দাইছিল আৰু হিচাৰৰ দৰে নতুন নগৰো নিৰ্মাণ কৰিছিল।\
+*B8-C06-0055 · Tughlaqs · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**56.** The Persian envoy who visited Vijayanagara in the 1440s and described the city was:\
+১৪৪০ৰ দশকত বিজয়নগৰলৈ আহি নগৰখনৰ বৰ্ণনা দিয়া পাৰস্যৰ দূতজন কোন?\
+(A) Al-Biruni / আল-বিৰুণী\
+(B) Abdur Razzaq / আব্দুৰ ৰজ্জাক\
+(C) Marco Polo / মাৰ্কো পোলো\
+(D) Thomas Roe / থমাছ ৰ'\
+**Answer / উত্তৰ: (B) Abdur Razzaq / আব্দুৰ ৰজ্জাক**\
+Explanation: Later, the Portuguese traveller Domingo Paes also described the city's splendour. [X1]\
+ব্যাখ্যা: পিছত পৰ্তুগীজ পৰ্যটক ডমিংগো পায়েছেও নগৰখনৰ ঐশ্বৰ্যৰ বৰ্ণনা দিছিল।\
+*B8-C06-0056 · Vijayanagara · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**57.** The first capital of the Bahmani Sultanate was:\
+বাহমনী চুলতানীৰ প্ৰথম ৰাজধানী কি আছিল?\
+(A) Gulbarga / গুলবৰ্গা\
+(B) Bijapur / বিজাপুৰ\
+(C) Golconda / গোলকোণ্ডা\
+(D) Hampi / হাম্পি\
+**Answer / উত্তৰ: (A) Gulbarga / গুলবৰ্গা**\
+Explanation: The capital was later moved to Bidar. [X1]\
+ব্যাখ্যা: পিছত ৰাজধানী বিদাৰলৈ স্থানান্তৰ কৰা হয়।\
+*B8-C06-0057 · Bahmanis · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**58.** Under the Delhi Sultans, the land tax on cultivators was called:\
+দিল্লীৰ চুলতানসকলৰ অধীনত খেতিয়কৰ ওপৰত ভূমি কৰক কি বোলা হৈছিল?\
+(A) Zakat / জাকাত\
+(B) Jizya / জিজিয়া\
+(C) Chauth / চৌথ\
+(D) Kharaj / খাৰাজ\
+**Answer / উত্তৰ: (D) Kharaj / খাৰাজ**\
+Explanation: Jizya was a tax on non-Muslims; zakat a religious tax on Muslims. [X1]\
+ব্যাখ্যা: জিজিয়া অমুছলমানৰ ওপৰত আৰু জাকাত মুছলমানৰ ওপৰত ধৰ্মীয় কৰ।\
+*B8-C06-0058 · Administration · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**59.** During Iltutmish's reign, the Mongol leader who reached the Indus while chasing a Khwarazmian prince was:\
+ইলতুৎমিছৰ শাসনকালত খোৱাৰিজমৰ এজন ৰাজকুমাৰক খেদি সিন্ধু পোৱা মংগল নেতাজন কোন?\
+(A) Timur / তৈমুৰ\
+(B) Nadir Shah / নাদিৰ শ্বাহ\
+(C) Chengiz Khan / চেংগিজ খান\
+(D) Kublai Khan / কুবলাই খান\
+**Answer / উত্তৰ: (C) Chengiz Khan / চেংগিজ খান**\
+Explanation: Iltutmish wisely refused shelter to the prince, Jalaluddin Mangbarni. [X1]\
+ব্যাখ্যা: ইলতুৎমিছে বুদ্ধিমত্তাৰে ৰাজকুমাৰ জালালুদ্দিন মংবাৰ্নীক আশ্ৰয় দিবলৈ অস্বীকাৰ কৰে।\
+*B8-C06-0059 · Mongols · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**60.** The Gol Gumbaz, with one of the largest domes in the world, is at:\
+পৃথিৱীৰ আটাইতকৈ ডাঙৰ গম্বুজসমূহৰ অন্যতম থকা গোল গুম্বজ ক'ত?\
+(A) Golconda / গোলকোণ্ডা\
+(B) Delhi / দিল্লী\
+(C) Bidar / বিদাৰ\
+(D) Bijapur / বিজাপুৰ\
+**Answer / উত্তৰ: (D) Bijapur / বিজাপুৰ**\
+Explanation: It is the tomb of Muhammad Adil Shah of the Adil Shahi dynasty. [X1]\
+ব্যাখ্যা: ই আদিল শ্বাহী বংশৰ মহম্মদ আদিল শ্বাহৰ সমাধি।\
+*B8-C06-0060 · Architecture · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**61.** Which Sultan took the title *Sikandar-i-Sani* (the second Alexander)?\
+কোনজন চুলতানে *চিকান্দাৰ-ই-ছানী* (দ্বিতীয় আলেকজেণ্ডাৰ) উপাধি লৈছিল?\
+(A) Balban / বলবন\
+(B) Alauddin Khalji / আলাউদ্দিন খিলজী\
+(C) Muhammad bin Tughlaq / মহম্মদ বিন তুঘলক\
+(D) Ibrahim Lodi / ইব্ৰাহিম লোদী\
+**Answer / উত্তৰ: (B) Alauddin Khalji / আলাউদ্দিন খিলজী**\
+Explanation: It appears on his coins, reflecting his dream of world conquest. [X1]\
+ব্যাখ্যা: ই তেওঁৰ মুদ্ৰাত দেখা যায়, যিয়ে বিশ্বজয়ৰ সপোন প্ৰতিফলিত কৰে।\
+*B8-C06-0061 · Khaljis · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
 ## 6.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -602,5 +770,6 @@ Explanation: Amir Khusrau was a devoted follower of the Chishti saint Nizamuddin
 | D5 | NCERT, *Themes in Indian History Part II* (Class XII), Theme 7 "An Imperial Capital: Vijayanagara" | **Book check pending** |
 | D6 | Assam GK (Book 1), Chapter 3; E.A. Gait, *A History of Assam* (Kanai-Boroxiboa inscription) | **Book check pending** |
 
-All 46 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | NCERT *Our Pasts* II (Class 7) and *Themes in Indian History* Part II (Class 12); Satish Chandra, *Medieval India* | Checked December 2026 |
+All 61 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

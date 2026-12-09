@@ -34,8 +34,8 @@
 
 ## 10.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and the rule it tests follow each question. All 14 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সংশ্লিষ্ট নিয়ম দিয়া হৈছে। আটাইকেইটা (১৪টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন। প্ৰশ্ন আৰু বিকল্প পৰীক্ষাৰ দৰে ইংৰাজীত ৰখা হৈছে।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and the rule it tests follow each question. All 29 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সংশ্লিষ্ট নিয়ম দিয়া হৈছে। আটাইকেইটা (২৯টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন। প্ৰশ্ন আৰু বিকল্প পৰীক্ষাৰ দৰে ইংৰাজীত ৰখা হৈছে।
 
 ### A. Statements / বিবৃতি
 
@@ -195,6 +195,174 @@ Explanation: Rule: 'Can' → 'could'.\
 ব্যাখ্যা: নিয়ম: 'Can' → 'could'।\
 *B11-C10-0014 · Modals · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
 
+<!-- supplement-2026-12 -->
+### C. More practice / অধিক অনুশীলন
+
+**15.** Choose the correct indirect (reported) speech form of: **He said, "I am going to Shillong."**\
+তলৰ বাক্যটোৰ শুদ্ধ পৰোক্ষ উক্তি ৰূপটো বাছি উলিওৱা:\
+(A) He said that I was going to Shillong.\
+(B) He said that he was going to Shillong.\
+(C) He said that he is going to Shillong.\
+(D) He said that he had going to Shillong.\
+**Answer / উত্তৰ: (B) He said that he was going to Shillong.**\
+Explanation: Rule: After a past reporting verb, present continuous becomes past continuous and 'I' becomes 'he'.\
+ব্যাখ্যা: নিয়ম: অতীতৰ ক্ৰিয়াৰে ক'লে বৰ্তমান চলিত অতীত চলিত হয় আৰু 'I' 'he' হয়।\
+*B11-C10-0015 · Reported speech · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**16.** Choose the correct indirect (reported) speech form of: **She said, "I have been waiting for an hour."**\
+তলৰ বাক্যটোৰ শুদ্ধ পৰোক্ষ উক্তি ৰূপটো বাছি উলিওৱা:\
+(A) She said that she has been waiting for an hour.\
+(B) She said that she was waiting for an hour.\
+(C) She said that she waited for an hour.\
+(D) She said that she had been waiting for an hour.\
+**Answer / উত্তৰ: (D) She said that she had been waiting for an hour.**\
+Explanation: Rule: Present perfect continuous becomes past perfect continuous.\
+ব্যাখ্যা: নিয়ম: পুৰা ঘটমান বৰ্তমান পুৰা ঘটমান অতীত হয়।\
+*B11-C10-0016 · Reported speech · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**17.** Choose the correct indirect (reported) speech form of: **He said, "I saw a tiger."**\
+তলৰ বাক্যটোৰ শুদ্ধ পৰোক্ষ উক্তি ৰূপটো বাছি উলিওৱা:\
+(A) He said that he saw a tiger.\
+(B) He said that he has seen a tiger.\
+(C) He said that he sees a tiger.\
+(D) He said that he had seen a tiger.\
+**Answer / উত্তৰ: (D) He said that he had seen a tiger.**\
+Explanation: Rule: Simple past usually becomes past perfect in reported speech.\
+ব্যাখ্যা: নিয়ম: পৰোক্ষ উক্তিত সাধাৰণ অতীত সাধাৰণতে পুৰা অতীত হয়।\
+*B11-C10-0017 · Reported speech · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**18.** Choose the correct indirect (reported) speech form of: **Ravi said, "I may go to Delhi."**\
+তলৰ বাক্যটোৰ শুদ্ধ পৰোক্ষ উক্তি ৰূপটো বাছি উলিওৱা:\
+(A) Ravi said that he might go to Delhi.\
+(B) Ravi said that he may go to Delhi.\
+(C) Ravi said that he can go to Delhi.\
+(D) Ravi said that he must go to Delhi.\
+**Answer / উত্তৰ: (A) Ravi said that he might go to Delhi.**\
+Explanation: Rule: 'May' becomes 'might'.\
+ব্যাখ্যা: নিয়ম: 'May' 'might' হয়।\
+*B11-C10-0018 · Reported speech · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**19.** Choose the correct indirect (reported) speech form of: **He said to me, "What is your name?"**\
+তলৰ বাক্যটোৰ শুদ্ধ পৰোক্ষ উক্তি ৰূপটো বাছি উলিওৱা:\
+(A) He asked me what was my name.\
+(B) He told me what my name is.\
+(C) He asked me what my name was.\
+(D) He asked me what is your name.\
+**Answer / উত্তৰ: (C) He asked me what my name was.**\
+Explanation: Rule: Questions become statements in word order: 'what my name was'.\
+ব্যাখ্যা: নিয়ম: প্ৰশ্নটো বিবৃতিৰ শব্দক্ৰমলৈ যায়: 'what my name was'।\
+*B11-C10-0019 · Reported speech · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**20.** Choose the correct indirect (reported) speech form of: **She said to me, "Did you finish the work?"**\
+তলৰ বাক্যটোৰ শুদ্ধ পৰোক্ষ উক্তি ৰূপটো বাছি উলিওৱা:\
+(A) She asked me did I finish the work.\
+(B) She told me whether I finished the work.\
+(C) She asked me whether I have finished the work.\
+(D) She asked me whether I had finished the work.\
+**Answer / উত্তৰ: (D) She asked me whether I had finished the work.**\
+Explanation: Rule: Yes/no questions are reported with 'if' or 'whether'; the simple past becomes past perfect.\
+ব্যাখ্যা: নিয়ম: হয়/নহয় প্ৰশ্ন 'if' বা 'whether'ৰে কোৱা হয়; সাধাৰণ অতীত পুৰা অতীত হয়।\
+*B11-C10-0020 · Reported speech · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**21.** Choose the correct indirect (reported) speech form of: **He said to the boy, "Why are you crying?"**\
+তলৰ বাক্যটোৰ শুদ্ধ পৰোক্ষ উক্তি ৰূপটো বাছি উলিওৱা:\
+(A) He asked the boy why he was crying.\
+(B) He asked the boy why was he crying.\
+(C) He told the boy why he is crying.\
+(D) He asked the boy why are you crying.\
+**Answer / উত্তৰ: (A) He asked the boy why he was crying.**\
+Explanation: Rule: Keep the question word, use statement word order and shift the tense back.\
+ব্যাখ্যা: নিয়ম: প্ৰশ্নবাচক শব্দটো ৰাখি বিবৃতিৰ শব্দক্ৰম আৰু কাল এখোজ পিছুৱাই লোৱা হয়।\
+*B11-C10-0021 · Reported speech · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**22.** Choose the correct indirect (reported) speech form of: **The officer said to the soldiers, "March forward."**\
+তলৰ বাক্যটোৰ শুদ্ধ পৰোক্ষ উক্তি ৰূপটো বাছি উলিওৱা:\
+(A) The officer said the soldiers march forward.\
+(B) The officer requested the soldiers that march forward.\
+(C) The officer ordered the soldiers to march forward.\
+(D) The officer ordered the soldiers that they marched forward.\
+**Answer / উত্তৰ: (C) The officer ordered the soldiers to march forward.**\
+Explanation: Rule: Commands are reported with 'ordered/told + object + to-infinitive'.\
+ব্যাখ্যা: নিয়ম: আদেশ 'ordered/told + কৰ্ম + to-infinitive'ৰে কোৱা হয়।\
+*B11-C10-0022 · Reported speech · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**23.** Choose the correct indirect (reported) speech form of: **She said to me, "Please wait here."**\
+তলৰ বাক্যটোৰ শুদ্ধ পৰোক্ষ উক্তি ৰূপটো বাছি উলিওৱা:\
+(A) She requested me to wait there.\
+(B) She requested me to wait here.\
+(C) She told me please wait here.\
+(D) She requested me that I wait here.\
+**Answer / উত্তৰ: (A) She requested me to wait there.**\
+Explanation: Rule: Requests use 'requested + object + to-infinitive', and 'here' becomes 'there'.\
+ব্যাখ্যা: নিয়ম: অনুৰোধত 'requested + কৰ্ম + to-infinitive' বহে আৰু 'here' 'there' হয়।\
+*B11-C10-0023 · Reported speech · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**24.** Choose the correct indirect (reported) speech form of: **He said, "Alas! I have lost my purse."**\
+তলৰ বাক্যটোৰ শুদ্ধ পৰোক্ষ উক্তি ৰূপটো বাছি উলিওৱা:\
+(A) He said alas that he had lost his purse.\
+(B) He exclaimed with joy that he had lost his purse.\
+(C) He exclaimed sadly that he had lost his purse.\
+(D) He exclaimed sadly that he has lost my purse.\
+**Answer / উত্তৰ: (C) He exclaimed sadly that he had lost his purse.**\
+Explanation: Rule: 'Alas' shows sorrow, so it becomes 'exclaimed sadly'; the tense shifts back.\
+ব্যাখ্যা: নিয়ম: 'Alas'-এ দুখ বুজায়, গতিকে 'exclaimed sadly' হয়; কাল এখোজ পিছুৱাই যায়।\
+*B11-C10-0024 · Reported speech · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**25.** Choose the correct indirect (reported) speech form of: **She said to me, "Good morning."**\
+তলৰ বাক্যটোৰ শুদ্ধ পৰোক্ষ উক্তি ৰূপটো বাছি উলিওৱা:\
+(A) She said me good morning.\
+(B) She wished me good morning.\
+(C) She told me that good morning.\
+(D) She asked me good morning.\
+**Answer / উত্তৰ: (B) She wished me good morning.**\
+Explanation: Rule: Greetings are reported with 'wished'.\
+ব্যাখ্যা: নিয়ম: সম্ভাষণ 'wished'ৰে কোৱা হয়।\
+*B11-C10-0025 · Reported speech · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**26.** Choose the correct indirect (reported) speech form of: **He said to me, "I will meet you here tomorrow."**\
+তলৰ বাক্যটোৰ শুদ্ধ পৰোক্ষ উক্তি ৰূপটো বাছি উলিওৱা:\
+(A) He told me that he will meet me here tomorrow.\
+(B) He told me that he would meet you there the next day.\
+(C) He told me that he would meet me there the next day.\
+(D) He said me that he would meet me there tomorrow.\
+**Answer / উত্তৰ: (C) He told me that he would meet me there the next day.**\
+Explanation: Rule: 'Will' → 'would', 'here' → 'there', 'tomorrow' → 'the next day'; 'said to' → 'told'.\
+ব্যাখ্যা: নিয়ম: 'Will' → 'would', 'here' → 'there', 'tomorrow' → 'the next day'; 'said to' → 'told'।\
+*B11-C10-0026 · Reported speech · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**27.** Choose the correct indirect (reported) speech form of: **Father said to me, "May God bless you!"**\
+তলৰ বাক্যটোৰ শুদ্ধ পৰোক্ষ উক্তি ৰূপটো বাছি উলিওৱা:\
+(A) Father said that God may bless you.\
+(B) Father ordered that God bless me.\
+(C) Father prayed that may God bless me.\
+(D) Father prayed that God might bless me.\
+**Answer / উত্তৰ: (D) Father prayed that God might bless me.**\
+Explanation: Rule: Wishes and prayers are reported with 'prayed/wished that … might'.\
+ব্যাখ্যা: নিয়ম: আশীৰ্বাদ বা প্ৰাৰ্থনা 'prayed/wished that … might'-ৰে কোৱা হয়।\
+*B11-C10-0027 · Reported speech · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**28.** Choose the correct indirect (reported) speech form of: **He said, "I was ill yesterday."**\
+তলৰ বাক্যটোৰ শুদ্ধ পৰোক্ষ উক্তি ৰূপটো বাছি উলিওৱা:\
+(A) He said that he was ill yesterday.\
+(B) He said that he had been ill the previous day.\
+(C) He said that he has been ill the previous day.\
+(D) He said that he is ill the previous day.\
+**Answer / উত্তৰ: (B) He said that he had been ill the previous day.**\
+Explanation: Rule: 'Was' → 'had been', and 'yesterday' → 'the previous day'.\
+ব্যাখ্যা: নিয়ম: 'Was' → 'had been', আৰু 'yesterday' → 'the previous day'।\
+*B11-C10-0028 · Reported speech · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** Choose the correct indirect (reported) speech form of: **She said, "These flowers are beautiful."**\
+তলৰ বাক্যটোৰ শুদ্ধ পৰোক্ষ উক্তি ৰূপটো বাছি উলিওৱা:\
+(A) She said that these flowers are beautiful.\
+(B) She said that those flowers were beautiful.\
+(C) She said that those flowers are beautiful.\
+(D) She said that these flowers were beautiful.\
+**Answer / উত্তৰ: (B) She said that those flowers were beautiful.**\
+Explanation: Rule: 'These' → 'those', and 'are' → 'were'.\
+ব্যাখ্যা: নিয়ম: 'These' → 'those', আৰু 'are' → 'were'।\
+*B11-C10-0029 · Reported speech · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
 ## 10.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -203,5 +371,5 @@ Explanation: Rule: 'Can' → 'could'.\
 | E2 | NCERT/SEBA English grammar textbooks (Classes VI–X) | **Book check pending** |
 | E3 | Cambridge / Oxford learner's dictionaries (meanings, spellings, usage) | **Check pending** |
 
-All 14 questions are **\[Practice\]** questions written for this book; none is a previous-year question. They stay at status Fact-checked (not Verified) until the checks above are done.\
-আটাইকেইটা (১৪টা) প্ৰশ্ন এই কিতাপৰ বাবে লিখা **\[অনুশীলনী\]** প্ৰশ্ন; কোনোটোৱেই পূৰ্বৰ বছৰৰ প্ৰশ্ন নহয়। ওপৰৰ পৰীক্ষাসমূহ নোহোৱালৈকে এইবোৰ "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।
+All 29 questions are **\[Practice\]** questions written for this book; none is a previous-year question. They stay at status Fact-checked (not Verified) until the checks above are done.\
+আটাইকেইটা (২৯টা) প্ৰশ্ন এই কিতাপৰ বাবে লিখা **\[অনুশীলনী\]** প্ৰশ্ন; কোনোটোৱেই পূৰ্বৰ বছৰৰ প্ৰশ্ন নহয়। ওপৰৰ পৰীক্ষাসমূহ নোহোৱালৈকে এইবোৰ "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

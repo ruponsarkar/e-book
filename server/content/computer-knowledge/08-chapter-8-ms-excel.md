@@ -16,8 +16,8 @@
 
 ## 8.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 15 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১৫টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 30 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৩০টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** The meeting point of a row and a column in Excel is called a:\
 এক্সেলত ৰ' আৰু কলমৰ মিলন বিন্দুক কি বোলে?\
@@ -184,6 +184,174 @@ Explanation: 35 is not ≥ 40, so the second value, "Fail", is shown. [C2]\
 ব্যাখ্যা: ৩৫, ৪০তকৈ সৰু; সেয়ে দ্বিতীয় মান "Fail" দেখুৱাব।\
 *B7-C08-0015 · Functions · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
 
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**16.** How many rows does a worksheet have in Excel 2007 and later?\
+এক্সেল ২০০৭ আৰু পিছৰ সংস্কৰণত এখন ৱৰ্কশ্বীটত কিমান শাৰী থাকে?\
+(A) 1,048,576 / ১০,৪৮,৫৭৬\
+(B) 65,536 / ৬৫,৫৩৬\
+(C) 16,384 / ১৬,৩৮৪\
+(D) 1,000,000 / ১০,০০,০০০\
+**Answer / উত্তৰ: (A) 1,048,576 / ১০,৪৮,৫৭৬**\
+Explanation: Older versions had 65,536 rows. [X1]\
+ব্যাখ্যা: পুৰণি সংস্কৰণত ৬৫,৫৩৬টা শাৰী আছিল।\
+*B7-C08-0016 · Basics · Hard · ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**17.** The result of =MIN(8, 3, 11, 5) is:\
+=MIN(8, 3, 11, 5)ৰ ফলাফল কি?\
+(A) 3 / ৩\
+(B) 5 / ৫\
+(C) 8 / ৮\
+(D) 11 / ১১\
+**Answer / উত্তৰ: (A) 3 / ৩**\
+Explanation: MIN returns the smallest value. [X1]\
+ব্যাখ্যা: MINএ আটাইতকৈ সৰু মান দিয়ে।\
+*B7-C08-0017 · Functions · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**18.** The COUNT function counts cells that contain:\
+COUNT ফাংচনে কিহ থকা কোষবোৰ গণনা কৰে?\
+(A) Any text / যিকোনো লিখনি\
+(B) Numbers / সংখ্যা\
+(C) Only blank cells / কেৱল খালী কোষ\
+(D) Formulas showing errors / ত্ৰুটি দেখুওৱা সূত্ৰ\
+**Answer / উত্তৰ: (B) Numbers / সংখ্যা**\
+Explanation: COUNTBLANK counts empty cells. [X1]\
+ব্যাখ্যা: COUNTBLANKএ খালী কোষ গণনা কৰে।\
+*B7-C08-0018 · Functions · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**19.** The result of =ROUND(3.456, 2) is:\
+=ROUND(3.456, 2)ৰ ফলাফল কি?\
+(A) 3.45 / ৩.৪৫\
+(B) 3.5 / ৩.৫\
+(C) 3 / ৩\
+(D) 3.46 / ৩.৪৬\
+**Answer / উত্তৰ: (D) 3.46 / ৩.৪৬**\
+Explanation: It rounds to two decimal places. [X1]\
+ব্যাখ্যা: ই দুটা দশমিক স্থানলৈ নিকটতম মান উলিয়ায়।\
+*B7-C08-0019 · Functions · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**20.** The result of =SQRT(81) is:\
+=SQRT(81)ৰ ফলাফল কি?\
+(A) 8 / ৮\
+(B) 81 / ৮১\
+(C) 9 / ৯\
+(D) 40.5 / ৪০.৫\
+**Answer / উত্তৰ: (C) 9 / ৯**\
+Explanation: SQRT returns the square root. [X1]\
+ব্যাখ্যা: SQRTএ বৰ্গমূল দিয়ে।\
+*B7-C08-0020 · Functions · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**21.** The result of =LEN("Assam") is:\
+=LEN("Assam")ৰ ফলাফল কি?\
+(A) 4 / ৪\
+(B) 6 / ৬\
+(C) 5 / ৫\
+(D) 1 / ১\
+**Answer / উত্তৰ: (C) 5 / ৫**\
+Explanation: LEN counts the characters in text. [X1]\
+ব্যাখ্যা: LENএ লিখনিৰ আখৰ গণনা কৰে।\
+*B7-C08-0021 · Functions · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**22.** In Excel, the operator used to join text from two cells is:\
+এক্সেলত দুটা কোষৰ লিখনি সংযোগ কৰিবলৈ ব্যৱহৃত অপাৰেটৰটো কি?\
+(A) +\
+(B) &\
+(C) #\
+(D) %\
+**Answer / উত্তৰ: (B) &**\
+Explanation: For example, =A1&" "&B1 joins first and last names. [X1]\
+ব্যাখ্যা: উদাহৰণস্বৰূপে, =A1&" "&B1এ প্ৰথম আৰু শেষ নাম সংযোগ কৰে।\
+*B7-C08-0022 · Formulas · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**23.** The function used to look up a value in the first column of a table and return a value from the same row is:\
+টেবুলৰ প্ৰথম স্তম্ভত এটা মান বিচাৰি একে শাৰীৰ পৰা মান ঘূৰাই দিয়া ফাংচনটো কি?\
+(A) HLOOKUP\
+(B) SUMIF\
+(C) VLOOKUP\
+(D) CONCAT\
+**Answer / উত্তৰ: (C) VLOOKUP**\
+Explanation: HLOOKUP searches across the first row instead. [X1]\
+ব্যাখ্যা: HLOOKUPএ তাৰ পৰিৱৰ্তে প্ৰথম শাৰীত বিচাৰে।\
+*B7-C08-0023 · Functions · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**24.** In the reference $A1, which part stays fixed when copied?\
+$A1 উল্লেখত কপি কৰোঁতে কোন অংশ স্থিৰ থাকে?\
+(A) The column A / স্তম্ভ A\
+(B) The row 1 / শাৰী ১\
+(C) Both column and row / স্তম্ভ আৰু শাৰী দুয়োটা\
+(D) Neither / কোনোটোৱেই নহয়\
+**Answer / উত্তৰ: (A) The column A / স্তম্ভ A**\
+Explanation: This is a mixed reference. [X1]\
+ব্যাখ্যা: ইয়াক মিশ্ৰ উল্লেখ বোলা হয়।\
+*B7-C08-0024 · References · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**25.** To keep the top row visible while scrolling down, use:\
+তললৈ স্ক্ৰল কৰোঁতে ওপৰৰ শাৰীটো দৃশ্যমান ৰাখিবলৈ কি ব্যৱহাৰ কৰা হয়?\
+(A) Merge Cells / মাৰ্জ চেলছ\
+(B) Freeze Panes / ফ্ৰীজ পেনছ\
+(C) Wrap Text / ৰেপ টেক্সট\
+(D) Hide Row / হাইড ৰ'\
+**Answer / উত্তৰ: (B) Freeze Panes / ফ্ৰীজ পেনছ**\
+Explanation: It is on the View tab. [X1]\
+ব্যাখ্যা: ই ভিউ টেবত আছে।\
+*B7-C08-0025 · Viewing · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**26.** Which shortcut enters the current time in an Excel cell?\
+এক্সেলৰ কোষত কোন শ্বৰ্টকাটে বৰ্তমানৰ সময় সুমুৱায়?\
+(A) Ctrl + T\
+(B) Alt + T\
+(C) Ctrl + Shift + T\
+(D) Ctrl + Shift + ;\
+**Answer / উত্তৰ: (D) Ctrl + Shift + ;**\
+Explanation: The value does not update automatically. [X1]\
+ব্যাখ্যা: মানটো স্বয়ংক্ৰিয়ভাৱে আপডেট নহয়।\
+*B7-C08-0026 · Shortcuts · Hard · ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**27.** While editing a formula, pressing F4 on a cell reference:\
+সূত্ৰ সম্পাদনা কৰোঁতে কোষ উল্লেখত F4 টিপিলে কি হয়?\
+(A) Deletes the formula / সূত্ৰ মচি পেলায়\
+(B) Opens Help / সহায় খোলে\
+(C) Cycles between relative, absolute and mixed references / আপেক্ষিক, নিৰপেক্ষ আৰু মিশ্ৰ উল্লেখৰ মাজত সলনি কৰে\
+(D) Saves the file / ফাইল ছেভ কৰে\
+**Answer / উত্তৰ: (C) Cycles between relative, absolute and mixed references / আপেক্ষিক, নিৰপেক্ষ আৰু মিশ্ৰ উল্লেখৰ মাজত সলনি কৰে**\
+Explanation: It saves typing the $ signs by hand. [X1]\
+ব্যাখ্যা: হাতেৰে $ চিহ্ন টাইপ কৰাৰ প্ৰয়োজন নহয়।\
+*B7-C08-0027 · References · Hard · ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**28.** The small square at the bottom-right of a selected cell, dragged to copy or extend a series, is the:\
+বাছনি কৰা কোষৰ তলৰ সোঁফালৰ সৰু বৰ্গটো, যিটো টানি কপি বা শৃংখলা বঢ়োৱা হয়, তাক কি বোলা হয়?\
+(A) Name box / নেম বক্স\
+(B) Formula bar / ফৰ্মুলা বাৰ\
+(C) Scroll bar / স্ক্ৰল বাৰ\
+(D) Fill handle / ফিল হেণ্ডেল\
+**Answer / উত্তৰ: (D) Fill handle / ফিল হেণ্ডেল**\
+Explanation: Dragging from "Jan" fills Feb, Mar and so on. [X1]\
+ব্যাখ্যা: "Jan"ৰ পৰা টানিলে Feb, Mar আদি পূৰণ হয়।\
+*B7-C08-0028 · Basics · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**29.** The error #NAME? usually appears when:\
+#NAME? ত্ৰুটি সাধাৰণতে কেতিয়া দেখা যায়?\
+(A) A number is divided by zero / এটা সংখ্যাক শূন্যৰে হৰণ কৰিলে\
+(B) The column is too narrow / স্তম্ভ অতি ঠেক হ'লে\
+(C) A cell is empty / কোষ খালী হ'লে\
+(D) A function name is misspelled / ফাংচনৰ নাম ভুলকৈ লিখিলে\
+**Answer / উত্তৰ: (D) A function name is misspelled / ফাংচনৰ নাম ভুলকৈ লিখিলে**\
+Explanation: For example, typing =SUMM(A1:A3). [X1]\
+ব্যাখ্যা: উদাহৰণস্বৰূপে =SUMM(A1:A3) টাইপ কৰিলে।\
+*B7-C08-0029 · Errors · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**30.** The chart best suited to show parts of a whole, such as a budget split, is a:\
+বাজেটৰ ভাগৰ দৰে সমগ্ৰৰ অংশ দেখুৱাবলৈ আটাইতকৈ উপযোগী চাৰ্ট কোনটো?\
+(A) Line chart / লাইন চাৰ্ট\
+(B) Scatter chart / স্কেটাৰ চাৰ্ট\
+(C) Pie chart / পাই চাৰ্ট\
+(D) Histogram / হিষ্ট'গ্ৰাম\
+**Answer / উত্তৰ: (C) Pie chart / পাই চাৰ্ট**\
+Explanation: Line charts suit trends over time. [X1]\
+ব্যাখ্যা: সময়ৰ লগত প্ৰৱণতাৰ বাবে লাইন চাৰ্ট উপযোগী।\
+*B7-C08-0030 · Charts · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
 ## 8.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -192,5 +360,6 @@ Explanation: 35 is not ≥ 40, so the second value, "Fail", is shown. [C2]\
 | C2 | Vendor documentation (Microsoft Support for Office and Windows) and standards bodies (IETF, W3C) | **Page check pending** |
 | C3 | Government sources: MeitY, CERT-In, NPCI, UIDAI, Digital India and Sewa Setu portals | Checked online 19 November 2026 where marked |
 
-All 15 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | Microsoft Support, *Excel functions* and *Excel specifications and limits*; NIELIT CCC study material | Checked December 2026 |
+All 30 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

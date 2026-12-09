@@ -6,186 +6,188 @@
 **Instructions:** Each question carries 1 mark. Choose the one correct option. For ADRE-style practice, deduct 0.25 mark for each wrong answer. The answer key is at the end.\
 **নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ মূল্য ১ নম্বৰ। এটা শুদ্ধ বিকল্প বাছি উলিওৱা। ADRE ধৰণৰ অনুশীলনৰ বাবে প্ৰতিটো ভুল উত্তৰৰ বাবে ০.২৫ নম্বৰ কাটি লওক। উত্তৰমালা শেষত দিয়া আছে।
 
-**1.** How many mahajanapadas are listed in Buddhist texts such as the *Anguttara Nikaya*?\
-*অংগুত্তৰ নিকায়ৰ* দৰে বৌদ্ধ গ্ৰন্থত কিমানখন মহাজনপদৰ তালিকা আছে?\
-(A) 10 / ১০\
-(B) 12 / ১২\
-(C) 16 / ১৬\
-(D) 20 / ২০
+**1.** Charms and spells, including remedies for illnesses, are mainly found in the:\
+মন্ত্ৰ-তন্ত্ৰ আৰু ৰোগৰ প্ৰতিকাৰ প্ৰধানকৈ কোনখন বেদত পোৱা যায়?\
+(A) Rigveda / ঋগ্বেদ\
+(B) Samaveda / সামবেদ\
+(C) Atharvaveda / অথৰ্ববেদ\
+(D) Yajurveda / যজুৰ্বেদ
 
-**2.** Which mahajanapada became the most powerful in the sixth–fourth centuries BCE?\
-খ্ৰীষ্টপূৰ্ব ষষ্ঠ–চতুৰ্থ শতিকাত কোনখন মহাজনপদ আটাইতকৈ শক্তিশালী হৈ পৰিছিল?\
-(A) Kosala / কোশল\
-(B) Magadha / মগধ\
-(C) Avanti / অৱন্তী\
-(D) Vatsa / বৎস
+**2.** The word "Jaina" comes from *Jina*, which means:\
+"জৈন" শব্দটো *জিন* শব্দৰ পৰা আহিছে; *জিনৰ* অৰ্থ:\
+(A) Conqueror / জয়ী\
+(B) Teacher / শিক্ষক\
+(C) Wanderer / ভ্ৰমণকাৰী\
+(D) Enlightened / জ্ঞানী
 
-**3.** The dargah of Khwaja Moinuddin Chishti is at:\
-খাজা মইনুদ্দিন চিস্তীৰ দৰগাহ ক'ত আছে?\
-(A) Delhi / দিল্লী\
-(B) Multan / মুলতান\
-(C) Ajmer / আজমীৰ\
-(D) Fatehpur Sikri / ফতেহপুৰ চিক্ৰী
+**3.** Which ruler is credited with the Fourth Buddhist Council in Kashmir?\
+কাশ্মীৰত চতুৰ্থ বৌদ্ধ সংগীতিৰ কৃতিত্ব কোনজন শাসকক দিয়া হয়?\
+(A) Ashoka / অশোক\
+(B) Menander / মিনাণ্ডাৰ\
+(C) Harsha / হৰ্ষ\
+(D) Kanishka / কনিষ্ক
 
-**4.** Nizamuddin Auliya, a great Chishti saint, lived in:\
-মহান চিস্তী সাধু নিজামুদ্দিন আউলিয়া ক'ত বাস কৰিছিল?\
-(A) Ajmer / আজমীৰ\
-(B) Lahore / লাহোৰ\
-(C) Bidar / বিদৰ\
-(D) Delhi / দিল্লী
+**4.** Harshavardhana ruled from 606 CE first from Thanesar and later from:\
+৬০৬ খ্ৰীষ্টাব্দৰ পৰা হৰ্ষবৰ্ধনে প্ৰথমে থানেশ্বৰৰ পৰা আৰু পিছত ক'ৰ পৰা শাসন কৰিছিল?\
+(A) Pataliputra / পাটলিপুত্ৰ\
+(B) Ujjayini / উজ্জয়িনী\
+(C) Vallabhi / বলভী\
+(D) Kannauj / কনৌজ
 
-**5.** Srimanta Sankardeva preached:\
-শ্ৰীমন্ত শংকৰদেৱে কি ধৰ্ম প্ৰচাৰ কৰিছিল?\
-(A) Ekasarana Nama Dharma / একশৰণ নাম ধৰ্ম\
-(B) Advaita Vedanta / অদ্বৈত বেদান্ত\
-(C) Virashaivism / বীৰশৈৱ ধৰ্ম\
-(D) Din-i-Ilahi / দীন-ই-ইলাহী
+**5.** The main base of the French in India was:\
+ভাৰতত ফৰাচীসকলৰ প্ৰধান ঘাটি আছিল:\
+(A) Pondicherry / পণ্ডিচেৰী\
+(B) Goa / গোৱা\
+(C) Surat / সুৰাট\
+(D) Pulicat / পুলিকট
 
-**6.** The Sikh practice of a community kitchen open to all is called:\
-সকলোৰে বাবে মুকলি শিখসকলৰ সমূহীয়া পাকঘৰৰ প্ৰথাক কি বোলা হয়?\
-(A) Sangat / সংগত\
-(B) Khalsa / খালছা\
-(C) Langar / লংগৰ\
-(D) Panth / পন্থ
+**6.** Who is generally credited with first calling Gandhi "Mahatma"?\
+গান্ধীক প্ৰথমে "মহাত্মা" বুলি কোৱাৰ কৃতিত্ব সাধাৰণতে কাক দিয়া হয়?\
+(A) Jawaharlal Nehru / জৱাহৰলাল নেহৰু\
+(B) Subhas Chandra Bose / সুভাষচন্দ্ৰ বসু\
+(C) Rabindranath Tagore / ৰবীন্দ্ৰনাথ ঠাকুৰ\
+(D) Sarojini Naidu / সৰোজিনী নাইডু
 
-**7.** The founder of the Varman dynasty of Kamarupa was:\
-কামৰূপৰ বৰ্মন বংশৰ প্ৰতিষ্ঠাপক আছিল:\
-(A) Bhaskaravarman / ভাস্কৰবৰ্মন\
-(B) Salastambha / শালস্তম্ভ\
-(C) Brahmapala / ব্ৰহ্মপাল\
-(D) Pushyavarman / পুষ্যবৰ্মন
+**7.** Me-Dam-Me-Phi, observed on 31 January, is an Ahom festival of:\
+৩১ জানুৱাৰীত পালন কৰা মে-ডাম-মে-ফি কিহৰ আহোম উৎসৱ?\
+(A) Harvest / শস্য চপোৱা\
+(B) The new year / নতুন বছৰ\
+(C) Victory at Saraighat / শৰাইঘাটৰ জয়\
+(D) Worship of ancestors / পূৰ্বপুৰুষৰ উপাসনা
 
-**8.** The first capital of the Dimasa Kachari kingdom was:\
-ডিমাছা কছাৰী ৰাজ্যৰ প্ৰথম ৰাজধানী আছিল:\
-(A) Maibong / মাইবং\
-(B) Khaspur / খাসপুৰ\
-(C) Dimapur / ডিমাপুৰ\
-(D) Haflong / হাফলং
+**8.** Which statement about the Harappan script is correct?\
+হৰপ্পা লিপিৰ বিষয়ে কোনটো বিবৃতি শুদ্ধ?\
+(A) It was alphabetic, like Brahmi / ই ব্ৰাহ্মীৰ দৰে বৰ্ণমালাভিত্তিক আছিল\
+(B) It was written only from left to right / ইয়াক কেৱল বাওঁফালৰ পৰা সোঁফাললৈ লিখা হৈছিল\
+(C) It was deciphered by James Prinsep / জেমছ প্ৰিন্সেপে ইয়াৰ পাঠোদ্ধাৰ কৰিছিল\
+(D) It has not yet been deciphered / ইয়াৰ এতিয়াও পাঠোদ্ধাৰ হোৱা নাই
 
-**9.** Chilarai, the famous Koch general, was the brother of:\
-বিখ্যাত কোচ সেনাপতি চিলাৰায় কাৰ ভাতৃ আছিল?\
-(A) Naranarayan / নৰনাৰায়ণ\
-(B) Biswa Singha / বিশ্বসিংহ\
-(C) Lakshminarayan / লক্ষ্মীনাৰায়ণ\
-(D) Parikshit Narayan / পৰীক্ষিত নাৰায়ণ
-
-**10.** The ancient name of Tezpur, associated with the legend of Bana and Usha, is:\
-বাণ আৰু ঊষাৰ কাহিনীৰ সৈতে জড়িত তেজপুৰৰ প্ৰাচীন নাম:\
-(A) Pragjyotishpura / প্ৰাগজ্যোতিষপুৰ\
-(B) Durjaya / দুৰ্জয়া\
-(C) Sonitpur / শোণিতপুৰ\
-(D) Kamatapur / কমতাপুৰ
-
-**11.** The capital of Anga was:\
-অংগৰ ৰাজধানী আছিল:\
-(A) Varanasi / বাৰাণসী\
-(B) Indraprastha / ইন্দ্ৰপ্ৰস্থ\
-(C) Champa / চম্পা\
-(D) Mathura / মথুৰা
-
-**12.** The Buddha's mother was:\
-বুদ্ধৰ মাতৃ আছিল:\
-(A) Trishala / ত্ৰিশলা\
-(B) Yashodhara / যশোধৰা\
-(C) Mahamaya / মহামায়া\
-(D) Mahaprajapati Gautami / মহাপ্ৰজাপতি গৌতমী
-
-**13.** The Buddhist text containing the rules for monks and nuns of the sangha is the:\
+**9.** The Buddhist text containing the rules for monks and nuns of the sangha is the:\
 সংঘৰ ভিক্ষু আৰু ভিক্ষুণীৰ নিয়ম থকা বৌদ্ধ গ্ৰন্থখন হৈছে:\
 (A) Vinaya Pitaka / বিনয় পিটক\
 (B) Sutta Pitaka / সুত্ত পিটক\
 (C) Abhidhamma Pitaka / অভিধৰ্ম পিটক\
 (D) Jataka / জাতক
 
-**14.** The 23rd tirthankara, who lived before Mahavira, was:\
-মহাবীৰৰ আগৰ ২৩তম তীৰ্থংকৰ আছিল:\
-(A) Parshvanatha / পাৰ্শ্বনাথ\
-(B) Rishabhanatha / ঋষভনাথ\
-(C) Ajitanatha / অজিতনাথ\
-(D) Sthulabhadra / স্থূলভদ্ৰ
+**10.** Which of these sources is a Greek account of Mauryan India?\
+তলৰ কোনটো মৌৰ্য ভাৰতৰ গ্ৰীক বিৱৰণ?\
+(A) Arthashastra / অৰ্থশাস্ত্ৰ\
+(B) Indica / ইণ্ডিকা\
+(C) Mudrarakshasa / মুদ্ৰাৰাক্ষস\
+(D) Rajatarangini / ৰাজতৰংগিণী
 
-**15.** Consider the following statements:\
-তলৰ বিবৃতিকেইটা বিবেচনা কৰা:\
-1\. Both Mahavira and the Buddha taught in Prakrit.\
-১\. মহাবীৰ আৰু বুদ্ধ দুয়োজনে প্ৰাকৃত ভাষাত উপদেশ দিছিল।\
-2\. Both Mahavira and the Buddha were Kshatriyas.\
-২\. মহাবীৰ আৰু বুদ্ধ দুয়োজন ক্ষত্ৰিয় আছিল।\
-Which of the statements given above is/are correct?\
-ওপৰৰ কোনটো/কোনকেইটা বিবৃতি শুদ্ধ?\
-(A) 1 only / কেৱল ১\
-(B) 2 only / কেৱল ২\
-(C) Both 1 and 2 / ১ আৰু ২ দুয়োটা\
-(D) Neither 1 nor 2 / ১ বা ২ কোনোটোৱেই নহয়
+**11.** Tughlaqabad, a fortified city near Delhi, was built by:\
+দিল্লীৰ ওচৰৰ দুৰ্গবেষ্টিত চহৰ তুগলকাবাদ কোনে নিৰ্মাণ কৰিছিল?\
+(A) Ghiyasuddin Tughlaq / গিয়াছুদ্দিন তুগলক\
+(B) Muhammad bin Tughlaq / মহম্মদ বিন তুগলক\
+(C) Firoz Shah Tughlaq / ফিৰোজ শ্বাহ তুগলক\
+(D) Nasiruddin Mahmud / নাছিৰুদ্দিন মাহমুদ
 
-**16.** Which of these places is associated with BOTH the Buddha and Mahavira?\
-তলৰ কোনখন ঠাই বুদ্ধ আৰু মহাবীৰ দুয়োজনৰ সৈতে জড়িত?\
-(A) Lumbini / লুম্বিনী\
-(B) Sarnath / সাৰনাথ\
-(C) Vaishali / বৈশালী\
-(D) Shravanabelagola / শ্ৰৱণবেলগোলা
+**12.** The first of the powerful Peshwas, appointed in 1713, was:\
+১৭১৩ চনত নিযুক্ত শক্তিশালী পেছোৱাসকলৰ প্ৰথমজন কোন আছিল?\
+(A) Balaji Vishwanath / বালাজী বিশ্বনাথ\
+(B) Baji Rao I / প্ৰথম বাজীৰাও\
+(C) Balaji Baji Rao / বালাজী বাজীৰাও\
+(D) Madhav Rao / মাধৱৰাও
 
-**17.** Guru Nanak set up a centre where his followers ate together, at:\
-গুৰু নানকে তেওঁৰ অনুগামীসকলে একেলগে আহাৰ খোৱা কেন্দ্ৰ ক'ত স্থাপন কৰিছিল?\
-(A) Amritsar / অমৃতসৰ\
-(B) Anandpur / আনন্দপুৰ\
-(C) Lahore / লাহোৰ\
-(D) Kartarpur / কৰ্তাৰপুৰ
+**13.** In 1562 Akbar married a princess of Amber, daughter of:\
+১৫৬২ চনত আকবৰে আম্বেৰৰ কাৰ কন্যাক বিয়া কৰাইছিল?\
+(A) Rana Pratap / ৰাণা প্ৰতাপ\
+(B) Raja Todar Mal / ৰাজা টোডৰমল\
+(C) Rana Sanga / ৰাণা সংগ্ৰাম সিংহ\
+(D) Raja Bharmal / ৰাজা ভাৰমল
 
-**18.** The Ramcharitmanas was written by Tulsidas in:\
+**14.** The Ramcharitmanas was written by Tulsidas in:\
 তুলসীদাসে *ৰামচৰিতমানস* কোন ভাষাত লিখিছিল?\
 (A) Sanskrit / সংস্কৃত\
 (B) Awadhi / অৱধী\
 (C) Braj / ব্ৰজ\
 (D) Persian / পাৰ্চী
 
-**19.** The Sursagar, devoted to Krishna, was composed by:\
-কৃষ্ণভক্তিমূলক *সূৰসাগৰ* কোনে ৰচনা কৰিছিল?\
-(A) Tulsidas / তুলসীদাস\
-(B) Kabir / কবীৰ\
-(C) Ravidas / ৰবিদাস\
-(D) Surdas / সূৰদাস
+**15.** Who founded the Swaraj Party in 1923?\
+১৯২৩ চনত স্বৰাজ পাৰ্টি কোনে প্ৰতিষ্ঠা কৰিছিল?\
+(A) C.R. Das and Motilal Nehru / চি. আৰ. দাস আৰু মতিলাল নেহৰু\
+(B) Gandhi and Patel / গান্ধী আৰু পেটেল\
+(C) Subhas Bose and Nehru / সুভাষ বসু আৰু নেহৰু\
+(D) Tilak and Besant / তিলক আৰু বেছান্ত
 
-**20.** Salim Chishti, after whom Jahangir was named, lived at:\
-যাৰ নামেৰে জাহাংগীৰৰ নামকৰণ কৰা হৈছিল, সেই চেলিম চিস্তী ক'ত বাস কৰিছিল?\
-(A) Ajmer / আজমীৰ\
-(B) Delhi / দিল্লী\
-(C) Sikri / চিক্ৰী\
-(D) Multan / মুলতান
+**16.** The Simla Agreement of 1972 was signed by Indira Gandhi and:\
+১৯৭২ চনৰ চিমলা চুক্তিত ইন্দিৰা গান্ধী আৰু কোনে স্বাক্ষৰ কৰিছিল?\
+(A) Ayub Khan / আয়ুব খান\
+(B) Zulfikar Ali Bhutto / জুলফিকাৰ আলী ভুট্টো\
+(C) Yahya Khan / ইয়াহিয়া খান\
+(D) Sheikh Mujibur Rahman / শ্বেখ মুজিবুৰ ৰহমান
 
-**21.** The Pala dynasty of Kamarupa was founded by:\
-কামৰূপৰ পাল বংশ কোনে প্ৰতিষ্ঠা কৰিছিল?\
-(A) Ratnapala / ৰত্নপাল\
-(B) Dharmapala of Bengal / বংগৰ ধৰ্মপাল\
-(C) Jayapala / জয়পাল\
-(D) Brahmapala / ব্ৰহ্মপাল
+**17.** Lachit Borphukan was appointed Borphukan by:\
+লাচিতক কোনে বৰফুকন নিযুক্ত কৰিছিল?\
+(A) Udayaditya Singha / উদয়াদিত্য সিংহ\
+(B) Jayadhwaj Singha / জয়ধ্বজ সিংহ\
+(C) Gadadhar Singha / গদাধৰ সিংহ\
+(D) Chakradhwaj Singha / চক্ৰধ্বজ সিংহ
 
-**22.** The ruins of Madan Kamdev, with temples of about the 10th–12th centuries, are in the district of:\
-প্ৰায় ১০ম–১২শ শতিকাৰ মন্দিৰৰ ধ্বংসাৱশেষ থকা মদন কামদেৱ কোন জিলাত অৱস্থিত?\
-(A) Sonitpur / শোণিতপুৰ\
-(B) Golaghat / গোলাঘাট\
-(C) Dhubri / ধুবুৰী\
-(D) Kamrup / কামৰূপ
+**18.** The Talatal Ghar, a multi-storeyed palace with underground floors, is at:\
+মাটিৰ তলত কেইবাটাও মহলা থকা ৰাজপ্ৰসাদ তলাতল ঘৰ ক'ত আছে?\
+(A) Garhgaon / গড়গাঁও\
+(B) Charaideo / চৰাইদেউ\
+(C) Guwahati / গুৱাহাটী\
+(D) Rangpur (Sivasagar) / ৰংপুৰ (শিৱসাগৰ)
 
-**23.** After Naranarayan, the Koch kingdom split into two parts:\
-নৰনাৰায়ণৰ পিছত কোচ ৰাজ্য কি দুটা ভাগত বিভক্ত হৈছিল?\
-(A) Kamata and Kamarupa / কমতা আৰু কামৰূপ\
-(B) Darrang and Nagaon / দৰং আৰু নগাঁও\
-(C) Koch Behar and Koch Hajo / কোচবিহাৰ আৰু কোচ হাজো\
-(D) Upper and Lower Assam / উজনি আৰু নামনি অসম
+**19.** Greek writers called Bindusara "Amitraghata". The word means:\
+গ্ৰীক লেখকসকলে বিন্দুসাৰক "অমিত্ৰঘাত" বুলিছিল। শব্দটোৰ অৰ্থ:\
+(A) Friend of all / সকলোৰে বন্ধু\
+(B) Beloved of the gods / দেৱতাৰ প্ৰিয়\
+(C) Lord of the earth / পৃথিৱীৰ অধিপতি\
+(D) Slayer of enemies / শত্ৰু বিনাশকাৰী
 
-**24.** The division of Buddhism into Hinayana and Mahayana is associated with the:\
-বৌদ্ধ ধৰ্মৰ হীনযান আৰু মহাযানত বিভাজন কোনখন সংগীতিৰ সৈতে জড়িত?\
-(A) First Buddhist Council / প্ৰথম বৌদ্ধ সংগীতি\
-(B) Second Buddhist Council / দ্বিতীয় বৌদ্ধ সংগীতি\
-(C) Third Buddhist Council / তৃতীয় বৌদ্ধ সংগীতি\
-(D) Fourth Buddhist Council / চতুৰ্থ বৌদ্ধ সংগীতি
+**20.** Rao Tula Ram led the revolt of 1857 in the region of:\
+ৰাও টুলা ৰামে ১৮৫৭ চনৰ বিদ্ৰোহত কোন অঞ্চলত নেতৃত্ব দিছিল?\
+(A) Rewari, Haryana / ৰেৱাৰী, হাৰিয়ানা\
+(B) Kota, Rajasthan / কোটা, ৰাজস্থান\
+(C) Arrah, Bihar / আৰা, বিহাৰ\
+(D) Sambalpur, Odisha / সম্বলপুৰ, ওড়িশা
 
-**25.** The Tezpur rock inscription (829–830 CE) belongs to the Salastambha king:\
-তেজপুৰ শিলালিপি (৮২৯–৮৩০ খ্ৰীষ্টাব্দ) কোনজন শালস্তম্ভ ৰজাৰ?\
-(A) Harjaravarman / হৰ্জৰবৰ্মন\
-(B) Salastambha / শালস্তম্ভ\
-(C) Bhaskaravarman / ভাস্কৰবৰ্মন\
-(D) Ratnapala / ৰত্নপাল
+**21.** Khudiram Bose, one of the youngest revolutionaries to be hanged, was executed in 1908 at:\
+ফাঁচিকাঠত উঠা আটাইতকৈ কম বয়সীয়া বিপ্লৱীসকলৰ এজন ক্ষুদিৰাম বসুক ১৯০৮ চনত ক'ত ফাঁচি দিয়া হৈছিল?\
+(A) Calcutta / কলকাতা\
+(B) Lahore / লাহোৰ\
+(C) Muzaffarpur / মজফৰপুৰ\
+(D) Midnapore / মেদিনীপুৰ
+
+**22.** Bhogeswari Phukanani, a martyr of the Quit India Movement in Assam, was from:\
+অসমৰ ভাৰত এৰা আন্দোলনৰ শ্বহীদ ভোগেশ্বৰী ফুকননী ক'ৰ আছিল?\
+(A) Dibrugarh district / ডিব্ৰুগড় জিলা\
+(B) Goalpara district / গোৱালপাৰা জিলা\
+(C) Nagaon district (Barhampur) / নগাঁও জিলা (বৰহমপুৰ)\
+(D) Cachar district / কাছাৰ জিলা
+
+**23.** The copper plate that records Bhaskaravarman's grant of land to Brahmanas in the Sylhet region is the:\
+চিলেট অঞ্চলত ব্ৰাহ্মণক ভাস্কৰবৰ্মনে মাটি দান দিয়াৰ কথা থকা তাম্ৰফলকখন হৈছে:\
+(A) Bargaon copper plate / বৰগাঁও তাম্ৰফলক\
+(B) Nidhanpur copper plate / নিধানপুৰ তাম্ৰফলক\
+(C) Umachal inscription / উমাচল শিলালিপি\
+(D) Kanai-Boroxiboa inscription / কানাই-বৰশী বোৱা শিলালিপি
+
+**24.** Assam became a Governor's province with a legislative council in:\
+অসম কেতিয়া বিধান পৰিষদসহ গৱৰ্ণৰৰ প্ৰদেশ হৈছিল?\
+(A) 1921 / ১৯২১\
+(B) 1874 / ১৮৭৪\
+(C) 1912 / ১৯১২\
+(D) 1947 / ১৯৪৭
+
+**25.** Arrange these events in chronological order:\
+এই ঘটনাসমূহ কালানুক্ৰমিকভাৱে সজোৱা:\
+1. Phulaguri Dhewa\
+১. ফুলগুৰি ধেৱা\
+2. Treaty of Yandabo\
+২. ইয়াণ্ডাবু সন্ধি\
+3. Patharughat firing\
+৩. পথাৰুঘাটৰ গুলীচালনা\
+4. Hanging of Maniram Dewan\
+৪. মণিৰাম দেৱানৰ ফাঁচী\
+(A) 2, 1, 4, 3\
+(B) 4, 2, 1, 3\
+(C) 2, 4, 3, 1\
+(D) 2, 4, 1, 3
 
 ---
 
@@ -193,19 +195,19 @@ Which of the statements given above is/are correct?\
 
 | Q | Answer / উত্তৰ | Question ID | Q | Answer / উত্তৰ | Question ID |
 | --- | --- | --- | --- | --- | --- |
-| 1 | C | B8-C03-0001 | 14 | A | B8-C03-0033 |
-| 2 | B | B8-C03-0002 | 15 | C | B8-C03-0043 |
-| 3 | C | B8-C08-0015 | 16 | C | B8-C03-0045 |
-| 4 | D | B8-C08-0016 | 17 | D | B8-C08-0009 |
-| 5 | A | B8-C08-0021 | 18 | B | B8-C08-0012 |
-| 6 | C | B8-C08-0029 | 19 | D | B8-C08-0014 |
-| 7 | D | B8-C13-0001 | 20 | C | B8-C08-0020 |
-| 8 | C | B8-C13-0016 | 21 | D | B8-C13-0004 |
-| 9 | A | B8-C13-0020 | 22 | D | B8-C13-0009 |
-| 10 | C | B8-C13-0032 | 23 | C | B8-C13-0023 |
-| 11 | C | B8-C03-0009 | 24 | D | B8-C03-0029 |
-| 12 | C | B8-C03-0022 | 25 | A | B8-C13-0007 |
-| 13 | A | B8-C03-0024 |  |  |  |
+| 1 | C | B8-C02-0005 | 14 | B | B8-C08-0012 |
+| 2 | A | B8-C03-0035 | 15 | A | B8-C11-0041 |
+| 3 | D | B8-C04-0040 | 16 | B | B8-C12-0022 |
+| 4 | D | B8-C05-0025 | 17 | D | B8-C14-0010 |
+| 5 | A | B8-C09-0006 | 18 | D | B8-C14-0038 |
+| 6 | C | B8-C11-0066 | 19 | D | B8-C04-0006 |
+| 7 | D | B8-C14-0051 | 20 | A | B8-C10-0040 |
+| 8 | D | B8-C01-0016 | 21 | C | B8-C11-0042 |
+| 9 | A | B8-C03-0024 | 22 | C | B8-C11-0078 |
+| 10 | B | B8-C04-0049 | 23 | B | B8-C13-0011 |
+| 11 | A | B8-C06-0021 | 24 | A | B8-C15-0022 |
+| 12 | A | B8-C07-0061 | 25 | D | B8-C15-0037 |
+| 13 | D | B8-C07-0065 |  |  |  |
 
 Every question in this paper is from the chapter question banks; its explanation is under the same ID there.\
 এই প্ৰশ্নকাকতৰ প্ৰতিটো প্ৰশ্ন অধ্যায়ৰ প্ৰশ্নৰ ভঁৰালৰ পৰা লোৱা হৈছে; ইয়াৰ ব্যাখ্যা তাত একে ID ৰ তলত পোৱা যাব।

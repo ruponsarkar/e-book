@@ -7,8 +7,8 @@
 **CURRENT AFFAIRS — INDIA, ASSAM & INTERNATIONAL**\
 **সাম্প্ৰতিক ঘটনা — ভাৰত, অসম আৰু আন্তৰ্জাতিক**
 
-*Month-wise current affairs with bilingual MCQs and quarterly revision tests*\
-*মাহ অনুসৰি সাম্প্ৰতিক ঘটনা — দ্বিভাষিক প্ৰশ্নোত্তৰ আৰু ত্ৰৈমাসিক পুনৰালোচনা পৰীক্ষাসহ*
+*Month-wise current affairs with bilingual MCQs, half-yearly and full-year revision tests*\
+*মাহ অনুসৰি সাম্প্ৰতিক ঘটনা — দ্বিভাষিক প্ৰশ্নোত্তৰ, ছমহীয়া আৰু বাৰ্ষিক পুনৰালোচনা পৰীক্ষাসহ*
 
 For ADRE Grade III and Grade IV · Assam Police Constable and SI · SSC CGL, CHSL, MTS and GD
 
@@ -38,8 +38,8 @@ Every exam in this series has a current-affairs component. This book arranges th
 **প্ৰথমে তাৰিখৰ তালিকা পঢ়ক।** প্ৰতিটো অধ্যায় মাহটোৰ মূল ঘটনা আৰু তাৰিখেৰে আৰম্ভ হয়।
 2. **Use the chapter's question bank as the monthly revision test.** The answer and explanation follow each question's options.\
 **অধ্যায়ৰ প্ৰশ্নৰ ভঁৰালক মাহেকীয়া পুনৰালোচনা পৰীক্ষা হিচাপে ব্যৱহাৰ কৰক।**
-3. **Take one Test Paper at the end of each quarter.** The four papers together form the annual mock test.\
-**প্ৰতিটো ত্ৰৈমাসিকৰ শেষত এখন আৰ্হি প্ৰশ্নকাকত সমাধান কৰক।** চাৰিওখন একেলগে বাৰ্ষিক আৰ্হি পৰীক্ষা।
+3. **Revise month by month, then test in larger blocks.** Papers 1–5 cover December 2025–May 2026, Papers 6–10 cover June–November 2026, and Papers 11–12 are full-year mock tests.\
+**মাহে মাহে পুনৰালোচনা কৰক, তাৰ পিছত ডাঙৰ খণ্ডত পৰীক্ষা দিয়ক।** প্ৰশ্নকাকত ১–৫ ডিচেম্বৰ ২০২৫–মে' ২০২৬, প্ৰশ্নকাকত ৬–১০ জুন–নৱেম্বৰ ২০২৬, আৰু প্ৰশ্নকাকত ১১–১২ সম্পূৰ্ণ বছৰৰ আৰ্হি পৰীক্ষা।
 
 ### Labels on every question / প্ৰতিটো প্ৰশ্নৰ চিন
 
@@ -56,23 +56,23 @@ Question IDs: **B3-C01-0001** (book, chapter, serial number).
 
 | Ch | Month / মাহ | Target Qs | Status |
 | --- | --- | --- | --- |
-| 1 | December 2025 / ডিচেম্বৰ ২০২৫ | 40 | Drafted (13) |
-| 2 | January 2026 / জানুৱাৰী ২০২৬ | 40 | Drafted (12) |
-| 3 | February 2026 / ফেব্ৰুৱাৰী ২০২৬ | 40 | Drafted (12) |
-| 4 | March 2026 / মাৰ্চ ২০২৬ | 40 | Drafted (11) |
-| 5 | April 2026 / এপ্ৰিল ২০২৬ | 40 | Drafted (11) |
-| 6 | May 2026 / মে' ২০২৬ | 40 | Drafted (10) |
-| 7 | June 2026 / জুন ২০২৬ | 40 | Drafted (10) |
-| 8 | July 2026 / জুলাই ২০২৬ | 40 | Drafted (10) |
-| 9 | August 2026 / আগষ্ট ২০২৬ | 40 | Drafted (10) |
-| 10 | September 2026 / ছেপ্তেম্বৰ ২০২৬ | 40 | Drafted (10) |
-| 11 | October 2026 / অক্টোবৰ ২০২৬ | 40 | Drafted (11) |
-| 12 | November 2026 (1–20) / নৱেম্বৰ ২০২৬ (১–২০) | 40 | Drafted (11) |
-|  | **Back matter:** 4 quarterly Test Papers (25 Qs each) = annual mock test | — | Drafted |
-|  | **Total** | **480** | **Drafted: 131** |
+| 1 | December 2025 / ডিচেম্বৰ ২০২৫ | 40 | Drafted (28) |
+| 2 | January 2026 / জানুৱাৰী ২০২৬ | 40 | Drafted (27) |
+| 3 | February 2026 / ফেব্ৰুৱাৰী ২০২৬ | 40 | Drafted (27) |
+| 4 | March 2026 / মাৰ্চ ২০২৬ | 40 | Drafted (26) |
+| 5 | April 2026 / এপ্ৰিল ২০২৬ | 40 | Drafted (26) |
+| 6 | May 2026 / মে' ২০২৬ | 40 | Drafted (25) |
+| 7 | June 2026 / জুন ২০২৬ | 40 | Drafted (25) |
+| 8 | July 2026 / জুলাই ২০২৬ | 40 | Drafted (25) |
+| 9 | August 2026 / আগষ্ট ২০২৬ | 40 | Drafted (25) |
+| 10 | September 2026 / ছেপ্তেম্বৰ ২০২৬ | 40 | Drafted (25) |
+| 11 | October 2026 / অক্টোবৰ ২০২৬ | 40 | Drafted (26) |
+| 12 | November 2026 (1–20) / নৱেম্বৰ ২০২৬ (১–২০) | 40 | Drafted (26) |
+|  | **Back matter:** 12 Test Papers (25 Qs each): 5 half-year-1, 5 half-year-2, 2 full-year | — | Drafted |
+|  | **Total** | **480** | **Drafted: 311** |
 
-**Test Papers 1–4** (1: Dec 2025–Feb 2026; 2: Mar–May 2026; 3: Jun–Aug 2026; 4: Sep–Nov 2026). Each has 25 questions with the answer key at the end, and no question repeats across papers — drafted.\
-**আৰ্হি প্ৰশ্নকাকত ১–৪** (১: ডিচেম্বৰ ২০২৫–ফেব্ৰুৱাৰী ২০২৬; ২: মাৰ্চ–মে' ২০২৬; ৩: জুন–আগষ্ট ২০২৬; ৪: ছেপ্তেম্বৰ–নৱেম্বৰ ২০২৬)। প্ৰতিখনত ২৫টা প্ৰশ্ন আৰু শেষত উত্তৰমালা আছে; কোনো প্ৰশ্ন দুবাৰ নাই — প্ৰস্তুত।
+**Test Papers 1–12** — Papers 1–5: half-year 1 (December 2025–May 2026, Chapters 1–6); Papers 6–10: half-year 2 (June–November 2026, Chapters 7–12); Papers 11–12: full year (Chapters 1–12). Each has 25 questions with the answer key at the end; no question repeats within a paper or across papers — drafted.\
+**আৰ্হি প্ৰশ্নকাকত ১–১২** — প্ৰশ্নকাকত ১–৫: প্ৰথম ছমাহ (ডিচেম্বৰ ২০২৫–মে' ২০২৬, অধ্যায় ১–৬); প্ৰশ্নকাকত ৬–১০: দ্বিতীয় ছমাহ (জুন–নৱেম্বৰ ২০২৬, অধ্যায় ৭–১২); প্ৰশ্নকাকত ১১–১২: সম্পূৰ্ণ বছৰ (অধ্যায় ১–১২)। প্ৰতিখনত ২৫টা প্ৰশ্ন আৰু শেষত উত্তৰমালা আছে; কোনো প্ৰশ্ন এখন প্ৰশ্নকাকতত বা বেলেগ প্ৰশ্নকাকতত দুবাৰ নাই — প্ৰস্তুত।
 
 ## Exam syllabus map / পৰীক্ষাৰ পাঠ্যক্ৰম মানচিত্ৰ
 
@@ -87,5 +87,5 @@ Confirm the weight of current affairs with the latest notification of each exam.
 
 ## Related books in this series / এই শৃংখলাৰ সম্পৰ্কিত কিতাপ
 
-*General Knowledge* Chapters 19–20 and *Assam General Knowledge* Chapter 24 hold short year-in-review sets for the same period. This book does not repeat their questions; it adds month-wise coverage. Big results asked there — the Assam election seat count, the Nobel Peace and Economics prizes, the Booker prizes, the T20 and FIFA World Cup winners, the Asian Games — are not asked again here.\
-*সাধাৰণ জ্ঞান*ৰ অধ্যায় ১৯–২০ আৰু *অসমৰ সাধাৰণ জ্ঞান*ৰ অধ্যায় ২৪ত একে সময়ৰ চমু বছৰৰ সাৰাংশ আছে। এই কিতাপে সেইবোৰ প্ৰশ্ন পুনৰাবৃত্তি নকৰে; মাহ অনুসৰি বিতংভাৱে সামৰে।
+*General Knowledge* Chapters 19–20 and *Assam General Knowledge* Chapter 24 hold short year-in-review sets for the same period; a few of those questions also appear here, set in their month. This book adds the full month-wise coverage. Big results asked there — the Assam election seat count, the Nobel Peace and Economics prizes, the Booker prizes, the T20 and FIFA World Cup winners, the Asian Games — are not asked again here.\
+*সাধাৰণ জ্ঞান*ৰ অধ্যায় ১৯–২০ আৰু *অসমৰ সাধাৰণ জ্ঞান*ৰ অধ্যায় ২৪ত একে সময়ৰ চমু বছৰৰ সাৰাংশ আছে; তাৰে কিছুমান প্ৰশ্ন ইয়াতো সংশ্লিষ্ট মাহত আছে। এই কিতাপে মাহ অনুসৰি বিতংভাৱে সামৰে।

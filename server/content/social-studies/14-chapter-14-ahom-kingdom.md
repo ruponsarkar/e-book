@@ -36,8 +36,8 @@ The Ahoms, a Tai people, ruled the Brahmaputra valley for about **600 years (122
 
 ## 14.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 42 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৪২টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 57 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৫৭টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Foundation and early kings / প্ৰতিষ্ঠা আৰু প্ৰথম ৰজাসকল
 
@@ -551,6 +551,174 @@ Explanation: The Moidams lie in Charaideo district, created from Sivasagar distr
 ব্যাখ্যা: মৈদামসমূহ ২০১৫ চনত শিৱসাগৰৰ পৰা গঠিত চৰাইদেউ জিলাত অৱস্থিত।\
 *B8-C14-0042 · Moidams · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
 
+<!-- supplement-2026-12 -->
+### F. More practice / অধিক অনুশীলন
+
+**43.** The original language of the Ahoms belonged to the:\
+আহোমসকলৰ মূল ভাষা কোন ভাষা গোষ্ঠীৰ আছিল?\
+(A) Indo-Aryan family / ইণ্ডো-আৰ্য পৰিয়াল\
+(B) Dravidian family / দ্ৰাৱিড় পৰিয়াল\
+(C) Austro-Asiatic family / অষ্ট্ৰো-এছিয়াটিক পৰিয়াল\
+(D) Tai family / টাই পৰিয়াল\
+**Answer / উত্তৰ: (D) Tai family / টাই পৰিয়াল**\
+Explanation: Over time the Ahoms adopted Assamese. [X1]\
+ব্যাখ্যা: কালক্ৰমত আহোমসকলে অসমীয়া ভাষা গ্ৰহণ কৰে।\
+*B8-C14-0043 · Ahom society · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**44.** Sukaphaa came to Assam from the Tai state of:\
+চুকাফা কোন টাই ৰাজ্যৰ পৰা অসমলৈ আহিছিল?\
+(A) Ayutthaya / অযুথিয়া\
+(B) Pagan / পাগান\
+(C) Mong Mao (Maulung) / মং মাও (মাওলুং)\
+(D) Manipur / মণিপুৰ\
+**Answer / উত্তৰ: (C) Mong Mao (Maulung) / মং মাও (মাওলুং)**\
+Explanation: Mong Mao lay in the borderlands of present-day Yunnan (China) and Myanmar. [X1]\
+ব্যাখ্যা: মং মাও বৰ্তমানৰ য়ুন্নান (চীন) আৰু ম্যানমাৰৰ সীমান্ত অঞ্চলত আছিল।\
+*B8-C14-0044 · Origins · Hard · ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**45.** The Tungkhungia line of Ahom kings began with:\
+আহোম ৰজাৰ তুংখুংগীয়া বংশৰ আৰম্ভণি কাৰ পৰা?\
+(A) Rudra Singha / ৰুদ্ৰসিংহ\
+(B) Pratap Singha / প্ৰতাপ সিংহ\
+(C) Gadadhar Singha / গদাধৰ সিংহ\
+(D) Chakradhwaj Singha / চক্ৰধ্বজ সিংহ\
+**Answer / উত্তৰ: (C) Gadadhar Singha / গদাধৰ সিংহ**\
+Explanation: He became king in 1681 and was the father of Rudra Singha. [X1]\
+ব্যাখ্যা: ১৬৮১ চনত তেওঁ ৰজা হয় আৰু তেওঁ ৰুদ্ৰসিংহৰ পিতৃ।\
+*B8-C14-0045 · Ahom rulers · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**46.** The Burhagohain (prime minister) who planned the defence at Saraighat with Lachit Borphukan was:\
+লাচিত বৰফুকনৰ সৈতে শৰাইঘাটৰ প্ৰতিৰক্ষাৰ পৰিকল্পনা কৰা বুঢ়াগোহাঞিজন কোন?\
+(A) Purnananda Burhagohain / পূৰ্ণানন্দ বুঢ়াগোহাঞি\
+(B) Atan Burhagohain / আতন বুঢ়াগোহাঞি\
+(C) Momai Tamuli Barbarua / মোমাই তামুলী বৰবৰুৱা\
+(D) Badan Borphukan / বদন বৰফুকন\
+**Answer / উত্তৰ: (B) Atan Burhagohain / আতন বুঢ়াগোহাঞি**\
+Explanation: He was a wise statesman who later also served as a peacemaker at court. [X1]\
+ব্যাখ্যা: তেওঁ এজন বিচক্ষণ ৰাজনীতিবিদ আছিল আৰু পিছত ৰাজসভাত মধ্যস্থতাকাৰী হিচাপেও কাম কৰিছিল।\
+*B8-C14-0046 · Saraighat · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**47.** The Ahom king who moved the capital to Jorhat in the 1790s was:\
+১৭৯০ৰ দশকত ৰাজধানী যোৰহাটলৈ স্থানান্তৰ কৰা আহোম ৰজাজন কোন?\
+(A) Gaurinath Singha / গৌৰীনাথ সিংহ\
+(B) Rajeswar Singha / ৰাজেশ্বৰ সিংহ\
+(C) Kamaleswar Singha / কমলেশ্বৰ সিংহ\
+(D) Lakshmi Singha / লক্ষ্মী সিংহ\
+**Answer / উত্তৰ: (A) Gaurinath Singha / গৌৰীনাথ সিংহ**\
+Explanation: He moved because of the turmoil of the Moamoria rebellion. [X1]\
+ব্যাখ্যা: মোৱামৰীয়া বিদ্ৰোহৰ অশান্তিৰ বাবে তেওঁ ৰাজধানী স্থানান্তৰ কৰিছিল।\
+*B8-C14-0047 · Ahom rulers · Hard · ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**48.** Under the paik system, a group of three or four paiks was called a:\
+পাইক প্ৰথাত তিনি বা চাৰিজন পাইকৰ এটা গোটক কি বোলা হৈছিল?\
+(A) Khel / খেল\
+(B) Got / গোট\
+(C) Mel / মেল\
+(D) Bisaya / বিষয়া\
+**Answer / উত্তৰ: (B) Got / গোট**\
+Explanation: One paik from each got served the state by turn. [X1]\
+ব্যাখ্যা: প্ৰতিটো গোটৰ পৰা এজন পাইকে পাল পাতি ৰাজ্যৰ সেৱা কৰিছিল।\
+*B8-C14-0048 · Paik system · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**49.** In the Ahom state, a large unit of paiks organised by occupation or service was called a:\
+আহোম ৰাজ্যত বৃত্তি বা সেৱা অনুসৰি সংগঠিত পাইকৰ ডাঙৰ গোটক কি বোলা হৈছিল?\
+(A) Khel / খেল\
+(B) Got / গোট\
+(C) Pargana / পৰগণা\
+(D) Mauza / মৌজা\
+**Answer / উত্তৰ: (A) Khel / খেল**\
+Explanation: Each khel was headed by a Khel-dar or higher officer. [X1]\
+ব্যাখ্যা: প্ৰতিটো খেলৰ মুৰব্বী এজন খেলদাৰ বা উচ্চ বিষয়া আছিল।\
+*B8-C14-0049 · Paik system · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**50.** The traditional Ahom priestly groups were the:\
+আহোমসকলৰ পৰম্পৰাগত পুৰোহিত গোষ্ঠী কোনবোৰ আছিল?\
+(A) Brahmins and Kayasthas / ব্ৰাহ্মণ আৰু কায়স্থ\
+(B) Gohains and Phukans / গোহাঞি আৰু ফুকন\
+(C) Deodhais and Bailungs / দেওধাই আৰু বাইলুং\
+(D) Satradhikars and Bhakats / সত্ৰাধিকাৰ আৰু ভকত\
+**Answer / উত্তৰ: (C) Deodhais and Bailungs / দেওধাই আৰু বাইলুং**\
+Explanation: They preserved Tai rituals and records. [X1]\
+ব্যাখ্যা: তেওঁলোকে টাই আচাৰ-অনুষ্ঠান আৰু অভিলেখ সংৰক্ষণ কৰিছিল।\
+*B8-C14-0050 · Ahom society · Hard · ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**51.** Me-Dam-Me-Phi, observed on 31 January, is an Ahom festival of:\
+৩১ জানুৱাৰীত পালন কৰা মে-ডাম-মে-ফি কিহৰ আহোম উৎসৱ?\
+(A) Harvest / শস্য চপোৱা\
+(B) The new year / নতুন বছৰ\
+(C) Victory at Saraighat / শৰাইঘাটৰ জয়\
+(D) Worship of ancestors / পূৰ্বপুৰুষৰ উপাসনা\
+**Answer / উত্তৰ: (D) Worship of ancestors / পূৰ্বপুৰুষৰ উপাসনা**\
+Explanation: It is a state holiday in Assam. [X1]\
+ব্যাখ্যা: ই অসমত এটা ৰাজ্যিক বন্ধৰ দিন।\
+*B8-C14-0051 · Culture · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**52.** In 1669 the Ahoms suffered a heavy defeat against the Mughals at the Battle of:\
+১৬৬৯ চনত মোগলৰ বিৰুদ্ধে আহোমসকলে কোন যুদ্ধত গুৰুতৰ পৰাজয় বৰণ কৰিছিল?\
+(A) Alaboi / আলাবৈ\
+(B) Saraighat / শৰাইঘাট\
+(C) Itakhuli / ইটাখুলি\
+(D) Simalugarh / চিমলুগড়\
+**Answer / উত্তৰ: (A) Alaboi / আলাবৈ**\
+Explanation: The Ahoms later avenged it with a decisive victory over the Mughals. [X1]\
+ব্যাখ্যা: পিছত মোগলৰ ওপৰত চূড়ান্ত জয়লাভ কৰি আহোমসকলে ইয়াৰ প্ৰতিশোধ লয়।\
+*B8-C14-0052 · Ahom–Mughal wars · Hard · ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**53.** The Borphukan, the Ahom viceroy of Lower Assam, was stationed at:\
+নামনি অসমৰ আহোম প্ৰতিনিধি বৰফুকনৰ কাৰ্যালয় ক'ত আছিল?\
+(A) Sivasagar / শিৱসাগৰ\
+(B) Sadiya / শদিয়া\
+(C) Guwahati / গুৱাহাটী\
+(D) Charaideo / চৰাইদেউ\
+**Answer / উত্তৰ: (C) Guwahati / গুৱাহাটী**\
+Explanation: He controlled the western frontier facing the Mughals. [X1]\
+ব্যাখ্যা: তেওঁ মোগলৰ সন্মুখত থকা পশ্চিম সীমান্ত নিয়ন্ত্ৰণ কৰিছিল।\
+*B8-C14-0053 · Administration · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**54.** One leader of the Moamoria rebellion who briefly captured the Ahom capital in 1769 was:\
+১৭৬৯ চনত অলপ সময়ৰ বাবে আহোম ৰাজধানী দখল কৰা মোৱামৰীয়া বিদ্ৰোহৰ এজন নেতা কোন আছিল?\
+(A) Gomdhar Konwar / গোমধৰ কোঁৱৰ\
+(B) Piyali Barua / পিয়লি বৰুৱা\
+(C) Badan Chandra / বদনচন্দ্ৰ\
+(D) Raghav Moran / ৰাঘৱ মৰাণ\
+**Answer / উত্তৰ: (D) Raghav Moran / ৰাঘৱ মৰাণ**\
+Explanation: The rebellion seriously weakened the Ahom state. [X1]\
+ব্যাখ্যা: এই বিদ্ৰোহে আহোম ৰাজ্যক গুৰুতৰভাৱে দুৰ্বল কৰি পেলায়।\
+*B8-C14-0054 · Decline · Hard · ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**55.** The Ahom kingdom lasted for roughly:\
+আহোম ৰাজ্য প্ৰায় কিমান বছৰ ধৰি টিকি আছিল?\
+(A) 600 years (1228–1826) / ৬০০ বছৰ (১২২৮-১৮২৬)\
+(B) 200 years / ২০০ বছৰ\
+(C) 300 years / ৩০০ বছৰ\
+(D) 1,000 years / ১,০০০ বছৰ\
+**Answer / উত্তৰ: (A) 600 years (1228–1826) / ৬০০ বছৰ (১২২৮-১৮২৬)**\
+Explanation: It ended when Assam passed to British control. [X1]\
+ব্যাখ্যা: অসম ইংৰাজৰ নিয়ন্ত্ৰণলৈ যোৱাৰ লগে লগে ইয়াৰ অন্ত পৰে।\
+*B8-C14-0055 · Overview · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**56.** Pratap Singha, a strong Ahom ruler of the early 17th century, is popularly known as:\
+সপ্তদশ শতিকাৰ আৰম্ভণিৰ শক্তিশালী আহোম শাসক প্ৰতাপ সিংহক জনপ্ৰিয়ভাৱে কি বুলি জনা যায়?\
+(A) Dihingia Raja / ডিহিঙীয়া ৰজা\
+(B) Burha Raja / বুঢ়া ৰজা\
+(C) Bhagania Raja / ভগনীয়া ৰজা\
+(D) Kalia Bhomora / কলীয়া ভোমোৰা\
+**Answer / উত্তৰ: (B) Burha Raja / বুঢ়া ৰজা**\
+Explanation: He ruled from 1603 to 1641. [X1]\
+ব্যাখ্যা: তেওঁ ১৬০৩ৰ পৰা ১৬৪১লৈ ৰাজত্ব কৰিছিল।\
+*B8-C14-0056 · Ahom rulers · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**57.** The Ahom coronation ceremony was known as:\
+আহোমসকলৰ ৰাজ্যাভিষেক অনুষ্ঠানক কি বোলা হৈছিল?\
+(A) Rajasuya / ৰাজসূয়\
+(B) Bihu / বিহু\
+(C) Singarigharutha / চিংৰীঘৰ উঠা\
+(D) Me-Dam-Me-Phi / মে-ডাম-মে-ফি\
+**Answer / উত্তৰ: (C) Singarigharutha / চিংৰীঘৰ উঠা**\
+Explanation: It was held at the Singarighar, the coronation hall. [X1]\
+ব্যাখ্যা: অভিষেক গৃহ চিংৰীঘৰত ই অনুষ্ঠিত হৈছিল।\
+*B8-C14-0057 · Culture · Hard · ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
 ## 14.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -561,5 +729,6 @@ Explanation: The Moidams lie in Charaideo district, created from Sivasagar distr
 | H4 | H.K. Barpujari (ed.), *Comprehensive History of Assam*, Vol. III–IV (Moamoria rebellion, Burmese invasions) | Standard textbook facts; book page check before print |
 | H5 | Directorate of Archaeology, Assam — "Inscription of Moidams as the 43rd World Heritage Property of India" (26 July 2024) ([report](https://charaideomoidamarch.assam.gov.in/reports/worldHeritage08aug24.pdf)) | Checked online, 18 Nov 2026 |
 
-All 42 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | Edward Gait, *A History of Assam*; S.L. Baruah, *A Comprehensive History of Assam*; SCERT Assam Social Science textbooks | Checked December 2026 |
+All 57 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

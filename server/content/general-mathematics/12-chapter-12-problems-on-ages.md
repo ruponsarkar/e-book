@@ -16,8 +16,8 @@
 
 ## 12.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 14 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (১৪টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 29 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (২৯টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** The ages of A and B are in the ratio 3 : 4 and their sum is 49 years. What will be the ratio of their ages after 7 years?\
 A আৰু Bৰ বয়সৰ অনুপাত ৩ : ৪ আৰু যোগফল ৪৯ বছৰ। ৭ বছৰৰ পিছত তেওঁলোকৰ বয়সৰ অনুপাত কিমান হ'ব?\
@@ -172,6 +172,174 @@ Solution: Parts = 7; ages = 18 and 45; the elder is 45.\
 Solution: Parts = 7; ages = 32 and 24; the elder is 32.\
 সমাধান: ভাগ = ৭; বয়স = ৩২ আৰু ২৪; ডাঙৰজন ৩২।\
 *B12-C12-0014 · Ratio of ages · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**15.** The ages of A and B are in the ratio 5 : 6 and their sum is 44 years. What will be the ratio of their ages after 4 years?\
+A আৰু B-ৰ বয়সৰ অনুপাত ৫ : ৬ আৰু যোগফল ৪৪ বছৰ। ৪ বছৰৰ পিছত ইহঁতৰ বয়সৰ অনুপাত কিমান হ'ব?\
+(A) 5 : 6 / ৫ : ৬\
+(B) 6 : 7 / ৬ : ৭\
+(C) 7 : 8 / ৭ : ৮\
+(D) 3 : 4 / ৩ : ৪\
+**Answer / উত্তৰ: (B) 6 : 7 / ৬ : ৭**\
+Solution: Ages are 20 and 24; after 4 years 24 and 28, i.e. 6 : 7.\
+সমাধান: বয়স ২০ আৰু ২৪; ৪ বছৰৰ পিছত ২৪ আৰু ২৮, অৰ্থাৎ ৬ : ৭।\
+*B12-C12-0015 · Ratio of ages · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**16.** A father is four times as old as his son. After 16 years he will be twice as old as his son. What is the father's present age?\
+এজন দেউতাৰ বয়স পুতেকৰ চাৰিগুণ। ১৬ বছৰৰ পিছত তেওঁৰ বয়স পুতেকৰ দুগুণ হ'ব। দেউতাৰ বৰ্তমান বয়স কিমান?\
+(A) 40 years / ৪০ years\
+(B) 32 years / ৩২ years\
+(C) 36 years / ৩৬ years\
+(D) 28 years / ২৮ years\
+**Answer / উত্তৰ: (B) 32 years / ৩২ years**\
+Solution: 4x + 16 = 2(x + 16) gives x = 8, so the father is 32.\
+সমাধান: ৪x + ১৬ = ২(x + ১৬) ৰ পৰা x = ৮, গতিকে দেউতা ৩২ বছৰ।\
+*B12-C12-0016 · Father and son · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**17.** The sum of the ages of a mother and her daughter is 60 years. Six years ago the mother was five times as old as the daughter. What is the daughter's present age?\
+মাক আৰু জীয়েকৰ বয়সৰ যোগফল ৬০ বছৰ। ছয় বছৰ আগতে মাকৰ বয়স জীয়েকৰ পাঁচগুণ আছিল। জীয়েকৰ বৰ্তমান বয়স কিমান?\
+(A) 14 years / ১৪ years\
+(B) 12 years / ১২ years\
+(C) 16 years / ১৬ years\
+(D) 18 years / ১৮ years\
+**Answer / উত্তৰ: (A) 14 years / ১৪ years**\
+Solution: (60 − d − 6) = 5(d − 6) gives 54 − d = 5d − 30, so d = 14.\
+সমাধান: (৬০ − d − ৬) = ৫(d − ৬) ৰ পৰা ৫৪ − d = ৫d − ৩০, গতিকে d = ১৪।\
+*B12-C12-0017 · Mother and daughter · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**18.** Six years ago, when a couple married, their average age was 24 years. They now have a 3-year-old child. What is the present average age of the family?\
+ছয় বছৰ আগতে বিয়াৰ সময়ত এহাল দম্পতীৰ গড় বয়স ২৪ বছৰ আছিল। এতিয়া তেওঁলোকৰ এটা ৩ বছৰীয়া সন্তান আছে। পৰিয়ালটোৰ বৰ্তমান গড় বয়স কিমান?\
+(A) 21 years / ২১ years\
+(B) 20 years / ২০ years\
+(C) 22 years / ২২ years\
+(D) 27 years / ২৭ years\
+**Answer / উত্তৰ: (A) 21 years / ২১ years**\
+Solution: Couple's total now = 48 + 12 = 60; with the child 63; average = 63/3 = 21.\
+সমাধান: দম্পতীৰ এতিয়াৰ মুঠ বয়স = ৪৮ + ১২ = ৬০; সন্তানসহ ৬৩; গড় = ৬৩/৩ = ২১।\
+*B12-C12-0018 · Averages of ages · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**19.** Ravi is 8 years older than Sita, and their ages are in the ratio 7 : 5. What is Ravi's age?\
+ৰবি সীতাতকৈ ৮ বছৰ ডাঙৰ আৰু তেওঁলোকৰ বয়সৰ অনুপাত ৭ : ৫। ৰবিৰ বয়স কিমান?\
+(A) 20 years / ২০ years\
+(B) 32 years / ৩২ years\
+(C) 28 years / ২৮ years\
+(D) 24 years / ২৪ years\
+**Answer / উত্তৰ: (C) 28 years / ২৮ years**\
+Solution: The difference 2 parts = 8 years, so 1 part = 4 and Ravi = 28.\
+সমাধান: পাৰ্থক্য ২ ভাগ = ৮ বছৰ, গতিকে ১ ভাগ = ৪ আৰু ৰবি = ২৮।\
+*B12-C12-0019 · Ratio of ages · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**20.** The present ages of P and Q are in the ratio 3 : 5. After 8 years the ratio will be 5 : 7. What is Q's present age?\
+P আৰু Q-ৰ বৰ্তমান বয়সৰ অনুপাত ৩ : ৫। ৮ বছৰৰ পিছত অনুপাত ৫ : ৭ হ'ব। Q-ৰ বৰ্তমান বয়স কিমান?\
+(A) 12 years / ১২ years\
+(B) 24 years / ২৪ years\
+(C) 28 years / ২৮ years\
+(D) 20 years / ২০ years\
+**Answer / উত্তৰ: (D) 20 years / ২০ years**\
+Solution: (3k + 8)/(5k + 8) = 5/7 gives 21k + 56 = 25k + 40, so k = 4 and Q = 20.\
+সমাধান: (৩k + ৮)/(৫k + ৮) = ৫/৭ ৰ পৰা ২১k + ৫৬ = ২৫k + ৪০, গতিকে k = ৪ আৰু Q = ২০।\
+*B12-C12-0020 · Ratio of ages · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**21.** A is 4 years older than B, and the product of their ages is 192. What is A's age?\
+A, B-তকৈ ৪ বছৰ ডাঙৰ আৰু তেওঁলোকৰ বয়সৰ পূৰণফল ১৯২। A-ৰ বয়স কিমান?\
+(A) 12 years / ১২ years\
+(B) 18 years / ১৮ years\
+(C) 20 years / ২০ years\
+(D) 16 years / ১৬ years\
+**Answer / উত্তৰ: (D) 16 years / ১৬ years**\
+Solution: x(x + 4) = 192 gives x = 12, so A = 16.\
+সমাধান: x(x + ৪) = ১৯২ ৰ পৰা x = ১২, গতিকে A = ১৬।\
+*B12-C12-0021 · Equations · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**22.** Ten years ago, A was half as old as B. If their present ages are in the ratio 3 : 4, what is the sum of their present ages?\
+দহ বছৰ আগতে A-ৰ বয়স B-ৰ আধা আছিল। তেওঁলোকৰ বৰ্তমান বয়সৰ অনুপাত ৩ : ৪ হ'লে বৰ্তমান বয়সৰ যোগফল কিমান?\
+(A) 30 years / ৩০ years\
+(B) 40 years / ৪০ years\
+(C) 45 years / ৪৫ years\
+(D) 35 years / ৩৫ years\
+**Answer / উত্তৰ: (D) 35 years / ৩৫ years**\
+Solution: 2(3k − 10) = 4k − 10 gives k = 5; ages 15 and 20, sum 35.\
+সমাধান: ২(৩k − ১০) = ৪k − ১০ ৰ পৰা k = ৫; বয়স ১৫ আৰু ২০, যোগফল ৩৫।\
+*B12-C12-0022 · Ratio of ages · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**23.** Three years from now, a son's age will be one-third of his father's age then. If the father is now 42, what is the son's present age?\
+তিনি বছৰ পিছত পুতেকৰ বয়স তেতিয়াৰ দেউতাকৰ বয়সৰ এক-তৃতীয়াংশ হ'ব। দেউতাকৰ বৰ্তমান বয়স ৪২ হ'লে পুতেকৰ বৰ্তমান বয়স কিমান?\
+(A) 14 years / ১৪ years\
+(B) 15 years / ১৫ years\
+(C) 12 years / ১২ years\
+(D) 11 years / ১১ years\
+**Answer / উত্তৰ: (C) 12 years / ১২ years**\
+Solution: Father in 3 years = 45; son then = 15; son now = 12.\
+সমাধান: ৩ বছৰ পিছত দেউতা = ৪৫; পুতেক তেতিয়া = ১৫; পুতেক এতিয়া = ১২।\
+*B12-C12-0023 · Father and son · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**24.** A is twice as old as B. Five years ago, A was three times as old as B. What is A's present age?\
+A-ৰ বয়স B-ৰ দুগুণ। পাঁচ বছৰ আগতে A-ৰ বয়স B-ৰ তিনিগুণ আছিল। A-ৰ বৰ্তমান বয়স কিমান?\
+(A) 15 years / ১৫ years\
+(B) 20 years / ২০ years\
+(C) 25 years / ২৫ years\
+(D) 30 years / ৩০ years\
+**Answer / উত্তৰ: (B) 20 years / ২০ years**\
+Solution: 2x − 5 = 3(x − 5) gives x = 10, so A = 20.\
+সমাধান: ২x − ৫ = ৩(x − ৫) ৰ পৰা x = ১০, গতিকে A = ২০।\
+*B12-C12-0024 · Equations · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** The sum of the ages of four children born at intervals of 3 years is 50 years. What is the age of the youngest?\
+৩ বছৰৰ ব্যৱধানত জন্ম হোৱা চাৰিটা শিশুৰ বয়সৰ যোগফল ৫০ বছৰ। আটাইতকৈ সৰুটোৰ বয়স কিমান?\
+(A) 6 years / ৬ years\
+(B) 9 years / ৯ years\
+(C) 10 years / ১০ years\
+(D) 8 years / ৮ years\
+**Answer / উত্তৰ: (D) 8 years / ৮ years**\
+Solution: x + (x + 3) + (x + 6) + (x + 9) = 50 gives 4x = 32, so x = 8.\
+সমাধান: x + (x + ৩) + (x + ৬) + (x + ৯) = ৫০ ৰ পৰা ৪x = ৩২, গতিকে x = ৮।\
+*B12-C12-0025 · Equations · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**26.** The ages of A and B are in the ratio 4 : 7 and the sum of their ages is 55 years. What is B's age?\
+A আৰু B-ৰ বয়সৰ অনুপাত ৪ : ৭ আৰু যোগফল ৫৫ বছৰ। B-ৰ বয়স কিমান?\
+(A) 20 years / ২০ years\
+(B) 28 years / ২৮ years\
+(C) 35 years / ৩৫ years\
+(D) 30 years / ৩০ years\
+**Answer / উত্তৰ: (C) 35 years / ৩৫ years**\
+Solution: B = 7/11 × 55 = 35.\
+সমাধান: B = ৭/১১ × ৫৫ = ৩৫।\
+*B12-C12-0026 · Ratio of ages · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**27.** A father's age is three times his son's. Five years ago it was four times the son's age. What is the father's present age?\
+দেউতাকৰ বয়স পুতেকৰ তিনিগুণ। পাঁচ বছৰ আগতে ই পুতেকৰ চাৰিগুণ আছিল। দেউতাকৰ বৰ্তমান বয়স কিমান?\
+(A) 40 years / ৪০ years\
+(B) 45 years / ৪৫ years\
+(C) 50 years / ৫০ years\
+(D) 60 years / ৬০ years\
+**Answer / উত্তৰ: (B) 45 years / ৪৫ years**\
+Solution: 3x − 5 = 4(x − 5) gives x = 15, so the father is 45.\
+সমাধান: ৩x − ৫ = ৪(x − ৫) ৰ পৰা x = ১৫, গতিকে দেউতাক ৪৫ বছৰ।\
+*B12-C12-0027 · Father and son · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** A man is 24 years older than his son. In two years his age will be twice his son's age. What is the son's present age?\
+এজন মানুহ পুতেকতকৈ ২৪ বছৰ ডাঙৰ। দুবছৰৰ পিছত তেওঁৰ বয়স পুতেকৰ দুগুণ হ'ব। পুতেকৰ বৰ্তমান বয়স কিমান?\
+(A) 22 years / ২২ years\
+(B) 20 years / ২০ years\
+(C) 24 years / ২৪ years\
+(D) 26 years / ২৬ years\
+**Answer / উত্তৰ: (A) 22 years / ২২ years**\
+Solution: (s + 24) + 2 = 2(s + 2) gives s = 22.\
+সমাধান: (s + ২৪) + ২ = ২(s + ২) ৰ পৰা s = ২২।\
+*B12-C12-0028 · Father and son · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** After 6 years, a person's age will be 3/2 of what it was 4 years ago. What is the person's present age?\
+৬ বছৰৰ পিছত এজন ব্যক্তিৰ বয়স ৪ বছৰ আগৰ বয়সৰ ৩/২ গুণ হ'ব। বৰ্তমান বয়স কিমান?\
+(A) 20 years / ২০ years\
+(B) 26 years / ২৬ years\
+(C) 30 years / ৩০ years\
+(D) 24 years / ২৪ years\
+**Answer / উত্তৰ: (D) 24 years / ২৪ years**\
+Solution: x + 6 = 1.5(x − 4) gives 0.5x = 12, so x = 24.\
+সমাধান: x + ৬ = ১.৫(x − ৪) ৰ পৰা ০.৫x = ১২, গতিকে x = ২৪।\
+*B12-C12-0029 · Equations · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
 
 ## 12.3 References and verification status / উৎস আৰু সত্যাপন
 

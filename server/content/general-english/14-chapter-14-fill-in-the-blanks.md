@@ -15,8 +15,8 @@
 
 ## 14.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and the rule it tests follow each question. All 16 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সংশ্লিষ্ট নিয়ম দিয়া হৈছে। আটাইকেইটা (১৬টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন। প্ৰশ্ন আৰু বিকল্প পৰীক্ষাৰ দৰে ইংৰাজীত ৰখা হৈছে।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and the rule it tests follow each question. All 31 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সংশ্লিষ্ট নিয়ম দিয়া হৈছে। আটাইকেইটা (৩১টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন। প্ৰশ্ন আৰু বিকল্প পৰীক্ষাৰ দৰে ইংৰাজীত ৰখা হৈছে।
 
 ### A. Vocabulary in context / প্ৰসংগত শব্দ
 
@@ -198,6 +198,174 @@ Explanation: Rule: 'So + adverb + that' shows result.\
 ব্যাখ্যা: নিয়ম: ফল দেখুৱাবলৈ 'so + ক্ৰিয়া-বিশেষণ + that'।\
 *B11-C14-0016 · Conjunctions in context · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### C. More practice / অধিক অনুশীলন
+
+**17.** Choose the correct option to fill in the blank: **The teacher asked us to ___ the poem by heart.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) teach\
+(B) know\
+(C) learn\
+(D) study\
+**Answer / উত্তৰ: (C) learn**\
+Explanation: Rule: The fixed expression is 'learn by heart' (memorise).\
+ব্যাখ্যা: নিয়ম: নিৰ্দিষ্ট প্ৰয়োগ 'learn by heart' (মুখস্থ কৰা)।\
+*B11-C14-0017 · Vocabulary in context · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**18.** Choose the correct option to fill in the blank: **The flood victims were given ___ by the government.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) relive\
+(B) relief\
+(C) release\
+(D) relish\
+**Answer / উত্তৰ: (B) relief**\
+Explanation: Rule: 'Relief' means help given to people in need.\
+ব্যাখ্যা: নিয়ম: 'Relief' মানে বিপদত পৰা লোকক দিয়া সাহায্য।\
+*B11-C14-0018 · Vocabulary in context · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**19.** Choose the correct option to fill in the blank: **He was ___ with a gallantry award for his bravery.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) honest\
+(B) honoured\
+(C) honourable\
+(D) honouring\
+**Answer / উত্তৰ: (B) honoured**\
+Explanation: Rule: 'Honoured with an award' is the correct passive form and collocation.\
+ব্যাখ্যা: নিয়ম: 'Honoured with an award' শুদ্ধ কৰ্মবাচ্য ৰূপ আৰু সহপ্ৰয়োগ।\
+*B11-C14-0019 · Vocabulary in context · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**20.** Choose the correct option to fill in the blank: **After the operation, the patient is now out of ___.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) danger\
+(B) dangerous\
+(C) endanger\
+(D) dangerously\
+**Answer / উত্তৰ: (A) danger**\
+Explanation: Rule: 'Out of danger' needs a noun after 'of'.\
+ব্যাখ্যা: নিয়ম: 'Out of danger'-ত 'of'ৰ পিছত বিশেষ্য লাগে।\
+*B11-C14-0020 · Vocabulary in context · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**21.** Choose the correct option to fill in the blank: **We must ___ water; it is precious.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) converse\
+(B) conceive\
+(C) conserve\
+(D) consume\
+**Answer / উত্তৰ: (C) conserve**\
+Explanation: Rule: 'Conserve' means to protect from waste.\
+ব্যাখ্যা: নিয়ম: 'Conserve' মানে অপচয়ৰ পৰা ৰক্ষা কৰা।\
+*B11-C14-0021 · Vocabulary in context · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**22.** Choose the correct option to fill in the blank: **The police ___ the crowd that had gathered on the road.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) dispersed\
+(B) dispensed\
+(C) disposed\
+(D) displaced\
+**Answer / উত্তৰ: (A) dispersed**\
+Explanation: Rule: 'Disperse' means to make a crowd break up and leave.\
+ব্যাখ্যা: নিয়ম: 'Disperse' মানে ভিৰ ভাঙি আঁতৰাই দিয়া।\
+*B11-C14-0022 · Vocabulary in context · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**23.** Choose the correct option to fill in the blank: **She has a ___ memory; she forgets nothing.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) blunt\
+(B) weak\
+(C) short\
+(D) sharp\
+**Answer / উত্তৰ: (D) sharp**\
+Explanation: Rule: A 'sharp' memory is a strong one; the clue is 'forgets nothing'.\
+ব্যাখ্যা: নিয়ম: 'Sharp' স্মৃতি মানে প্ৰখৰ স্মৃতি; সূত্ৰ হ'ল 'forgets nothing'।\
+*B11-C14-0023 · Vocabulary in context · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**24.** Choose the correct option to fill in the blank: **The new bridge will ___ travel time between the two towns.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) reduce\
+(B) increase\
+(C) produce\
+(D) induce\
+**Answer / উত্তৰ: (A) reduce**\
+Explanation: Rule: A new bridge shortens a journey, so 'reduce' fits.\
+ব্যাখ্যা: নিয়ম: নতুন দলঙে যাত্ৰাৰ সময় কমায়, গতিকে 'reduce' উপযুক্ত।\
+*B11-C14-0024 · Vocabulary in context · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**25.** Choose the correct option to fill in the blank: **Her speech was so ___ that many listeners were moved to tears.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) boring\
+(B) amusing\
+(C) touching\
+(D) confusing\
+**Answer / উত্তৰ: (C) touching**\
+Explanation: Rule: 'Moved to tears' shows the speech stirred emotion, so 'touching' fits.\
+ব্যাখ্যা: নিয়ম: 'Moved to tears'-এ ভাষণে আৱেগ জগোৱাৰ কথা বুজায়, গতিকে 'touching' উপযুক্ত।\
+*B11-C14-0025 · Vocabulary in context · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**26.** Choose the correct option to fill in the blank: **The two leaders signed an ___ to end the dispute.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) argument\
+(B) agreement\
+(C) appointment\
+(D) amusement\
+**Answer / উত্তৰ: (B) agreement**\
+Explanation: Rule: An 'agreement' is what parties sign to settle a dispute.\
+ব্যাখ্যা: নিয়ম: বিবাদ মীমাংসা কৰিবলৈ পক্ষসমূহে 'agreement' স্বাক্ষৰ কৰে।\
+*B11-C14-0026 · Vocabulary in context · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**27.** Choose the correct option to fill in the blank: **Despite many ___, she completed her studies.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) hardness\
+(B) hardware\
+(C) hardly\
+(D) hardships\
+**Answer / উত্তৰ: (D) hardships**\
+Explanation: Rule: 'Hardships' means difficulties; 'despite' needs a noun.\
+ব্যাখ্যা: নিয়ম: 'Hardships' মানে কষ্ট; 'despite'ৰ পিছত বিশেষ্য লাগে।\
+*B11-C14-0027 · Vocabulary in context · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** Choose the correct option to fill in the blank: **The officer was ___ for taking a bribe.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) sustained\
+(B) suspended\
+(C) suspense\
+(D) suspicious\
+**Answer / উত্তৰ: (B) suspended**\
+Explanation: Rule: 'Suspended' means removed from duty for a time as a punishment.\
+ব্যাখ্যা: নিয়ম: 'Suspended' মানে শাস্তি হিচাপে কিছু সময়ৰ বাবে কামৰ পৰা আঁতৰোৱা।\
+*B11-C14-0028 · Vocabulary in context · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** Choose the correct option to fill in the blank: **Smoking is ___ to health.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) injured\
+(B) injury\
+(C) injurious\
+(D) injuring\
+**Answer / উত্তৰ: (C) injurious**\
+Explanation: Rule: 'Injurious to' (harmful to) is the correct adjective and collocation.\
+ব্যাখ্যা: নিয়ম: 'Injurious to' (ক্ষতিকাৰক) শুদ্ধ বিশেষণ আৰু সহপ্ৰয়োগ।\
+*B11-C14-0029 · Vocabulary in context · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**30.** Choose the correct option to fill in the blank: **The old fort is a ___ of our glorious past.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) reminder\
+(B) remainder\
+(C) remedy\
+(D) remark\
+**Answer / উত্তৰ: (A) reminder**\
+Explanation: Rule: A 'reminder' makes us remember something; a 'remainder' is what is left over.\
+ব্যাখ্যা: নিয়ম: 'Reminder'-এ কিবা মনত পেলায়; 'remainder' মানে বাকী থকা অংশ।\
+*B11-C14-0030 · Vocabulary in context · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**31.** Choose the correct option to fill in the blank: **The doctor ___ a strict diet for the patient.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) proscribed\
+(B) described\
+(C) subscribed\
+(D) prescribed\
+**Answer / উত্তৰ: (D) prescribed**\
+Explanation: Rule: Doctors 'prescribe' treatment; 'proscribe' means to ban.\
+ব্যাখ্যা: নিয়ম: চিকিৎসকে চিকিৎসা 'prescribe' কৰে; 'proscribe' মানে নিষিদ্ধ কৰা।\
+*B11-C14-0031 · Vocabulary in context · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
 ## 14.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -206,5 +374,5 @@ Explanation: Rule: 'So + adverb + that' shows result.\
 | E2 | NCERT/SEBA English grammar textbooks (Classes VI–X) | **Book check pending** |
 | E3 | Cambridge / Oxford learner's dictionaries (meanings, spellings, usage) | **Check pending** |
 
-All 16 questions are **\[Practice\]** questions written for this book; none is a previous-year question. They stay at status Fact-checked (not Verified) until the checks above are done.\
-আটাইকেইটা (১৬টা) প্ৰশ্ন এই কিতাপৰ বাবে লিখা **\[অনুশীলনী\]** প্ৰশ্ন; কোনোটোৱেই পূৰ্বৰ বছৰৰ প্ৰশ্ন নহয়। ওপৰৰ পৰীক্ষাসমূহ নোহোৱালৈকে এইবোৰ "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।
+All 31 questions are **\[Practice\]** questions written for this book; none is a previous-year question. They stay at status Fact-checked (not Verified) until the checks above are done.\
+আটাইকেইটা (৩১টা) প্ৰশ্ন এই কিতাপৰ বাবে লিখা **\[অনুশীলনী\]** প্ৰশ্ন; কোনোটোৱেই পূৰ্বৰ বছৰৰ প্ৰশ্ন নহয়। ওপৰৰ পৰীক্ষাসমূহ নোহোৱালৈকে এইবোৰ "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

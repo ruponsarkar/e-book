@@ -31,8 +31,8 @@
 
 ## 23.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 28 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২৮টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 43 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৪৩টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. The President and Vice-President / ৰাষ্ট্ৰপতি আৰু উপ-ৰাষ্ট্ৰপতি
 
@@ -366,6 +366,174 @@ Explanation: The reservation will take effect after the next census and delimita
 ব্যাখ্যা: পৰৱৰ্তী লোকপিয়ল আৰু আসন পুনৰ নিৰ্ধাৰণৰ পিছত এই সংৰক্ষণ কাৰ্যকৰী হ'ব। ৭৩তম সংশোধনী অনুসৰি পঞ্চায়তত ইতিমধ্যে মহিলাৰ বাবে অন্ততঃ এক-তৃতীয়াংশ সংৰক্ষণ আছে।\
 *B8-C23-0028 · Women's reservation · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### E. More practice / অধিক অনুশীলন
+
+**29.** The Vice-President of India is elected by:\
+ভাৰতৰ উপ-ৰাষ্ট্ৰপতি কোনে নিৰ্বাচিত কৰে?\
+(A) Members of state legislatures only / কেৱল ৰাজ্যিক বিধানসভাৰ সদস্যই\
+(B) Members of both Houses of Parliament / সংসদৰ দুয়োখন সদনৰ সদস্যই\
+(C) The people directly / পোনপটীয়াকৈ জনসাধাৰণে\
+(D) The Rajya Sabha only / কেৱল ৰাজ্যসভাই\
+**Answer / উত্তৰ: (B) Members of both Houses of Parliament / সংসদৰ দুয়োখন সদনৰ সদস্যই**\
+Explanation: State legislators, unlike in the presidential election, do not vote. [X1]\
+ব্যাখ্যা: ৰাষ্ট্ৰপতি নিৰ্বাচনৰ বিপৰীতে ৰাজ্যিক বিধায়কে ইয়াত ভোট নিদিয়ে।\
+*B8-C23-0029 · Vice-President · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**30.** The President of India is elected by proportional representation by means of the:\
+ভাৰতৰ ৰাষ্ট্ৰপতি কিহৰ জৰিয়তে আনুপাতিক প্ৰতিনিধিত্বৰ দ্বাৰা নিৰ্বাচিত হয়?\
+(A) First-past-the-post system / সৰ্বাধিক ভোট পোৱাজন জয়ী পদ্ধতি\
+(B) Show of hands / হাত দাঙি\
+(C) Single transferable vote / একক হস্তান্তৰযোগ্য ভোট\
+(D) List system / তালিকা পদ্ধতি\
+**Answer / উত্তৰ: (C) Single transferable vote / একক হস্তান্তৰযোগ্য ভোট**\
+Explanation: Voting is by secret ballot. [X1]\
+ব্যাখ্যা: গোপন মতদানৰ জৰিয়তে ভোট দিয়া হয়।\
+*B8-C23-0030 · President · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**31.** How many members of the Rajya Sabha are nominated by the President?\
+ৰাজ্যসভাৰ কিমানজন সদস্য ৰাষ্ট্ৰপতিয়ে মনোনীত কৰে?\
+(A) 2 / ২\
+(B) 10 / ১০\
+(C) 25 / ২৫\
+(D) 12 / ১২\
+**Answer / উত্তৰ: (D) 12 / ১২**\
+Explanation: They are chosen for their knowledge of literature, science, art or social service. [X1]\
+ব্যাখ্যা: সাহিত্য, বিজ্ঞান, কলা বা সমাজসেৱাত তেওঁলোকৰ জ্ঞানৰ বাবে তেওঁলোকক বাছনি কৰা হয়।\
+*B8-C23-0031 · Parliament · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**32.** The minimum age to become a member of the Lok Sabha is:\
+লোকসভাৰ সদস্য হ'বলৈ ন্যূনতম বয়স কিমান?\
+(A) 21 years / ২১ বছৰ\
+(B) 30 years / ৩০ বছৰ\
+(C) 35 years / ৩৫ বছৰ\
+(D) 25 years / ২৫ বছৰ\
+**Answer / উত্তৰ: (D) 25 years / ২৫ বছৰ**\
+Explanation: For the Rajya Sabha it is 30 years. [X1]\
+ব্যাখ্যা: ৰাজ্যসভাৰ বাবে ই ৩০ বছৰ।\
+*B8-C23-0032 · Parliament · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**33.** In Parliament, the first hour of a sitting, when members ask ministers questions, is the:\
+সংসদত সদস্যসকলে মন্ত্ৰীক প্ৰশ্ন সোধা অধিৱেশনৰ প্ৰথম ঘণ্টাটোক কি বোলা হয়?\
+(A) Zero Hour / শূন্য কাল\
+(B) Question Hour / প্ৰশ্নোত্তৰ কাল\
+(C) Adjournment motion / স্থগিত প্ৰস্তাৱ\
+(D) Calling attention / দৃষ্টি আকৰ্ষণ\
+**Answer / উত্তৰ: (B) Question Hour / প্ৰশ্নোত্তৰ কাল**\
+Explanation: Starred questions get oral answers; unstarred ones get written answers. [X1]\
+ব্যাখ্যা: তাৰকাচিহ্নিত প্ৰশ্নৰ মৌখিক আৰু তাৰকাচিহ্নবিহীন প্ৰশ্নৰ লিখিত উত্তৰ দিয়া হয়।\
+*B8-C23-0033 · Parliament · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**34.** To be recognised as Leader of the Opposition in the Lok Sabha, a party usually needs at least what share of seats?\
+লোকসভাত বিৰোধী দলৰ নেতা হিচাপে স্বীকৃতি পাবলৈ এটা দলৰ সাধাৰণতে কিমান অংশ আসনৰ প্ৰয়োজন?\
+(A) 10% / ১০%\
+(B) 5% / ৫%\
+(C) 25% / ২৫%\
+(D) 33% / ৩৩%\
+**Answer / উত্তৰ: (A) 10% / ১০%**\
+Explanation: This convention follows a direction of the first Speaker. [X1]\
+ব্যাখ্যা: এই প্ৰথা প্ৰথম অধ্যক্ষৰ এক নিৰ্দেশনাৰ পৰা আহিছে।\
+*B8-C23-0034 · Parliament · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**35.** The Rajya Sabha can hold back a Money Bill for at most:\
+ৰাজ্যসভাই এখন বিত্ত বিধেয়ক বেছিতকৈ কিমান দিন ৰাখিব পাৰে?\
+(A) 30 days / ৩০ দিন\
+(B) 6 months / ৬ মাহ\
+(C) It can reject it / ই নাকচ কৰিব পাৰে\
+(D) 14 days / ১৪ দিন\
+**Answer / উত্তৰ: (D) 14 days / ১৪ দিন**\
+Explanation: After that it is deemed passed, with or without the Rajya Sabha's suggestions. [X1]\
+ব্যাখ্যা: তাৰ পিছত ৰাজ্যসভাৰ পৰামৰ্শসহ বা অবিহনে ইয়াক গৃহীত বুলি গণ্য কৰা হয়।\
+*B8-C23-0035 · Parliament · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**36.** The President's power to grant pardons is given in Article:\
+ক্ষমা প্ৰদৰ্শনৰ ৰাষ্ট্ৰপতিৰ ক্ষমতা কোন অনুচ্ছেদত আছে?\
+(A) 74 / ৭৪\
+(B) 72 / ৭২\
+(C) 123 / ১২৩\
+(D) 161 / ১৬১\
+**Answer / উত্তৰ: (B) 72 / ৭২**\
+Explanation: Article 161 gives a similar power to Governors. [X1]\
+ব্যাখ্যা: অনুচ্ছেদ ১৬১ এ ৰাজ্যপালক একে ধৰণৰ ক্ষমতা দিয়ে।\
+*B8-C23-0036 · President · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**37.** The procedure for impeachment of the President is laid down in Article:\
+ৰাষ্ট্ৰপতিৰ মহাভিযোগৰ প্ৰক্ৰিয়া কোন অনুচ্ছেদত আছে?\
+(A) 56 / ৫৬\
+(B) 76 / ৭৬\
+(C) 61 / ৬১\
+(D) 124 / ১২৪\
+**Answer / উত্তৰ: (C) 61 / ৬১**\
+Explanation: The charge must be passed by a two-thirds majority of the total membership in each House. [X1]\
+ব্যাখ্যা: প্ৰতিখন সদনৰ মুঠ সদস্যৰ দুই-তৃতীয়াংশ সংখ্যাগৰিষ্ঠতাৰে অভিযোগ গৃহীত হ'ব লাগিব।\
+*B8-C23-0037 · President · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**38.** The senior-most civil servant of the Government of India, head of the Cabinet Secretariat, is the:\
+কেবিনেট সচিবালয়ৰ মুৰব্বী, ভাৰত চৰকাৰৰ জ্যেষ্ঠতম অসামৰিক বিষয়াজন কোন?\
+(A) Home Secretary / গৃহ সচিব\
+(B) Chief Secretary / মুখ্য সচিব\
+(C) Cabinet Secretary / কেবিনেট সচিব\
+(D) Attorney General / এটৰ্নী জেনেৰেল\
+**Answer / উত্তৰ: (C) Cabinet Secretary / কেবিনেট সচিব**\
+Explanation: A Chief Secretary heads the civil service in a state. [X1]\
+ব্যাখ্যা: এখন ৰাজ্যত মুখ্য সচিবে অসামৰিক সেৱাৰ নেতৃত্ব দিয়ে।\
+*B8-C23-0038 · Executive · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**39.** Parliament usually meets in how many sessions a year?\
+সংসদ সাধাৰণতে বছৰত কেইটা অধিৱেশনত বহে?\
+(A) Three — Budget, Monsoon and Winter / তিনিটা — বাজেট, বাৰিষা আৰু শীতকালীন\
+(B) Two / দুটা\
+(C) Four / চাৰিটা\
+(D) One continuous session / এটা অবিৰত অধিৱেশন\
+**Answer / উত্তৰ: (A) Three — Budget, Monsoon and Winter / তিনিটা — বাজেট, বাৰিষা আৰু শীতকালীন**\
+Explanation: The gap between two sessions cannot exceed six months. [X1]\
+ব্যাখ্যা: দুটা অধিৱেশনৰ মাজৰ ব্যৱধান ছমাহতকৈ বেছি হ'ব নোৱাৰে।\
+*B8-C23-0039 · Parliament · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**40.** If the Speaker of the Lok Sabha wishes to resign, the letter is addressed to the:\
+লোকসভাৰ অধ্যক্ষই পদত্যাগ কৰিব বিচাৰিলে পত্ৰখন কাক উদ্দেশ্য কৰি লিখা হয়?\
+(A) President / ৰাষ্ট্ৰপতি\
+(B) Prime Minister / প্ৰধানমন্ত্ৰী\
+(C) Deputy Speaker / উপাধ্যক্ষ\
+(D) Vice-President / উপ-ৰাষ্ট্ৰপতি\
+**Answer / উত্তৰ: (C) Deputy Speaker / উপাধ্যক্ষ**\
+Explanation: The Deputy Speaker in turn resigns by writing to the Speaker. [X1]\
+ব্যাখ্যা: উপাধ্যক্ষই আকৌ অধ্যক্ষক লিখি পদত্যাগ কৰে।\
+*B8-C23-0040 · Parliament · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**41.** India's new Parliament building was inaugurated on:\
+ভাৰতৰ নতুন সংসদ ভৱন কেতিয়া উদ্বোধন কৰা হৈছিল?\
+(A) 28 May 2023 / ২৮ মে' ২০২৩\
+(B) 26 January 2022 / ২৬ জানুৱাৰী ২০২২\
+(C) 15 August 2023 / ১৫ আগষ্ট ২০২৩\
+(D) 19 September 2024 / ১৯ ছেপ্তেম্বৰ ২০২৪\
+**Answer / উত্তৰ: (A) 28 May 2023 / ২৮ মে' ২০২৩**\
+Explanation: Parliament moved into it in September 2023. [X1]\
+ব্যাখ্যা: ২০২৩ চনৰ ছেপ্তেম্বৰত সংসদ ইয়ালৈ স্থানান্তৰিত হয়।\
+*B8-C23-0041 · Parliament · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**42.** The normal term of the Lok Sabha is:\
+লোকসভাৰ সাধাৰণ কাৰ্যকাল কিমান?\
+(A) Four years / চাৰি বছৰ\
+(B) Six years / ছয় বছৰ\
+(C) It is permanent / ই স্থায়ী\
+(D) Five years / পাঁচ বছৰ\
+**Answer / উত্তৰ: (D) Five years / পাঁচ বছৰ**\
+Explanation: It can be dissolved earlier, and extended by a year at a time during a national emergency. [X1]\
+ব্যাখ্যা: ইয়াক আগতেই ভংগ কৰিব পাৰি, আৰু ৰাষ্ট্ৰীয় জৰুৰীকালীন অৱস্থাত এবাৰত এবছৰকৈ বঢ়াব পাৰি।\
+*B8-C23-0042 · Parliament · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**43.** The Vice-President's term of office is:\
+উপ-ৰাষ্ট্ৰপতিৰ কাৰ্যকাল কিমান?\
+(A) Five years / পাঁচ বছৰ\
+(B) Six years / ছয় বছৰ\
+(C) Four years / চাৰি বছৰ\
+(D) Until age 70 / ৭০ বছৰ বয়সলৈ\
+**Answer / উত্তৰ: (A) Five years / পাঁচ বছৰ**\
+Explanation: He or she may resign earlier by writing to the President. [X1]\
+ব্যাখ্যা: তেওঁ ৰাষ্ট্ৰপতিলৈ লিখি আগতেই পদত্যাগ কৰিব পাৰে।\
+*B8-C23-0043 · Vice-President · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
 ## 23.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -374,5 +542,6 @@ Explanation: The reservation will take effect after the next census and delimita
 | U2 | President's Secretariat — oath of Vice-President C.P. Radhakrishnan (12 Sept 2025); President Droupadi Murmu (25 July 2022); Lok Sabha — Speaker Om Birla (re-elected June 2024) | Vice-President checked online, 19 Nov 2026; others widely reported |
 | U3 | Election Commission of India — Delimitation Order for Assam (August 2023): 126 Assembly and 14 Lok Sabha seats | Standard reference fact; page check before print |
 
-All 28 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | Constitution of India; Lok Sabha and Rajya Sabha Secretariat publications; NCERT *Indian Constitution at Work* (Class 11) | Checked December 2026 |
+All 43 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

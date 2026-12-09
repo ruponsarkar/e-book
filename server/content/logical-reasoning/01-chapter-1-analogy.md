@@ -36,8 +36,8 @@ An analogy question gives a pair of words, numbers or letters (**A : B**) and as
 
 ## 1.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a step-by-step solution follow each question. All 45 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু ধাপে ধাপে সমাধান দিয়া হৈছে। আটাইকেইটা (৪৫টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a step-by-step solution follow each question. All 60 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু ধাপে ধাপে সমাধান দিয়া হৈছে। আটাইকেইটা (৬০টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** Choose the word that completes the analogy: **Doctor : Hospital :: Teacher : ?**\
 সাদৃশ্যটো সম্পূৰ্ণ কৰা শব্দটো বাছি উলিওৱা: **চিকিৎসক : চিকিৎসালয় :: শিক্ষক : ?**\
@@ -533,6 +533,174 @@ Solution: Here square of the letter's position: E = 5, 5² = 25; G = 7, so 7² =
 Solution: Here each letter moves one place forward: A→B, C→D, E→F, G→H; so I→J, K→L, M→N, O→P.\
 সমাধান: ইয়াত প্ৰতিটো বৰ্ণ এঘৰ আগবাঢ়ে: A→B, C→D, E→F, G→H; গতিকে I→J, K→L, M→N, O→P।\
 *B10-C01-0045 · Letter analogy · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**46.** Choose the word that completes the analogy: **Painter : Brush :: Writer : ?**\
+সাদৃশ্যটো সম্পূৰ্ণ কৰা শব্দটো বাছি উলিওৱা: **চিত্ৰশিল্পী : তুলিকা :: লেখক : ?**\
+(A) Paper / কাগজ\
+(B) Pen / কলম\
+(C) Book / কিতাপ\
+(D) Ink / চিয়াঁহী\
+**Answer / উত্তৰ: (B) Pen / কলম**\
+Solution: A painter works with a brush; a writer works with a pen.\
+সমাধান: চিত্ৰশিল্পীয়ে তুলিকাৰে কাম কৰে; লেখকে কলমেৰে কাম কৰে।\
+*B10-C01-0046 · Word analogy · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**47.** Choose the word that completes the analogy: **Puppy : Dog :: Kitten : ?**\
+সাদৃশ্যটো সম্পূৰ্ণ কৰা শব্দটো বাছি উলিওৱা: **কুকুৰ পোৱালি : কুকুৰ :: মেকুৰী পোৱালি : ?**\
+(A) Cat / মেকুৰী\
+(B) Rat / নিগনি\
+(C) Cow / গৰু\
+(D) Lion / সিংহ\
+**Answer / উত্তৰ: (A) Cat / মেকুৰী**\
+Solution: A puppy is a young dog; a kitten is a young cat.\
+সমাধান: কুকুৰ পোৱালি সৰু কুকুৰ; মেকুৰী পোৱালি সৰু মেকুৰী।\
+*B10-C01-0047 · Word analogy · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**48.** Choose the word that completes the analogy: **Water : Thirst :: Food : ?**\
+সাদৃশ্যটো সম্পূৰ্ণ কৰা শব্দটো বাছি উলিওৱা: **পানী : পিয়াহ :: খাদ্য : ?**\
+(A) Taste / সোৱাদ\
+(B) Hunger / ভোক\
+(C) Plate / কাঁহী\
+(D) Cook / ৰান্ধনী\
+**Answer / উত্তৰ: (B) Hunger / ভোক**\
+Solution: Water satisfies thirst; food satisfies hunger.\
+সমাধান: পানীয়ে পিয়াহ গুচায়; খাদ্যই ভোক গুচায়।\
+*B10-C01-0048 · Word analogy · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**49.** Choose the word that completes the analogy: **Clock : Time :: Scale : ?**\
+সাদৃশ্যটো সম্পূৰ্ণ কৰা শব্দটো বাছি উলিওৱা: **ঘড়ী : সময় :: স্কেল : ?**\
+(A) Length / দৈৰ্ঘ্য\
+(B) Weight / ওজন\
+(C) Heat / তাপ\
+(D) Speed / দ্ৰুতি\
+**Answer / উত্তৰ: (A) Length / দৈৰ্ঘ্য**\
+Solution: A clock measures time; a scale measures length.\
+সমাধান: ঘড়ীয়ে সময় জোখে; স্কেলে দৈৰ্ঘ্য জোখে।\
+*B10-C01-0049 · Word analogy · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**50.** Choose the word that completes the analogy: **Seismograph : Earthquake :: Anemometer : ?**\
+সাদৃশ্যটো সম্পূৰ্ণ কৰা শব্দটো বাছি উলিওৱা: **ছিজম'গ্ৰাফ : ভূমিকম্প :: এনিম'মিটাৰ : ?**\
+(A) Rainfall / বৰষুণ\
+(B) Humidity / আৰ্দ্ৰতা\
+(C) Pressure / চাপ\
+(D) Wind speed / বতাহৰ বেগ\
+**Answer / উত্তৰ: (D) Wind speed / বতাহৰ বেগ**\
+Solution: A seismograph records earthquakes; an anemometer measures wind speed.\
+সমাধান: ছিজম'গ্ৰাফে ভূমিকম্প লিপিবদ্ধ কৰে; এনিম'মিটাৰে বতাহৰ বেগ জোখে।\
+*B10-C01-0050 · Word analogy · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**51.** Choose the word that completes the analogy: **Day : Night :: Summer : ?**\
+সাদৃশ্যটো সম্পূৰ্ণ কৰা শব্দটো বাছি উলিওৱা: **দিন : ৰাতি :: গ্ৰীষ্ম : ?**\
+(A) Spring / বসন্ত\
+(B) Rain / বৰষুণ\
+(C) Winter / শীত\
+(D) Sun / সূৰ্য\
+**Answer / উত্তৰ: (C) Winter / শীত**\
+Solution: Day and night are opposites; so are summer and winter.\
+সমাধান: দিন আৰু ৰাতি বিপৰীত; গ্ৰীষ্ম আৰু শীতো বিপৰীত।\
+*B10-C01-0051 · Word analogy · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**52.** Choose the word that completes the analogy: **Horse : Neigh :: Dog : ?**\
+সাদৃশ্যটো সম্পূৰ্ণ কৰা শব্দটো বাছি উলিওৱা: **ঘোঁৰা : হেঁ-হেঁ-কৰা :: কুকুৰ : ?**\
+(A) Roar / গৰ্জন\
+(B) Bleat / ভেঁ-ভেঁ-কৰা\
+(C) Hiss / ফোঁচফোঁচোৱা\
+(D) Bark / ভুকা\
+**Answer / উত্তৰ: (D) Bark / ভুকা**\
+Solution: A horse neighs; a dog barks.\
+সমাধান: ঘোঁৰাই হেঁ-হেঁ কৰে; কুকুৰে ভুকে।\
+*B10-C01-0052 · Word analogy · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**53.** Choose the word that completes the analogy: **Tea : Assam :: Coffee : ?**\
+সাদৃশ্যটো সম্পূৰ্ণ কৰা শব্দটো বাছি উলিওৱা: **চাহ : অসম :: কফি : ?**\
+(A) Punjab / পাঞ্জাব\
+(B) Rajasthan / ৰাজস্থান\
+(C) Karnataka / কৰ্ণাটক\
+(D) Bihar / বিহাৰ\
+**Answer / উত্তৰ: (C) Karnataka / কৰ্ণাটক**\
+Solution: Assam is India's leading tea-producing state; Karnataka is its leading coffee-producing state.\
+সমাধান: অসম ভাৰতৰ প্ৰধান চাহ উৎপাদক ৰাজ্য; কৰ্ণাটক প্ৰধান কফি উৎপাদক ৰাজ্য।\
+*B10-C01-0053 · Word analogy · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**54.** Choose the word that completes the analogy: **Sailor : Ship :: Pilot : ?**\
+সাদৃশ্যটো সম্পূৰ্ণ কৰা শব্দটো বাছি উলিওৱা: **নাৱিক : জাহাজ :: পাইলট : ?**\
+(A) Aircraft / উৰাজাহাজ\
+(B) Train / ৰেল\
+(C) Car / গাড়ী\
+(D) Port / বন্দৰ\
+**Answer / উত্তৰ: (A) Aircraft / উৰাজাহাজ**\
+Solution: A sailor works on a ship; a pilot flies an aircraft.\
+সমাধান: নাৱিকে জাহাজত কাম কৰে; পাইলটে উৰাজাহাজ চলায়।\
+*B10-C01-0054 · Word analogy · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**55.** Find the missing number: **6 : 36 :: 9 : ?**\
+নোহোৱা সংখ্যাটো উলিওৱা: **৬ : ৩৬ :: ৯ : ?**\
+(A) 72 / ৭২\
+(B) 27 / ২৭\
+(C) 81 / ৮১\
+(D) 90 / ৯০\
+**Answer / উত্তৰ: (C) 81 / ৮১**\
+Solution: The second number is the square of the first: 9² = 81.\
+সমাধান: দ্বিতীয় সংখ্যাটো প্ৰথমটোৰ বৰ্গ: ৯² = ৮১।\
+*B10-C01-0055 · Number analogy · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**56.** Find the missing number: **5 : 125 :: 7 : ?**\
+নোহোৱা সংখ্যাটো উলিওৱা: **৫ : ১২৫ :: ৭ : ?**\
+(A) 343 / ৩৪৩\
+(B) 49 / ৪৯\
+(C) 210 / ২১০\
+(D) 243 / ২৪৩\
+**Answer / উত্তৰ: (A) 343 / ৩৪৩**\
+Solution: The second number is the cube of the first: 7³ = 343.\
+সমাধান: দ্বিতীয় সংখ্যাটো প্ৰথমটোৰ ঘন: ৭³ = ৩৪৩।\
+*B10-C01-0056 · Number analogy · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**57.** Find the missing number: **3 : 10 :: 8 : ?**\
+নোহোৱা সংখ্যাটো উলিওৱা: **৩ : ১০ :: ৮ : ?**\
+(A) 64 / ৬৪\
+(B) 65 / ৬৫\
+(C) 63 / ৬৩\
+(D) 72 / ৭২\
+**Answer / উত্তৰ: (B) 65 / ৬৫**\
+Solution: n → n² + 1: 3² + 1 = 10 and 8² + 1 = 65.\
+সমাধান: n → n² + ১: ৩² + ১ = ১০ আৰু ৮² + ১ = ৬৫।\
+*B10-C01-0057 · Number analogy · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**58.** Find the missing number: **16 : 4 :: 81 : ?**\
+নোহোৱা সংখ্যাটো উলিওৱা: **১৬ : ৪ :: ৮১ : ?**\
+(A) 8 / ৮\
+(B) 27 / ২৭\
+(C) 9 / ৯\
+(D) 3 / ৩\
+**Answer / উত্তৰ: (C) 9 / ৯**\
+Solution: The second number is the square root of the first: √81 = 9.\
+সমাধান: দ্বিতীয় সংখ্যাটো প্ৰথমটোৰ বৰ্গমূল: √৮১ = ৯।\
+*B10-C01-0058 · Number analogy · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**59.** Find the missing term: **BCD : CDE :: PQR : ?**\
+নোহোৱা পদটো উলিওৱা: **BCD : CDE :: PQR : ?**\
+(A) PQS\
+(B) RST\
+(C) QRT\
+(D) QRS\
+**Answer / উত্তৰ: (D) QRS**\
+Solution: Each letter moves one step forward: P→Q, Q→R, R→S.\
+সমাধান: প্ৰতিটো আখৰ এখোজ আগবাঢ়ে: P→Q, Q→R, R→S।\
+*B10-C01-0059 · Letter analogy · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**60.** Find the missing term: **A : C :: M : ?**\
+নোহোৱা পদটো উলিওৱা: **A : C :: M : ?**\
+(A) O\
+(B) N\
+(C) P\
+(D) Q\
+**Answer / উত্তৰ: (A) O**\
+Solution: Each letter moves two steps forward: A→C, M→O.\
+সমাধান: প্ৰতিটো আখৰ দুখোজ আগবাঢ়ে: A→C, M→O।\
+*B10-C01-0060 · Letter analogy · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
 
 ## 1.3 References and verification status / উৎস আৰু সত্যাপন
 

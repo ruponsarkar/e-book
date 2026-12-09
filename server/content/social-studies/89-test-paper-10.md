@@ -1,209 +1,193 @@
 # Test Paper 10 / আৰ্হি প্ৰশ্নকাকত ১০
 
-**Coverage:** Part B — Geography (Chapters 16–20) · **Time:** 30 minutes · **Total marks:** 25\
-**পাঠ্যক্ৰম:** খণ্ড খ — ভূগোল (অধ্যায় ১৬–২০) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
+**Coverage:** Part A — History (Chapters 1–15) · **Time:** 30 minutes · **Total marks:** 25\
+**পাঠ্যক্ৰম:** খণ্ড ক — ইতিহাস (অধ্যায় ১–১৫) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
 
 **Instructions:** Each question carries 1 mark. Choose the one correct option. For ADRE-style practice, deduct 0.25 mark for each wrong answer. The answer key is at the end.\
 **নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ মূল্য ১ নম্বৰ। এটা শুদ্ধ বিকল্প বাছি উলিওৱা। ADRE ধৰণৰ অনুশীলনৰ বাবে প্ৰতিটো ভুল উত্তৰৰ বাবে ০.২৫ নম্বৰ কাটি লওক। উত্তৰমালা শেষত দিয়া আছে।
 
-**1.** Assam shares international borders with:\
-অসমৰ কোন দেশৰ সৈতে আন্তৰ্জাতিক সীমা আছে?\
-(A) Bhutan and Myanmar / ভূটান আৰু ম্যানমাৰ\
-(B) Bhutan and Bangladesh / ভূটান আৰু বাংলাদেশ\
-(C) Nepal and Bangladesh / নেপাল আৰু বাংলাদেশ\
-(D) China and Bhutan / চীন আৰু ভূটান
+**1.** Houses in the major Harappan cities were mostly built of:\
+প্ৰধান হৰপ্পীয় নগৰৰ ঘৰবোৰ বেছিভাগ কিহেৰে নিৰ্মিত আছিল?\
+(A) Baked (burnt) bricks / পোৰা ইটা\
+(B) Wood and bamboo / কাঠ আৰু বাঁহ\
+(C) Dressed stone only / কেৱল কটা শিল\
+(D) Iron sheets / লোৰ পাত
 
-**2.** The narrow strip of land that connects the North-East to the rest of India is called the:\
-উত্তৰ-পূবক ভাৰতৰ বাকী অংশৰ সৈতে সংযোগ কৰা ঠেক ভূখণ্ডক কি বোলে?\
-(A) Palk Strait / পাক প্ৰণালী\
-(B) Rann of Kachchh / কচ্ছৰ ৰাণ\
-(C) Garo–Rajmahal gap / গাৰো–ৰাজমহল ফাঁক\
-(D) Siliguri Corridor ("Chicken's Neck") / শিলিগুৰি কৰিডৰ ("চিকেনছ নেক")
+**2.** Stories about the Buddha's previous births are called:\
+বুদ্ধৰ পূৰ্বজন্মৰ কাহিনীবোৰক কি বোলা হয়?\
+(A) Puranas / পুৰাণ\
+(B) Agamas / আগম\
+(C) Jatakas / জাতক\
+(D) Upanishads / উপনিষদ
 
-**3.** Dispur became the capital of Assam in:\
-দিছপুৰ কেতিয়া অসমৰ ৰাজধানী হৈছিল?\
-(A) 1947 / ১৯৪৭\
-(B) 1972 / ১৯৭২\
-(C) 1973 / ১৯৭৩\
-(D) 1985 / ১৯৮৫
+**3.** Arrange the Mauryan rulers in order of succession:\
+মৌৰ্য শাসকসকলক উত্তৰাধিকাৰৰ ক্ৰমত সজোৱা:\
+1. Ashoka\
+১. অশোক\
+2. Chandragupta\
+২. চন্দ্ৰগুপ্ত\
+3. Brihadratha\
+৩. বৃহদ্ৰথ\
+4. Bindusara\
+৪. বিন্দুসাৰ\
+(A) 2, 4, 1, 3\
+(B) 2, 1, 4, 3\
+(C) 4, 2, 1, 3\
+(D) 2, 4, 3, 1
 
-**4.** The only hill station of Assam is:\
-অসমৰ একমাত্ৰ পাহাৰীয়া চহৰ কোনখন?\
-(A) Haflong / হাফলং\
-(B) Diphu / ডিফু\
-(C) Tezpur / তেজপুৰ\
-(D) Shillong / শ্বিলং
+**4.** Chandragupta Maurya defeated and made a treaty with which Greek general?\
+চন্দ্ৰগুপ্ত মৌৰ্যই কোনজন গ্ৰীক সেনাপতিক পৰাস্ত কৰি সন্ধি কৰিছিল?\
+(A) Alexander / আলেকজেণ্ডাৰ\
+(B) Menander / মিনাণ্ডাৰ\
+(C) Antiochus / এণ্টিঅকাছ\
+(D) Seleucus Nicator / চেলুকাছ নিকেটৰ
 
-**5.** The largest tributary of the Brahmaputra is the:\
-ব্ৰহ্মপুত্ৰৰ বৃহত্তম উপনদী কোনখন?\
-(A) Manas / মানাহ\
-(B) Dhansiri / ধনশিৰি\
-(C) Kopili / কপিলী\
-(D) Subansiri / সোৱণশিৰি
+**5.** The Battle of Plassey was fought in:\
+পলাশীৰ যুদ্ধ কেতিয়া হৈছিল?\
+(A) 1764 / ১৭৬৪\
+(B) 1761 / ১৭৬১\
+(C) 1857 / ১৮৫৭\
+(D) 1757 / ১৭৫৭
 
-**6.** Umananda, often called the smallest inhabited river island in the world, is near:\
-পৃথিৱীৰ আটাইতকৈ সৰু জনবসতিপূৰ্ণ নদীদ্বীপ বুলি প্ৰায়ে কোৱা উমানন্দ ক'ৰ ওচৰত?\
-(A) Tezpur / তেজপুৰ\
-(B) Guwahati / গুৱাহাটী\
-(C) Jorhat / যোৰহাট\
-(D) Dibrugarh / ডিব্ৰুগড়
+**6.** The India–China war took place in:\
+ভাৰত–চীন যুদ্ধ কেতিয়া হৈছিল?\
+(A) 1965 / ১৯৬৫\
+(B) 1971 / ১৯৭১\
+(C) 1962 / ১৯৬২\
+(D) 1999 / ১৯৯৯
 
-**7.** Which two protected areas of Assam are natural UNESCO World Heritage Sites?\
-অসমৰ কোন দুখন সুৰক্ষিত অঞ্চল প্ৰাকৃতিক ইউনেস্কো বিশ্ব ঐতিহ্য স্থান?\
-(A) Kaziranga and Manas / কাজিৰঙা আৰু মানাহ\
-(B) Kaziranga and Nameri / কাজিৰঙা আৰু নামেৰি\
-(C) Manas and Orang / মানাহ আৰু ওৰাং\
-(D) Dibru-Saikhowa and Pobitora / ডিব্ৰু-চৈখোৱা আৰু পবিতৰা
+**7.** The first capital of the Dimasa Kachari kingdom was:\
+ডিমাছা কছাৰী ৰাজ্যৰ প্ৰথম ৰাজধানী আছিল:\
+(A) Maibong / মাইবং\
+(B) Khaspur / খাসপুৰ\
+(C) Dimapur / ডিমাপুৰ\
+(D) Haflong / হাফলং
 
-**8.** Deepor Beel, a Ramsar wetland, is in:\
-ৰামছাৰ জলাভূমি দীপৰ বিল ক'ত আছে?\
-(A) Nagaon / নগাঁও\
-(B) Majuli / মাজুলী\
-(C) Guwahati (Kamrup Metropolitan) / গুৱাহাটী (কামৰূপ মহানগৰ)\
-(D) Silchar / শিলচৰ
+**8.** Joymoti, who endured torture rather than reveal her husband's hiding place, was the wife of:\
+স্বামীৰ লুকাই থকা ঠাই নকৈ নিৰ্যাতন সহ্য কৰা জয়মতী কাৰ পত্নী আছিল?\
+(A) Gadapani (later Gadadhar Singha) / গদাপাণি (পিছত গদাধৰ সিংহ)\
+(B) Rudra Singha / ৰুদ্ৰ সিংহ\
+(C) Siva Singha / শিৱ সিংহ\
+(D) Chakradhwaj Singha / চক্ৰধ্বজ সিংহ
 
-**9.** Sualkuchi, a famous weaving centre, is known for:\
-শুৱালকুছি বিখ্যাত বস্ত্ৰ বোৱা কেন্দ্ৰ, ই কিহৰ বাবে জনাজাত?\
-(A) Cotton mill textiles / কপাহী কলৰ কাপোৰ\
-(B) Brass and bell metal / পিতল আৰু কাঁহ\
-(C) Pottery / মৃৎশিল্প\
-(D) Silk (muga and pat) weaving / ৰেচম (মুগা আৰু পাট) বোৱা
+**9.** The capital of the province of Assam from 1874 was:\
+১৮৭৪ৰ পৰা অসম প্ৰদেশৰ ৰাজধানী আছিল:\
+(A) Guwahati / গুৱাহাটী\
+(B) Shillong / শ্বিলং\
+(C) Dacca / ঢাকা\
+(D) Tezpur / তেজপুৰ
 
-**10.** Assam shares borders with how many Indian states?\
-অসমৰ ভাৰতৰ কেইখন ৰাজ্যৰ সৈতে সীমা আছে?\
-(A) 7 / ৭\
-(B) 6 / ৬\
-(C) 5 / ৫\
-(D) 8 / ৮
+**10.** Which Rigvedic god is called *Purandara*, "breaker of forts"?\
+কোনজন ঋগ্বৈদিক দেৱতাক *পুৰন্দৰ* ("দুৰ্গ ভঙা") বোলা হয়?\
+(A) Indra / ইন্দ্ৰ\
+(B) Varuna / বৰুণ\
+(C) Agni / অগ্নি\
+(D) Rudra / ৰুদ্ৰ
 
-**11.** Assam has how many districts at present?\
-বৰ্তমান অসমত কেইখন জিলা আছে?\
-(A) 31 / ৩১\
-(B) 33 / ৩৩\
-(C) 35 / ৩৫\
-(D) 27 / ২৭
+**11.** The first tirthankara of Jainism was:\
+জৈন ধৰ্মৰ প্ৰথম তীৰ্থংকৰ আছিল:\
+(A) Parshvanatha / পাৰ্শ্বনাথ\
+(B) Rishabhanatha / ঋষভনাথ\
+(C) Neminatha / নেমিনাথ\
+(D) Mahavira / মহাবীৰ
 
-**12.** The highest peak in Assam is:\
-অসমৰ সৰ্বোচ্চ শৃংগ কোনটো?\
-(A) Shillong Peak / শ্বিলং পিক\
-(B) Saramati / চাৰামতী\
-(C) Thumjang / থুমজাং\
-(D) Dapha Bum / ডাফা বুম
+**12.** In the Allahabad Prashasti, Kamarupa is listed among the:\
+এলাহাবাদ প্ৰশস্তিত কামৰূপক কিহৰ মাজত উল্লেখ কৰা হৈছে?\
+(A) Frontier kingdoms that paid tribute / কৰ দিয়া সীমান্ত ৰাজ্য\
+(B) Kingdoms annexed to the empire / সাম্ৰাজ্যত চামিল কৰা ৰাজ্য\
+(C) Rulers of the south who were released / মুক্তি দিয়া দক্ষিণৰ শাসক\
+(D) Forest kingdoms / অৰণ্য ৰাজ্য
 
-**13.** Which of these is a south-bank tributary of the Brahmaputra?\
-তলৰ কোনখন ব্ৰহ্মপুত্ৰৰ দক্ষিণ পাৰৰ উপনদী?\
-(A) Subansiri / সোৱণশিৰি\
-(B) Jia Bharali / জীয়া ভৰলী\
-(C) Manas / মানাহ\
-(D) Dhansiri / ধনশিৰি
+**13.** Under the Mughals, a "jagir" was:\
+মোগল যুগত "জায়গীৰ" আছিল:\
+(A) A permanent private estate / স্থায়ী ব্যক্তিগত সম্পত্তি\
+(B) A tax on non-Muslims / অমুছলমানৰ ওপৰত কৰ\
+(C) An assignment of land revenue to a mansabdar in place of salary / দৰমহাৰ সলনি মনচবদাৰক দিয়া ভূমি ৰাজহৰ অধিকাৰ\
+(D) A court ceremony / ৰাজসভাৰ অনুষ্ঠান
 
-**14.** The Barak river enters Bangladesh, where it divides into the:\
-বৰাক নদীয়ে বাংলাদেশত সোমাই কি দুখন নদীত বিভক্ত হয়?\
-(A) Padma and Jamuna / পদ্মা আৰু যমুনা\
-(B) Surma and Kushiyara / সুৰমা আৰু কুছিয়াৰা\
-(C) Teesta and Torsa / তিস্তা আৰু তোৰ্ষা\
-(D) Meghna and Padma / মেঘনা আৰু পদ্মা
+**14.** The English ambassador who came to Jahangir's court in 1615 on behalf of King James I was:\
+১৬১৫ চনত ৰজা প্ৰথম জেমছৰ হৈ জাহাংগীৰৰ ৰাজসভালৈ অহা ইংৰাজ দূতজন আছিল:\
+(A) William Hawkins / উইলিয়াম হকিন্স\
+(B) Job Charnock / জব চাৰ্ণক\
+(C) Sir Thomas Roe / চাৰ টমাছ ৰ'\
+(D) Robert Clive / ৰবাৰ্ট ক্লাইভ
 
-**15.** The golden langur and the pygmy hog are found in:\
-সোণালী বান্দৰ আৰু নল গাহৰি ক'ত পোৱা যায়?\
-(A) Kaziranga National Park / কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান\
-(B) Nameri National Park / নামেৰি ৰাষ্ট্ৰীয় উদ্যান\
-(C) Pobitora Wildlife Sanctuary / পবিতৰা বন্যপ্ৰাণী অভয়াৰণ্য\
-(D) Manas National Park / মানাহ ৰাষ্ট্ৰীয় উদ্যান
+**15.** Tradition counts how many Nayanar saints?\
+পৰম্পৰা অনুসৰি নায়নাৰ সন্ত কেইগৰাকী?\
+(A) 12 / ১২\
+(B) 24 / ২৪\
+(C) 63 / ৬৩\
+(D) 108 / ১০৮
 
-**16.** Feral horses are a well-known attraction of:\
-বনৰীয়া ঘোঁৰা কোন উদ্যানৰ এক বিশেষ আকৰ্ষণ?\
-(A) Orang National Park / ওৰাং ৰাষ্ট্ৰীয় উদ্যান\
-(B) Dibru-Saikhowa National Park / ডিব্ৰু-চৈখোৱা ৰাষ্ট্ৰীয় উদ্যান\
-(C) Raimona National Park / ৰাইমোনা ৰাষ্ট্ৰীয় উদ্যান\
-(D) Nameri National Park / নামেৰি ৰাষ্ট্ৰীয় উদ্যান
+**16.** After 1858, a member of the British cabinet responsible for Indian affairs was called the:\
+১৮৫৮ৰ পিছত ভাৰতৰ কাম-কাজৰ দায়িত্বত থকা ব্ৰিটিছ কেবিনেটৰ সদস্যজনক কি বোলা হৈছিল?\
+(A) Secretary of State for India / ভাৰত সচিব\
+(B) Governor of Bengal / বংগৰ গৱৰ্ণৰ\
+(C) Commander-in-Chief / প্ৰধান সেনাপতি\
+(D) Chairman of the Company / কোম্পানীৰ অধ্যক্ষ
 
-**17.** The coal belt of Assam lies mainly in the:\
-অসমৰ কয়লা বলয় প্ৰধানকৈ ক'ত আছে?\
-(A) Dhubri–Goalpara area / ধুবুৰী–গোৱালপাৰা অঞ্চল\
-(B) Majuli / মাজুলী\
-(C) Makum–Margherita–Ledo area (Tinsukia) / মাকুম–মাৰ্ঘেৰিটা–লিডু অঞ্চল (তিনিচুকীয়া)\
-(D) Barak valley / বৰাক উপত্যকা
+**17.** The All-India Muslim League was founded in 1906 at:\
+১৯০৬ চনত সৰ্বভাৰতীয় মুছলিম লীগ ক'ত প্ৰতিষ্ঠা কৰা হৈছিল?\
+(A) Lahore / লাহোৰ\
+(B) Aligarh / আলীগড়\
+(C) Lucknow / লক্ষ্ণৌ\
+(D) Dhaka / ঢাকা
 
-**18.** According to the 2011 Census, the population of Assam was about:\
-২০১১ চনৰ লোকপিয়ল অনুসৰি অসমৰ জনসংখ্যা প্ৰায় আছিল:\
-(A) 2.66 crore / ২.৬৬ কোটি\
-(B) 4.12 crore / ৪.১২ কোটি\
-(C) 1.95 crore / ১.৯৫ কোটি\
-(D) 3.12 crore / ৩.১২ কোটি
+**18.** The title "Frontier Gandhi" was given to the leader of the Khudai Khidmatgars:\
+"সীমান্ত গান্ধী" উপাধি খুদাই খিদমতগাৰৰ কোনজন নেতাক দিয়া হৈছিল?\
+(A) Maulana Abul Kalam Azad / মৌলানা আবুল কালাম আজাদ\
+(B) Khan Abdul Ghaffar Khan / খান আব্দুল গফ্ফাৰ খান\
+(C) Hakim Ajmal Khan / হাকিম আজমল খান\
+(D) M.A. Ansari / এম. এ. আনচাৰী
 
-**19.** Consider the following statements:\
-তলৰ বিবৃতিকেইটা বিবেচনা কৰা:\
-1. Assam shares a border with Sikkim.\
-১. ছিক্কিমৰ সৈতে অসমৰ সীমা আছে।\
-2. Assam shares a border with Bhutan.\
-২. ভূটানৰ সৈতে অসমৰ সীমা আছে।\
-Which of the statements given above is/are correct?\
-ওপৰৰ কোনটো/কোনকেইটা বিবৃতি শুদ্ধ?\
-(A) 1 only / কেৱল ১\
-(B) 2 only / কেৱল ২\
-(C) Both 1 and 2 / ১ আৰু ২ দুয়োটা\
-(D) Neither 1 nor 2 / ১ বা ২ কোনোটোৱেই নহয়
+**19.** The "August Offer" of 1940 was made by Viceroy:\
+১৯৪০ চনৰ "আগষ্ট প্ৰস্তাৱ" কোনজন ভাইচৰয়ে দিছিল?\
+(A) Lord Wavell / লৰ্ড ৱেভেল\
+(B) Lord Irwin / লৰ্ড আৰউইন\
+(C) Lord Mountbatten / লৰ্ড মাউণ্টবেটেন\
+(D) Lord Linlithgow / লৰ্ড লিনলিথগো
 
-**20.** Assertion (A): The Brahmaputra valley suffers frequent floods.\
-উক্তি (A): ব্ৰহ্মপুত্ৰ উপত্যকাত সঘনাই বানপানী হয়।\
-Reason (R): The Brahmaputra carries a very heavy load of silt and receives heavy monsoon rain in its catchment.\
-কাৰণ (R): ব্ৰহ্মপুত্ৰই অতি বেছি পলস কঢ়িয়ায় আৰু ইয়াৰ অৱবাহিকাত প্ৰবল মৌচুমী বৰষুণ হয়।\
-(A) Both A and R are true, and R is the correct explanation of A / A আৰু R দুয়োটা শুদ্ধ, আৰু R হৈছে A-ৰ শুদ্ধ ব্যাখ্যা\
-(B) Both A and R are true, but R is not the correct explanation of A / A আৰু R দুয়োটা শুদ্ধ, কিন্তু R, A-ৰ শুদ্ধ ব্যাখ্যা নহয়\
-(C) A is true, but R is false / A শুদ্ধ, কিন্তু R অশুদ্ধ\
-(D) A is false, but R is true / A অশুদ্ধ, কিন্তু R শুদ্ধ
+**20.** The first Ahom king to adopt the Hindu title "Swarganarayan" was:\
+"স্বৰ্গনাৰায়ণ" হিন্দু উপাধি গ্ৰহণ কৰা প্ৰথম আহোম ৰজাজন আছিল:\
+(A) Sukaphaa / চুকাফা\
+(B) Suhungmung / চুহুংমুং\
+(C) Pratap Singha / প্ৰতাপ সিংহ\
+(D) Rudra Singha / ৰুদ্ৰ সিংহ
 
-**21.** The Kolong river of Nagaon is a:\
-নগাঁৱৰ কলং নদী হ'ল এখন:\
-(A) Tributary of the Barak / বৰাকৰ উপনদী\
-(B) Tributary of the Subansiri / সোৱণশিৰিৰ উপনদী\
-(C) Distributary of the Brahmaputra / ব্ৰহ্মপুত্ৰৰ শাখা নদী\
-(D) Independent river flowing to Bangladesh / বাংলাদেশলৈ বোৱা স্বতন্ত্ৰ নদী
+**21.** Which ruler moved the capital of Magadha to Pataliputra, according to most accounts?\
+বেছিভাগ বিৱৰণ অনুসৰি কোনজন শাসকে মগধৰ ৰাজধানী পাটলিপুত্ৰলৈ স্থানান্তৰ কৰিছিল?\
+(A) Bimbisara / বিম্বিসাৰ\
+(B) Udayin / উদয়িন\
+(C) Mahapadma Nanda / মহাপদ্ম নন্দ\
+(D) Ashoka / অশোক
 
-**22.** The driest part of Assam, the Lanka–Lumding area, gets low rain because it lies in the rain-shadow of the:\
-অসমৰ আটাইতকৈ শুকান অঞ্চল লংকা–লামডিঙত কম বৰষুণ হয়, কিয়নো ই কাৰ বৃষ্টিচ্ছায়াত আছে?\
-(A) Meghalaya plateau / মেঘালয় মালভূমি\
-(B) Himalayas / হিমালয়\
-(C) Patkai hills / পাটকাই পাহাৰ\
-(D) Barail range / বৰাইল পৰ্বত
+**22.** The Tabaqat-i-Nasiri, a history of the early Sultans, was written by:\
+আদি ছুলতানসকলৰ ইতিহাস *তবকাত-ই-নাছিৰী* কোনে লিখিছিল?\
+(A) Ziauddin Barani / জিয়াউদ্দিন বাৰানী\
+(B) Amir Khusrau / আমিৰ খছৰু\
+(C) Abul Fazl / আবুল ফজল\
+(D) Minhaj-us-Siraj / মিনহাজ-উছ-চিৰাজ
 
-**23.** Match the protected areas with the districts:\
-সুৰক্ষিত অঞ্চলবোৰক জিলাৰ সৈতে মিলোৱা:
+**23.** The rock inscription that records the defeat of the Turkish army in Kamarupa in 1206 is the:\
+১২০৬ চনত কামৰূপত তুৰ্কী সেনাৰ পৰাজয়ৰ কথা থকা শিলালিপিখন হৈছে:\
+(A) Umachal inscription / উমাচল শিলালিপি\
+(B) Nidhanpur copper plate / নিধানপুৰ তাম্ৰফলক\
+(C) Kanai-Boroxiboa inscription / কানাই-বৰশী বোৱা শিলালিপি\
+(D) Tezpur rock inscription / তেজপুৰ শিলালিপি
 
-| Protected area / সুৰক্ষিত অঞ্চল | District / জিলা |
-| --- | --- |
-| P. Nameri / নামেৰি | 1\. Morigaon / মৰিগাঁও |
-| Q. Pobitora / পবিতৰা | 2\. Kokrajhar / কোকৰাঝাৰ |
-| R. Raimona / ৰাইমোনা | 3\. Sonitpur / শোণিতপুৰ |
-| S. Hoollongapar / হোলোঙাপাৰ | 4\. Jorhat / যোৰহাট |
+**24.** The British general who recaptured Jhansi in 1858 was:\
+১৮৫৮ চনত ঝাঁচী পুনৰ অধিকাৰ কৰা ব্ৰিটিছ সেনাপতিজন আছিল:\
+(A) Colin Campbell / কলিন কেম্পবেল\
+(B) John Nicholson / জন নিকলছন\
+(C) Hugh Rose / হিউ ৰ'জ\
+(D) Henry Havelock / হেনৰী হেভলক
 
-(A) P-3, Q-1, R-2, S-4\
-(B) P-1, Q-3, R-2, S-4\
-(C) P-3, Q-2, R-1, S-4\
-(D) P-3, Q-1, R-4, S-2
-
-**24.** According to the 2011 Census, the literacy rate of Assam was about:\
-২০১১ চনৰ লোকপিয়ল অনুসৰি অসমৰ সাক্ষৰতাৰ হাৰ প্ৰায় আছিল:\
-(A) 72.19% / ৭২.১৯%\
-(B) 63.25% / ৬৩.২৫%\
-(C) 74.04% / ৭৪.০৪%\
-(D) 85.00% / ৮৫.০০%
-
-**25.** Arrange these north-bank tributaries of the Brahmaputra from east to west:\
-ব্ৰহ্মপুত্ৰৰ এই উত্তৰ পাৰৰ উপনদীবোৰ পূবৰ পৰা পশ্চিমলৈ সজোৱা:\
-1. Manas\
-১. মানাহ\
-2. Subansiri\
-২. সোৱণশিৰি\
-3. Jia Bharali\
-৩. জীয়া ভৰলী\
-4. Sankosh\
-৪. সংকোশ\
-(A) 3, 2, 1, 4\
-(B) 2, 1, 3, 4\
-(C) 2, 3, 1, 4\
-(D) 2, 3, 4, 1
+**25.** The ruins of Kamatapur, the Khen capital, are at Gosanimari in present-day:\
+খেন ৰাজধানী কমতাপুৰৰ ধ্বংসাৱশেষ বৰ্তমানৰ কোন জিলাৰ গোসানিমাৰীত আছে?\
+(A) Kamrup, Assam / কামৰূপ, অসম\
+(B) Goalpara, Assam / গোৱালপাৰা, অসম\
+(C) Cooch Behar, West Bengal / কোচবিহাৰ, পশ্চিমবংগ\
+(D) Jalpaiguri, West Bengal / জলপাইগুৰি, পশ্চিমবংগ
 
 ---
 
@@ -211,19 +195,19 @@ Reason (R): The Brahmaputra carries a very heavy load of silt and receives heavy
 
 | Q | Answer / উত্তৰ | Question ID | Q | Answer / উত্তৰ | Question ID |
 | --- | --- | --- | --- | --- | --- |
-| 1 | B | B8-C20-0002 | 14 | B | B8-C20-0014 |
-| 2 | D | B8-C20-0004 | 15 | D | B8-C20-0018 |
-| 3 | C | B8-C20-0007 | 16 | B | B8-C20-0019 |
-| 4 | A | B8-C20-0009 | 17 | C | B8-C20-0027 |
-| 5 | D | B8-C20-0010 | 18 | D | B8-C20-0028 |
-| 6 | B | B8-C20-0013 | 19 | B | B8-C20-0030 |
-| 7 | A | B8-C20-0017 | 20 | A | B8-C20-0031 |
-| 8 | C | B8-C20-0022 | 21 | C | B8-C20-0012 |
-| 9 | D | B8-C20-0025 | 22 | A | B8-C20-0015 |
-| 10 | A | B8-C20-0003 | 23 | A | B8-C20-0023 |
-| 11 | C | B8-C20-0005 | 24 | A | B8-C20-0029 |
-| 12 | C | B8-C20-0008 | 25 | C | B8-C20-0032 |
-| 13 | D | B8-C20-0011 |  |  |  |
+| 1 | A | B8-C01-0050 | 14 | C | B8-C07-0024 |
+| 2 | C | B8-C03-0025 | 15 | C | B8-C08-0032 |
+| 3 | A | B8-C04-0026 | 16 | A | B8-C10-0019 |
+| 4 | D | B8-C04-0051 | 17 | D | B8-C11-0010 |
+| 5 | D | B8-C09-0009 | 18 | B | B8-C11-0059 |
+| 6 | C | B8-C12-0018 | 19 | D | B8-C11-0070 |
+| 7 | C | B8-C13-0016 | 20 | B | B8-C14-0005 |
+| 8 | A | B8-C14-0015 | 21 | B | B8-C03-0010 |
+| 9 | B | B8-C15-0020 | 22 | D | B8-C06-0031 |
+| 10 | A | B8-C02-0023 | 23 | C | B8-C06-0041 |
+| 11 | B | B8-C03-0032 | 24 | C | B8-C10-0014 |
+| 12 | A | B8-C05-0006 | 25 | C | B8-C13-0043 |
+| 13 | C | B8-C07-0012 |  |  |  |
 
 Every question in this paper is from the chapter question banks; its explanation is under the same ID there.\
 এই প্ৰশ্নকাকতৰ প্ৰতিটো প্ৰশ্ন অধ্যায়ৰ প্ৰশ্নৰ ভঁৰালৰ পৰা লোৱা হৈছে; ইয়াৰ ব্যাখ্যা তাত একে ID ৰ তলত পোৱা যাব।

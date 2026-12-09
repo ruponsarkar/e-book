@@ -23,8 +23,8 @@ Draw the path on rough paper with North at the top. A **right turn** is clockwis
 
 ## 7.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a step-by-step solution follow each question. All 16 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু ধাপে ধাপে সমাধান দিয়া হৈছে। আটাইকেইটা (১৬টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a step-by-step solution follow each question. All 31 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু ধাপে ধাপে সমাধান দিয়া হৈছে। আটাইকেইটা (৩১টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** Rahul walks 4 km North, then turns right and walks 3 km. How far is he from his starting point?\
 ৰাহুলে উত্তৰ দিশে ৪ কি.মি. খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে আৰু ৩ কি.মি. খোজ কাঢ়ে। তেওঁ আৰম্ভণিৰ স্থানৰ পৰা কিমান দূৰত আছে?\
@@ -201,6 +201,174 @@ Solution: The Sun rises in the East, so a shadow in the morning falls to the **W
 Solution: In the evening the Sun is in the West and shadows fall to the East. If East is on Ajay's right, he is facing **South**.\
 সমাধান: সন্ধিয়া সূৰ্য পশ্চিমত থাকে আৰু ছাঁ পূবলৈ পৰে। পূব অজয়ৰ সোঁফালে হ'লে তেওঁ **দক্ষিণ**লৈ মুখ কৰি আছে।\
 *B10-C07-0016 · Shadows · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**17.** Ravi walks 8 km East, then turns left and walks 6 km. How far is he from his starting point?\
+ৰবিয়ে ৮ কি.মি. পূবলৈ খোজকাঢ়ি বাওঁফালে ঘূৰি ৬ কি.মি. যায়। তেওঁ আৰম্ভণিৰ বিন্দুৰ পৰা কিমান দূৰত?\
+(A) 14 km / ১৪ km\
+(B) 2 km / ২ km\
+(C) 12 km / ১২ km\
+(D) 10 km / ১০ km\
+**Answer / উত্তৰ: (D) 10 km / ১০ km**\
+Solution: East 8 and North 6 form a right triangle: √(64 + 36) = 10 km.\
+সমাধান: পূবলৈ ৮ আৰু উত্তৰলৈ ৬ এটা সমকোণী ত্ৰিভুজ গঠন কৰে: √(৬৪ + ৩৬) = ১০ কি.মি.।\
+*B10-C07-0017 · Distance · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**18.** Ravi walks 8 km East, then turns left and walks 6 km. In which direction is he from his starting point?\
+ৰবিয়ে ৮ কি.মি. পূবলৈ খোজকাঢ়ি বাওঁফালে ঘূৰি ৬ কি.মি. যায়। তেওঁ আৰম্ভণিৰ বিন্দুৰ পৰা কোন দিশত?\
+(A) North-West / উত্তৰ-পশ্চিম\
+(B) North-East / উত্তৰ-পূব\
+(C) South-East / দক্ষিণ-পূব\
+(D) North / উত্তৰ\
+**Answer / উত্তৰ: (B) North-East / উত্তৰ-পূব**\
+Solution: He ends 8 km East and 6 km North of the start: North-East.\
+সমাধান: তেওঁ আৰম্ভণিৰ পৰা ৮ কি.মি. পূবত আৰু ৬ কি.মি. উত্তৰত: উত্তৰ-পূব।\
+*B10-C07-0018 · Direction · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**19.** Mina walks 3 km South, then turns right and walks 4 km. In which direction is she from her starting point?\
+মীনাই ৩ কি.মি. দক্ষিণলৈ খোজকাঢ়ি সোঁফালে ঘূৰি ৪ কি.মি. যায়। তাই আৰম্ভণিৰ বিন্দুৰ পৰা কোন দিশত?\
+(A) South-West / দক্ষিণ-পশ্চিম\
+(B) South-East / দক্ষিণ-পূব\
+(C) North-West / উত্তৰ-পশ্চিম\
+(D) West / পশ্চিম\
+**Answer / উত্তৰ: (A) South-West / দক্ষিণ-পশ্চিম**\
+Solution: Turning right while facing South means facing West, so she ends South and West of the start.\
+সমাধান: দক্ষিণমুৱা হৈ সোঁফালে ঘূৰিলে পশ্চিমমুৱা হয়, গতিকে তাই আৰম্ভণিৰ দক্ষিণ আৰু পশ্চিমত থাকে।\
+*B10-C07-0019 · Direction · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**20.** Gopal walks 10 km North, turns left and walks 5 km, then turns left again and walks 10 km. How far is he from his starting point?\
+গোপালে ১০ কি.মি. উত্তৰলৈ গৈ বাওঁফালে ঘূৰি ৫ কি.মি. যায়, তাৰ পিছত আকৌ বাওঁফালে ঘূৰি ১০ কি.মি. যায়। তেওঁ আৰম্ভণিৰ বিন্দুৰ পৰা কিমান দূৰত?\
+(A) 5 km / ৫ km\
+(B) 10 km / ১০ km\
+(C) 15 km / ১৫ km\
+(D) 25 km / ২৫ km\
+**Answer / উত্তৰ: (A) 5 km / ৫ km**\
+Solution: He goes North 10, West 5, South 10: he is 5 km West of the start.\
+সমাধান: তেওঁ উত্তৰে ১০, পশ্চিমে ৫, দক্ষিণে ১০ যায়: আৰম্ভণিৰ ৫ কি.মি. পশ্চিমত থাকে।\
+*B10-C07-0020 · Distance · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**21.** Gopal walks 10 km North, turns left and walks 5 km, then turns left again and walks 10 km. In which direction is he from his starting point?\
+গোপালে ১০ কি.মি. উত্তৰলৈ গৈ বাওঁফালে ঘূৰি ৫ কি.মি. যায়, তাৰ পিছত আকৌ বাওঁফালে ঘূৰি ১০ কি.মি. যায়। তেওঁ আৰম্ভণিৰ বিন্দুৰ পৰা কোন দিশত?\
+(A) East / পূব\
+(B) West / পশ্চিম\
+(C) North-West / উত্তৰ-পশ্চিম\
+(D) South / দক্ষিণ\
+**Answer / উত্তৰ: (B) West / পশ্চিম**\
+Solution: North 10, West 5, South 10 leaves him 5 km due West.\
+সমাধান: উত্তৰে ১০, পশ্চিমে ৫, দক্ষিণে ১০ যোৱাৰ পিছত তেওঁ ঠিক ৫ কি.মি. পশ্চিমত।\
+*B10-C07-0021 · Direction · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**22.** Bina walks 5 km East, turns right and walks 5 km, turns right and walks 5 km, then turns left and walks 5 km. How far is she from her starting point?\
+বীণাই ৫ কি.মি. পূবলৈ গৈ সোঁফালে ঘূৰি ৫ কি.মি., আকৌ সোঁফালে ঘূৰি ৫ কি.মি., তাৰ পিছত বাওঁফালে ঘূৰি ৫ কি.মি. যায়। তাই আৰম্ভণিৰ বিন্দুৰ পৰা কিমান দূৰত?\
+(A) 5 km / ৫ km\
+(B) 0 km / ০ km\
+(C) 15 km / ১৫ km\
+(D) 10 km / ১০ km\
+**Answer / উত্তৰ: (D) 10 km / ১০ km**\
+Solution: East 5, South 5, West 5, South 5: she is 10 km due South.\
+সমাধান: পূবে ৫, দক্ষিণে ৫, পশ্চিমে ৫, দক্ষিণে ৫: তাই ঠিক ১০ কি.মি. দক্ষিণত।\
+*B10-C07-0022 · Distance · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**23.** A man is facing North-East. He turns 135° clockwise. Which direction is he facing now?\
+এজন মানুহ উত্তৰ-পূবমুৱা হৈ আছে। তেওঁ ঘড়ীৰ কাঁটাৰ দিশত ১৩৫° ঘূৰে। এতিয়া তেওঁ কোন দিশমুৱা?\
+(A) East / পূব\
+(B) South-East / দক্ষিণ-পূব\
+(C) South / দক্ষিণ\
+(D) West / পশ্চিম\
+**Answer / উত্তৰ: (C) South / দক্ষিণ**\
+Solution: North-East is 45°; 45° + 135° = 180° = South.\
+সমাধান: উত্তৰ-পূব ৪৫°; ৪৫° + ১৩৫° = ১৮০° = দক্ষিণ।\
+*B10-C07-0023 · Turning · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**24.** A man is facing West. He turns 90° anticlockwise twice. Which direction is he facing now?\
+এজন মানুহ পশ্চিমমুৱা হৈ আছে। তেওঁ দুবাৰ ঘড়ীৰ কাঁটাৰ বিপৰীত দিশত ৯০° ঘূৰে। এতিয়া তেওঁ কোন দিশমুৱা?\
+(A) North / উত্তৰ\
+(B) East / পূব\
+(C) South / দক্ষিণ\
+(D) West / পশ্চিম\
+**Answer / উত্তৰ: (B) East / পূব**\
+Solution: West → South → East.\
+সমাধান: পশ্চিম → দক্ষিণ → পূব।\
+*B10-C07-0024 · Turning · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**25.** A man is facing South. He turns 45° anticlockwise. Which direction is he facing now?\
+এজন মানুহ দক্ষিণমুৱা হৈ আছে। তেওঁ ঘড়ীৰ কাঁটাৰ বিপৰীত দিশত ৪৫° ঘূৰে। এতিয়া তেওঁ কোন দিশমুৱা?\
+(A) South-East / দক্ষিণ-পূব\
+(B) South-West / দক্ষিণ-পশ্চিম\
+(C) East / পূব\
+(D) North-East / উত্তৰ-পূব\
+**Answer / উত্তৰ: (A) South-East / দক্ষিণ-পূব**\
+Solution: South is 180°; 180° − 45° = 135° = South-East.\
+সমাধান: দক্ষিণ ১৮০°; ১৮০° − ৪৫° = ১৩৫° = দক্ষিণ-পূব।\
+*B10-C07-0025 · Turning · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**26.** In the morning, Raj stands facing West. In which direction does his shadow fall?\
+ৰাতিপুৱা ৰাজ পশ্চিমমুৱা হৈ থিয় হৈ আছে। তেওঁৰ ছাঁ কোন দিশত পৰিব?\
+(A) East / পূব\
+(B) North / উত্তৰ\
+(C) South / দক্ষিণ\
+(D) West / পশ্চিম\
+**Answer / উত্তৰ: (D) West / পশ্চিম**\
+Solution: The morning Sun is in the East, so shadows fall to the West — in front of him.\
+সমাধান: ৰাতিপুৱাৰ সূৰ্য পূবত থাকে, গতিকে ছাঁ পশ্চিমত পৰে — তেওঁৰ সন্মুখত।\
+*B10-C07-0026 · Shadows · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**27.** Point A is 4 km North of B, and C is 3 km East of B. What is the distance between A and C?\
+A বিন্দু B-ৰ ৪ কি.মি. উত্তৰত, আৰু C, B-ৰ ৩ কি.মি. পূবত। A আৰু C-ৰ মাজৰ দূৰত্ব কিমান?\
+(A) 7 km / ৭ km\
+(B) 1 km / ১ km\
+(C) 5 km / ৫ km\
+(D) 6 km / ৬ km\
+**Answer / উত্তৰ: (C) 5 km / ৫ km**\
+Solution: AB and BC are at right angles: √(16 + 9) = 5 km.\
+সমাধান: AB আৰু BC সমকোণত: √(১৬ + ৯) = ৫ কি.মি.।\
+*B10-C07-0027 · Distance · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**28.** A is North of B, and C is East of A. In which direction is C from B?\
+A, B-ৰ উত্তৰত, আৰু C, A-ৰ পূবত। C, B-ৰ পৰা কোন দিশত?\
+(A) North-West / উত্তৰ-পশ্চিম\
+(B) East / পূব\
+(C) North-East / উত্তৰ-পূব\
+(D) South-East / দক্ষিণ-পূব\
+**Answer / উত্তৰ: (C) North-East / উত্তৰ-পূব**\
+Solution: C is both North and East of B: North-East.\
+সমাধান: C, B-ৰ উত্তৰ আৰু পূব দুয়োফালে: উত্তৰ-পূব।\
+*B10-C07-0028 · Direction · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**29.** Town P is 10 km West of Q, and R is 10 km South of Q. In which direction is P from R?\
+P নগৰ Q-ৰ ১০ কি.মি. পশ্চিমত, আৰু R, Q-ৰ ১০ কি.মি. দক্ষিণত। P, R-ৰ পৰা কোন দিশত?\
+(A) North-West / উত্তৰ-পশ্চিম\
+(B) South-West / দক্ষিণ-পশ্চিম\
+(C) North-East / উত্তৰ-পূব\
+(D) West / পশ্চিম\
+**Answer / উত্তৰ: (A) North-West / উত্তৰ-পশ্চিম**\
+Solution: From R, P is 10 km North and 10 km West: North-West.\
+সমাধান: R-ৰ পৰা P ১০ কি.মি. উত্তৰ আৰু ১০ কি.মি. পশ্চিমত: উত্তৰ-পশ্চিম।\
+*B10-C07-0029 · Direction · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**30.** A man walks 2 km North, then 3 km East, then 2 km South. How far is he from his starting point?\
+এজন মানুহে ২ কি.মি. উত্তৰে, তাৰ পিছত ৩ কি.মি. পূবে, তাৰ পিছত ২ কি.মি. দক্ষিণে যায়। তেওঁ আৰম্ভণিৰ বিন্দুৰ পৰা কিমান দূৰত?\
+(A) 7 km / ৭ km\
+(B) 3 km / ৩ km\
+(C) 5 km / ৫ km\
+(D) 2 km / ২ km\
+**Answer / উত্তৰ: (B) 3 km / ৩ km**\
+Solution: The North and South moves cancel, leaving 3 km East.\
+সমাধান: উত্তৰ আৰু দক্ষিণৰ যাত্ৰা কাটি যায়, বাকী থাকে ৩ কি.মি. পূব।\
+*B10-C07-0030 · Distance · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**31.** Asha walks 20 m South, turns left and walks 15 m, then turns left and walks 20 m. In which direction is she from her starting point?\
+আশাই ২০ মি. দক্ষিণে গৈ বাওঁফালে ঘূৰি ১৫ মি., তাৰ পিছত বাওঁফালে ঘূৰি ২০ মি. যায়। তাই আৰম্ভণিৰ বিন্দুৰ পৰা কোন দিশত?\
+(A) West / পশ্চিম\
+(B) East / পূব\
+(C) North / উত্তৰ\
+(D) South-East / দক্ষিণ-পূব\
+**Answer / উত্তৰ: (B) East / পূব**\
+Solution: South 20, East 15, North 20: she is 15 m due East.\
+সমাধান: দক্ষিণে ২০, পূবে ১৫, উত্তৰে ২০: তাই ঠিক ১৫ মি. পূবত।\
+*B10-C07-0031 · Direction · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
 ## 7.3 References and verification status / উৎস আৰু সত্যাপন
 

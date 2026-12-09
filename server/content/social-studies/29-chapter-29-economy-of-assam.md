@@ -20,8 +20,8 @@
 
 ## 29.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 17 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১৭টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 32 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৩২টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Agriculture and tea / কৃষি আৰু চাহ
 
@@ -240,6 +240,174 @@ Explanation: Sualkuchi – silk; Jagiroad – semiconductors; Numaligarh – ref
 ব্যাখ্যা: শুৱালকুছি – ৰেচম; জাগীৰোড – ছেমিকণ্ডাক্টৰ; নুমলীগড় – শোধনাগাৰ; সৰ্থেবাৰী – কাঁহ।\
 *B8-C29-0017 · Review · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
 
+<!-- supplement-2026-12 -->
+### D. More practice / অধিক অনুশীলন
+
+**18.** The Guwahati Tea Auction Centre, one of the world's largest CTC tea auction centres, began in:\
+বিশ্বৰ বৃহত্তম চি.টি.চি. চাহ নিলাম কেন্দ্ৰসমূহৰ অন্যতম গুৱাহাটী চাহ নিলাম কেন্দ্ৰ কেতিয়া আৰম্ভ হৈছিল?\
+(A) 1970 / ১৯৭০\
+(B) 1947 / ১৯৪৭\
+(C) 1985 / ১৯৮৫\
+(D) 2001 / ২০০১\
+**Answer / উত্তৰ: (A) 1970 / ১৯৭০**\
+Explanation: Before that, most Assam tea was auctioned in Kolkata. [X1]\
+ব্যাখ্যা: তাৰ আগতে বেছিভাগ অসম চাহ কলকাতাত নিলাম হৈছিল।\
+*B8-C29-0018 · Tea · Hard · ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**19.** The Tea Board of India has its headquarters in:\
+ভাৰতীয় চাহ পৰিষদৰ মুখ্য কাৰ্যালয় ক'ত?\
+(A) Guwahati / গুৱাহাটী\
+(B) Jorhat / যোৰহাট\
+(C) Kolkata / কলকাতা\
+(D) New Delhi / নতুন দিল্লী\
+**Answer / উত্তৰ: (C) Kolkata / কলকাতা**\
+Explanation: It was set up under the Tea Act, 1953. [X1]\
+ব্যাখ্যা: চাহ আইন, ১৯৫৩ৰ অধীনত ইয়াক গঠন কৰা হৈছিল।\
+*B8-C29-0019 · Tea · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**20.** The tea plant native to Assam is known scientifically as:\
+অসমৰ থলুৱা চাহ গছৰ বৈজ্ঞানিক নাম কি?\
+(A) *Camellia sinensis* var. *assamica* / *কেমেলিয়া চিনেন্সিছ* ভাৰ. *আছামিকা*\
+(B) *Coffea arabica* / *কফিয়া এৰাবিকা*\
+(C) *Camellia japonica* / *কেমেলিয়া জাপনিকা*\
+(D) *Theobroma cacao* / *থিঅ'ব্ৰমা কাকাও*\
+**Answer / উত্তৰ: (A) *Camellia sinensis* var. *assamica* / *কেমেলিয়া চিনেন্সিছ* ভাৰ. *আছামিকা***\
+Explanation: It has larger leaves than the Chinese variety. [X1]\
+ব্যাখ্যা: চীনা জাতৰ তুলনাত ইয়াৰ পাত ডাঙৰ।\
+*B8-C29-0020 · Tea · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**21.** Cement is produced in Assam at a plant in:\
+অসমৰ ক'ত থকা কাৰখানাত চিমেণ্ট উৎপাদন কৰা হয়?\
+(A) Sualkuchi, Kamrup / শুৱালকুছি, কামৰূপ\
+(B) Majuli / মাজুলী\
+(C) Haflong, Dima Hasao / হাফলং, ডিমা হাছাও\
+(D) Bokajan, Karbi Anglong / বোকাজান, কাৰ্বি আংলং\
+**Answer / উত্তৰ: (D) Bokajan, Karbi Anglong / বোকাজান, কাৰ্বি আংলং**\
+Explanation: The area has limestone deposits. [X1]\
+ব্যাখ্যা: অঞ্চলটোত চূণশিলৰ ভাণ্ডাৰ আছে।\
+*B8-C29-0021 · Industry · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**22.** Namrup in Dibrugarh district is best known for its:\
+ডিব্ৰুগড় জিলাৰ নামৰূপ কিহৰ বাবে আটাইতকৈ বেছি জনাজাত?\
+(A) Silk weaving / ৰেচম বোৱা\
+(B) Tea auctions / চাহ নিলাম\
+(C) Paper mill / কাগজ কল\
+(D) Gas-based fertiliser plants / গেছ-ভিত্তিক সাৰ কাৰখানা\
+**Answer / উত্তৰ: (D) Gas-based fertiliser plants / গেছ-ভিত্তিক সাৰ কাৰখানা**\
+Explanation: The Brahmaputra Valley Fertilizer Corporation runs urea units there. [X1]\
+ব্যাখ্যা: ব্ৰহ্মপুত্ৰ উপত্যকা সাৰ নিগমে তাত ইউৰিয়া কাৰখানা চলায়।\
+*B8-C29-0022 · Industry · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**23.** Joha rice of Assam is known for its:\
+অসমৰ জহা চাউল কিহৰ বাবে বিখ্যাত?\
+(A) Black colour / ক'লা ৰং\
+(B) Aroma; it has a GI tag / সুগন্ধ; ইয়াৰ ভৌগোলিক চিহ্ন (জি.আই.) আছে\
+(C) Very long grains only / কেৱল অতি দীঘল দানা\
+(D) Use as animal feed / পশুখাদ্য হিচাপে ব্যৱহাৰ\
+**Answer / উত্তৰ: (B) Aroma; it has a GI tag / সুগন্ধ; ইয়াৰ ভৌগোলিক চিহ্ন (জি.আই.) আছে**\
+Explanation: Joha is a winter (sali) scented rice. [X1]\
+ব্যাখ্যা: জহা এবিধ শালি ঋতুৰ সুগন্ধি ধান।\
+*B8-C29-0023 · Agriculture · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI*
+
+**24.** Which fruit from Sonitpur district of Assam has received a GI tag?\
+অসমৰ শোণিতপুৰ জিলাৰ কোনবিধ ফলে জি.আই. চিহ্ন লাভ কৰিছে?\
+(A) Assam lemon / অসমৰ নেমু\
+(B) Tezpur litchi / তেজপুৰৰ লিচু\
+(C) Pineapple / মাটি কঁঠাল\
+(D) Orange / কমলা\
+**Answer / উত্তৰ: (B) Tezpur litchi / তেজপুৰৰ লিচু**\
+Explanation: It is known for its sweet, juicy pulp and small seed. [X1]\
+ব্যাখ্যা: মিঠা, ৰসাল শাঁহ আৰু সৰু গুটিৰ বাবে ই জনাজাত।\
+*B8-C29-0024 · Agriculture · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**25.** Karbi Anglong is known for its high-quality organic:\
+কাৰ্বি আংলং উচ্চ মানৰ জৈৱিক কিহৰ বাবে জনাজাত?\
+(A) Saffron / কেচৰ\
+(B) Ginger / আদা\
+(C) Coffee / কফি\
+(D) Apples / আপেল\
+**Answer / উত্তৰ: (B) Ginger / আদা**\
+Explanation: Karbi Anglong ginger has a GI tag. [X1]\
+ব্যাখ্যা: কাৰ্বি আংলঙৰ আদাৰ জি.আই. চিহ্ন আছে।\
+*B8-C29-0025 · Agriculture · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**26.** Assam has the largest number of handlooms of any Indian state. What are its main handloom products?\
+ভাৰতৰ যিকোনো ৰাজ্যতকৈ অসমত আটাইতকৈ বেছি তাঁতশাল আছে। ইয়াৰ প্ৰধান তাঁতৰ সামগ্ৰী কি?\
+(A) Carpets and rugs / কাৰ্পেট আৰু গালিচা\
+(B) Denim jeans / ডেনিম জিন্স\
+(C) Leather shoes / চামৰাৰ জোতা\
+(D) Mekhela-chador and gamosa / মেখেলা-চাদৰ আৰু গামোচা\
+**Answer / উত্তৰ: (D) Mekhela-chador and gamosa / মেখেলা-চাদৰ আৰু গামোচা**\
+Explanation: Weaving is a traditional skill of women in many Assamese households. [X1]\
+ব্যাখ্যা: বহু অসমীয়া পৰিয়ালত বোৱা-কটা মহিলাৰ পৰম্পৰাগত দক্ষতা।\
+*B8-C29-0026 · Handloom · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI*
+
+**27.** ONGC's Assam Asset, which produces oil and gas, has its base at:\
+তেল আৰু গেছ উৎপাদন কৰা অ'.এন.জি.চি.ৰ অসম সম্পদৰ কেন্দ্ৰ ক'ত?\
+(A) Duliajan, Dibrugarh / দুলীয়াজান, ডিব্ৰুগড়\
+(B) Noonmati, Guwahati / নুনমাটি, গুৱাহাটী\
+(C) Nazira, Sivasagar / নাজিৰা, শিৱসাগৰ\
+(D) Bongaigaon / বঙাইগাঁও\
+**Answer / উত্তৰ: (C) Nazira, Sivasagar / নাজিৰা, শিৱসাগৰ**\
+Explanation: Its oil fields include Rudrasagar and Lakwa. [X1]\
+ব্যাখ্যা: ইয়াৰ তেলক্ষেত্ৰসমূহৰ ভিতৰত ৰুদ্ৰসাগৰ আৰু লাকুৱা আছে।\
+*B8-C29-0027 · Oil and gas · Hard · ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**28.** Majuli is famous for the traditional craft of:\
+মাজুলী কোন পৰম্পৰাগত শিল্পৰ বাবে বিখ্যাত?\
+(A) Bell-metal work / কাঁহৰ কাম\
+(B) Carpet weaving / কাৰ্পেট বোৱা\
+(C) Mask-making / মুখা শিল্প\
+(D) Pottery only / কেৱল মৃৎশিল্প\
+**Answer / উত্তৰ: (C) Mask-making / মুখা শিল্প**\
+Explanation: The masks are used in Bhaona performances in the sattras. [X1]\
+ব্যাখ্যা: সত্ৰসমূহত ভাওনাত এই মুখাবোৰ ব্যৱহাৰ কৰা হয়।\
+*B8-C29-0028 · Crafts · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI*
+
+**29.** Agarwood (*agar*), used to make perfume oil, is an important cottage industry in:\
+সুগন্ধি তেল তৈয়াৰ কৰা আগৰ কাঠ কোন ঠাইৰ এক গুৰুত্বপূৰ্ণ কুটিৰ উদ্যোগ?\
+(A) Haflong / হাফলং\
+(B) Dhubri / ধুবুৰী\
+(C) Hojai / হোজাই\
+(D) Tinsukia / তিনিচুকীয়া\
+**Answer / উত্তৰ: (C) Hojai / হোজাই**\
+Explanation: The trade has strong links with buyers in the Middle East. [X1]\
+ব্যাখ্যা: মধ্য প্ৰাচ্যৰ ক্ৰেতাসকলৰ সৈতে এই বেপাৰৰ গভীৰ সম্পৰ্ক আছে।\
+*B8-C29-0029 · Industry · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**30.** Purabi, a well-known dairy brand of Assam, is run by:\
+অসমৰ জনাজাত গাখীৰৰ ব্ৰেণ্ড পূৰবী কোনে পৰিচালনা কৰে?\
+(A) A foreign company / এটা বিদেশী কোম্পানী\
+(B) A cooperative milk producers' union (WAMUL) / এক সমবায় গাখীৰ উৎপাদক সংঘ (ৱামুল)\
+(C) The Tea Board / চাহ পৰিষদ\
+(D) The Indian Army / ভাৰতীয় সেনা\
+**Answer / উত্তৰ: (B) A cooperative milk producers' union (WAMUL) / এক সমবায় গাখীৰ উৎপাদক সংঘ (ৱামুল)**\
+Explanation: WAMUL is the West Assam Milk Producers' Cooperative Union. [X1]\
+ব্যাখ্যা: ৱামুল হ'ল পশ্চিম অসম গাখীৰ উৎপাদক সমবায় সংঘ।\
+*B8-C29-0030 · Dairy · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**31.** Pandu port in Guwahati is an important terminal on:\
+গুৱাহাটীৰ পাণ্ডু বন্দৰ কিহৰ এক গুৰুত্বপূৰ্ণ টাৰ্মিনেল?\
+(A) National Waterway 2 (Brahmaputra) / ৰাষ্ট্ৰীয় জলপথ ২ (ব্ৰহ্মপুত্ৰ)\
+(B) National Waterway 1 (Ganga) / ৰাষ্ট্ৰীয় জলপথ ১ (গংগা)\
+(C) The Golden Quadrilateral / সোণালী চতুৰ্ভুজ\
+(D) The Konkan Railway / কোংকণ ৰেলৱে\
+**Answer / উত্তৰ: (A) National Waterway 2 (Brahmaputra) / ৰাষ্ট্ৰীয় জলপথ ২ (ব্ৰহ্মপুত্ৰ)**\
+Explanation: Inland water transport helps move cargo cheaply in Assam. [X1]\
+ব্যাখ্যা: অন্তৰ্দেশীয় জল পৰিবহণে অসমত কম খৰচত সামগ্ৰী কঢ়িওৱাত সহায় কৰে।\
+*B8-C29-0031 · Transport · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**32.** The Assam Co-operative Jute Mills, the state's main jute mill, is at:\
+ৰাজ্যখনৰ প্ৰধান মৰাপাট কল অসম সমবায় মৰাপাট কল ক'ত?\
+(A) Digboi / ডিগবৈ\
+(B) Sualkuchi / শুৱালকুছি\
+(C) Silghat, Nagaon / শিলঘাট, নগাঁও\
+(D) Jagiroad / জাগীৰোড\
+**Answer / উত্তৰ: (C) Silghat, Nagaon / শিলঘাট, নগাঁও**\
+Explanation: It processes jute grown in the Brahmaputra valley. [X1]\
+ব্যাখ্যা: ব্ৰহ্মপুত্ৰ উপত্যকাত উৎপাদিত মৰাপাট ই প্ৰক্ৰিয়াকৰণ কৰে।\
+*B8-C29-0032 · Industry · Hard · ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
 ## 29.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -252,5 +420,6 @@ Explanation: Sualkuchi – silk; Jagiroad – semiconductors; Numaligarh – ref
 | E6 | NHPC — Lower Subansiri HE project (2,000 MW) | Standard reference fact; page check before print |
 | E7 | Government of Assam — Orunodoi and Nijut Moina scheme guidelines | Standard reference facts; check latest benefit amounts before print |
 
-All 17 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | Government of Assam, *Economic Survey, Assam*; Tea Board of India; GI Registry (Controller General of Patents, Designs and Trade Marks); ONGC; Brahmaputra Valley Fertilizer Corporation | Checked December 2026 |
+All 32 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

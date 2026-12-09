@@ -31,8 +31,8 @@
 
 ## 17.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 39 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৩৯টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 54 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৫৪টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Location and size / অৱস্থান আৰু আয়তন
 
@@ -502,6 +502,174 @@ Explanation: Arunachal Pradesh borders Bhutan, China and Myanmar. [I1]\
 ব্যাখ্যা: অৰুণাচল প্ৰদেশৰ ভূটান, চীন আৰু ম্যানমাৰৰ লগত সীমা আছে।\
 *B8-C17-0039 · Neighbours · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
 
+<!-- supplement-2026-12 -->
+### F. More practice / অধিক অনুশীলন
+
+**40.** India's total area is about:\
+ভাৰতৰ মুঠ আয়তন প্ৰায় কিমান?\
+(A) 1.28 million km² / ১২.৮ লাখ বৰ্গ কি.মি.\
+(B) 5.28 million km² / ৫২.৮ লাখ বৰ্গ কি.মি.\
+(C) 3.28 million km² / ৩২.৮ লাখ বৰ্গ কি.মি.\
+(D) 9.6 million km² / ৯৬ লাখ বৰ্গ কি.মি.\
+**Answer / উত্তৰ: (C) 3.28 million km² / ৩২.৮ লাখ বৰ্গ কি.মি.**\
+Explanation: It is about 2.4% of the world's land area. [X1]\
+ব্যাখ্যা: ই পৃথিৱীৰ স্থলভাগৰ প্ৰায় ২.৪%।\
+*B8-C17-0040 · Location and size · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**41.** India's land frontier is about:\
+ভাৰতৰ স্থল সীমা প্ৰায় কিমান দীঘল?\
+(A) 7,500 km / ৭,৫০০ কি.মি.\
+(B) 15,200 km / ১৫,২০০ কি.মি.\
+(C) 3,200 km / ৩,২০০ কি.মি.\
+(D) 25,000 km / ২৫,০০০ কি.মি.\
+**Answer / উত্তৰ: (B) 15,200 km / ১৫,২০০ কি.মি.**\
+Explanation: It touches seven countries. [X1]\
+ব্যাখ্যা: ই সাতখন দেশক স্পৰ্শ কৰে।\
+*B8-C17-0041 · Location and size · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**42.** India shares its longest land border with:\
+ভাৰতৰ আটাইতকৈ দীঘল স্থল সীমা কোন দেশৰ সৈতে?\
+(A) Bangladesh / বাংলাদেশ\
+(B) China / চীন\
+(C) Pakistan / পাকিস্তান\
+(D) Nepal / নেপাল\
+**Answer / উত্তৰ: (A) Bangladesh / বাংলাদেশ**\
+Explanation: The India–Bangladesh border is over 4,000 km long. [X1]\
+ব্যাখ্যা: ভাৰত-বাংলাদেশ সীমা ৪,০০০ কি.মি.ৰো অধিক দীঘল।\
+*B8-C17-0042 · Neighbours · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**43.** The southernmost point of mainland India is:\
+মূল ভূখণ্ড ভাৰতৰ আটাইতকৈ দক্ষিণৰ বিন্দু কোনটো?\
+(A) Rameswaram / ৰামেশ্বৰম\
+(B) Kanyakumari / কন্যাকুমাৰী\
+(C) Thiruvananthapuram / তিৰুৱনন্তপুৰম\
+(D) Kochi / কোচি\
+**Answer / উত্তৰ: (B) Kanyakumari / কন্যাকুমাৰী**\
+Explanation: It is the meeting point of the Arabian Sea, Indian Ocean and Bay of Bengal. [X1]\
+ব্যাখ্যা: ই আৰব সাগৰ, ভাৰত মহাসাগৰ আৰু বংগোপসাগৰৰ সংগমস্থল।\
+*B8-C17-0043 · Location and size · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**44.** The Eight Degree Channel separates:\
+আঠ ডিগ্ৰী চেনেলে কি পৃথক কৰিছে?\
+(A) India from Sri Lanka / ভাৰতক শ্ৰীলংকাৰ পৰা\
+(B) Andaman from Nicobar / আন্দামানক নিকোবৰৰ পৰা\
+(C) Minicoy (Lakshadweep) from the Maldives / মিনিকয় (লাক্ষাদ্বীপ)ক মালদ্বীপৰ পৰা\
+(D) Great Nicobar from Sumatra / গ্ৰেট নিকোবৰক চুমাত্ৰাৰ পৰা\
+**Answer / উত্তৰ: (C) Minicoy (Lakshadweep) from the Maldives / মিনিকয় (লাক্ষাদ্বীপ)ক মালদ্বীপৰ পৰা**\
+Explanation: It lies near 8°N latitude in the Arabian Sea region. [X1]\
+ব্যাখ্যা: ই আৰব সাগৰ অঞ্চলত প্ৰায় ৮° উত্তৰ অক্ষাংশত অৱস্থিত।\
+*B8-C17-0044 · Islands · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**45.** The capital of Lakshadweep is:\
+লাক্ষাদ্বীপৰ ৰাজধানী কি?\
+(A) Minicoy / মিনিকয়\
+(B) Agatti / আগাট্টি\
+(C) Port Blair / প'ৰ্ট ব্লেয়াৰ\
+(D) Kavaratti / কাৱাৰাট্টি\
+**Answer / উত্তৰ: (D) Kavaratti / কাৱাৰাট্টি**\
+Explanation: Lakshadweep is India's smallest Union Territory by area. [X1]\
+ব্যাখ্যা: আয়তনৰ ফালৰ পৰা লাক্ষাদ্বীপ ভাৰতৰ আটাইতকৈ সৰু কেন্দ্ৰীয় শাসিত অঞ্চল।\
+*B8-C17-0045 · Islands · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**46.** The Chota Nagpur Plateau is famous for its:\
+ছোটনাগপুৰ মালভূমি কিহৰ বাবে বিখ্যাত?\
+(A) Rich mineral deposits / সমৃদ্ধ খনিজ সম্পদ\
+(B) Coral reefs / প্ৰবাল প্ৰাচীৰ\
+(C) Snow-capped peaks / বৰফাবৃত শৃংগ\
+(D) Sand dunes / বালিৰ স্তূপ\
+**Answer / উত্তৰ: (A) Rich mineral deposits / সমৃদ্ধ খনিজ সম্পদ**\
+Explanation: It covers much of Jharkhand and has coal and iron ore. [X1]\
+ব্যাখ্যা: ই ঝাৰখণ্ডৰ বেছিভাগ অঞ্চল সামৰি আছে আৰু ইয়াত কয়লা আৰু লোহা আকৰ আছে।\
+*B8-C17-0046 · Plateaus · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**47.** Which range is traditionally seen as the divide between north and south India?\
+কোন পৰ্বতমালাক পৰম্পৰাগতভাৱে উত্তৰ আৰু দক্ষিণ ভাৰতৰ বিভাজক বুলি ধৰা হয়?\
+(A) Aravalli / আৰাৱলী\
+(B) Vindhya / বিন্ধ্য\
+(C) Shiwalik / শিৱালিক\
+(D) Nilgiri / নীলগিৰি\
+**Answer / উত্তৰ: (B) Vindhya / বিন্ধ্য**\
+Explanation: The Narmada flows between the Vindhyas and the Satpuras. [X1]\
+ব্যাখ্যা: বিন্ধ্য আৰু সাতপুৰাৰ মাজেৰে নৰ্মদা নদী বৈ গৈছে।\
+*B8-C17-0047 · Relief · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**48.** The Rann of Kutch, a vast seasonal salt marsh, is in:\
+বিশাল ঋতুভিত্তিক লৱণাক্ত জলাভূমি কচ্ছৰ ৰাণ ক'ত?\
+(A) Rajasthan / ৰাজস্থান\
+(B) Maharashtra / মহাৰাষ্ট্ৰ\
+(C) Gujarat / গুজৰাট\
+(D) Punjab / পঞ্জাব\
+**Answer / উত্তৰ: (C) Gujarat / গুজৰাট**\
+Explanation: It floods in the monsoon and dries into salt flats. [X1]\
+ব্যাখ্যা: বৰষুণত ই বানপানীত ডুবে আৰু পিছত শুকাই লৱণৰ সমতল হয়।\
+*B8-C17-0048 · Relief · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**49.** The Siachen Glacier lies in the:\
+ছিয়াচেন হিমবাহ ক'ত অৱস্থিত?\
+(A) Karakoram range / কাৰাকোৰাম পৰ্বতমালা\
+(B) Shiwalik range / শিৱালিক পৰ্বতমালা\
+(C) Eastern Ghats / পূব ঘাট\
+(D) Aravalli range / আৰাৱলী পৰ্বতমালা\
+**Answer / উত্তৰ: (A) Karakoram range / কাৰাকোৰাম পৰ্বতমালা**\
+Explanation: It is among the longest glaciers outside the polar regions. [X1]\
+ব্যাখ্যা: মেৰু অঞ্চলৰ বাহিৰত ই দীঘলতম হিমবাহসমূহৰ অন্যতম।\
+*B8-C17-0049 · Himalaya · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**50.** The marshy, swampy belt that lies south of the Bhabar is called the:\
+ভাবৰৰ দক্ষিণত থকা জলাময়, পিটনিযুক্ত অঞ্চলক কি বোলা হয়?\
+(A) Doab / দোৱাব\
+(B) Duar / দুৱাৰ\
+(C) Karewa / কাৰেৱা\
+(D) Terai / তৰাই\
+**Answer / উত্তৰ: (D) Terai / তৰাই**\
+Explanation: Streams that sink into the Bhabar re-emerge in the Terai. [X1]\
+ব্যাখ্যা: ভাবৰত লুকাই যোৱা জুৰিবোৰ তৰাইত পুনৰ ওলায়।\
+*B8-C17-0050 · Plains · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**51.** The older alluvium of the Northern Plains, lying above flood level, is called:\
+উত্তৰৰ সমভূমিৰ বানপানীৰ স্তৰৰ ওপৰত থকা পুৰণি পলসক কি বোলা হয়?\
+(A) Bhangar / ভাংগৰ\
+(B) Khadar / খাদৰ\
+(C) Bhabar / ভাবৰ\
+(D) Regur / ৰেগুৰ\
+**Answer / উত্তৰ: (A) Bhangar / ভাংগৰ**\
+Explanation: Bhangar often contains calcareous nodules called *kankar*. [X1]\
+ব্যাখ্যা: ভাংগৰত প্ৰায়ে *কংকৰ* নামৰ চূণযুক্ত গুটি থাকে।\
+*B8-C17-0051 · Plains · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**52.** How many states and Union Territories does India have at present?\
+বৰ্তমান ভাৰতত কিমানখন ৰাজ্য আৰু কেন্দ্ৰীয় শাসিত অঞ্চল আছে?\
+(A) 29 states and 7 Union Territories / ২৯খন ৰাজ্য আৰু ৭খন কেন্দ্ৰীয় শাসিত অঞ্চল\
+(B) 28 states and 9 Union Territories / ২৮খন ৰাজ্য আৰু ৯খন কেন্দ্ৰীয় শাসিত অঞ্চল\
+(C) 28 states and 8 Union Territories / ২৮খন ৰাজ্য আৰু ৮খন কেন্দ্ৰীয় শাসিত অঞ্চল\
+(D) 30 states and 6 Union Territories / ৩০খন ৰাজ্য আৰু ৬খন কেন্দ্ৰীয় শাসিত অঞ্চল\
+**Answer / উত্তৰ: (C) 28 states and 8 Union Territories / ২৮খন ৰাজ্য আৰু ৮খন কেন্দ্ৰীয় শাসিত অঞ্চল**\
+Explanation: The count changed after the reorganisation of Jammu and Kashmir (2019) and the merger of Dadra–Nagar Haveli with Daman–Diu (2020). [X1]\
+ব্যাখ্যা: জম্মু-কাশ্মীৰৰ পুনৰ্গঠন (২০১৯) আৰু দাদৰা-নগৰ হাভেলী আৰু দমন-দিউৰ একত্ৰীকৰণ (২০২০)ৰ পিছত সংখ্যা সলনি হয়।\
+*B8-C17-0052 · Administration · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**53.** India lies entirely in the:\
+ভাৰত সম্পূৰ্ণৰূপে কোন গোলাৰ্ধত অৱস্থিত?\
+(A) Southern and Eastern Hemispheres / দক্ষিণ আৰু পূব গোলাৰ্ধ\
+(B) Northern and Eastern Hemispheres / উত্তৰ আৰু পূব গোলাৰ্ধ\
+(C) Northern and Western Hemispheres / উত্তৰ আৰু পশ্চিম গোলাৰ্ধ\
+(D) Southern and Western Hemispheres / দক্ষিণ আৰু পশ্চিম গোলাৰ্ধ\
+**Answer / উত্তৰ: (B) Northern and Eastern Hemispheres / উত্তৰ আৰু পূব গোলাৰ্ধ**\
+Explanation: India lies north of the Equator and east of the Prime Meridian. [X1]\
+ব্যাখ্যা: ভাৰত বিষুৱ ৰেখাৰ উত্তৰত আৰু মূল মধ্যৰেখাৰ পূবত অৱস্থিত।\
+*B8-C17-0053 · Location and size · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**54.** The highest peak of the Andaman Islands is:\
+আন্দামান দ্বীপপুঞ্জৰ সৰ্বোচ্চ শৃংগ কোনটো?\
+(A) Anamudi / আনামুডি\
+(B) Mount Harriet / মাউণ্ট হেৰিয়েট\
+(C) Doddabetta / দোদাবেট্টা\
+(D) Saddle Peak / চেডল পীক\
+**Answer / উত্তৰ: (D) Saddle Peak / চেডল পীক**\
+Explanation: It is in North Andaman. [X1]\
+ব্যাখ্যা: ই উত্তৰ আন্দামানত অৱস্থিত।\
+*B8-C17-0054 · Islands · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
 ## 17.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -511,5 +679,6 @@ Explanation: Arunachal Pradesh borders Bhutan, China and Myanmar. [I1]\
 | I3 | Census of India / Survey of India — state areas and boundaries; Govt of Assam (Majuli district, 2016) | Standard reference facts; page check before print |
 | I4 | Ministry of Home Affairs — renaming of Port Blair as Sri Vijaya Puram (September 2024) | Widely reported official decision; link to be added before print |
 
-All 39 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | NCERT *Contemporary India* I (Class 9) and *India: Physical Environment* (Class 11); Survey of India; Ministry of Home Affairs (states and UTs, land borders) | Checked December 2026 |
+All 54 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

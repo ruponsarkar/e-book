@@ -34,8 +34,8 @@
 
 ## 24.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 26 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২৬টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 41 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৪১টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. The Supreme Court and High Courts / উচ্চতম আৰু উচ্চ ন্যায়ালয়
 
@@ -347,6 +347,174 @@ Explanation: The elections were held over several months from October 1951 to Fe
 ব্যাখ্যা: অক্টোবৰ ১৯৫১ৰ পৰা ফেব্ৰুৱাৰী ১৯৫২লৈ কেইবামাহ ধৰি নিৰ্বাচন অনুষ্ঠিত হৈছিল।\
 *B8-C24-0026 · Elections · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### E. More practice / অধিক অনুশীলন
+
+**27.** The Supreme Court of India held its first sitting on:\
+ভাৰতৰ উচ্চতম ন্যায়ালয়ৰ প্ৰথম অধিৱেশন কেতিয়া বহিছিল?\
+(A) 28 January 1950 / ২৮ জানুৱাৰী ১৯৫০\
+(B) 26 January 1950 / ২৬ জানুৱাৰী ১৯৫০\
+(C) 15 August 1947 / ১৫ আগষ্ট ১৯৪৭\
+(D) 1 April 1950 / ১ এপ্ৰিল ১৯৫০\
+**Answer / উত্তৰ: (A) 28 January 1950 / ২৮ জানুৱাৰী ১৯৫০**\
+Explanation: It first met in the Chamber of Princes in Parliament House. [X1]\
+ব্যাখ্যা: প্ৰথমে ই সংসদ ভৱনৰ চেম্বাৰ অৱ প্ৰিন্সেছত বহিছিল।\
+*B8-C24-0027 · Supreme Court · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**28.** A judge of a High Court retires at the age of:\
+উচ্চ ন্যায়ালয়ৰ এজন ন্যায়াধীশ কিমান বছৰ বয়সত অৱসৰ লয়?\
+(A) 62 years / ৬২ বছৰ\
+(B) 60 years / ৬০ বছৰ\
+(C) 65 years / ৬৫ বছৰ\
+(D) 70 years / ৭০ বছৰ\
+**Answer / উত্তৰ: (A) 62 years / ৬২ বছৰ**\
+Explanation: Supreme Court judges serve until a higher age. [X1]\
+ব্যাখ্যা: উচ্চতম ন্যায়ালয়ৰ ন্যায়াধীশে অধিক বয়সলৈ সেৱা আগবঢ়ায়।\
+*B8-C24-0028 · High Courts · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** High Courts issue writs for the enforcement of rights under Article:\
+উচ্চ ন্যায়ালয়ে কোন অনুচ্ছেদৰ অধীনত অধিকাৰ বলবৎ কৰিবলৈ ৰিট জাৰি কৰে?\
+(A) 32 / ৩২\
+(B) 124 / ১২৪\
+(C) 226 / ২২৬\
+(D) 214 / ২১৪\
+**Answer / উত্তৰ: (C) 226 / ২২৬**\
+Explanation: Their writ power is wider than the Supreme Court's, as it also covers legal rights. [X1]\
+ব্যাখ্যা: তেওঁলোকৰ ৰিট ক্ষমতা উচ্চতম ন্যায়ালয়তকৈ বহল, কিয়নো ই আইনী অধিকাৰো সামৰে।\
+*B8-C24-0029 · High Courts · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**30.** The Comptroller and Auditor General holds office for six years or until the age of:\
+মহাগাণনিক আৰু মহাপৰীক্ষক ছবছৰ বা কিমান বছৰ বয়সলৈ পদত থাকে?\
+(A) 60 / ৬০\
+(B) 65 / ৬৫\
+(C) 62 / ৬২\
+(D) 70 / ৭০\
+**Answer / উত্তৰ: (B) 65 / ৬৫**\
+Explanation: The CAG is appointed by the President under Article 148. [X1]\
+ব্যাখ্যা: অনুচ্ছেদ ১৪৮ৰ অধীনত ৰাষ্ট্ৰপতিয়ে মহাগাণনিক নিযুক্ত কৰে।\
+*B8-C24-0030 · Constitutional bodies · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**31.** The highest law officer of a state government is the:\
+ৰাজ্য চৰকাৰৰ সৰ্বোচ্চ আইন বিষয়াজন কোন?\
+(A) Solicitor General / ছলিচিটৰ জেনেৰেল\
+(B) Chief Secretary / মুখ্য সচিব\
+(C) Lokayukta / লোকায়ুক্ত\
+(D) Advocate General / এডভোকেট জেনেৰেল\
+**Answer / উত্তৰ: (D) Advocate General / এডভোকেট জেনেৰেল**\
+Explanation: The post is created by Article 165 and filled by the Governor. [X1]\
+ব্যাখ্যা: অনুচ্ছেদ ১৬৫ এ পদটো সৃষ্টি কৰে আৰু ৰাজ্যপালে নিযুক্তি দিয়ে।\
+*B8-C24-0031 · Law officers · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**32.** The Union Public Service Commission is provided for under Article:\
+কেন্দ্ৰীয় লোকসেৱা আয়োগৰ ব্যৱস্থা কোন অনুচ্ছেদত আছে?\
+(A) 280 / ২৮০\
+(B) 324 / ৩২৪\
+(C) 315 / ৩১৫\
+(D) 148 / ১৪৮\
+**Answer / উত্তৰ: (C) 315 / ৩১৫**\
+Explanation: Article 315 also provides for state public service commissions. [X1]\
+ব্যাখ্যা: অনুচ্ছেদ ৩১৫ এ ৰাজ্যিক লোকসেৱা আয়োগৰো ব্যৱস্থা কৰে।\
+*B8-C24-0032 · Constitutional bodies · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**33.** The Sixteenth Finance Commission, covering 2026–31, was chaired by:\
+২০২৬-৩১ সামৰি লোৱা ষোড়শ বিত্ত আয়োগৰ সভাপতি কোন আছিল?\
+(A) N.K. Singh / এন.কে. সিং\
+(B) Y.V. Reddy / ৱাই.ভি. ৰেড্ডী\
+(C) Arvind Panagariya / অৰবিন্দ পানাগাৰিয়া\
+(D) Raghuram Rajan / ৰঘুৰাম ৰাজন\
+**Answer / উত্তৰ: (C) Arvind Panagariya / অৰবিন্দ পানাগাৰিয়া**\
+Explanation: N.K. Singh chaired the Fifteenth Finance Commission. [X1]\
+ব্যাখ্যা: এন.কে. সিঙে পঞ্চদশ বিত্ত আয়োগৰ সভাপতিত্ব কৰিছিল।\
+*B8-C24-0033 · Finance Commission · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**34.** The National Human Rights Commission was set up in:\
+ৰাষ্ট্ৰীয় মানৱ অধিকাৰ আয়োগ কেতিয়া গঠন কৰা হৈছিল?\
+(A) 1950 / ১৯৫০\
+(B) 1993 / ১৯৯৩\
+(C) 1986 / ১৯৮৬\
+(D) 2005 / ২০০৫\
+**Answer / উত্তৰ: (B) 1993 / ১৯৯৩**\
+Explanation: It is a statutory body under the Protection of Human Rights Act, 1993. [X1]\
+ব্যাখ্যা: মানৱ অধিকাৰ সুৰক্ষা আইন, ১৯৯৩ৰ অধীনত ই এটা বিধিবদ্ধ সংস্থা।\
+*B8-C24-0034 · Statutory bodies · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**35.** The Central Vigilance Commission was given statutory status in:\
+কেন্দ্ৰীয় সতৰ্কতা আয়োগক কেতিয়া বিধিবদ্ধ মৰ্যাদা দিয়া হৈছিল?\
+(A) 1964 / ১৯৬৪\
+(B) 1993 / ১৯৯৩\
+(C) 2013 / ২০১৩\
+(D) 2003 / ২০০৩\
+**Answer / উত্তৰ: (D) 2003 / ২০০৩**\
+Explanation: It was first set up in 1964 by an executive resolution. [X1]\
+ব্যাখ্যা: ১৯৬৪ চনত প্ৰথমে এক প্ৰশাসনিক সিদ্ধান্তৰ জৰিয়তে ইয়াক গঠন কৰা হৈছিল।\
+*B8-C24-0035 · Statutory bodies · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**36.** The Election Commission of India became a multi-member body (with two Election Commissioners besides the CEC) on a lasting basis from:\
+ভাৰতৰ নিৰ্বাচন আয়োগ কেতিয়াৰ পৰা স্থায়ীভাৱে বহু-সদস্যীয় সংস্থা (মুখ্য নিৰ্বাচন আয়ুক্তৰ উপৰিও দুজন আয়ুক্ত) হয়?\
+(A) 1950 / ১৯৫০\
+(B) 1993 / ১৯৯৩\
+(C) 1977 / ১৯৭৭\
+(D) 2004 / ২০০৪\
+**Answer / উত্তৰ: (B) 1993 / ১৯৯৩**\
+Explanation: It had briefly been made multi-member in 1989–90. [X1]\
+ব্যাখ্যা: ১৯৮৯-৯০ চনত অলপ সময়ৰ বাবে ইয়াক বহু-সদস্যীয় কৰা হৈছিল।\
+*B8-C24-0036 · Elections · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**37.** Electronic voting machines were first used in India in 1982 in a by-election at:\
+১৯৮২ চনত ভাৰতত প্ৰথমবাৰৰ বাবে ক'ৰ উপ-নিৰ্বাচনত ইলেক্ট্ৰনিক ভোটিং যন্ত্ৰ ব্যৱহাৰ কৰা হৈছিল?\
+(A) Guwahati, Assam / গুৱাহাটী, অসম\
+(B) Paravur, Kerala / পাৰাভুৰ, কেৰেলা\
+(C) Amethi, Uttar Pradesh / আমেথী, উত্তৰ প্ৰদেশ\
+(D) Panaji, Goa / পানাজী, গোৱা\
+**Answer / উত্তৰ: (B) Paravur, Kerala / পাৰাভুৰ, কেৰেলা**\
+Explanation: EVMs were used across all constituencies from the 2004 Lok Sabha election. [X1]\
+ব্যাখ্যা: ২০০৪ চনৰ লোকসভা নিৰ্বাচনৰ পৰা সকলো সমষ্টিত ইভিএম ব্যৱহাৰ কৰা হয়।\
+*B8-C24-0037 · Elections · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**38.** National Voters' Day (25 January) marks the founding of the:\
+ৰাষ্ট্ৰীয় ভোটাৰ দিৱস (২৫ জানুৱাৰী)য়ে কিহৰ প্ৰতিষ্ঠা সূচায়?\
+(A) Supreme Court / উচ্চতম ন্যায়ালয়\
+(B) Republic of India / ভাৰতীয় গণৰাজ্য\
+(C) Election Commission of India (1950) / ভাৰতৰ নিৰ্বাচন আয়োগ (১৯৫০)\
+(D) First Lok Sabha / প্ৰথম লোকসভা\
+**Answer / উত্তৰ: (C) Election Commission of India (1950) / ভাৰতৰ নিৰ্বাচন আয়োগ (১৯৫০)**\
+Explanation: It has been observed since 2011. [X1]\
+ব্যাখ্যা: ২০১১ চনৰ পৰা ইয়াক পালন কৰা হৈছে।\
+*B8-C24-0038 · Elections · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**39.** A Supreme Court judge can be removed by the President only after:\
+উচ্চতম ন্যায়ালয়ৰ এজন ন্যায়াধীশক ৰাষ্ট্ৰপতিয়ে কেৱল কিহৰ পিছতহে আঁতৰাব পাৰে?\
+(A) An address by each House of Parliament passed by a special majority / সংসদৰ প্ৰতিখন সদনত বিশেষ সংখ্যাগৰিষ্ঠতাৰে গৃহীত অভিভাষণৰ পিছত\
+(B) An order of the Prime Minister / প্ৰধানমন্ত্ৰীৰ আদেশৰ পিছত\
+(C) A vote of the Chief Justice / মুখ্য ন্যায়াধীশৰ ভোটৰ পিছত\
+(D) A national referendum / ৰাষ্ট্ৰীয় গণভোটৰ পিছত\
+**Answer / উত্তৰ: (A) An address by each House of Parliament passed by a special majority / সংসদৰ প্ৰতিখন সদনত বিশেষ সংখ্যাগৰিষ্ঠতাৰে গৃহীত অভিভাষণৰ পিছত**\
+Explanation: Removal is only for proved misbehaviour or incapacity. [X1]\
+ব্যাখ্যা: কেৱল প্ৰমাণিত অসদাচৰণ বা অক্ষমতাৰ বাবেহে আঁতৰাব পাৰি।\
+*B8-C24-0039 · Supreme Court · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**40.** The National Legal Services Authority (NALSA), which provides free legal aid, began functioning in:\
+বিনামূলীয়া আইনী সাহায্য প্ৰদান কৰা ৰাষ্ট্ৰীয় আইনী সেৱা কৰ্তৃপক্ষ (নালচা)য়ে কেতিয়াৰ পৰা কাম আৰম্ভ কৰে?\
+(A) 1995 / ১৯৯৫\
+(B) 1950 / ১৯৫০\
+(C) 1976 / ১৯৭৬\
+(D) 2010 / ২০১০\
+**Answer / উত্তৰ: (A) 1995 / ১৯৯৫**\
+Explanation: Its patron-in-chief is the Chief Justice of India. [X1]\
+ব্যাখ্যা: ভাৰতৰ মুখ্য ন্যায়াধীশ ইয়াৰ মুখ্য পৃষ্ঠপোষক।\
+*B8-C24-0040 · Legal aid · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**41.** The Inter-State Council, to improve Centre–state coordination, can be set up under Article:\
+কেন্দ্ৰ-ৰাজ্য সমন্বয় উন্নত কৰিবলৈ আন্তঃৰাজ্য পৰিষদ কোন অনুচ্ছেদৰ অধীনত গঠন কৰিব পাৰি?\
+(A) 280 / ২৮০\
+(B) 356 / ৩৫৬\
+(C) 324 / ৩২৪\
+(D) 263 / ২৬৩\
+**Answer / উত্তৰ: (D) 263 / ২৬৩**\
+Explanation: It was set up in 1990 on the Sarkaria Commission's advice. [X1]\
+ব্যাখ্যা: চৰকাৰিয়া আয়োগৰ পৰামৰ্শ অনুসৰি ১৯৯০ চনত ইয়াক গঠন কৰা হৈছিল।\
+*B8-C24-0041 · Federalism · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
 ## 24.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -359,5 +527,6 @@ Explanation: The elections were held over several months from October 1951 to Fe
 | B1 | M. Laxmikanth, *Indian Polity*, chapters on constitutional and non-constitutional bodies | Standard textbook facts; page check before print |
 | B2 | Lokpal of India — appointment of Justice A.M. Khanwilkar as chairperson (2024) | Widely reported; link to be added before print |
 
-All 26 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | Constitution of India; Supreme Court of India; Election Commission of India; Ministry of Finance (Sixteenth Finance Commission); NHRC; CVC | Checked December 2026 |
+All 41 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

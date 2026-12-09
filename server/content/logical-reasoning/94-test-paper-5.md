@@ -6,180 +6,180 @@
 **Instructions:** Each question carries 1 mark. Choose the one correct option. For ADRE-style practice, deduct 0.25 mark for each wrong answer. The answer key is at the end.\
 **নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ মূল্য ১ নম্বৰ। এটা শুদ্ধ বিকল্প বাছি উলিওৱা। ADRE ধৰণৰ অনুশীলনৰ বাবে প্ৰতিটো ভুল উত্তৰৰ বাবে ০.২৫ নম্বৰ কাটি লওক। উত্তৰমালা শেষত দিয়া আছে।
 
-**1.** Choose the word that completes the analogy: **Doctor : Hospital :: Teacher : ?**\
-সাদৃশ্যটো সম্পূৰ্ণ কৰা শব্দটো বাছি উলিওৱা: **চিকিৎসক : চিকিৎসালয় :: শিক্ষক : ?**\
-(A) Book / কিতাপ\
-(B) School / বিদ্যালয়\
-(C) Student / ছাত্ৰ\
-(D) Chalk / চক
-
-**2.** Choose the word that completes the analogy: **Kilogram : Weight :: Litre : ?**\
-সাদৃশ্যটো সম্পূৰ্ণ কৰা শব্দটো বাছি উলিওৱা: **কিলোগ্ৰাম : ওজন :: লিটাৰ : ?**\
-(A) Volume / আয়তন\
-(B) Length / দৈৰ্ঘ্য\
-(C) Milk / গাখীৰ\
-(D) Area / কালি
-
-**3.** Choose the word that completes the analogy: **Hot : Cold :: Light : ?**\
-সাদৃশ্যটো সম্পূৰ্ণ কৰা শব্দটো বাছি উলিওৱা: **গৰম : ঠাণ্ডা :: পোহৰ : ?**\
-(A) Bright / উজ্জ্বল\
-(B) Dark / আন্ধাৰ\
-(C) Lamp / চাকি\
-(D) Sun / সূৰ্য
-
-**4.** Find the missing number: **12 : 144 :: 15 : ?**\
-নোহোৱা সংখ্যাটো উলিওৱা: **১২ : ১৪৪ :: ১৫ : ?**\
-(A) 225 / ২২৫\
-(B) 215 / ২১৫\
-(C) 205 / ২০৫\
-(D) 250 / ২৫০
-
-**5.** Find the missing term: **AZ : BY :: CX : ?**\
-নোহোৱা পদটো উলিওৱা: **AZ : BY :: CX : ?**\
-(A) DV\
-(B) EW\
-(C) DX\
-(D) DW
-
-**6.** Find the missing term: **Z : 26 :: K : ?**\
-নোহোৱা পদটো উলিওৱা: **Z : 26 :: K : ?**\
-(A) 10 / ১০\
-(B) 12 / ১২\
-(C) 11 / ১১\
-(D) 16 / ১৬
-
-**7.** Choose the odd one out:\
+**1.** Choose the odd one out:\
 বেলেগটো (খাপ নোখোৱা) বাছি উলিওৱা:\
-(A) Oxygen / অক্সিজেন\
-(B) Copper / তাম\
-(C) Aluminium / এলুমিনিয়াম\
-(D) Silver / ৰূপ
+(A) Apple / আপেল\
+(B) Banana / কল\
+(C) Orange / কমলা\
+(D) Potato / আলু
 
-**8.** Choose the odd one out:\
+**2.** Choose the odd one out:\
+বেলেগটো (খাপ নোখোৱা) বাছি উলিওৱা:\
+(A) Delhi / দিল্লী\
+(B) Nepal / নেপাল\
+(C) Mumbai / মুম্বাই\
+(D) Chennai / চেন্নাই
+
+**3.** Choose the odd one out:\
+বেলেগটো (খাপ নোখোৱা) বাছি উলিওৱা:\
+(A) Moon / চন্দ্ৰ\
+(B) Mercury / বুধ\
+(C) Venus / শুক্ৰ\
+(D) Mars / মংগল
+
+**4.** Choose the odd one out:\
+বেলেগটো (খাপ নোখোৱা) বাছি উলিওৱা:\
+(A) Monday / সোমবাৰ\
+(B) Friday / শুক্ৰবাৰ\
+(C) June / জুন\
+(D) Sunday / দেওবাৰ
+
+**5.** Choose the odd one out:\
+বেলেগটো (খাপ নোখোৱা) বাছি উলিওৱা:\
+(A) Ganga / গংগা\
+(B) Yamuna / যমুনা\
+(C) Himalaya / হিমালয়\
+(D) Brahmaputra / ব্ৰহ্মপুত্ৰ
+
+**6.** Choose the odd one out:\
 বেলেগটো (খাপ নোখোৱা) বাছি উলিওৱা:\
 (A) Pen / কলম\
 (B) Paper / কাগজ\
 (C) Pencil / পেঞ্চিল\
 (D) Chalk / চক
 
-**9.** Choose the odd number (or pair) out:\
+**7.** Choose the odd number (or pair) out:\
 বেলেগ সংখ্যাটো (বা যোৰটো) বাছি উলিওৱা:\
-(A) 3 / ৩\
-(B) 6 / ৬\
-(C) 12 / ১২\
-(D) 25 / ২৫
+(A) 2 / ২\
+(B) 3 / ৩\
+(C) 5 / ৫\
+(D) 9 / ৯
 
-**10.** Choose the odd letter group out:\
-বেলেগ বৰ্ণগোটটো বাছি উলিওৱা:\
-(A) BCD\
-(B) FGH\
-(C) MOP\
-(D) JKL
+**8.** Choose the odd number (or pair) out:\
+বেলেগ সংখ্যাটো (বা যোৰটো) বাছি উলিওৱা:\
+(A) 15 / ১৫\
+(B) 42 / ৪২\
+(C) 25 / ২৫\
+(D) 35 / ৩৫
 
-**11.** What comes next in the series? **2, 4, 6, 8, ?**\
-শৃংখলাটোৰ পিছৰ সংখ্যাটো কি? **২, ৪, ৬, ৮, ?**\
-(A) 11 / ১১\
-(B) 10 / ১০\
-(C) 9 / ৯\
-(D) 12 / ১২
+**9.** Choose the odd one out:\
+বেলেগটো বাছি উলিওৱা:\
+(A) Pen / কলম\
+(B) Pencil / পেঞ্চিল\
+(C) Marker / মাৰ্কাৰ\
+(D) Eraser / ৰবৰ
 
-**12.** What comes next in the series? **1, 4, 9, 16, 25, ?**\
-শৃংখলাটোৰ পিছৰ সংখ্যাটো কি? **১, ৪, ৯, ১৬, ২৫, ?**\
+**10.** Choose the odd number (or pair) out:\
+বেলেগ সংখ্যাটো (বা যোৰটো) বাছি উলিওৱা:\
 (A) 36 / ৩৬\
-(B) 37 / ৩৭\
-(C) 35 / ৩৫\
-(D) 38 / ৩৮
+(B) 72 / ৭২\
+(C) 49 / ৪৯\
+(D) 64 / ৬৪
 
-**13.** Find the missing number: **2 : 9 :: 3 : ?**\
-নোহোৱা সংখ্যাটো উলিওৱা: **২ : ৯ :: ৩ : ?**\
-(A) 27 / ২৭\
-(B) 10 / ১০\
-(C) 26 / ২৬\
-(D) 28 / ২৮
+**11.** Choose the odd number (or pair) out:\
+বেলেগ সংখ্যাটো (বা যোৰটো) বাছি উলিওৱা:\
+(A) 14 / ১৪\
+(B) 50 / ৫০\
+(C) 28 / ২৮\
+(D) 42 / ৪২
 
-**14.** Find the missing term: **PQR : STU :: DEF : ?**\
-নোহোৱা পদটো উলিওৱা: **PQR : STU :: DEF : ?**\
-(A) FGH\
-(B) HIJ\
-(C) GHJ\
-(D) GHI
+**12.** Choose the odd one out:\
+বেলেগটো (খাপ নোখোৱা) বাছি উলিওৱা:\
+(A) Triangle / ত্ৰিভুজ\
+(B) Square / বৰ্গ\
+(C) Circle / বৃত্ত\
+(D) Cube / ঘনক
 
-**15.** Choose the odd letter group out:\
+**13.** Choose the odd one out:\
+বেলেগটো (খাপ নোখোৱা) বাছি উলিওৱা:\
+(A) Lungs / হাওঁফাওঁ\
+(B) Femur / উৰুৰ হাড়\
+(C) Heart / হৃৎপিণ্ড\
+(D) Kidney / বৃক্ক
+
+**14.** Choose the odd one out:\
+বেলেগটো (খাপ নোখোৱা) বাছি উলিওৱা:\
+(A) Violin / বেহেলা\
+(B) Sitar / চেতাৰ\
+(C) Guitar / গিটাৰ\
+(D) Flute / বাঁহী
+
+**15.** Choose the odd one out:\
+বেলেগটো (খাপ নোখোৱা) বাছি উলিওৱা:\
+(A) Eagle / ঈগল\
+(B) Parrot / ভাটৌ\
+(C) Bat / বাদুলি\
+(D) Sparrow / ঘৰচিৰিকা
+
+**16.** Choose the odd number (or pair) out:\
+বেলেগ সংখ্যাটো (বা যোৰটো) বাছি উলিওৱা:\
+(A) 121 / ১২১\
+(B) 144 / ১৪৪\
+(C) 169 / ১৬৯\
+(D) 190 / ১৯০
+
+**17.** Choose the odd number (or pair) out:\
+বেলেগ সংখ্যাটো (বা যোৰটো) বাছি উলিওৱা:\
+(A) 2 – 8 / ২ – ৮\
+(B) 3 – 27 / ৩ – ২৭\
+(C) 4 – 64 / ৪ – ৬৪\
+(D) 5 – 100 / ৫ – ১০০
+
+**18.** Choose the odd letter group out:\
+বেলেগ বৰ্ণগোটটো বাছি উলিওৱা:\
+(A) ACE\
+(B) BDF\
+(C) GIK\
+(D) LMN
+
+**19.** Choose the odd letter group out:\
+বেলেগ বৰ্ণগোটটো বাছি উলিওৱা:\
+(A) IM\
+(B) CF\
+(C) EH\
+(D) GJ
+
+**20.** Choose the odd letter group out:\
 বেলেগ বৰ্ণগোটটো বাছি উলিওৱা:\
 (A) I\
 (B) B\
 (C) D\
 (D) F
 
-**16.** What comes next in the series? **4, 7, 12, 19, 28, ?**\
-শৃংখলাটোৰ পিছৰ সংখ্যাটো কি? **৪, ৭, ১২, ১৯, ২৮, ?**\
-(A) 40 / ৪০\
-(B) 38 / ৩৮\
-(C) 39 / ৩৯\
-(D) 41 / ৪১
+**21.** Choose the odd one out:\
+বেলেগটো বাছি উলিওৱা:\
+(A) June / জুন\
+(B) January / জানুৱাৰী\
+(C) March / মাৰ্চ\
+(D) July / জুলাই
 
-**17.** What comes next in the series? **6, 11, 21, 36, 56, ?**\
-শৃংখলাটোৰ পিছৰ সংখ্যাটো কি? **৬, ১১, ২১, ৩৬, ৫৬, ?**\
-(A) 82 / ৮২\
-(B) 80 / ৮০\
-(C) 83 / ৮৩\
-(D) 81 / ৮১
+**22.** Choose the odd number (or pair) out:\
+বেলেগ সংখ্যাটো (বা যোৰটো) বাছি উলিওৱা:\
+(A) 4 – 20 / ৪ – ২০\
+(B) 5 – 25 / ৫ – ২৫\
+(C) 6 – 30 / ৬ – ৩০\
+(D) 7 – 42 / ৭ – ৪২
 
-**18.** What comes next in the series? **2, 5, 11, 23, 47, ?**\
-শৃংখলাটোৰ পিছৰ সংখ্যাটো কি? **২, ৫, ১১, ২৩, ৪৭, ?**\
-(A) 95 / ৯৫\
-(B) 96 / ৯৬\
-(C) 94 / ৯৪\
-(D) 97 / ৯৭
+**23.** Choose the odd letter group out:\
+বেলেগ আখৰৰ গোটটো বাছি উলিওৱা:\
+(A) BD\
+(B) FH\
+(C) NQ\
+(D) JL
 
-**19.** Choose the word that completes the analogy: **Ornithology : Birds :: Entomology : ?**\
-সাদৃশ্যটো সম্পূৰ্ণ কৰা শব্দটো বাছি উলিওৱা: **পক্ষীবিজ্ঞান : চৰাই :: কীটবিজ্ঞান : ?**\
-(A) Fish / মাছ\
-(B) Insects / কীট-পতংগ\
-(C) Fossils / জীৱাশ্ম\
-(D) Snakes / সাপ
-
-**20.** Choose the odd number (or pair) out:\
+**24.** Choose the odd number (or pair) out:\
 বেলেগ সংখ্যাটো (বা যোৰটো) বাছি উলিওৱা:\
 (A) 10 / ১০\
 (B) 26 / ২৬\
 (C) 37 / ৩৭\
 (D) 49 / ৪৯
 
-**21.** Choose the odd number (or pair) out:\
-বেলেগ সংখ্যাটো (বা যোৰটো) বাছি উলিওৱা:\
-(A) 523 / ৫২৩\
-(B) 246 / ২৪৬\
-(C) 336 / ৩৩৬\
-(D) 426 / ৪২৬
-
-**22.** Choose the odd letter group out:\
+**25.** Choose the odd letter group out:\
 বেলেগ বৰ্ণগোটটো বাছি উলিওৱা:\
 (A) ABD\
 (B) GHK\
 (C) CDF\
 (D) EFH
-
-**23.** What comes next in the series? **1, 2, 6, 15, 31, ?**\
-শৃংখলাটোৰ পিছৰ সংখ্যাটো কি? **১, ২, ৬, ১৫, ৩১, ?**\
-(A) 57 / ৫৭\
-(B) 56 / ৫৬\
-(C) 55 / ৫৫\
-(D) 58 / ৫৮
-
-**24.** What comes next in the series? **8, 24, 12, 36, 18, ?**\
-শৃংখলাটোৰ পিছৰ সংখ্যাটো কি? **৮, ২৪, ১২, ৩৬, ১৮, ?**\
-(A) 54 / ৫৪\
-(B) 55 / ৫৫\
-(C) 53 / ৫৩\
-(D) 56 / ৫৬
-
-**25.** What comes next in the series? **7, 26, 63, 124, ?**\
-শৃংখলাটোৰ পিছৰ সংখ্যাটো কি? **৭, ২৬, ৬৩, ১২৪, ?**\
-(A) 216 / ২১৬\
-(B) 215 / ২১৫\
-(C) 214 / ২১৪\
-(D) 217 / ২১৭
 
 ---
 
@@ -187,19 +187,19 @@
 
 | Q | Answer / উত্তৰ | Question ID | Q | Answer / উত্তৰ | Question ID |
 | --- | --- | --- | --- | --- | --- |
-| 1 | B | B10-C01-0001 | 14 | D | B10-C01-0042 |
-| 2 | A | B10-C01-0005 | 15 | A | B10-C02-0039 |
-| 3 | B | B10-C01-0012 | 16 | C | B10-C03-0013 |
-| 4 | A | B10-C01-0026 | 17 | D | B10-C03-0014 |
-| 5 | D | B10-C01-0037 | 18 | A | B10-C03-0015 |
-| 6 | C | B10-C01-0043 | 19 | B | B10-C01-0018 |
-| 7 | A | B10-C02-0018 | 20 | D | B10-C02-0028 |
-| 8 | B | B10-C02-0020 | 21 | A | B10-C02-0032 |
-| 9 | D | B10-C02-0027 | 22 | B | B10-C02-0038 |
-| 10 | C | B10-C02-0033 | 23 | B | B10-C03-0024 |
-| 11 | B | B10-C03-0001 | 24 | A | B10-C03-0026 |
-| 12 | A | B10-C03-0003 | 25 | B | B10-C03-0028 |
-| 13 | D | B10-C01-0027 |  |  |  |
+| 1 | D | B10-C02-0002 | 14 | D | B10-C02-0015 |
+| 2 | B | B10-C02-0004 | 15 | C | B10-C02-0017 |
+| 3 | A | B10-C02-0006 | 16 | D | B10-C02-0025 |
+| 4 | C | B10-C02-0013 | 17 | D | B10-C02-0030 |
+| 5 | C | B10-C02-0016 | 18 | D | B10-C02-0035 |
+| 6 | B | B10-C02-0020 | 19 | A | B10-C02-0037 |
+| 7 | D | B10-C02-0021 | 20 | A | B10-C02-0039 |
+| 8 | B | B10-C02-0026 | 21 | A | B10-C02-0045 |
+| 9 | D | B10-C02-0043 | 22 | D | B10-C02-0053 |
+| 10 | B | B10-C02-0050 | 23 | C | B10-C02-0055 |
+| 11 | B | B10-C02-0052 | 24 | D | B10-C02-0028 |
+| 12 | D | B10-C02-0007 | 25 | B | B10-C02-0038 |
+| 13 | B | B10-C02-0011 |  |  |  |
 
 Every question in this paper is from the chapter question banks; its explanation is under the same ID there.\
 এই প্ৰশ্নকাকতৰ প্ৰতিটো প্ৰশ্ন অধ্যায়ৰ প্ৰশ্নৰ ভঁৰালৰ পৰা লোৱা হৈছে; ইয়াৰ ব্যাখ্যা তাত একে ID ৰ তলত পোৱা যাব।

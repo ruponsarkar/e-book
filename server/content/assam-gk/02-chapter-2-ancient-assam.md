@@ -58,7 +58,7 @@ Three dynasties ruled Kamarupa from about 350 to 1100 CE: the Varmans, the Salas
 
 ## 2.2 Question bank (set 1 of 2) / প্ৰশ্নৰ ভঁৰাল (প্ৰথম খণ্ড)
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 48 questions are **\[Practice\]** questions; set 2 (about 40 more) follows after the previous-year paper analysis.\
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 63 questions are **\[Practice\]** questions; set 2 (about 40 more) follows after the previous-year paper analysis.\
 **নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন; দ্বিতীয় খণ্ড (আৰু প্ৰায় ৪০টা) পিছত যোগ কৰা হব।
 
 ### A. The Varman dynasty / বৰ্মন ৰাজবংশ
@@ -630,6 +630,174 @@ Explanation: Pushyavarman (4th century) → Bhaskaravarman (7th century) → Har
 ব্যাখ্যা: পুষ্যবৰ্মন (৪ৰ্থ শতিকা) → ভাস্কৰবৰ্মন (৭ম শতিকা) → হৰ্জৰবৰ্মন (৯ম শতিকা) → ৰত্নপাল (পাল যুগ)।\
 *B1-C02-0048 · Kings · Moderate · ADRE-III, APC, APSI*
 
+<!-- supplement-2026-12 -->
+### E. G. More practice: kings, records and remains / অধিক অনুশীলন: ৰজা, অভিলেখ আৰু ধ্বংসাৱশেষ
+
+**49.** Who succeeded Pushyavarman, the founder of the Varman dynasty?\
+বৰ্মন ৰাজবংশৰ প্ৰতিষ্ঠাপক পুষ্যবৰ্মনৰ পিছত কোন ৰজা হয়?\
+(A) Mahendravarman / মহেন্দ্ৰবৰ্মন\
+(B) Bhutivarman / ভূতিবৰ্মন\
+(C) Samudravarman / সমুদ্ৰবৰ্মন\
+(D) Narayanavarman / নাৰায়ণবৰ্মন\
+**Answer / উত্তৰ: (C) Samudravarman / সমুদ্ৰবৰ্মন**\
+Explanation: His son Samudravarman, apparently named after Samudragupta, followed him. [X1]\
+ব্যাখ্যা: তেওঁৰ পুত্ৰ সমুদ্ৰবৰ্মন, যাৰ নাম সম্ভৱতঃ সমুদ্ৰগুপ্তৰ নামেৰে ৰখা হৈছিল, তেওঁৰ উত্তৰাধিকাৰী হয়।\
+*B1-C02-0049 · Varman dynasty · Moderate · ADRE-III, APC, APSI*
+
+**50.** The father of Bhaskaravarman was:\
+ভাস্কৰবৰ্মনৰ পিতৃ কোন আছিল?\
+(A) Bhutivarman / ভূতিবৰ্মন\
+(B) Susthitavarman / সুস্থিতবৰ্মন\
+(C) Sthitavarman / স্থিতবৰ্মন\
+(D) Chandramukhavarman / চন্দ্ৰমুখবৰ্মন\
+**Answer / উত্তৰ: (B) Susthitavarman / সুস্থিতবৰ্মন**\
+Explanation: Susthitavarman (also called Mriganka) was the father of Supratisthitavarman and Bhaskaravarman. [X1]\
+ব্যাখ্যা: সুস্থিতবৰ্মন (মৃগাংক নামেৰেও জনাজাত) সুপ্ৰতিষ্ঠিতবৰ্মন আৰু ভাস্কৰবৰ্মনৰ পিতৃ আছিল।\
+*B1-C02-0050 · Varman dynasty · Moderate · ADRE-III, APC, APSI*
+
+**51.** Chinese records say that a king of eastern India, identified with Bhaskaravarman (Kumara), asked the Tang court for a Sanskrit translation of:\
+চীনা অভিলেখ মতে পূব ভাৰতৰ এজন ৰজাই, যাক ভাস্কৰবৰ্মন (কুমাৰ) বুলি চিনাক্ত কৰা হয়, টাং ৰাজসভাৰ পৰা কিহৰ সংস্কৃত অনুবাদ বিচাৰিছিল?\
+(A) The Analects of Confucius / কনফুচিয়াছৰ এনালেক্টছ\
+(B) The Tao Te Ching of Laozi / লাওজুৰ তাও তে চিং\
+(C) The Lotus Sutra / পদ্ম সূত্ৰ\
+(D) The Art of War / দ্য আৰ্ট অৱ ৱাৰ\
+**Answer / উত্তৰ: (B) The Tao Te Ching of Laozi / লাওজুৰ তাও তে চিং**\
+Explanation: Around 647 CE, after the Tang envoy Li Yi-piao's visit, the king requested Laozi's work; Xuanzang was asked to translate it. [X2]\
+ব্যাখ্যা: প্ৰায় ৬৪৭ খ্ৰীষ্টাব্দত টাং দূত লি য়ি-পিয়াওৰ ভ্ৰমণৰ পিছত ৰজাই লাওজুৰ গ্ৰন্থ বিচাৰিছিল; ইয়াক অনুবাদৰ দায়িত্ব হিউৱেন চাঙক দিয়া হৈছিল।\
+*B1-C02-0051 · Bhaskaravarman · Hard · ADRE-III, APSI*
+
+**52.** The Sanskrit university at Nalbari, set up in 2011, is named after which Kamarupa king?\
+২০১১ চনত নলবাৰীত স্থাপিত সংস্কৃত বিশ্ববিদ্যালয়খন কামৰূপৰ কোন ৰজাৰ নামেৰে নামকৰণ কৰা হৈছে?\
+(A) Pushyavarman / পুষ্যবৰ্মন\
+(B) Ratnapala / ৰত্নপাল\
+(C) Bhaskaravarman / ভাস্কৰবৰ্মন\
+(D) Harjaravarman / হৰ্জৰবৰ্মন\
+**Answer / উত্তৰ: (C) Bhaskaravarman / ভাস্কৰবৰ্মন**\
+Explanation: It is Kumar Bhaskar Varma Sanskrit and Ancient Studies University. [X3]\
+ব্যাখ্যা: ইয়াৰ নাম কুমাৰ ভাস্কৰবৰ্মা সংস্কৃত আৰু প্ৰাচীন অধ্যয়ন বিশ্ববিদ্যালয়।\
+*B1-C02-0052 · Bhaskaravarman · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**53.** Harjaravarman of the Salastambha line was the son of:\
+শালস্তম্ভ বংশৰ হৰ্জৰবৰ্মন কাৰ পুত্ৰ আছিল?\
+(A) Pralambha / প্ৰলম্ভ\
+(B) Salastambha / শালস্তম্ভ\
+(C) Vanamalavarman / বনমালবৰ্মন\
+(D) Tyagasimha / ত্যাগসিংহ\
+**Answer / উত্তৰ: (A) Pralambha / প্ৰলম্ভ**\
+Explanation: Pralambha and his queen Jivada were the parents of Harjaravarman. [X1]\
+ব্যাখ্যা: প্ৰলম্ভ আৰু তেওঁৰ ৰাণী জীৱদা হৰ্জৰবৰ্মনৰ পিতৃ-মাতৃ আছিল।\
+*B1-C02-0053 · Salastambha dynasty · Hard · ADRE-III, APSI*
+
+**54.** Vanamalavarman was succeeded by his son:\
+বনমালবৰ্মনৰ পিছত তেওঁৰ কোন পুত্ৰ ৰজা হয়?\
+(A) Jayamala (Viravahu) / জয়মাল (বীৰবাহু)\
+(B) Balavarman III / তৃতীয় বলবৰ্মন\
+(C) Harjaravarman / হৰ্জৰবৰ্মন\
+(D) Tyagasimha / ত্যাগসিংহ\
+**Answer / উত্তৰ: (A) Jayamala (Viravahu) / জয়মাল (বীৰবাহু)**\
+Explanation: Jayamala, also called Viravahu, followed Vanamala; his son Balavarman III came next. [X1]\
+ব্যাখ্যা: বনমালৰ পিছত বীৰবাহু নামেৰেও জনাজাত জয়মাল ৰজা হয়; তাৰ পিছত তেওঁৰ পুত্ৰ তৃতীয় বলবৰ্মন।\
+*B1-C02-0054 · Salastambha dynasty · Hard · ADRE-III, APSI*
+
+**55.** The Salastambha rulers are called *Mlechchha* kings in some records. This label mainly reflects:\
+কিছুমান অভিলেখত শালস্তম্ভ ৰজাসকলক *ম্লেচ্ছ* ৰজা বোলা হৈছে। এই নামে মূলতঃ কি বুজায়?\
+(A) Their foreign Turkish origin / তেওঁলোকৰ বিদেশী তুৰ্কী উৎস\
+(B) Their conversion to Islam / তেওঁলোকৰ ইছলাম ধৰ্ম গ্ৰহণ\
+(C) Their defeat by the Guptas / গুপ্তসকলৰ হাতত তেওঁলোকৰ পৰাজয়\
+(D) Their likely non-Aryan, local tribal origin / তেওঁলোকৰ সম্ভাব্য অনাৰ্য, স্থানীয় জনজাতীয় উৎস\
+**Answer / উত্তৰ: (D) Their likely non-Aryan, local tribal origin / তেওঁলোকৰ সম্ভাব্য অনাৰ্য, স্থানীয় জনজাতীয় উৎস**\
+Explanation: The term points to local, non-Aryan roots, which is why some scholars link the line with the Bodo-Kachari people. [X1]\
+ব্যাখ্যা: শব্দটোৱে স্থানীয় অনাৰ্য উৎস বুজায়; সেয়েহে কিছুমান পণ্ডিতে এই বংশক বড়ো-কছাৰী লোকৰ সৈতে সাঙোৰে।\
+*B1-C02-0055 · Salastambha dynasty · Moderate · ADRE-III, APC, APSI*
+
+**56.** The successor of Brahmapala, founder of the Pala dynasty of Kamarupa, was:\
+কামৰূপৰ পাল ৰাজবংশৰ প্ৰতিষ্ঠাপক ব্ৰহ্মপালৰ পিছত কোন ৰজা হয়?\
+(A) Indrapala / ইন্দ্ৰপাল\
+(B) Gopala / গোপাল\
+(C) Ratnapala / ৰত্নপাল\
+(D) Dharmapala / ধৰ্মপাল\
+**Answer / উত্তৰ: (C) Ratnapala / ৰত্নপাল**\
+Explanation: His son Ratnapala, builder of Durjaya, followed him. [X1]\
+ব্যাখ্যা: দুৰ্জয়াৰ নিৰ্মাতা তেওঁৰ পুত্ৰ ৰত্নপাল তেওঁৰ উত্তৰাধিকাৰী হয়।\
+*B1-C02-0056 · Pala dynasty · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**57.** Indrapala of Kamarupa was the grandson of:\
+কামৰূপৰ ইন্দ্ৰপাল কাৰ নাতি আছিল?\
+(A) Brahmapala / ব্ৰহ্মপাল\
+(B) Jayapala / জয়পাল\
+(C) Harshapala / হৰ্ষপাল\
+(D) Ratnapala / ৰত্নপাল\
+**Answer / উত্তৰ: (D) Ratnapala / ৰত্নপাল**\
+Explanation: Ratnapala's son Purandarapala died before ruling, so the throne passed to his son Indrapala. [X1]\
+ব্যাখ্যা: ৰত্নপালৰ পুত্ৰ পুৰন্দৰপালৰ ৰাজত্বৰ আগতেই মৃত্যু হোৱাত সিংহাসন তেওঁৰ পুত্ৰ ইন্দ্ৰপালে পায়।\
+*B1-C02-0057 · Pala dynasty · Hard · ADRE-III, APSI*
+
+**58.** The Kamauli copper-plate grant, issued in Kamarupa in the 12th century, belongs to:\
+দ্বাদশ শতিকাত কামৰূপত জাৰি কৰা কামৌলি তাম্ৰফলক কাৰ?\
+(A) Ratnapala / ৰত্নপাল\
+(B) Bhaskaravarman / ভাস্কৰবৰ্মন\
+(C) Sandhya / সন্ধ্যা\
+(D) Vaidyadeva / বৈদ্যদেৱ\
+**Answer / উত্তৰ: (D) Vaidyadeva / বৈদ্যদেৱ**\
+Explanation: Vaidyadeva, a minister of the Bengal Pala king Kumarapala, ruled Kamarupa and later acted as an independent king. [X1]\
+ব্যাখ্যা: বংগৰ পাল ৰজা কুমাৰপালৰ মন্ত্ৰী বৈদ্যদেৱে কামৰূপ শাসন কৰিছিল আৰু পিছত স্বাধীন ৰজাৰ দৰে আচৰণ কৰিছিল।\
+*B1-C02-0058 · After the Palas · Hard · ADRE-III, APSI*
+
+**59.** The temple ruins of the Bamuni hills, dated to about the 9th–10th century, are at:\
+প্ৰায় নৱম–দশম শতিকাৰ বামুণী পাহাৰৰ মন্দিৰৰ ধ্বংসাৱশেষ ক'ত আছে?\
+(A) Hajo / হাজো\
+(B) Tezpur / তেজপুৰ\
+(C) Sivasagar / শিৱসাগৰ\
+(D) Dhubri / ধুবুৰী\
+**Answer / উত্তৰ: (B) Tezpur / তেজপুৰ**\
+Explanation: The Bamuni hills at Tezpur have carved stone remains of temples from the Salastambha–Pala period. [X1]\
+ব্যাখ্যা: তেজপুৰৰ বামুণী পাহাৰত শালস্তম্ভ-পাল যুগৰ মন্দিৰৰ খোদিত শিলৰ ধ্বংসাৱশেষ আছে।\
+*B1-C02-0059 · Archaeology · Moderate · ADRE-III, APC, APSI*
+
+**60.** Arrange these kings of ancient Assam in chronological order (earliest first): 1. Brahmapala, 2. Bhaskaravarman, 3. Pushyavarman, 4. Harjaravarman\
+প্ৰাচীন অসমৰ এই ৰজাসকলক কালানুক্ৰমে সজোৱা (আগৰজন প্ৰথমে): ১. ব্ৰহ্মপাল, ২. ভাস্কৰবৰ্মন, ৩. পুষ্যবৰ্মন, ৪. হৰ্জৰবৰ্মন\
+(A) 2, 3, 4, 1 / ২, ৩, ৪, ১\
+(B) 3, 2, 4, 1 / ৩, ২, ৪, ১\
+(C) 3, 4, 2, 1 / ৩, ৪, ২, ১\
+(D) 1, 3, 2, 4 / ১, ৩, ২, ৪\
+**Answer / উত্তৰ: (B) 3, 2, 4, 1 / ৩, ২, ৪, ১**\
+Explanation: Pushyavarman (4th century), Bhaskaravarman (7th century), Harjaravarman (9th century), Brahmapala (c. 900). [X1]\
+ব্যাখ্যা: পুষ্যবৰ্মন (চতুৰ্থ শতিকা), ভাস্কৰবৰ্মন (সপ্তম শতিকা), হৰ্জৰবৰ্মন (নৱম শতিকা), ব্ৰহ্মপাল (প্ৰায় ৯০০)।\
+*B1-C02-0060 · Chronology · Moderate · ADRE-III, APC, APSI*
+
+**61.** Arrange these Kamarupa dynasties in chronological order (earliest first): 1. Pala, 2. Varman, 3. Salastambha\
+কামৰূপৰ এই ৰাজবংশবোৰ কালানুক্ৰমে সজোৱা (আগৰটো প্ৰথমে): ১. পাল, ২. বৰ্মন, ৩. শালস্তম্ভ\
+(A) 1, 2, 3 / ১, ২, ৩\
+(B) 3, 2, 1 / ৩, ২, ১\
+(C) 2, 1, 3 / ২, ১, ৩\
+(D) 2, 3, 1 / ২, ৩, ১\
+**Answer / উত্তৰ: (D) 2, 3, 1 / ২, ৩, ১**\
+Explanation: Varman (c. 350–650), Salastambha (c. 650–900), Pala (c. 900–1100). [X1]\
+ব্যাখ্যা: বৰ্মন (প্ৰায় ৩৫০–৬৫০), শালস্তম্ভ (প্ৰায় ৬৫০–৯০০), পাল (প্ৰায় ৯০০–১১০০)।\
+*B1-C02-0061 · Chronology · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**62.** Which Kamarupa king had both Harsha's court poet Banabhatta and the pilgrim Hiuen Tsang write about him?\
+কামৰূপৰ কোন ৰজাৰ বিষয়ে হৰ্ষৰ সভাকবি বাণভট্ট আৰু পৰিব্ৰাজক হিউৱেন চাং দুয়োজনে লিখি গৈছে?\
+(A) Bhaskaravarman / ভাস্কৰবৰ্মন\
+(B) Mahendravarman / মহেন্দ্ৰবৰ্মন\
+(C) Harjaravarman / হৰ্জৰবৰ্মন\
+(D) Brahmapala / ব্ৰহ্মপাল\
+**Answer / উত্তৰ: (A) Bhaskaravarman / ভাস্কৰবৰ্মন**\
+Explanation: Bana's Harshacharita and Hiuen Tsang's record both describe him, making him the best-documented early king of Assam. [X1]\
+ব্যাখ্যা: বাণৰ হৰ্ষচৰিত আৰু হিউৱেন চাঙৰ বিৱৰণ দুয়োটাতে তেওঁৰ বৰ্ণনা আছে; সেয়েহে তেওঁ অসমৰ আটাইতকৈ বেছি নথিভুক্ত প্ৰাচীন ৰজা।\
+*B1-C02-0062 · Bhaskaravarman · Moderate · ADRE-III, APC, APSI*
+
+**63.** Which of these was NOT one of the three dynasties of ancient Kamarupa?\
+তলৰ কোনটো প্ৰাচীন কামৰূপৰ তিনিটা ৰাজবংশৰ এটা নহয়?\
+(A) Varman / বৰ্মন\
+(B) Salastambha / শালস্তম্ভ\
+(C) Khen / খেন\
+(D) Pala / পাল\
+**Answer / উত্তৰ: (C) Khen / খেন**\
+Explanation: The Khens ruled the later Kamata kingdom in the 15th century, long after the Palas. [X1]\
+ব্যাখ্যা: খেনসকলে পালসকলৰ বহু পিছত পঞ্চদশ শতিকাত কমতা ৰাজ্য শাসন কৰিছিল।\
+*B1-C02-0063 · Dynasties · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
 ## 2.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -644,4 +812,7 @@ Explanation: Pushyavarman (4th century) → Bhaskaravarman (7th century) → Har
 | T8 | "Middle Kingdoms of India, Part 59" ([page](https://www.harekrsna.com/sun/features/07-15/features3484.htm)) | **Tier 3 only** — Q20, 42 need a Tier 1/2 source |
 | T9 | North Bengal University thesis on Kamarupa history ([PDF](https://ir.nbu.ac.in/bitstreams/15fe8ad7-cbf9-4fa3-b50a-0e05c40ae1a8/download)) | Checked online (Tier 2) |
 
+| X1 | E.A. Gait, *A History of Assam*; H.K. Barpujari (ed.), *Comprehensive History of Assam*, Vol. I; D. Neog (ed.), *Kamarupasasanavali* | Standard reference facts |
+| X2 | P. Pelliot, "Autour d'une traduction sanscrite du Tao tö king", *T'oung Pao* 13 (1912) — Tang embassy of Li Yi-piao and Wang Xuance | Checked online, December 2026 |
+| X3 | Archaeological Survey of India, Guwahati Circle — Da-Parbatia, Madan Kamdev; Kumar Bhaskar Varma Sanskrit and Ancient Studies University, Nalbari | Checked December 2026 |
 **Open point for the reviewer:** sources differ on the Pala kings' reign dates (for example, Ratnapala is given as 920–960 in one source and in the 11th century in others). This chapter therefore gives no reign dates for individual Pala kings.

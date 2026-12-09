@@ -59,30 +59,30 @@ Easy questions carry the Grade IV tags; Moderate and Hard questions are aimed at
 | Ch | Chapter / অধ্যায় | Target Qs | Status |
 | --- | --- | --- | --- |
 |  | **Part A — Computer Fundamentals / কম্পিউটাৰৰ মৌলিক ধাৰণা** |  |  |
-| 1 | Computer Fundamentals / কম্পিউটাৰৰ মৌলিক ধাৰণা | 50 | Drafted (14) |
-| 2 | History and Generations of Computers / কম্পিউটাৰৰ ইতিহাস আৰু প্ৰজন্ম | 40 | Drafted (13) |
-| 3 | Computer Organisation and Number Systems / কম্পিউটাৰৰ গঠন আৰু সংখ্যা পদ্ধতি | 60 | Drafted (16) |
-| 4 | Input and Output Devices / ইনপুট আৰু আউটপুট ডিভাইচ | 50 | Drafted (14) |
-| 5 | Memory and Storage / মেমৰি আৰু সঞ্চয় | 50 | Drafted (14) |
-| 6 | Software and Operating Systems / ছফ্টৱেৰ আৰু অপাৰেটিং চিষ্টেম | 50 | Drafted (14) |
+| 1 | Computer Fundamentals / কম্পিউটাৰৰ মৌলিক ধাৰণা | 50 | Drafted (29) |
+| 2 | History and Generations of Computers / কম্পিউটাৰৰ ইতিহাস আৰু প্ৰজন্ম | 40 | Drafted (28) |
+| 3 | Computer Organisation and Number Systems / কম্পিউটাৰৰ গঠন আৰু সংখ্যা পদ্ধতি | 60 | Drafted (31) |
+| 4 | Input and Output Devices / ইনপুট আৰু আউটপুট ডিভাইচ | 50 | Drafted (29) |
+| 5 | Memory and Storage / মেমৰি আৰু সঞ্চয় | 50 | Drafted (29) |
+| 6 | Software and Operating Systems / ছফ্টৱেৰ আৰু অপাৰেটিং চিষ্টেম | 50 | Drafted (29) |
 |  | **Part B — MS Office / এমএছ অফিচ** |  |  |
-| 7 | MS Word (Word Processing) / এমএছ ৱৰ্ড | 60 | Drafted (14) |
-| 8 | MS Excel (Spreadsheets) / এমএছ এক্সেল | 70 | Drafted (15) |
-| 9 | MS PowerPoint (Presentations) / এমএছ পাৱাৰপইণ্ট | 40 | Drafted (12) |
+| 7 | MS Word (Word Processing) / এমএছ ৱৰ্ড | 60 | Drafted (29) |
+| 8 | MS Excel (Spreadsheets) / এমএছ এক্সেল | 70 | Drafted (30) |
+| 9 | MS PowerPoint (Presentations) / এমএছ পাৱাৰপইণ্ট | 40 | Drafted (27) |
 |  | **Part C — Internet, Networks and Security / ইণ্টাৰনেট, নেটৱৰ্ক আৰু সুৰক্ষা** |  |  |
-| 10 | Internet and the World Wide Web / ইণ্টাৰনেট আৰু ৱৰ্ল্ড ৱাইড ৱেব | 50 | Drafted (14) |
-| 11 | Networking / নেটৱৰ্কিং | 50 | Drafted (14) |
-| 12 | Email and Online Communication / ইমেইল আৰু অনলাইন যোগাযোগ | 40 | Drafted (13) |
-| 13 | Cybersecurity and Cyber Laws / চাইবাৰ সুৰক্ষা আৰু চাইবাৰ আইন | 60 | Drafted (15) |
+| 10 | Internet and the World Wide Web / ইণ্টাৰনেট আৰু ৱৰ্ল্ড ৱাইড ৱেব | 50 | Drafted (29) |
+| 11 | Networking / নেটৱৰ্কিং | 50 | Drafted (29) |
+| 12 | Email and Online Communication / ইমেইল আৰু অনলাইন যোগাযোগ | 40 | Drafted (28) |
+| 13 | Cybersecurity and Cyber Laws / চাইবাৰ সুৰক্ষা আৰু চাইবাৰ আইন | 60 | Drafted (30) |
 |  | **Part D — Practical Use and Digital India / ব্যৱহাৰিক প্ৰয়োগ আৰু ডিজিটেল ইণ্ডিয়া** |  |  |
-| 14 | Keyboard Shortcuts and Windows Basics / কীব'ৰ্ড শ্বৰ্টকাট আৰু উইণ্ড'জ | 50 | Drafted (14) |
-| 15 | Database Fundamentals / ডাটাবেছৰ মৌলিক ধাৰণা | 40 | Drafted (13) |
-| 16 | Digital India, e-Governance and Assam / ডিজিটেল ইণ্ডিয়া, ই-শাসন আৰু অসম | 40 | Drafted (14) |
+| 14 | Keyboard Shortcuts and Windows Basics / কীব'ৰ্ড শ্বৰ্টকাট আৰু উইণ্ড'জ | 50 | Drafted (29) |
+| 15 | Database Fundamentals / ডাটাবেছৰ মৌলিক ধাৰণা | 40 | Drafted (28) |
+| 16 | Digital India, e-Governance and Assam / ডিজিটেল ইণ্ডিয়া, ই-শাসন আৰু অসম | 40 | Drafted (29) |
 |  | **Back matter:** 5 test papers (25 Qs each); full SSC Tier 2-pattern computer modules (20 Qs) | — | Papers drafted; modules planned |
-|  | **Total** | **800** | **Drafted: 223** |
+|  | **Total** | **800** | **Drafted: 463** |
 
-**Test Papers 1–5** (1: Ch 1–3; 2: Ch 4–6; 3: Ch 7–9; 4: Ch 10–13; 5: Ch 14–16). Each has 25 questions with the answer key at the end, and no question repeats across papers — drafted.\
-**আৰ্হি প্ৰশ্নকাকত ১–৫** (১: অধ্যায় ১–৩; ২: অধ্যায় ৪–৬; ৩: অধ্যায় ৭–৯; ৪: অধ্যায় ১০–১৩; ৫: অধ্যায় ১৪–১৬)। প্ৰতিখনত ২৫টা প্ৰশ্ন আৰু শেষত উত্তৰমালা আছে; কোনো প্ৰশ্ন দুবাৰ নাই — প্ৰস্তুত।
+**Test Papers 1–18** (1–3: Ch 1–3; 4–6: Ch 4–6; 7–9: Ch 7–9; 10–13: Ch 10–13; 14–16: Ch 14–16; 17–18: full syllabus). Each has 25 questions with the answer key at the end, and no question repeats within or across papers — drafted.\
+**আৰ্হি প্ৰশ্নকাকত ১–১৮** (১–৩: অধ্যায় ১–৩; ৪–৬: অধ্যায় ৪–৬; ৭–৯: অধ্যায় ৭–৯; ১০–১৩: অধ্যায় ১০–১৩; ১৪–১৬: অধ্যায় ১৪–১৬; ১৭–১৮: সম্পূৰ্ণ পাঠ্যক্ৰম)। প্ৰতিখনত ২৫টা প্ৰশ্ন আৰু শেষত উত্তৰমালা আছে; কোনো প্ৰশ্ন একেখন বা বেলেগ প্ৰশ্নকাকতত দুবাৰ নাই — প্ৰস্তুত।
 
 ## Exam syllabus map / পৰীক্ষাৰ পাঠ্যক্ৰম মানচিত্ৰ
 

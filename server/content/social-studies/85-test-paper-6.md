@@ -1,179 +1,150 @@
 # Test Paper 6 / আৰ্হি প্ৰশ্নকাকত ৬
 
-**Coverage:** Part B — Geography (Chapters 16–20) · **Time:** 30 minutes · **Total marks:** 25\
-**পাঠ্যক্ৰম:** খণ্ড খ — ভূগোল (অধ্যায় ১৬–২০) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
+**Coverage:** Part A — History (Chapters 1–15) · **Time:** 30 minutes · **Total marks:** 25\
+**পাঠ্যক্ৰম:** খণ্ড ক — ইতিহাস (অধ্যায় ১–১৫) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
 
 **Instructions:** Each question carries 1 mark. Choose the one correct option. For ADRE-style practice, deduct 0.25 mark for each wrong answer. The answer key is at the end.\
 **নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ মূল্য ১ নম্বৰ। এটা শুদ্ধ বিকল্প বাছি উলিওৱা। ADRE ধৰণৰ অনুশীলনৰ বাবে প্ৰতিটো ভুল উত্তৰৰ বাবে ০.২৫ নম্বৰ কাটি লওক। উত্তৰমালা শেষত দিয়া আছে।
 
-**1.** The Earth's core is made mainly of:\
-পৃথিৱীৰ কেন্দ্ৰমণ্ডল প্ৰধানকৈ কিহেৰে গঠিত?\
-(A) Silica and aluminium / ছিলিকা আৰু এলুমিনিয়াম\
-(B) Silica and magnesium / ছিলিকা আৰু মেগনেছিয়াম\
-(C) Nickel and iron / নিকেল আৰু লো\
-(D) Carbon and oxygen / কাৰ্বন আৰু অক্সিজেন
+**1.** In the Rigveda, Agni is described mainly as:\
+ঋগ্বেদত অগ্নিক প্ৰধানকৈ কি ৰূপত বৰ্ণনা কৰা হৈছে?\
+(A) The god of war who destroys forts / দুৰ্গ ধ্বংস কৰা যুদ্ধৰ দেৱতা\
+(B) The god of the dead / মৃতকৰ দেৱতা\
+(C) A plant whose juice was offered / যাৰ ৰস আহুতি দিয়া হৈছিল এনে উদ্ভিদ\
+(D) The god of fire who carries offerings to the gods / দেৱতালৈ আহুতি লৈ যোৱা জুইৰ দেৱতা
 
-**2.** Fossils are most commonly found in:\
-জীৱাশ্ম সাধাৰণতে কোন শিলত পোৱা যায়?\
-(A) Sedimentary rocks / পাললিক শিল\
-(B) Igneous rocks / আগ্নেয় শিল\
-(C) Metamorphic rocks / ৰূপান্তৰিত শিল\
-(D) Volcanic rocks / আগ্নেয়গিৰিৰ শিল
+**2.** The Taj Mahal was built by Shah Jahan in memory of his wife:\
+শ্বাহজাহানে কোনগৰাকী পত্নীৰ স্মৃতিত তাজমহল নিৰ্মাণ কৰিছিল?\
+(A) Nur Jahan / নূৰজাহান\
+(B) Jahanara / জাহানাৰা\
+(C) Gulbadan Begum / গুলবদন বেগম\
+(D) Mumtaz Mahal / মমতাজ মহল
 
-**3.** Marble is formed by the metamorphism of:\
-মাৰ্বল কোন শিলৰ ৰূপান্তৰৰ ফলত গঠন হয়?\
-(A) Sandstone / বালিশিল\
-(B) Limestone / চূণশিল\
-(C) Shale / শেল\
-(D) Granite / গ্ৰেনাইট
+**3.** The Panchsheel agreement of 1954 was signed between India and:\
+১৯৫৪ চনৰ পঞ্চশীল চুক্তি ভাৰত আৰু কাৰ মাজত স্বাক্ষৰিত হৈছিল?\
+(A) Pakistan / পাকিস্তান\
+(B) China / চীন\
+(C) USSR / ছোভিয়েট ইউনিয়ন\
+(D) Nepal / নেপাল
 
-**4.** India's only active volcano is on:\
-ভাৰতৰ একমাত্ৰ সক্ৰিয় আগ্নেয়গিৰি ক'ত আছে?\
-(A) Narcondam Island / নাৰকণ্ডাম দ্বীপ\
-(B) Lakshadweep / লাক্ষাদ্বীপ\
-(C) Barren Island (Andaman Sea) / বেৰেন দ্বীপ (আন্দামান সাগৰ)\
-(D) Rann of Kachchh / কচ্ছৰ ৰাণ
+**4.** Srimanta Sankardeva was born in 1449 at:\
+১৪৪৯ চনত শ্ৰীমন্ত শংকৰদেৱৰ জন্ম ক'ত হৈছিল?\
+(A) Barpeta / বৰপেটা\
+(B) Majuli / মাজুলী\
+(C) Cooch Behar / কোচবিহাৰ\
+(D) Bardowa (Alipukhuri), Nagaon / ব'ৰদোৱা (আলিপুখুৰী), নগাঁও
 
-**5.** Almost all weather phenomena take place in the:\
-প্ৰায় সকলো বতৰজনিত ঘটনা বায়ুমণ্ডলৰ কোন স্তৰত হয়?\
-(A) Stratosphere / ষ্ট্ৰেট'স্ফিয়াৰ\
-(B) Mesosphere / মেছ'স্ফিয়াৰ\
-(C) Ionosphere / আয়নমণ্ডল\
-(D) Troposphere / ট্ৰ'প'স্ফিয়াৰ
+**5.** The Jaysagar tank, one of the largest man-made tanks in India, was built by:\
+ভাৰতৰ আটাইতকৈ ডাঙৰ মানৱসৃষ্ট পুখুৰীবোৰৰ এটা জয়সাগৰ কোনে খনাইছিল?\
+(A) Rudra Singha / ৰুদ্ৰ সিংহ\
+(B) Siva Singha / শিৱ সিংহ\
+(C) Gadadhar Singha / গদাধৰ সিংহ\
+(D) Pramatta Singha / প্ৰমত্ত সিংহ
 
-**6.** The ozone layer, which absorbs harmful ultraviolet rays, lies in the:\
-ক্ষতিকাৰক অতিবেঙুনীয়া ৰশ্মি শোষণ কৰা অ'জোন স্তৰ কোন স্তৰত আছে?\
-(A) Troposphere / ট্ৰ'প'স্ফিয়াৰ\
-(B) Stratosphere / ষ্ট্ৰেট'স্ফিয়াৰ\
-(C) Mesosphere / মেছ'স্ফিয়াৰ\
-(D) Exosphere / এক্স'স্ফিয়াৰ
+**6.** Cotton College, Guwahati, one of the oldest colleges of the North-East, was founded in:\
+উত্তৰ-পূৰ্বাঞ্চলৰ আটাইতকৈ পুৰণি মহাবিদ্যালয়সমূহৰ অন্যতম গুৱাহাটীৰ কটন কলেজ কেতিয়া প্ৰতিষ্ঠিত হৈছিল?\
+(A) 1901 / ১৯০১\
+(B) 1857 / ১৮৫৭\
+(C) 1948 / ১৯৪৮\
+(D) 1874 / ১৮৭৪
 
-**7.** The only ocean named after a country is the:\
-কোনো দেশৰ নামেৰে নামকৰণ কৰা একমাত্ৰ মহাসাগৰখন হ'ল:\
-(A) Pacific Ocean / প্ৰশান্ত মহাসাগৰ\
-(B) Atlantic Ocean / আটলাণ্টিক মহাসাগৰ\
-(C) Arctic Ocean / উত্তৰ মহাসাগৰ\
-(D) Indian Ocean / ভাৰত মহাসাগৰ
+**7.** The Harappan script was generally written from:\
+হৰপ্পীয় লিপি সাধাৰণতে কোন দিশৰ পৰা লিখা হৈছিল?\
+(A) Left to right / বাওঁফালৰ পৰা সোঁফাললৈ\
+(B) Right to left / সোঁফালৰ পৰা বাওঁফাললৈ\
+(C) Top to bottom / ওপৰৰ পৰা তললৈ\
+(D) Bottom to top / তলৰ পৰা ওপৰলৈ
 
-**8.** The largest continent by area is:\
-আয়তনৰ ফালৰ পৰা আটাইতকৈ ডাঙৰ মহাদেশ কোনখন?\
-(A) Africa / আফ্ৰিকা\
-(B) North America / উত্তৰ আমেৰিকা\
-(C) Asia / এছিয়া\
-(D) Antarctica / এণ্টাৰ্কটিকা
+**8.** The Vedas are called *shruti* because they were:\
+বেদক *শ্ৰুতি* বোলা হয়, কাৰণ এইবোৰ:\
+(A) Heard and passed on orally / শুনি মুখে মুখে প্ৰচলিত হৈছিল\
+(B) Written on palm leaves / তালপাতত লিখা হৈছিল\
+(C) Composed by kings / ৰজাসকলে ৰচনা কৰিছিল\
+(D) Carved on rocks / শিলত খোদিত কৰা হৈছিল
 
-**9.** The Sahara, the largest hot desert in the world, is in:\
-পৃথিৱীৰ আটাইতকৈ ডাঙৰ উষ্ণ মৰুভূমি ছাহাৰা ক'ত আছে?\
-(A) Asia / এছিয়া\
-(B) Africa / আফ্ৰিকা\
-(C) Australia / অষ্ট্ৰেলিয়া\
-(D) South America / দক্ষিণ আমেৰিকা
+**9.** The 23rd tirthankara, who lived before Mahavira, was:\
+মহাবীৰৰ আগৰ ২৩তম তীৰ্থংকৰ আছিল:\
+(A) Parshvanatha / পাৰ্শ্বনাথ\
+(B) Rishabhanatha / ঋষভনাথ\
+(C) Ajitanatha / অজিতনাথ\
+(D) Sthulabhadra / স্থূলভদ্ৰ
 
-**10.** The Arctic Circle lies at about:\
-সুমেৰু বৃত্ত প্ৰায় কোন অক্ষাংশত আছে?\
-(A) 66½° N / ৬৬½° উত্তৰ\
-(B) 23½° N / ২৩½° উত্তৰ\
-(C) 90° N / ৯০° উত্তৰ\
-(D) 45° N / ৪৫° উত্তৰ
+**10.** Mahavira was a prince of which group?\
+মহাবীৰ কোন গোষ্ঠীৰ ৰাজকুমাৰ আছিল?\
+(A) Shakya / শাক্য\
+(B) Malla / মল্ল\
+(C) Kuru / কুৰু\
+(D) Lichchhavi / লিচ্ছৱি
 
-**11.** The Earth's axis is tilted from the vertical by about:\
-পৃথিৱীৰ অক্ষ উলম্বৰ পৰা প্ৰায় কিমান হেলি আছে?\
-(A) 66½° / ৬৬½°\
-(B) 45° / ৪৫°\
-(C) 90° / ৯০°\
-(D) 23½° / ২৩½°
+**11.** Ashoka sent his son and daughter to spread Buddhism in Sri Lanka. They were:\
+বৌদ্ধ ধৰ্ম প্ৰচাৰৰ বাবে অশোকে তেওঁৰ পুত্ৰ আৰু কন্যাক শ্ৰীলংকালৈ পঠিয়াইছিল। তেওঁলোক আছিল:\
+(A) Kunala and Charumati / কুণাল আৰু চাৰুমতী\
+(B) Rahula and Yashodhara / ৰাহুল আৰু যশোধৰা\
+(C) Mahendra and Sanghamitra / মহেন্দ্ৰ আৰু সংঘমিত্ৰা\
+(D) Dasharatha and Kaurvaki / দশৰথ আৰু কাৰুৱাকী
 
-**12.** If it is 12 noon at Greenwich (0°), the local time at a place 90° E is:\
-গ্ৰীনিচত (০°) দুপৰীয়া ১২ বজাত ৯০° পূবৰ এটা ঠাইৰ স্থানীয় সময় হ'ব:\
-(A) 6:00 p.m. / সন্ধিয়া ৬:০০ বজা\
-(B) 6:00 a.m. / পুৱা ৬:০০ বজা\
-(C) 3:00 p.m. / আবেলি ৩:০০ বজা\
-(D) 9:00 p.m. / ৰাতি ৯:০০ বজা
+**12.** The play Mrichchhakatika ("The Little Clay Cart") was written by:\
+*মৃচ্ছকটিক* ("মাটিৰ সৰু গাড়ী") নাটকখন কোনে লিখিছিল?\
+(A) Bhasa / ভাস\
+(B) Vishakhadatta / বিশাখদত্ত\
+(C) Harsha / হৰ্ষ\
+(D) Shudraka / শূদ্ৰক
 
-**13.** The boundary between the Earth's crust and mantle is called the:\
-পৃথিৱীৰ ভূত্বক আৰু গুৰুমণ্ডলৰ মাজৰ সীমাক কি বোলে?\
-(A) Gutenberg discontinuity / গুটেনবাৰ্গ বিচ্ছিন্নতা\
-(B) Mohorovičić (Moho) discontinuity / ম'হ'ৰ'ভিচিক (ম'হো) বিচ্ছিন্নতা\
-(C) Conrad discontinuity / কনৰাড বিচ্ছিন্নতা\
-(D) Lehmann discontinuity / লেহমান বিচ্ছিন্নতা
+**13.** The Sarnath school of sculpture, known for serene Buddha images, flourished under the:\
+শান্ত বুদ্ধমূৰ্তিৰ বাবে জনাজাত চাৰনাথ ভাস্কৰ্য ঘৰাণা কাৰ শাসনকালত বিকশিত হৈছিল?\
+(A) Mauryas / মৌৰ্য\
+(B) Guptas / গুপ্ত\
+(C) Mughals / মোগল\
+(D) Cholas / চোল
 
-**14.** The most abundant element in the Earth's crust is:\
-পৃথিৱীৰ ভূত্বকত আটাইতকৈ বেছি পৰিমাণে থকা মৌল কোনটো?\
-(A) Oxygen / অক্সিজেন\
-(B) Silicon / ছিলিকন\
-(C) Aluminium / এলুমিনিয়াম\
-(D) Iron / লো
+**14.** The group of powerful Turkish nobles under Iltutmish was known as:\
+ইলতুৎমিছৰ সময়ৰ শক্তিশালী তুৰ্কী অভিজাতসকলৰ গোটটোক কি বোলা হৈছিল?\
+(A) Turkan-i-Chahalgani (the Forty) / তুৰ্কান-ই-চহলগানী (চল্লিশজন)\
+(B) Mansabdars / মনচবদাৰ\
+(C) Nayakas / নায়ক\
+(D) Amaras / অমৰ
 
-**15.** Radio waves sent from the Earth are reflected back by the:\
-পৃথিৱীৰ পৰা পঠোৱা ৰেডিঅ' তৰংগ কোনটো স্তৰে ঘূৰাই পঠিয়ায়?\
-(A) Troposphere / ট্ৰ'প'স্ফিয়াৰ\
-(B) Stratosphere / ষ্ট্ৰেট'স্ফিয়াৰ\
-(C) Mesosphere / মেছ'স্ফিয়াৰ\
-(D) Ionosphere / আয়নমণ্ডল
+**15.** During Iltutmish's reign, the Mongol leader who reached the Indus while chasing a Khwarazmian prince was:\
+ইলতুৎমিছৰ শাসনকালত খোৱাৰিজমৰ এজন ৰাজকুমাৰক খেদি সিন্ধু পোৱা মংগল নেতাজন কোন?\
+(A) Timur / তৈমুৰ\
+(B) Nadir Shah / নাদিৰ শ্বাহ\
+(C) Chengiz Khan / চেংগিজ খান\
+(D) Kublai Khan / কুবলাই খান
 
-**16.** Meteors entering from space mostly burn up in the:\
-মহাকাশৰ পৰা অহা উল্কা প্ৰধানকৈ কোন স্তৰত জ্বলি যায়?\
-(A) Troposphere / ট্ৰ'প'স্ফিয়াৰ\
-(B) Stratosphere / ষ্ট্ৰেট'স্ফিয়াৰ\
-(C) Mesosphere / মেছ'স্ফিয়াৰ\
-(D) Exosphere / এক্স'স্ফিয়াৰ
+**16.** The tenth Sikh Guru, who founded the Khalsa in 1699, was:\
+১৬৯৯ চনত খালছা প্ৰতিষ্ঠা কৰা দশম শিখ গুৰুজন আছিল:\
+(A) Guru Gobind Singh / গুৰু গোবিন্দ সিং\
+(B) Guru Tegh Bahadur / গুৰু তেগ বাহাদুৰ\
+(C) Guru Har Gobind / গুৰু হৰ গোবিন্দ\
+(D) Banda Bahadur / বান্দা বাহাদুৰ
 
-**17.** The trade winds blow from the subtropical high-pressure belts towards the:\
-আয়ন বায়ু উপক্ৰান্তীয় উচ্চচাপ বলয়ৰ পৰা কোনফাললৈ বয়?\
-(A) Polar high-pressure belt / মেৰুৰ উচ্চচাপ বলয়\
-(B) Subpolar low-pressure belt / উপমেৰু নিম্নচাপ বলয়\
-(C) Equatorial low-pressure belt / বিষুৱীয় নিম্নচাপ বলয়\
-(D) Tropic of Cancer only / কেৱল কৰ্কটক্ৰান্তি
+**17.** The Mughal general who invaded Assam in 1662 and occupied the Ahom capital Garhgaon was:\
+১৬৬২ চনত অসম আক্ৰমণ কৰি আহোম ৰাজধানী গড়গাঁও অধিকাৰ কৰা মোগল সেনাপতিজন আছিল:\
+(A) Ram Singh / ৰামসিংহ\
+(B) Man Singh / মানসিংহ\
+(C) Mir Jumla / মীৰজুমলা\
+(D) Shaista Khan / শ্বায়েস্তা খান
 
-**18.** The Gulf Stream is a:\
-উপসাগৰীয় সোঁত হৈছে এটা:\
-(A) Cold current of the North Atlantic / উত্তৰ আটলাণ্টিকৰ শীতল সোঁত\
-(B) Warm current of the North Atlantic / উত্তৰ আটলাণ্টিকৰ উষ্ণ সোঁত\
-(C) Warm current of the Indian Ocean / ভাৰত মহাসাগৰৰ উষ্ণ সোঁত\
-(D) Cold current off Peru / পেৰুৰ উপকূলৰ শীতল সোঁত
+**18.** The one-act plays created by Sankardeva are called:\
+শংকৰদেৱে সৃষ্টি কৰা একাংকিকা নাটকক কি বোলা হয়?\
+(A) Yakshagana / যক্ষগান\
+(B) Jatra / যাত্ৰা\
+(C) Tamasha / তামাশা\
+(D) Ankiya Naat / অংকীয়া নাট
 
-**19.** Spring tides (the highest high tides) occur when:\
-বসন্ত জোৱাৰ (আটাইতকৈ ওখ জোৱাৰ) কেতিয়া হয়?\
-(A) The Sun and Moon are at right angles to the Earth / সূৰ্য আৰু চন্দ্ৰ পৃথিৱীৰ সৈতে সমকোণত থাকে\
-(B) The Moon is farthest from the Earth / চন্দ্ৰ পৃথিৱীৰ পৰা আটাইতকৈ আঁতৰত থাকে\
-(C) The Sun, Moon and Earth are in a straight line (new and full moon) / সূৰ্য, চন্দ্ৰ আৰু পৃথিৱী এডাল পোন ৰেখাত থাকে (অমাৱস্যা আৰু পূৰ্ণিমা)\
-(D) The Earth is at aphelion / পৃথিৱী অপসূৰত থাকে
+**19.** Goa was captured by the Portuguese in 1510 under:\
+১৫১০ চনত কাৰ নেতৃত্বত পৰ্তুগীজে গোৱা অধিকাৰ কৰিছিল?\
+(A) Vasco da Gama / ভাস্কো-ডা-গামা\
+(B) Afonso de Albuquerque / আলফোঞ্চো ডি আলবুকাৰ্ক\
+(C) Francisco de Almeida / ফ্ৰান্সিছকো ডি আলমেইডা\
+(D) Pedro Cabral / পেড্ৰো কেব্ৰাল
 
-**20.** In limestone caves, an icicle-like deposit hanging from the roof is a:\
-চূণশিলৰ গুহাত চালৰ পৰা ওলমি থকা বৰফৰ শলাৰ দৰে জমাক কি বোলে?\
-(A) Stalagmite / ষ্টেলেগমাইট\
-(B) Moraine / ম'ৰেইন\
-(C) Stalactite / ষ্টেলেকটাইট\
-(D) Sinkhole / চিংকহ'ল
-
-**21.** Match the grasslands with their regions:\
-তৃণভূমিবোৰক তেওঁলোকৰ অঞ্চলৰ সৈতে মিলোৱা:
-
-| Grassland / তৃণভূমি | Region / অঞ্চল |
-| --- | --- |
-| P. Prairies / প্ৰেইৰি | 1\. Argentina / আৰ্জেণ্টিনা |
-| Q. Pampas / পাম্পাছ | 2\. South Africa / দক্ষিণ আফ্ৰিকা |
-| R. Veld / ভেল্ড | 3\. Australia / অষ্ট্ৰেলিয়া |
-| S. Downs / ডাউনছ | 4\. North America / উত্তৰ আমেৰিকা |
-
-(A) P-4, Q-1, R-2, S-3\
-(B) P-1, Q-4, R-2, S-3\
-(C) P-4, Q-1, R-3, S-2\
-(D) P-4, Q-2, R-1, S-3
-
-**22.** The height of Mount Everest announced jointly by Nepal and China in 2020 is:\
-২০২০ চনত নেপাল আৰু চীনে যুটীয়াভাৱে ঘোষণা কৰা মাউণ্ট এভাৰেষ্টৰ উচ্চতা হ'ল:\
-(A) 8,611 m / ৮,৬১১ মিটাৰ\
-(B) 8,586 m / ৮,৫৮৬ মিটাৰ\
-(C) 8,844.43 m / ৮,৮৪৪.৪৩ মিটাৰ\
-(D) 8,848.86 m / ৮,৮৪৮.৮৬ মিটাৰ
-
-**23.** Consider the following statements:\
-তলৰ বিবৃতিকেইটা বিবেচনা কৰা:\
-1. Seasons occur because the Earth's axis is tilted as it revolves around the Sun.\
-১. পৃথিৱীয়ে সূৰ্যৰ চাৰিওফালে ঘূৰোঁতে অক্ষ হেলি থকাৰ বাবে ঋতু হয়।\
-2. The Earth is closest to the Sun in July.\
-২. পৃথিৱী জুলাই মাহত সূৰ্যৰ আটাইতকৈ ওচৰত থাকে।\
+**20.** Consider the following statements about the Revolt of 1857:\
+১৮৫৭ৰ বিদ্ৰোহৰ বিষয়ে তলৰ বিবৃতিকেইটা বিবেচনা কৰা:\
+1. Many rulers and zamindars, as well as sepoys, joined the revolt.\
+১. চিপাহীৰ লগতে বহু শাসক আৰু জমিদাৰো বিদ্ৰোহত যোগ দিছিল।\
+2. The revolt spread to every part of India, including the south.\
+২. দক্ষিণকে ধৰি ভাৰতৰ প্ৰতিটো অংশলৈ বিদ্ৰোহ বিয়পি পৰিছিল।\
 Which of the statements given above is/are correct?\
 ওপৰৰ কোনটো/কোনকেইটা বিবৃতি শুদ্ধ?\
 (A) 1 only / কেৱল ১\
@@ -181,29 +152,40 @@ Which of the statements given above is/are correct?\
 (C) Both 1 and 2 / ১ আৰু ২ দুয়োটা\
 (D) Neither 1 nor 2 / ১ বা ২ কোনোটোৱেই নহয়
 
-**24.** Assertion (A): The leeward side of a mountain range usually gets little rain.\
-উক্তি (A): পৰ্বতমালাৰ বায়ুপ্ৰতিকূল (লীৱাৰ্ড) ফালে সাধাৰণতে কম বৰষুণ হয়।\
-Reason (R): Air descending on the leeward side becomes warmer and drier.\
-কাৰণ (R): লীৱাৰ্ড ফালে নামি অহা বায়ু গৰম আৰু শুকান হয়।\
-(A) Both A and R are true, and R is the correct explanation of A / A আৰু R দুয়োটা শুদ্ধ, আৰু R হৈছে A-ৰ শুদ্ধ ব্যাখ্যা\
-(B) Both A and R are true, but R is not the correct explanation of A / A আৰু R দুয়োটা শুদ্ধ, কিন্তু R, A-ৰ শুদ্ধ ব্যাখ্যা নহয়\
-(C) A is true, but R is false / A শুদ্ধ, কিন্তু R অশুদ্ধ\
-(D) A is false, but R is true / A অশুদ্ধ, কিন্তু R শুদ্ধ
+**21.** The Indian Councils Act of 1861, passed after the revolt, allowed:\
+বিদ্ৰোহৰ পিছত গৃহীত ভাৰতীয় পৰিষদ আইন, ১৮৬১য়ে কি অনুমতি দিছিল?\
+(A) Direct elections by all adults / সকলো প্ৰাপ্তবয়স্কৰ প্ৰত্যক্ষ নিৰ্বাচন\
+(B) Some Indians to be nominated to legislative councils / কিছুসংখ্যক ভাৰতীয়ক বিধান পৰিষদলৈ মনোনীত কৰা\
+(C) Full self-government / সম্পূৰ্ণ স্বায়ত্তশাসন\
+(D) Separate electorates for Muslims / মুছলমানৰ বাবে পৃথক নিৰ্বাচকমণ্ডলী
 
-**25.** Match the local winds with their regions:\
-স্থানীয় বায়ুবোৰক তেওঁলোকৰ অঞ্চলৰ সৈতে মিলোৱা:
+**22.** The Morley–Minto Reforms of 1909 introduced:\
+১৯০৯ চনৰ মৰ্লে–মিণ্টো সংস্কাৰে কি প্ৰৱৰ্তন কৰিছিল?\
+(A) Dyarchy in the provinces / প্ৰদেশত দ্বৈত শাসন\
+(B) Separate electorates for Muslims / মুছলমানৰ বাবে পৃথক নিৰ্বাচকমণ্ডলী\
+(C) Provincial autonomy / প্ৰাদেশিক স্বায়ত্তশাসন\
+(D) Universal adult franchise / সাৰ্বজনীন প্ৰাপ্তবয়স্ক ভোটাধিকাৰ
 
-| Wind / বায়ু | Region / অঞ্চল |
-| --- | --- |
-| P. Chinook / চিনুক | 1\. West Africa / পশ্চিম আফ্ৰিকা |
-| Q. Foehn / ফন | 2\. Rocky Mountains / ৰকি পৰ্বত |
-| R. Harmattan / হাৰ্মাটান | 3\. Sahara to Italy / ছাহাৰাৰ পৰা ইটালী |
-| S. Sirocco / চিৰক্কো | 4\. Alps / আল্পছ |
+**23.** Captain Thomas Welsh came to Assam in 1792 at the request of:\
+১৭৯২ চনত কেপ্তেইন টমাছ ৱেলচ কাৰ অনুৰোধত অসমলৈ আহিছিল?\
+(A) Chandrakanta Singha / চন্দ্ৰকান্ত সিংহ\
+(B) Gaurinath Singha / গৌৰীনাথ সিংহ\
+(C) Purandar Singha / পুৰন্দৰ সিংহ\
+(D) Lakshmi Singha / লক্ষ্মী সিংহ
 
-(A) P-2, Q-4, R-1, S-3\
-(B) P-4, Q-2, R-1, S-3\
-(C) P-2, Q-4, R-3, S-1\
-(D) P-2, Q-1, R-4, S-3
+**24.** One leader of the Moamoria rebellion who briefly captured the Ahom capital in 1769 was:\
+১৭৬৯ চনত অলপ সময়ৰ বাবে আহোম ৰাজধানী দখল কৰা মোৱামৰীয়া বিদ্ৰোহৰ এজন নেতা কোন আছিল?\
+(A) Gomdhar Konwar / গোমধৰ কোঁৱৰ\
+(B) Piyali Barua / পিয়লি বৰুৱা\
+(C) Badan Chandra / বদনচন্দ্ৰ\
+(D) Raghav Moran / ৰাঘৱ মৰাণ
+
+**25.** The first session of the Asom Chatra Sanmilan (1916) was presided over by:\
+অসম ছাত্ৰ সন্মিলনৰ প্ৰথম অধিৱেশনত (১৯১৬) কোনে সভাপতিত্ব কৰিছিল?\
+(A) Padmanath Gohainbaruah / পদ্মনাথ গোহাঞিবৰুৱা\
+(B) Gopinath Bordoloi / গোপীনাথ বৰদলৈ\
+(C) Jyoti Prasad Agarwala / জ্যোতিপ্ৰসাদ আগৰৱালা\
+(D) Lakshminath Bezbaroa / লক্ষ্মীনাথ বেজবৰুৱা
 
 ---
 
@@ -211,19 +193,19 @@ Reason (R): Air descending on the leeward side becomes warmer and drier.\
 
 | Q | Answer / উত্তৰ | Question ID | Q | Answer / উত্তৰ | Question ID |
 | --- | --- | --- | --- | --- | --- |
-| 1 | C | B8-C16-0011 | 14 | A | B8-C16-0012 |
-| 2 | A | B8-C16-0014 | 15 | D | B8-C16-0025 |
-| 3 | B | B8-C16-0015 | 16 | C | B8-C16-0026 |
-| 4 | C | B8-C16-0020 | 17 | C | B8-C16-0030 |
-| 5 | D | B8-C16-0023 | 18 | B | B8-C16-0037 |
-| 6 | B | B8-C16-0024 | 19 | C | B8-C16-0038 |
-| 7 | D | B8-C16-0036 | 20 | C | B8-C16-0042 |
-| 8 | C | B8-C16-0048 | 21 | A | B8-C16-0043 |
-| 9 | B | B8-C16-0049 | 22 | D | B8-C16-0044 |
-| 10 | A | B8-C16-0050 | 23 | A | B8-C16-0045 |
-| 11 | D | B8-C16-0003 | 24 | A | B8-C16-0046 |
-| 12 | A | B8-C16-0008 | 25 | A | B8-C16-0029 |
-| 13 | B | B8-C16-0010 |  |  |  |
+| 1 | D | B8-C02-0022 | 14 | A | B8-C06-0008 |
+| 2 | D | B8-C07-0026 | 15 | C | B8-C06-0059 |
+| 3 | B | B8-C12-0017 | 16 | A | B8-C07-0033 |
+| 4 | D | B8-C13-0024 | 17 | C | B8-C07-0039 |
+| 5 | A | B8-C14-0016 | 18 | D | B8-C08-0024 |
+| 6 | A | B8-C15-0054 | 19 | B | B8-C09-0002 |
+| 7 | B | B8-C01-0041 | 20 | A | B8-C10-0027 |
+| 8 | A | B8-C02-0012 | 21 | B | B8-C10-0044 |
+| 9 | A | B8-C03-0033 | 22 | B | B8-C11-0011 |
+| 10 | D | B8-C03-0034 | 23 | B | B8-C14-0023 |
+| 11 | C | B8-C04-0020 | 24 | D | B8-C14-0054 |
+| 12 | D | B8-C05-0020 | 25 | D | B8-C15-0026 |
+| 13 | B | B8-C05-0053 |  |  |  |
 
 Every question in this paper is from the chapter question banks; its explanation is under the same ID there.\
 এই প্ৰশ্নকাকতৰ প্ৰতিটো প্ৰশ্ন অধ্যায়ৰ প্ৰশ্নৰ ভঁৰালৰ পৰা লোৱা হৈছে; ইয়াৰ ব্যাখ্যা তাত একে ID ৰ তলত পোৱা যাব।

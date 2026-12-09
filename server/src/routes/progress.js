@@ -150,7 +150,7 @@ router.get('/profile', async (req, res) => {
   const avg = (xs) => (xs.length ? Math.round(xs.reduce((s, x) => s + x, 0) / xs.length) : null);
 
   res.json({
-    user: { name: u.name, email: u.email, role: u.role, memberSince: u.createdAt, device: u.activeSession?.deviceName || '' },
+    user: { name: u.name, email: u.email, code: u.code || '', role: u.role, memberSince: u.createdAt, device: u.activeSession?.deviceName || '' },
     stats: {
       attempts: submitted.length,
       papersDone: bestPerPaper.size,

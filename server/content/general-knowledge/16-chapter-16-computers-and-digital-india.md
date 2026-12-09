@@ -20,8 +20,8 @@
 
 ## 16.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 14 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১৪টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 29 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২৯টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Hardware and memory / হাৰ্ডৱেৰ আৰু মেমৰি
 
@@ -183,11 +183,180 @@ Explanation: Certificates, licences and mark sheets issued in DigiLocker are leg
 ব্যাখ্যা: ডিজিলকাৰত দিয়া প্ৰমাণপত্ৰ, অনুজ্ঞাপত্ৰ আৰু নম্বৰপত্ৰ আইনীভাৱে বৈধ।\
 *B9-C16-0014 · Digital India · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
 
+<!-- supplement-2026-12 -->
+### D. More practice / অধিক অনুশীলন
+
+**15.** Which memory keeps its contents when the power is switched off and is used to store start-up instructions?\
+কোনবিধ মেমৰিয়ে বিদ্যুৎ বন্ধ হ'লেও তথ্য ধৰি ৰাখে আৰু আৰম্ভণিৰ নিৰ্দেশনা ৰাখিবলৈ ব্যৱহাৰ হয়?\
+(A) Cache / কেশ্ব\
+(B) Register / ৰেজিষ্টাৰ\
+(C) Virtual memory / ভাৰ্চুৱেল মেমৰি\
+(D) ROM / ৰম (ROM)\
+**Answer / উত্তৰ: (D) ROM / ৰম (ROM)**\
+Explanation: ROM is read-only and non-volatile. [X1]\
+ব্যাখ্যা: ৰম কেৱল পঢ়িব পৰা আৰু স্থায়ী মেমৰি।\
+*B9-C16-0015 · Memory · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**16.** One kilobyte (KB) is equal to:\
+এক কিলোবাইট (KB) কিমানৰ সমান?\
+(A) 1,000 bits / ১,০০০ বিট\
+(B) 1,024 bytes / ১,০২৪ বাইট\
+(C) 100 bytes / ১০০ বাইট\
+(D) 1,024 bits / ১,০২৪ বিট\
+**Answer / উত্তৰ: (B) 1,024 bytes / ১,০২৪ বাইট**\
+Explanation: Memory sizes go up in powers of 2; 1 MB = 1,024 KB. [X1]\
+ব্যাখ্যা: মেমৰিৰ আকাৰ ২ৰ ঘাতত বাঢ়ে; ১ মেগাবাইট = ১,০২৪ কিলোবাইট।\
+*B9-C16-0016 · Memory · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**17.** The part of the CPU that performs calculations and comparisons is the:\
+চি.পি.ইউ.ৰ কোনটো অংশই গণনা আৰু তুলনা কৰে?\
+(A) Control Unit / কণ্ট্ৰ'ল ইউনিট\
+(B) Hard disk / হাৰ্ড ডিস্ক\
+(C) Monitor / মনিটৰ\
+(D) ALU (Arithmetic Logic Unit) / এ.এল.ইউ. (এৰিথমেটিক লজিক ইউনিট)\
+**Answer / উত্তৰ: (D) ALU (Arithmetic Logic Unit) / এ.এল.ইউ. (এৰিথমেটিক লজিক ইউনিট)**\
+Explanation: The control unit directs operations; the ALU does the arithmetic and logic. [X1]\
+ব্যাখ্যা: কণ্ট্ৰ'ল ইউনিটে কাৰ্য পৰিচালনা কৰে; এ.এল.ইউ.য়ে গণিত আৰু যুক্তিৰ কাম কৰে।\
+*B9-C16-0017 · Hardware · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**18.** A mouse is an example of:\
+মাউছ কিহৰ উদাহৰণ?\
+(A) An output device / এটা আউটপুট ডিভাইচ\
+(B) A storage device / এটা সঞ্চয় ডিভাইচ\
+(C) An input (pointing) device / এটা ইনপুট (পইণ্টিং) ডিভাইচ\
+(D) An operating system / এটা অপাৰেটিং চিষ্টেম\
+**Answer / উত্তৰ: (C) An input (pointing) device / এটা ইনপুট (পইণ্টিং) ডিভাইচ**\
+Explanation: It was invented by Douglas Engelbart in the 1960s. [X1]\
+ব্যাখ্যা: ১৯৬০ৰ দশকত ডগলাছ এংগেলবাৰ্টে ইয়াক উদ্ভাৱন কৰে।\
+*B9-C16-0018 · Hardware · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**19.** In a web address, URL stands for:\
+ৱেব ঠিকনাত ইউ.আৰ.এল.ৰ সম্পূৰ্ণ ৰূপ কি?\
+(A) Universal Remote Link / ইউনিভাৰ্চেল ৰিম'ট লিংক\
+(B) Unique Resource Line / ইউনিক ৰিছ'ৰ্চ লাইন\
+(C) Uniform Resource Locator / ইউনিফৰ্ম ৰিছ'ৰ্চ ল'কেটৰ\
+(D) User Request Locator / ইউজাৰ ৰিকুৱেষ্ট ল'কেটৰ\
+**Answer / উত্তৰ: (C) Uniform Resource Locator / ইউনিফৰ্ম ৰিছ'ৰ্চ ল'কেটৰ**\
+Explanation: An example is https://www.india.gov.in. [X1]\
+ব্যাখ্যা: উদাহৰণ: https://www.india.gov.in।\
+*B9-C16-0019 · Internet · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**20.** Web pages are mainly written in:\
+ৱেব পৃষ্ঠা মূলতঃ কিহত লিখা হয়?\
+(A) COBOL / কোবল\
+(B) HTML / এইচ.টি.এম.এল.\
+(C) SQL / এছ.কিউ.এল.\
+(D) FORTRAN / ফৰট্ৰান\
+**Answer / উত্তৰ: (B) HTML / এইচ.টি.এম.এল.**\
+Explanation: HTML stands for HyperText Markup Language. [X1]\
+ব্যাখ্যা: এইচ.টি.এম.এল.ৰ সম্পূৰ্ণ ৰূপ হাইপাৰটেক্সট মাৰ্কআপ লেংগুৱেজ।\
+*B9-C16-0020 · Internet · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**21.** The keyboard shortcut Ctrl+C is used to:\
+কীব'ৰ্ডৰ চৰ্টকাট Ctrl+C কিহৰ বাবে ব্যৱহাৰ হয়?\
+(A) Copy the selected item / বাছনি কৰা বস্তু কপি কৰা\
+(B) Close the program / প্ৰ'গ্ৰাম বন্ধ কৰা\
+(C) Cut the selected item / বাছনি কৰা বস্তু কাটি লোৱা\
+(D) Create a new file / নতুন ফাইল সৃষ্টি কৰা\
+**Answer / উত্তৰ: (A) Copy the selected item / বাছনি কৰা বস্তু কপি কৰা**\
+Explanation: Ctrl+X cuts and Ctrl+V pastes. [X1]\
+ব্যাখ্যা: Ctrl+X য়ে কাটে আৰু Ctrl+V য়ে পেষ্ট কৰে।\
+*B9-C16-0021 · Shortcuts · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**22.** The keyboard shortcut Ctrl+S is used to:\
+কীব'ৰ্ডৰ চৰ্টকাট Ctrl+S কিহৰ বাবে ব্যৱহাৰ হয়?\
+(A) Save the current file / বৰ্তমানৰ ফাইল ছেভ কৰা\
+(B) Search the web / ৱেবত সন্ধান কৰা\
+(C) Select all / সকলো বাছনি কৰা\
+(D) Shut down the computer / কম্পিউটাৰ বন্ধ কৰা\
+**Answer / উত্তৰ: (A) Save the current file / বৰ্তমানৰ ফাইল ছেভ কৰা**\
+Explanation: Ctrl+A selects all and Ctrl+F finds text. [X1]\
+ব্যাখ্যা: Ctrl+A য়ে সকলো বাছনি কৰে আৰু Ctrl+F য়ে লিখনি বিচাৰে।\
+*B9-C16-0022 · Shortcuts · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**23.** ENIAC (1945), one of the first general-purpose electronic computers, was built in:\
+প্ৰথম সাধাৰণ উদ্দেশ্যৰ ইলেক্ট্ৰনিক কম্পিউটাৰসমূহৰ এটা এনিয়াক (১৯৪৫) ক'ত নিৰ্মাণ কৰা হৈছিল?\
+(A) The UK / যুক্তৰাজ্য\
+(B) Germany / জাৰ্মানী\
+(C) Japan / জাপান\
+(D) The USA / আমেৰিকা\
+**Answer / উত্তৰ: (D) The USA / আমেৰিকা**\
+Explanation: It was built at the University of Pennsylvania and used vacuum tubes. [X1]\
+ব্যাখ্যা: পেনছিলভেনিয়া বিশ্ববিদ্যালয়ত ইয়াক নিৰ্মাণ কৰা হৈছিল আৰু ইয়াত ভেকুৱাম টিউব ব্যৱহাৰ হৈছিল।\
+*B9-C16-0023 · History · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**24.** The first network e-mail was sent in 1971 by:\
+১৯৭১ চনত প্ৰথম নেটৱৰ্ক ই-মেইল কোনে পঠিয়াইছিল?\
+(A) Ray Tomlinson / ৰে টমলিনছন\
+(B) Bill Gates / বিল গেটছ\
+(C) Steve Jobs / ষ্টিভ জবছ\
+(D) Vint Cerf / ভিণ্ট চাৰ্ফ\
+**Answer / উত্তৰ: (A) Ray Tomlinson / ৰে টমলিনছন**\
+Explanation: He chose the @ sign to separate the user name from the computer name. [X1]\
+ব্যাখ্যা: ব্যৱহাৰকাৰীৰ নাম আৰু কম্পিউটাৰৰ নাম পৃথক কৰিবলৈ তেওঁ @ চিহ্ন বাছি লৈছিল।\
+*B9-C16-0024 · History · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** A network that connects computers within one building or campus is called a:\
+এটা অট্টালিকা বা চৌহদৰ ভিতৰৰ কম্পিউটাৰবোৰ সংযোগ কৰা নেটৱৰ্কক কি বোলা হয়?\
+(A) WAN / ৱেন (WAN)\
+(B) LAN / লেন (LAN)\
+(C) MAN / মেন (MAN)\
+(D) Internet / ইণ্টাৰনেট\
+**Answer / উত্তৰ: (B) LAN / লেন (LAN)**\
+Explanation: LAN means Local Area Network; WAN covers wide areas. [X1]\
+ব্যাখ্যা: লেন মানে লোকেল এৰিয়া নেটৱৰ্ক; ৱেনে বহল অঞ্চল সামৰে।\
+*B9-C16-0025 · Networking · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**26.** An IP address is used to:\
+আই.পি. ঠিকনা কিহৰ বাবে ব্যৱহাৰ হয়?\
+(A) Measure internet speed / ইণ্টাৰনেটৰ গতি জুখিবলৈ\
+(B) Encrypt e-mails / ই-মেইল এনক্ৰিপ্ট কৰিবলৈ\
+(C) Store passwords / পাছৱৰ্ড সঞ্চয় কৰিবলৈ\
+(D) Identify a device on a network / নেটৱৰ্কত এটা ডিভাইচ চিনাক্ত কৰিবলৈ\
+**Answer / উত্তৰ: (D) Identify a device on a network / নেটৱৰ্কত এটা ডিভাইচ চিনাক্ত কৰিবলৈ**\
+Explanation: IP stands for Internet Protocol. [X1]\
+ব্যাখ্যা: আই.পি.ৰ সম্পূৰ্ণ ৰূপ ইণ্টাৰনেট প্ৰ'ট'কল।\
+*B9-C16-0026 · Networking · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**27.** A computer virus is:\
+কম্পিউটাৰ ভাইৰাছ কি?\
+(A) A hardware fault / এটা হাৰ্ডৱেৰৰ ত্ৰুটি\
+(B) A harmful program that copies itself and spreads / নিজকে প্ৰতিলিপি কৰি বিয়পা এটা ক্ষতিকাৰক প্ৰ'গ্ৰাম\
+(C) A biological germ / এবিধ জৈৱিক বীজাণু\
+(D) A type of printer / এবিধ প্ৰিণ্টাৰ\
+**Answer / উত্তৰ: (B) A harmful program that copies itself and spreads / নিজকে প্ৰতিলিপি কৰি বিয়পা এটা ক্ষতিকাৰক প্ৰ'গ্ৰাম**\
+Explanation: Antivirus software detects and removes such programs. [X1]\
+ব্যাখ্যা: এণ্টিভাইৰাছ ছফ্টৱেৰে এনে প্ৰ'গ্ৰাম ধৰা পেলায় আৰু আঁতৰায়।\
+*B9-C16-0027 · Security · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**28.** UMANG is a Government of India mobile app that:\
+উমাং (UMANG) ভাৰত চৰকাৰৰ এটা ম'বাইল এপ, যিয়ে:\
+(A) Gives access to many government services in one place / এঠাইতে বহু চৰকাৰী সেৱা উপলব্ধ কৰে\
+(B) Only plays music / কেৱল গান বজায়\
+(C) Sells railway goods / ৰেলৱেৰ সামগ্ৰী বিক্ৰী কৰে\
+(D) Is used for satellite tracking / উপগ্ৰহ অনুসৰণত ব্যৱহাৰ হয়\
+**Answer / উত্তৰ: (A) Gives access to many government services in one place / এঠাইতে বহু চৰকাৰী সেৱা উপলব্ধ কৰে**\
+Explanation: UMANG means Unified Mobile Application for New-age Governance, launched in 2017. [X1]\
+ব্যাখ্যা: উমাং মানে ইউনিফাইড ম'বাইল এপ্লিকেচন ফৰ নিউ-এজ গৱৰ্নেন্স, ২০১৭ চনত আৰম্ভ।\
+*B9-C16-0028 · Digital India · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** Common Service Centres (CSCs) under Digital India mainly:\
+ডিজিটেল ইণ্ডিয়াৰ অধীনৰ কমন চাৰ্ভিচ চেণ্টাৰ (চি.এছ.চি.)য়ে মূলতঃ:\
+(A) Manufacture computers / কম্পিউটাৰ নিৰ্মাণ কৰে\
+(B) Run telecom networks / টেলিকম নেটৱৰ্ক চলায়\
+(C) Deliver e-services to citizens in villages and towns / গাঁও আৰু চহৰত নাগৰিকক ই-সেৱা প্ৰদান কৰে\
+(D) Train soldiers / সৈনিক প্ৰশিক্ষণ দিয়ে\
+**Answer / উত্তৰ: (C) Deliver e-services to citizens in villages and towns / গাঁও আৰু চহৰত নাগৰিকক ই-সেৱা প্ৰদান কৰে**\
+Explanation: Local village-level entrepreneurs run them, offering services such as certificates and bill payments. [X1]\
+ব্যাখ্যা: স্থানীয় গাঁও পৰ্যায়ৰ উদ্যোগীয়ে এইবোৰ চলায় আৰু প্ৰমাণপত্ৰ, বিল পৰিশোধৰ দৰে সেৱা আগবঢ়ায়।\
+*B9-C16-0029 · Digital India · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
 ## 16.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
 | --- | --- | --- |
 | G1 | NCERT/CBSE Computer Science basics; Ministry of Electronics and Information Technology (Digital India, DigiLocker); CERT-In awareness material | Standard reference facts; page check before print |
 
-All 14 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | NCERT/NIELIT computer fundamentals; MeitY Digital India pages (UMANG, CSC) | Checked December 2026 |
+All 29 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

@@ -24,8 +24,8 @@ Every English word belongs to one of **eight parts of speech**, depending on its
 
 ## 1.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and the rule it tests follow each question. All 40 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সংশ্লিষ্ট নিয়ম দিয়া হৈছে। আটাইকেইটা (৪০টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন। প্ৰশ্ন আৰু বিকল্প পৰীক্ষাৰ দৰে ইংৰাজীত ৰখা হৈছে।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and the rule it tests follow each question. All 55 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সংশ্লিষ্ট নিয়ম দিয়া হৈছে। আটাইকেইটা (৫৫টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন। প্ৰশ্ন আৰু বিকল্প পৰীক্ষাৰ দৰে ইংৰাজীত ৰখা হৈছে।
 
 **1.** Identify the part of speech of the word in bold: **She sings **beautifully**.**\
 ডাঠ আখৰৰ শব্দটো কোন শব্দ-শ্ৰেণীৰ, চিনাক্ত কৰা:\
@@ -457,6 +457,174 @@ Explanation: Rule: With 'the … ever', the superlative is needed: good – bett
 ব্যাখ্যা: নিয়ম: 'the … ever'-ৰ সৈতে সৰ্বোচ্চ মাত্ৰা লাগে: good – better – best।\
 *B11-C01-0040 · Adjectives (basic) · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**41.** Identify the part of speech of the word in bold: **He scored a **run** in the last over.**\
+ডাঠ আখৰৰ শব্দটো কোন শব্দ-শ্ৰেণীৰ, চিনাক্ত কৰা:\
+(A) Verb / ক্ৰিয়া\
+(B) Adverb / ক্ৰিয়া-বিশেষণ\
+(C) Noun / বিশেষ্য\
+(D) Adjective / বিশেষণ\
+**Answer / উত্তৰ: (C) Noun / বিশেষ্য**\
+Explanation: Rule: A word's part of speech depends on its use. Here 'run' is something scored, so it names a thing.\
+ব্যাখ্যা: নিয়ম: শব্দৰ শ্ৰেণী তাৰ ব্যৱহাৰৰ ওপৰত নিৰ্ভৰ কৰে। ইয়াত 'run' এটা অৰ্জন কৰা বস্তু, গতিকে ই বিশেষ্য।\
+*B11-C01-0041 · Parts of speech · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**42.** Identify the part of speech of the word in bold: **She **can** dance well.**\
+ডাঠ আখৰৰ শব্দটো কোন শব্দ-শ্ৰেণীৰ, চিনাক্ত কৰা:\
+(A) Adverb / ক্ৰিয়া-বিশেষণ\
+(B) Noun / বিশেষ্য\
+(C) Preposition / সম্বন্ধসূচক অব্যয়\
+(D) Verb / ক্ৰিয়া\
+**Answer / উত্তৰ: (D) Verb / ক্ৰিয়া**\
+Explanation: Rule: 'Can' is a modal auxiliary verb that helps the main verb 'dance'.\
+ব্যাখ্যা: নিয়ম: 'Can' এটা মডেল সহায়ক ক্ৰিয়া; ই মূল ক্ৰিয়া 'dance'ক সহায় কৰে।\
+*B11-C01-0042 · Parts of speech · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**43.** Identify the part of speech of the word in bold: **I have **enough** money for the trip.**\
+ডাঠ আখৰৰ শব্দটো কোন শব্দ-শ্ৰেণীৰ, চিনাক্ত কৰা:\
+(A) Adverb / ক্ৰিয়া-বিশেষণ\
+(B) Pronoun / সৰ্বনাম\
+(C) Conjunction / সংযোজক অব্যয়\
+(D) Adjective / বিশেষণ\
+**Answer / উত্তৰ: (D) Adjective / বিশেষণ**\
+Explanation: Rule: 'Enough' comes before the noun 'money' and tells its quantity, so it is an adjective of quantity.\
+ব্যাখ্যা: নিয়ম: 'Enough' বিশেষ্য 'money'ৰ আগত বহি পৰিমাণ বুজাইছে, গতিকে ই পৰিমাণবাচক বিশেষণ।\
+*B11-C01-0043 · Parts of speech · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**44.** Identify the part of speech of the word in bold: **He came **after** the meeting had ended.**\
+ডাঠ আখৰৰ শব্দটো কোন শব্দ-শ্ৰেণীৰ, চিনাক্ত কৰা:\
+(A) Conjunction / সংযোজক অব্যয়\
+(B) Preposition / সম্বন্ধসূচক অব্যয়\
+(C) Adverb / ক্ৰিয়া-বিশেষণ\
+(D) Adjective / বিশেষণ\
+**Answer / উত্তৰ: (A) Conjunction / সংযোজক অব্যয়**\
+Explanation: Rule: Here 'after' joins two clauses ('He came' and 'the meeting had ended'), so it is a conjunction. Before a noun alone ('after lunch') it would be a preposition.\
+ব্যাখ্যা: নিয়ম: ইয়াত 'after'-এ দুটা খণ্ডবাক্য সংযোগ কৰিছে, গতিকে ই সংযোজক। কেৱল বিশেষ্যৰ আগত ('after lunch') ই সম্বন্ধসূচক অব্যয় হ'লহেঁতেন।\
+*B11-C01-0044 · Parts of speech · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**45.** Identify the part of speech of the word in bold: **The **brave** deserve the fair.**\
+ডাঠ আখৰৰ শব্দটো কোন শব্দ-শ্ৰেণীৰ, চিনাক্ত কৰা:\
+(A) Adjective / বিশেষণ\
+(B) Verb / ক্ৰিয়া\
+(C) Noun / বিশেষ্য\
+(D) Adverb / ক্ৰিয়া-বিশেষণ\
+**Answer / উত্তৰ: (C) Noun / বিশেষ্য**\
+Explanation: Rule: 'The + adjective' can stand for a whole class of people; 'the brave' means brave people and acts as a noun.\
+ব্যাখ্যা: নিয়ম: 'The + বিশেষণ'-এ এটা সমগ্ৰ শ্ৰেণীৰ মানুহক বুজাব পাৰে; 'the brave' মানে সাহসী লোকসকল, ই বিশেষ্যৰ কাম কৰে।\
+*B11-C01-0045 · Parts of speech · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**46.** Identify the part of speech of the word in bold: ****Which** book do you want?**\
+ডাঠ আখৰৰ শব্দটো কোন শব্দ-শ্ৰেণীৰ, চিনাক্ত কৰা:\
+(A) Pronoun / সৰ্বনাম\
+(B) Adjective / বিশেষণ\
+(C) Adverb / ক্ৰিয়া-বিশেষণ\
+(D) Conjunction / সংযোজক অব্যয়\
+**Answer / উত্তৰ: (B) Adjective / বিশেষণ**\
+Explanation: Rule: 'Which' stands before the noun 'book' and qualifies it, so it is an interrogative adjective.\
+ব্যাখ্যা: নিয়ম: 'Which' বিশেষ্য 'book'ৰ আগত বহি তাক বিশেষিত কৰিছে, গতিকে ই প্ৰশ্নবাচক বিশেষণ।\
+*B11-C01-0046 · Parts of speech · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**47.** Identify the part of speech of the word in bold: ****Who** is at the door?**\
+ডাঠ আখৰৰ শব্দটো কোন শব্দ-শ্ৰেণীৰ, চিনাক্ত কৰা:\
+(A) Adjective / বিশেষণ\
+(B) Noun / বিশেষ্য\
+(C) Pronoun / সৰ্বনাম\
+(D) Interjection / বিস্ময়সূচক অব্যয়\
+**Answer / উত্তৰ: (C) Pronoun / সৰ্বনাম**\
+Explanation: Rule: 'Who' stands for an unknown person and asks a question, so it is an interrogative pronoun.\
+ব্যাখ্যা: নিয়ম: 'Who'-এ অজ্ঞাত ব্যক্তিৰ সলনি বহি প্ৰশ্ন সোধে, গতিকে ই প্ৰশ্নবাচক সৰ্বনাম।\
+*B11-C01-0047 · Parts of speech · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**48.** Identify the part of speech of the word in bold: ****Swimming** is good exercise.**\
+ডাঠ আখৰৰ শব্দটো কোন শব্দ-শ্ৰেণীৰ, চিনাক্ত কৰা:\
+(A) Verb / ক্ৰিয়া\
+(B) Adjective / বিশেষণ\
+(C) Adverb / ক্ৰিয়া-বিশেষণ\
+(D) Noun / বিশেষ্য\
+**Answer / উত্তৰ: (D) Noun / বিশেষ্য**\
+Explanation: Rule: 'Swimming' is the subject of the sentence; a verb form ending in -ing used as a noun is a gerund.\
+ব্যাখ্যা: নিয়ম: 'Swimming' বাক্যটোৰ কৰ্তা; বিশেষ্য হিচাপে ব্যৱহৃত -ing ৰূপক জেৰাণ্ড বোলে।\
+*B11-C01-0048 · Parts of speech · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**49.** Identify the part of speech of the word in bold: **Assam **produces** a lot of tea.**\
+ডাঠ আখৰৰ শব্দটো কোন শব্দ-শ্ৰেণীৰ, চিনাক্ত কৰা:\
+(A) Noun / বিশেষ্য\
+(B) Verb / ক্ৰিয়া\
+(C) Adjective / বিশেষণ\
+(D) Preposition / সম্বন্ধসূচক অব্যয়\
+**Answer / উত্তৰ: (B) Verb / ক্ৰিয়া**\
+Explanation: Rule: 'Produces' shows the action done by the subject 'Assam'.\
+ব্যাখ্যা: নিয়ম: 'Produces'-এ কৰ্তা 'Assam'-এ কৰা কাম বুজাইছে।\
+*B11-C01-0049 · Parts of speech · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**50.** Identify the part of speech of the word in bold: **He is **too** weak to walk.**\
+ডাঠ আখৰৰ শব্দটো কোন শব্দ-শ্ৰেণীৰ, চিনাক্ত কৰা:\
+(A) Adjective / বিশেষণ\
+(B) Adverb / ক্ৰিয়া-বিশেষণ\
+(C) Preposition / সম্বন্ধসূচক অব্যয়\
+(D) Conjunction / সংযোজক অব্যয়\
+**Answer / উত্তৰ: (B) Adverb / ক্ৰিয়া-বিশেষণ**\
+Explanation: Rule: 'Too' modifies the adjective 'weak', and a word that modifies an adjective is an adverb.\
+ব্যাখ্যা: নিয়ম: 'Too'-এ বিশেষণ 'weak'ক বিশেষিত কৰিছে; বিশেষণক বিশেষিত কৰা শব্দ ক্ৰিয়া-বিশেষণ।\
+*B11-C01-0050 · Parts of speech · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**51.** Identify the part of speech of the word in bold: ****Neither** answer is correct.**\
+ডাঠ আখৰৰ শব্দটো কোন শব্দ-শ্ৰেণীৰ, চিনাক্ত কৰা:\
+(A) Adjective / বিশেষণ\
+(B) Conjunction / সংযোজক অব্যয়\
+(C) Pronoun / সৰ্বনাম\
+(D) Adverb / ক্ৰিয়া-বিশেষণ\
+**Answer / উত্তৰ: (A) Adjective / বিশেষণ**\
+Explanation: Rule: 'Neither' comes before the noun 'answer' and qualifies it, so it is a distributive adjective.\
+ব্যাখ্যা: নিয়ম: 'Neither' বিশেষ্য 'answer'ৰ আগত বহি তাক বিশেষিত কৰিছে, গতিকে ই বিভাজক বিশেষণ।\
+*B11-C01-0051 · Parts of speech · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**52.** A word that names a person, place, thing or idea is called a:\
+ব্যক্তি, স্থান, বস্তু বা ধাৰণাৰ নাম বুজোৱা শব্দক কি বোলে?\
+(A) Verb / ক্ৰিয়া\
+(B) Adverb / ক্ৰিয়া-বিশেষণ\
+(C) Noun / বিশেষ্য\
+(D) Conjunction / সংযোজক অব্যয়\
+**Answer / উত্তৰ: (C) Noun / বিশেষ্য**\
+Explanation: Rule: Nouns are naming words, such as Ravi, Tezpur, book and honesty.\
+ব্যাখ্যা: নিয়ম: বিশেষ্য নামবাচক শব্দ, যেনে Ravi, Tezpur, book, honesty।\
+*B11-C01-0052 · Parts of speech · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**53.** A word that shows an action or a state of being is called a:\
+কোনো কাম বা অৱস্থা বুজোৱা শব্দক কি বোলে?\
+(A) Noun / বিশেষ্য\
+(B) Adjective / বিশেষণ\
+(C) Preposition / সম্বন্ধসূচক অব্যয়\
+(D) Verb / ক্ৰিয়া\
+**Answer / উত্তৰ: (D) Verb / ক্ৰিয়া**\
+Explanation: Rule: Verbs such as 'run', 'write' and 'is' show what the subject does or is.\
+ব্যাখ্যা: নিয়ম: 'run', 'write', 'is' আদি ক্ৰিয়াই কৰ্তাই কি কৰে বা কি অৱস্থাত আছে বুজায়।\
+*B11-C01-0053 · Parts of speech · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**54.** Which of these is a subordinating conjunction?\
+তলৰ কোনটো অধীনস্থ সংযোজক?\
+(A) and\
+(B) because\
+(C) but\
+(D) or\
+**Answer / উত্তৰ: (B) because**\
+Explanation: Rule: A subordinating conjunction (because, if, although, when) begins a dependent clause. 'And', 'but' and 'or' join equal parts.\
+ব্যাখ্যা: নিয়ম: অধীনস্থ সংযোজকে (because, if, although, when) অধীন খণ্ডবাক্য আৰম্ভ কৰে। 'And', 'but', 'or'-এ সমান অংশ সংযোগ কৰে।\
+*B11-C01-0054 · Parts of speech · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**55.** Which of these is an adverb of manner?\
+তলৰ কোনটো ৰীতিবাচক ক্ৰিয়া-বিশেষণ?\
+(A) Carefully\
+(B) Yesterday\
+(C) Here\
+(D) Often\
+**Answer / উত্তৰ: (A) Carefully**\
+Explanation: Rule: An adverb of manner tells how something is done. 'Yesterday' tells when, 'here' tells where, and 'often' tells how often.\
+ব্যাখ্যা: নিয়ম: ৰীতিবাচক ক্ৰিয়া-বিশেষণে কাম কেনেকৈ কৰা হয় বুজায়। 'Yesterday'-এ কেতিয়া, 'here'-এ ক'ত আৰু 'often'-এ কিমান সঘনাই বুজায়।\
+*B11-C01-0055 · Parts of speech · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
 ## 1.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -465,4 +633,4 @@ Explanation: Rule: With 'the … ever', the superlative is needed: good – bett
 | E2 | NCERT/SEBA English grammar textbooks (Classes VI–X) | **Book check pending** |
 | E3 | Cambridge / Oxford learner's dictionaries (plurals, irregular verb forms, uncountable nouns) | **Check pending** |
 
-All 40 questions are **\[Practice\]**. They stay at status Fact-checked (not Verified) until the checks above are done.
+All 55 questions are **\[Practice\]**. They stay at status Fact-checked (not Verified) until the checks above are done.

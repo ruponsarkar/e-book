@@ -21,8 +21,8 @@
 
 ## 10.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 17 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (১৭টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 32 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (৩২টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** Find the compound interest on ₹10,000 for 2 years at 10% per annum, compounded annually.\
 বছৰি ১০% হাৰত, বছৰেকীয়াকৈ চক্ৰবৃদ্ধি হ'লে, ₹১০,০০০ৰ ২ বছৰৰ চক্ৰবৃদ্ধি সুত নিৰ্ণয় কৰা।\
@@ -210,6 +210,174 @@ Solution: P(R/100)² = 12,000 × (0.1)² = 120.\
 Solution: P(R/100)² = 40,000 × (0.05)² = 100.\
 সমাধান: P(R/১০০)² = ৪০,০০০ × (০.০৫)² = ১০০।\
 *B12-C10-0017 · CI minus SI · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**18.** Find the compound interest on ₹5,000 for 2 years at 12% per annum, compounded annually.\
+বছৰি ১২% হাৰত (বাৰ্ষিক চক্ৰবৃদ্ধি) ₹৫,০০০ৰ ২ বছৰৰ চক্ৰবৃদ্ধি সুত উলিওৱা।\
+(A) ₹1,200 / ₹১,২০০\
+(B) ₹1,320 / ₹১,৩২০\
+(C) ₹1,272 / ₹১,২৭২\
+(D) ₹1,250 / ₹১,২৫০\
+**Answer / উত্তৰ: (C) ₹1,272 / ₹১,২৭২**\
+Solution: Amount = 5000 × 1.12² = 6272; CI = ₹1,272.\
+সমাধান: সুতমূল = ৫০০০ × ১.১২² = ৬২৭২; চক্ৰবৃদ্ধি সুত = ₹১,২৭২।\
+*B12-C10-0018 · Compound interest · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**19.** Find the amount on ₹16,000 for 3 years at 5% per annum compound interest.\
+বছৰি ৫% চক্ৰবৃদ্ধি সুতত ₹১৬,০০০ৰ ৩ বছৰৰ সুতমূল উলিওৱা।\
+(A) ₹18,522 / ₹১৮,৫২২\
+(B) ₹18,400 / ₹১৮,৪০০\
+(C) ₹18,600 / ₹১৮,৬০০\
+(D) ₹18,000 / ₹১৮,০০০\
+**Answer / উত্তৰ: (A) ₹18,522 / ₹১৮,৫২২**\
+Solution: 16000 × 1.05³ = 16000 × 1.157625 = ₹18,522.\
+সমাধান: ১৬০০০ × ১.০৫³ = ১৬০০০ × ১.১৫৭৬২৫ = ₹১৮,৫২২।\
+*B12-C10-0019 · Amount · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**20.** What is the difference between compound interest and simple interest on ₹8,000 for 2 years at 6% per annum?\
+বছৰি ৬% হাৰত ₹৮,০০০ৰ ২ বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য কিমান?\
+(A) ₹28.80 / ₹২৮.৮০\
+(B) ₹28 / ₹২৮\
+(C) ₹30 / ₹৩০\
+(D) ₹48 / ₹৪৮\
+**Answer / উত্তৰ: (A) ₹28.80 / ₹২৮.৮০**\
+Solution: For 2 years, difference = P(R/100)² = 8000 × 0.0036 = ₹28.80.\
+সমাধান: ২ বছৰৰ বাবে পাৰ্থক্য = P(R/১০০)² = ৮০০০ × ০.০০৩৬ = ₹২৮.৮০।\
+*B12-C10-0020 · CI − SI · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**21.** The difference between compound and simple interest on a sum for 2 years at 10% is ₹65. What is the sum?\
+বছৰি ১০% হাৰত এটা ধনৰ ২ বছৰৰ চক্ৰবৃদ্ধি আৰু সৰল সুতৰ পাৰ্থক্য ₹৬৫। মূলধন কিমান?\
+(A) ₹650 / ₹৬৫০\
+(B) ₹5,500 / ₹৫,৫০০\
+(C) ₹7,500 / ₹৭,৫০০\
+(D) ₹6,500 / ₹৬,৫০০\
+**Answer / উত্তৰ: (D) ₹6,500 / ₹৬,৫০০**\
+Solution: P × (10/100)² = 65, so P = 65 × 100 = ₹6,500.\
+সমাধান: P × (১০/১০০)² = ৬৫, গতিকে P = ৬৫ × ১০০ = ₹৬,৫০০।\
+*B12-C10-0021 · CI − SI · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**22.** Find the compound interest on ₹10,000 for 1 year at 8% per annum, compounded half-yearly.\
+বছৰি ৮% হাৰত (ছমাহীয়া চক্ৰবৃদ্ধি) ₹১০,০০০ৰ ১ বছৰৰ চক্ৰবৃদ্ধি সুত উলিওৱা।\
+(A) ₹800 / ₹৮০০\
+(B) ₹832 / ₹৮৩২\
+(C) ₹816 / ₹৮১৬\
+(D) ₹808 / ₹৮০৮\
+**Answer / উত্তৰ: (C) ₹816 / ₹৮১৬**\
+Solution: 4% per half-year for 2 half-years: 10000 × 1.04² − 10000 = ₹816.\
+সমাধান: প্ৰতি ছমাহত ৪%, দুটা ছমাহ: ১০০০০ × ১.০৪² − ১০০০০ = ₹৮১৬।\
+*B12-C10-0022 · Half-yearly · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**23.** A sum triples itself in 5 years at compound interest. In how many years will it become 9 times?\
+চক্ৰবৃদ্ধি সুতত এটা ধন ৫ বছৰত তিনিগুণ হয়। কিমান বছৰত ই ৯ গুণ হ'ব?\
+(A) 15 years / ১৫ years\
+(B) 20 years / ২০ years\
+(C) 45 years / ৪৫ years\
+(D) 10 years / ১০ years\
+**Answer / উত্তৰ: (D) 10 years / ১০ years**\
+Solution: 9 = 3², so it takes 2 × 5 = 10 years.\
+সমাধান: ৯ = ৩², গতিকে ২ × ৫ = ১০ বছৰ লাগিব।\
+*B12-C10-0023 · Multiplying sums · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**24.** A sum at compound interest amounts to ₹8,820 in 2 years and ₹9,261 in 3 years. What is the rate?\
+চক্ৰবৃদ্ধি সুতত এটা ধন ২ বছৰত ₹৮,৮২০ আৰু ৩ বছৰত ₹৯,২৬১ হয়। হাৰ কিমান?\
+(A) 4% / ৪%\
+(B) 5% / ৫%\
+(C) 6% / ৬%\
+(D) 4.5% / ৪.৫%\
+**Answer / উত্তৰ: (B) 5% / ৫%**\
+Solution: Interest in the 3rd year = 441 on 8820: 441/8820 × 100 = 5%.\
+সমাধান: তৃতীয় বছৰৰ সুত = ৮৮২০ৰ ওপৰত ৪৪১: ৪৪১/৮৮২০ × ১০০ = ৫%।\
+*B12-C10-0024 · Rate · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** At 5% compound interest, a sum amounts to ₹8,820 in 2 years. What is the sum?\
+৫% চক্ৰবৃদ্ধি সুতত এটা ধন ২ বছৰত ₹৮,৮২০ হয়। মূলধন কিমান?\
+(A) ₹8,400 / ₹৮,৪০০\
+(B) ₹8,000 / ₹৮,০০০\
+(C) ₹7,500 / ₹৭,৫০০\
+(D) ₹8,200 / ₹৮,২০০\
+**Answer / উত্তৰ: (B) ₹8,000 / ₹৮,০০০**\
+Solution: P = 8820 / 1.05² = 8820 / 1.1025 = ₹8,000.\
+সমাধান: P = ৮৮২০ / ১.০৫² = ৮৮২০ / ১.১০২৫ = ₹৮,০০০।\
+*B12-C10-0025 · Principal · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**26.** The population of a town is 1,25,000 and it falls by 4% every year. What will it be after 2 years?\
+এখন নগৰৰ জনসংখ্যা ১,২৫,০০০ আৰু প্ৰতি বছৰে ৪% কমে। ২ বছৰৰ পিছত কিমান হ'ব?\
+(A) 1,15,000 / ১,১৫,০০০\
+(B) 1,15,200 / ১,১৫,২০০\
+(C) 1,16,000 / ১,১৬,০০০\
+(D) 1,20,000 / ১,২০,০০০\
+**Answer / উত্তৰ: (B) 1,15,200 / ১,১৫,২০০**\
+Solution: 125000 × 0.96 × 0.96 = 1,15,200.\
+সমাধান: ১২৫০০০ × ০.৯৬ × ০.৯৬ = ১,১৫,২০০।\
+*B12-C10-0026 · Depreciation · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**27.** Find the compound interest on ₹2,000 at 10% per annum for 3 years, compounded annually.\
+বছৰি ১০% হাৰত (বাৰ্ষিক চক্ৰবৃদ্ধি) ₹২,০০০ৰ ৩ বছৰৰ চক্ৰবৃদ্ধি সুত উলিওৱা।\
+(A) ₹600 / ₹৬০০\
+(B) ₹620 / ₹৬২০\
+(C) ₹682 / ₹৬৮২\
+(D) ₹662 / ₹৬৬২\
+**Answer / উত্তৰ: (D) ₹662 / ₹৬৬২**\
+Solution: Amount = 2000 × 1.331 = 2662; CI = ₹662.\
+সমাধান: সুতমূল = ২০০০ × ১.৩৩১ = ২৬৬২; চক্ৰবৃদ্ধি সুত = ₹৬৬২।\
+*B12-C10-0027 · Compound interest · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** ₹6,000 is invested at compound interest at 10% for the first year and 15% for the second. What is the compound interest for the 2 years?\
+₹৬,০০০ প্ৰথম বছৰ ১০% আৰু দ্বিতীয় বছৰ ১৫% চক্ৰবৃদ্ধি সুতত বিনিয়োগ কৰা হ'ল। ২ বছৰৰ চক্ৰবৃদ্ধি সুত কিমান?\
+(A) ₹1,590 / ₹১,৫৯০\
+(B) ₹1,500 / ₹১,৫০০\
+(C) ₹1,560 / ₹১,৫৬০\
+(D) ₹1,650 / ₹১,৬৫০\
+**Answer / উত্তৰ: (A) ₹1,590 / ₹১,৫৯০**\
+Solution: Amount = 6000 × 1.10 × 1.15 = 7590; CI = ₹1,590.\
+সমাধান: সুতমূল = ৬০০০ × ১.১০ × ১.১৫ = ৭৫৯০; চক্ৰবৃদ্ধি সুত = ₹১,৫৯০।\
+*B12-C10-0028 · Varying rates · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** At what rate of compound interest will ₹2,500 become ₹3,025 in 2 years?\
+কিমান চক্ৰবৃদ্ধি সুতৰ হাৰত ₹২,৫০০, ২ বছৰত ₹৩,০২৫ হ'ব?\
+(A) 11% / ১১%\
+(B) 9% / ৯%\
+(C) 12% / ১২%\
+(D) 10% / ১০%\
+**Answer / উত্তৰ: (D) 10% / ১০%**\
+Solution: 3025/2500 = 1.21 = 1.1², so the rate is 10%.\
+সমাধান: ৩০২৫/২৫০০ = ১.২১ = ১.১², গতিকে হাৰ ১০%।\
+*B12-C10-0029 · Rate · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**30.** Find the compound interest on ₹1,25,000 at 4% per annum for 3 years, compounded annually.\
+বছৰি ৪% হাৰত (বাৰ্ষিক চক্ৰবৃদ্ধি) ₹১,২৫,০০০ৰ ৩ বছৰৰ চক্ৰবৃদ্ধি সুত উলিওৱা।\
+(A) ₹15,000 / ₹১৫,০০০\
+(B) ₹15,608 / ₹১৫,৬০৮\
+(C) ₹15,600 / ₹১৫,৬০০\
+(D) ₹16,000 / ₹১৬,০০০\
+**Answer / উত্তৰ: (B) ₹15,608 / ₹১৫,৬০৮**\
+Solution: Amount = 125000 × 1.04³ = 140608; CI = ₹15,608.\
+সমাধান: সুতমূল = ১২৫০০০ × ১.০৪³ = ১৪০৬০৮; চক্ৰবৃদ্ধি সুত = ₹১৫,৬০৮।\
+*B12-C10-0030 · Compound interest · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**31.** A sum becomes ₹13,310 in 3 years at 10% compound interest. What is the sum?\
+১০% চক্ৰবৃদ্ধি সুতত এটা ধন ৩ বছৰত ₹১৩,৩১০ হয়। মূলধন কিমান?\
+(A) ₹10,000 / ₹১০,০০০\
+(B) ₹11,000 / ₹১১,০০০\
+(C) ₹9,000 / ₹৯,০০০\
+(D) ₹10,310 / ₹১০,৩১০\
+**Answer / উত্তৰ: (A) ₹10,000 / ₹১০,০০০**\
+Solution: P = 13310 / 1.331 = ₹10,000.\
+সমাধান: P = ১৩৩১০ / ১.৩৩১ = ₹১০,০০০।\
+*B12-C10-0031 · Principal · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**32.** What is the effective annual rate of interest for 10% per annum compounded half-yearly?\
+বছৰি ১০% ছমাহীয়া চক্ৰবৃদ্ধিৰ কাৰ্যকৰী বাৰ্ষিক হাৰ কিমান?\
+(A) 10% / ১০%\
+(B) 10.5% / ১০.৫%\
+(C) 10.25% / ১০.২৫%\
+(D) 20% / ২০%\
+**Answer / উত্তৰ: (C) 10.25% / ১০.২৫%**\
+Solution: (1.05)² = 1.1025, so the effective rate is 10.25%.\
+সমাধান: (১.০৫)² = ১.১০২৫, গতিকে কাৰ্যকৰী হাৰ ১০.২৫%।\
+*B12-C10-0032 · Half-yearly · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
 ## 10.3 References and verification status / উৎস আৰু সত্যাপন
 

@@ -18,8 +18,8 @@
 
 ## 26.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 15 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (১৫টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 30 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (৩০টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** Find the mean of 4, 7, 2, 9, 7, 3, 7, 5.\
 ৪, ৭, ২, ৯, ৭, ৩, ৭, ৫ৰ গড় নিৰ্ণয় কৰা।\
@@ -185,6 +185,174 @@ Solution: Sorted: 21, 21, 21, 24, 24, 27, 30; median = 24.\
 Solution: 21 occurs most often (3 times).\
 সমাধান: ২১ আটাইতকৈ বেছিবাৰ (৩ বাৰ) আছে।\
 *B12-C26-0015 · Mode · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**16.** Find the mean of 6, 9, 12, 15 and 18.\
+৬, ৯, ১২, ১৫ আৰু ১৮ৰ গড় উলিওৱা।\
+(A) 11 / ১১\
+(B) 13 / ১৩\
+(C) 15 / ১৫\
+(D) 12 / ১২\
+**Answer / উত্তৰ: (D) 12 / ১২**\
+Solution: Sum = 60; mean = 60/5 = 12.\
+সমাধান: যোগফল = ৬০; গড় = ৬০/৫ = ১২।\
+*B12-C26-0016 · Mean · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**17.** Find the median of 11, 7, 15, 9, 13, 5.\
+১১, ৭, ১৫, ৯, ১৩, ৫ৰ মধ্যমা উলিওৱা।\
+(A) 9 / ৯\
+(B) 11 / ১১\
+(C) 12 / ১২\
+(D) 10 / ১০\
+**Answer / উত্তৰ: (D) 10 / ১০**\
+Solution: Sorted: 5, 7, 9, 11, 13, 15; median = (9 + 11)/2 = 10.\
+সমাধান: সজাই: ৫, ৭, ৯, ১১, ১৩, ১৫; মধ্যমা = (৯ + ১১)/২ = ১০।\
+*B12-C26-0017 · Median · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**18.** Find the mode of 2, 3, 5, 3, 7, 3, 5, 8.\
+২, ৩, ৫, ৩, ৭, ৩, ৫, ৮ৰ বহুলক উলিওৱা।\
+(A) 3 / ৩\
+(B) 5 / ৫\
+(C) 7 / ৭\
+(D) 8 / ৮\
+**Answer / উত্তৰ: (A) 3 / ৩**\
+Solution: 3 occurs most often (three times).\
+সমাধান: ৩ আটাইতকৈ বেছিবাৰ (তিনিবাৰ) আছে।\
+*B12-C26-0018 · Mode · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**19.** Find the range of 45, 23, 67, 12, 54.\
+৪৫, ২৩, ৬৭, ১২, ৫৪ৰ পৰিসৰ উলিওৱা।\
+(A) 44 / ৪৪\
+(B) 55 / ৫৫\
+(C) 33 / ৩৩\
+(D) 67 / ৬৭\
+**Answer / উত্তৰ: (B) 55 / ৫৫**\
+Solution: 67 − 12 = 55.\
+সমাধান: ৬৭ − ১২ = ৫৫।\
+*B12-C26-0019 · Range · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**20.** Using Mode = 3 × Median − 2 × Mean, find the mode if the median is 26 and the mean is 28.\
+বহুলক = ৩ × মধ্যমা − ২ × গড় ব্যৱহাৰ কৰি, মধ্যমা ২৬ আৰু গড় ২৮ হ'লে বহুলক উলিওৱা।\
+(A) 24 / ২৪\
+(B) 22 / ২২\
+(C) 30 / ৩০\
+(D) 20 / ২০\
+**Answer / উত্তৰ: (B) 22 / ২২**\
+Solution: 3 × 26 − 2 × 28 = 78 − 56 = 22.\
+সমাধান: ৩ × ২৬ − ২ × ২৮ = ৭৮ − ৫৬ = ২২।\
+*B12-C26-0020 · Empirical relation · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**21.** Find the mean of the data: x = 2, 4, 6, 8 with frequencies 1, 2, 3, 4.\
+তথ্যৰ গড় উলিওৱা: x = ২, ৪, ৬, ৮, বাৰংবাৰতা ১, ২, ৩, ৪।\
+(A) 5 / ৫\
+(B) 5.5 / ৫.৫\
+(C) 6 / ৬\
+(D) 7 / ৭\
+**Answer / উত্তৰ: (C) 6 / ৬**\
+Solution: Σfx = 2 + 8 + 18 + 32 = 60; Σf = 10; mean = 6.\
+সমাধান: Σfx = ২ + ৮ + ১৮ + ৩২ = ৬০; Σf = ১০; গড় = ৬।\
+*B12-C26-0021 · Mean · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**22.** If every observation in a data set is multiplied by 3, the mean:\
+এটা তথ্যৰ প্ৰতিটো মান ৩ৰে পূৰণ কৰিলে গড়:\
+(A) Is unchanged / একে থাকে\
+(B) Increases by 3 / ৩ বাঢ়ে\
+(C) Is multiplied by 3 / ৩ৰে পূৰণ হয়\
+(D) Is divided by 3 / ৩ৰে হৰণ হয়\
+**Answer / উত্তৰ: (C) Is multiplied by 3 / ৩ৰে পূৰণ হয়**\
+Solution: The mean changes in the same way as each observation.\
+সমাধান: প্ৰতিটো মান যিদৰে সলনি হয়, গড়ো সেইদৰে সলনি হয়।\
+*B12-C26-0022 · Properties of mean · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**23.** The mean of 10 numbers is 20. Later it was found that 38 had been wrongly copied as 83. What is the correct mean?\
+১০টা সংখ্যাৰ গড় ২০। পিছত দেখা গ'ল যে ৩৮ক ভুলকৈ ৮৩ লিখা হৈছিল। শুদ্ধ গড় কিমান?\
+(A) 24.5 / ২৪.৫\
+(B) 16 / ১৬\
+(C) 15 / ১৫\
+(D) 15.5 / ১৫.৫\
+**Answer / উত্তৰ: (D) 15.5 / ১৫.৫**\
+Solution: Correct total = 200 − 83 + 38 = 155; mean = 15.5.\
+সমাধান: শুদ্ধ মুঠ = ২০০ − ৮৩ + ৩৮ = ১৫৫; গড় = ১৫.৫।\
+*B12-C26-0023 · Mean · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**24.** What is the median of the first 15 natural numbers?\
+প্ৰথম ১৫টা স্বাভাৱিক সংখ্যাৰ মধ্যমা কিমান?\
+(A) 7.5 / ৭.৫\
+(B) 7 / ৭\
+(C) 8 / ৮\
+(D) 15 / ১৫\
+**Answer / উত্তৰ: (C) 8 / ৮**\
+Solution: With 15 values, the median is the 8th value: 8.\
+সমাধান: ১৫টা মানৰ মধ্যমা ৮ম মান: ৮।\
+*B12-C26-0024 · Median · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**25.** What is the mean of the first 10 odd numbers?\
+প্ৰথম ১০টা অযুগ্ম সংখ্যাৰ গড় কিমান?\
+(A) 11 / ১১\
+(B) 10 / ১০\
+(C) 9 / ৯\
+(D) 100 / ১০০\
+**Answer / উত্তৰ: (B) 10 / ১০**\
+Solution: Sum = 10² = 100; mean = 100/10 = 10.\
+সমাধান: যোগফল = ১০² = ১০০; গড় = ১০০/১০ = ১০।\
+*B12-C26-0025 · Mean · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**26.** The range of a data set is 30 and its lowest value is 18. What is its highest value?\
+এটা তথ্যৰ পৰিসৰ ৩০ আৰু ক্ষুদ্ৰতম মান ১৮। বৃহত্তম মান কিমান?\
+(A) 48 / ৪৮\
+(B) 12 / ১২\
+(C) 30 / ৩০\
+(D) 40 / ৪০\
+**Answer / উত্তৰ: (A) 48 / ৪৮**\
+Solution: Highest = lowest + range = 18 + 30 = 48.\
+সমাধান: বৃহত্তম = ক্ষুদ্ৰতম + পৰিসৰ = ১৮ + ৩০ = ৪৮।\
+*B12-C26-0026 · Range · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**27.** The mean of five numbers is 14. Four of them are 10, 12, 15 and 18. What is the fifth?\
+পাঁচটা সংখ্যাৰ গড় ১৪। ইয়াৰে চাৰিটা ১০, ১২, ১৫ আৰু ১৮। পঞ্চমটো কি?\
+(A) 14 / ১৪\
+(B) 16 / ১৬\
+(C) 12 / ১২\
+(D) 15 / ১৫\
+**Answer / উত্তৰ: (D) 15 / ১৫**\
+Solution: Total = 70; 70 − (10 + 12 + 15 + 18) = 15.\
+সমাধান: মুঠ = ৭০; ৭০ − (১০ + ১২ + ১৫ + ১৮) = ১৫।\
+*B12-C26-0027 · Mean · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** Find the median of 22, 28, 30, 25, 27, 35, 31, 24.\
+২২, ২৮, ৩০, ২৫, ২৭, ৩৫, ৩১, ২৪ৰ মধ্যমা উলিওৱা।\
+(A) 27.5 / ২৭.৫\
+(B) 27 / ২৭\
+(C) 28 / ২৮\
+(D) 26.5 / ২৬.৫\
+**Answer / উত্তৰ: (A) 27.5 / ২৭.৫**\
+Solution: Sorted: 22, 24, 25, 27, 28, 30, 31, 35; median = (27 + 28)/2 = 27.5.\
+সমাধান: সজাই: ২২, ২৪, ২৫, ২৭, ২৮, ৩০, ৩১, ৩৫; মধ্যমা = (২৭ + ২৮)/২ = ২৭.৫।\
+*B12-C26-0028 · Median · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** Find the mode of 10, 12, 12, 14, 10, 12, 16, 10, 12.\
+১০, ১২, ১২, ১৪, ১০, ১২, ১৬, ১০, ১২ৰ বহুলক উলিওৱা।\
+(A) 10 / ১০\
+(B) 14 / ১৪\
+(C) 16 / ১৬\
+(D) 12 / ১২\
+**Answer / উত্তৰ: (D) 12 / ১২**\
+Solution: 12 occurs four times, more than any other value.\
+সমাধান: ১২ চাৰিবাৰ আছে, আন যিকোনো মানতকৈ বেছি।\
+*B12-C26-0029 · Mode · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**30.** If the mean of x, x + 2, x + 4 and x + 6 is 12, find x.\
+x, x + ২, x + ৪ আৰু x + ৬ৰ গড় ১২ হ'লে x উলিওৱা।\
+(A) 6 / ৬\
+(B) 12 / ১২\
+(C) 9 / ৯\
+(D) 8 / ৮\
+**Answer / উত্তৰ: (C) 9 / ৯**\
+Solution: (4x + 12)/4 = 12 gives x + 3 = 12, so x = 9.\
+সমাধান: (৪x + ১২)/৪ = ১২ ৰ পৰা x + ৩ = ১২, গতিকে x = ৯।\
+*B12-C26-0030 · Mean · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
 ## 26.3 References and verification status / উৎস আৰু সত্যাপন
 

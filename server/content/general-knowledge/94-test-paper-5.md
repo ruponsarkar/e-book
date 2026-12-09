@@ -1,7 +1,7 @@
 # Test Paper 5 / আৰ্হি প্ৰশ্নকাকত ৫
 
 **Coverage:** Chapters 1–2 (National Symbols and Firsts; Countries, Capitals, Currencies and Parliaments) · **Time:** 30 minutes · **Total marks:** 25\
-**পাঠ্যক্ৰম:** অধ্যায় ১–২ (ৰাষ্ট্ৰীয় প্ৰতীক আৰু ভাৰতৰ প্ৰথম; দেশ, ৰাজধানী, মুদ্ৰা আৰু সংসদ) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
+**পাঠ্যক্ৰম:** অধ্যায় ১–২ (ৰাষ্ট্ৰীয় প্ৰতীক, প্ৰথম, দেশ, ৰাজধানী আৰু মুদ্ৰা) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
 
 **Instructions:** Each question carries 1 mark. Choose the one correct option. For ADRE-style practice, deduct 0.25 mark for each wrong answer. The answer key is at the end.\
 **নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ মূল্য ১ নম্বৰ। এটা শুদ্ধ বিকল্প বাছি উলিওৱা। ADRE ধৰণৰ অনুশীলনৰ বাবে প্ৰতিটো ভুল উত্তৰৰ বাবে ০.২৫ নম্বৰ কাটি লওক। উত্তৰমালা শেষত দিয়া আছে।
@@ -13,173 +13,181 @@
 (C) 2 : 3 / ২ : ৩\
 (D) 1 : 1 / ১ : ১
 
-**2.** The National Song "Vande Mataram" is taken from the novel:\
-ৰাষ্ট্ৰীয় গীত "বন্দে মাতৰম্" কোনখন উপন্যাসৰ পৰা লোৱা হৈছে?\
-(A) Gora / গোৰা\
-(B) Anandamath / আনন্দমঠ\
-(C) Durgeshnandini / দুৰ্গেশনন্দিনী\
-(D) Gitanjali / গীতাঞ্জলি
+**2.** The National Anthem "Jana Gana Mana" was written by:\
+ৰাষ্ট্ৰীয় সংগীত "জন গণ মন"ৰ ৰচয়িতা:\
+(A) Bankim Chandra Chattopadhyay / বংকিমচন্দ্ৰ চট্টোপাধ্যায়\
+(B) Rabindranath Tagore / ৰবীন্দ্ৰনাথ ঠাকুৰ\
+(C) Muhammad Iqbal / মহম্মদ ইকবাল\
+(D) Sarojini Naidu / সৰোজিনী নাইডু
 
-**3.** The national animal of India is the:\
+**3.** The full version of the National Anthem has a playing time of about:\
+ৰাষ্ট্ৰীয় সংগীতৰ সম্পূৰ্ণ ৰূপ গাবলৈ প্ৰায় কিমান সময় লাগে?\
+(A) 20 seconds / ২০ ছেকেণ্ড\
+(B) 1 minute 20 seconds / ১ মিনিট ২০ ছেকেণ্ড\
+(C) 35 seconds / ৩৫ ছেকেণ্ড\
+(D) 52 seconds / ৫২ ছেকেণ্ড
+
+**4.** The national animal of India is the:\
 ভাৰতৰ ৰাষ্ট্ৰীয় পশু:\
 (A) Lion / সিংহ\
 (B) Tiger / বাঘ\
 (C) Elephant / হাতী\
 (D) One-horned rhinoceros / এশিঙীয়া গঁড়
 
-**4.** The first Indian to win a Nobel Prize was:\
-ন'বেল বঁটা লাভ কৰা প্ৰথম ভাৰতীয় আছিল:\
-(A) Rabindranath Tagore / ৰবীন্দ্ৰনাথ ঠাকুৰ\
-(B) C.V. Raman / চি. ভি. ৰমন\
-(C) Mother Teresa / মাদাৰ টেৰেছা\
-(D) Amartya Sen / অমৰ্ত্য সেন
+**5.** The national fruit of India is the:\
+ভাৰতৰ ৰাষ্ট্ৰীয় ফল:\
+(A) Banana / কল\
+(B) Jackfruit / কঠাল\
+(C) Mango / আম\
+(D) Orange / কমলা
 
-**5.** The first Indian woman to climb Mount Everest was:\
+**6.** The first Vice-President of India was:\
+ভাৰতৰ প্ৰথম উপ-ৰাষ্ট্ৰপতি আছিল:\
+(A) V.V. Giri / ভি. ভি. গিৰি\
+(B) Dr S. Radhakrishnan / ড° এছ. ৰাধাকৃষ্ণন\
+(C) Dr Zakir Husain / ড° জাকিৰ হুছেইন\
+(D) G.V. Mavalankar / জি. ভি. মাৱলংকাৰ
+
+**7.** The first woman IPS officer of India was:\
+ভাৰতৰ প্ৰথম মহিলা IPS বিষয়া আছিল:\
+(A) Kiran Bedi / কিৰণ বেদী\
+(B) Kanchan Chaudhary Bhattacharya / কাঞ্চন চৌধুৰী ভট্টাচাৰ্য\
+(C) Anna Rajam Malhotra / এনা ৰাজম মালহোত্ৰা\
+(D) Meera Borwankar / মীৰা বৰৱণকাৰ
+
+**8.** The first Indian woman to climb Mount Everest was:\
 এভাৰেষ্ট শিখৰত উঠা প্ৰথম ভাৰতীয় মহিলা আছিল:\
 (A) Santosh Yadav / সন্তোষ যাদৱ\
 (B) Arunima Sinha / অৰুণিমা সিনহা\
 (C) Premlata Agarwal / প্ৰেমলতা আগৰৱাল\
 (D) Bachendri Pal / বাচেন্দ্ৰী পাল
 
-**6.** The capital of Bhutan is:\
-ভূটানৰ ৰাজধানী:\
-(A) Paro / পাৰো\
-(B) Thimphu / থিম্পু\
-(C) Punakha / পুনাখা\
-(D) Phuentsholing / ফুণ্টশ্বলিং
+**9.** The first Indian woman to receive a Nobel Prize was:\
+নোবেল বঁটা লাভ কৰা প্ৰথম ভাৰতীয় মহিলা কোন?\
+(A) Sarojini Naidu / সৰোজিনী নাইডু\
+(B) Indira Gandhi / ইন্দিৰা গান্ধী\
+(C) Arundhati Roy / অৰুন্ধতী ৰয়\
+(D) Mother Teresa / মাদাৰ টেৰেছা
 
-**7.** India and Sri Lanka are separated by the:\
-ভাৰত আৰু শ্ৰীলংকাক কিহে পৃথক কৰিছে?\
-(A) Strait of Malacca / মালাক্কা প্ৰণালী\
-(B) Palk Strait / পক প্ৰণালী\
-(C) Ten Degree Channel / দহ ডিগ্ৰী চেনেল\
-(D) Strait of Hormuz / হৰমুজ প্ৰণালী
+**10.** The first woman Speaker of the Lok Sabha was:\
+লোকসভাৰ প্ৰথম মহিলা অধ্যক্ষ কোন আছিল?\
+(A) Sumitra Mahajan / সুমিত্ৰা মহাজন\
+(B) Sushma Swaraj / সুষমা স্বৰাজ\
+(C) Meira Kumar / মীৰা কুমাৰ\
+(D) Najma Heptulla / নাজমা হেপ্টুল্লা
 
-**8.** The capital of Turkey (Türkiye) is:\
-তুৰ্কীৰ ৰাজধানী:\
-(A) Istanbul / ইস্তানবুল\
-(B) Ankara / আংকাৰা\
-(C) Izmir / ইজমিৰ\
-(D) Bursa / বুৰ্ছা
+**11.** The short version of the National Anthem, consisting of its first and last lines, takes about:\
+প্ৰথম আৰু শেষ শাৰীৰে গঠিত ৰাষ্ট্ৰীয় সংগীতৰ চমু ৰূপত প্ৰায় কিমান সময় লাগে?\
+(A) 20 seconds / ২০ ছেকেণ্ড\
+(B) 10 seconds / ১০ ছেকেণ্ড\
+(C) 30 seconds / ৩০ ছেকেণ্ড\
+(D) 45 seconds / ৪৫ ছেকেণ্ড
 
-**9.** The capital of Malaysia is:\
-মালয়েছিয়াৰ ৰাজধানী:\
-(A) Singapore / ছিংগাপুৰ\
-(B) Kuala Lumpur / কুৱালালামপুৰ\
-(C) Penang / পেনাং\
-(D) Jakarta / জাকাৰ্টা
+**12.** The Constituent Assembly adopted the National Anthem and the National Song on:\
+সংবিধান সভাই ৰাষ্ট্ৰীয় সংগীত আৰু ৰাষ্ট্ৰীয় গীত কেতিয়া গ্ৰহণ কৰিছিল?\
+(A) 24 January 1950 / ২৪ জানুৱাৰী ১৯৫০\
+(B) 26 January 1950 / ২৬ জানুৱাৰী ১৯৫০\
+(C) 15 August 1947 / ১৫ আগষ্ট ১৯৪৭\
+(D) 26 November 1949 / ২৬ নৱেম্বৰ ১৯৪৯
 
-**10.** The capital of Thailand is:\
-থাইলেণ্ডৰ ৰাজধানী:\
-(A) Hanoi / হেনয়\
-(B) Bangkok / বেংকক\
-(C) Phnom Penh / নমপেন\
-(D) Vientiane / ভিয়েণ্টিয়েন
+**13.** The symbol of the Indian rupee (₹) was adopted in:\
+ভাৰতীয় টকাৰ চিহ্ন (₹) কোন চনত গৃহীত হৈছিল?\
+(A) 2005 / ২০০৫\
+(B) 2008 / ২০০৮\
+(C) 2016 / ২০১৬\
+(D) 2010 / ২০১০
 
-**11.** The currency of Japan is the:\
-জাপানৰ মুদ্ৰা:\
-(A) Won / ৱন\
-(B) Yuan / য়ুৱান\
-(C) Yen / য়েন\
-(D) Baht / বাত
-
-**12.** The euro is the currency of all of the following EXCEPT:\
-তলৰ এখনৰ বাহিৰে বাকী সকলোবোৰৰ মুদ্ৰা ইউৰো:\
-(A) France / ফ্ৰান্স\
-(B) Germany / জাৰ্মানী\
-(C) United Kingdom / যুক্তৰাজ্য\
-(D) Italy / ইটালী
-
-**13.** The Knesset is the parliament of:\
-নেছেট কোনখন দেশৰ সংসদ?\
-(A) Iran / ইৰান\
-(B) Turkey / তুৰ্কী\
-(C) Israel / ইজৰাইল\
-(D) Egypt / মিচৰ
-
-**14.** The largest country in the world by area is:\
-আয়তনত বিশ্বৰ আটাইতকৈ ডাঙৰ দেশ:\
-(A) China / চীন\
-(B) Canada / কানাডা\
-(C) Russia / ৰাছিয়া\
-(D) USA / আমেৰিকা
-
-**15.** The capital of Afghanistan is:\
-আফগানিস্তানৰ ৰাজধানী:\
-(A) Kandahar / কান্দাহাৰ\
-(B) Herat / হেৰাত\
-(C) Mazar-i-Sharif / মাজাৰ-ই-চৰিফ\
-(D) Kabul / কাবুল
-
-**16.** The first and only Indian Governor-General of independent India was:\
+**14.** The first and only Indian Governor-General of independent India was:\
 স্বাধীন ভাৰতৰ প্ৰথম আৰু একমাত্ৰ ভাৰতীয় গৱৰ্ণৰ-জেনেৰেল আছিল:\
 (A) Lord Mountbatten / লৰ্ড মাউণ্টবেটেন\
 (B) Jawaharlal Nehru / জৱাহৰলাল নেহৰু\
 (C) C. Rajagopalachari / চি. ৰাজাগোপালাচাৰী\
 (D) Sardar Vallabhbhai Patel / সৰ্দাৰ বল্লভভাই পেটেল
 
-**17.** The first woman Governor of an Indian state was:\
-ভাৰতৰ কোনো ৰাজ্যৰ প্ৰথম মহিলা ৰাজ্যপাল আছিল:\
-(A) Sucheta Kripalani / সুচেতা কৃপালনী\
-(B) Annie Besant / এনী বেছান্ত\
-(C) Padmaja Naidu / পদ্মজা নাইডু\
-(D) Sarojini Naidu / সৰোজিনী নাইডু
+**15.** The first Speaker of the Lok Sabha was:\
+লোকসভাৰ প্ৰথম অধ্যক্ষ আছিল:\
+(A) G.V. Mavalankar / জি. ভি. মাৱলংকাৰ\
+(B) M.A. Ayyangar / এম. এ. আয়েংগাৰ\
+(C) Hukam Singh / হুকুম সিং\
+(D) Neelam Sanjiva Reddy / নীলম সঞ্জীৱ ৰেড্ডী
 
-**18.** The first woman judge of the Supreme Court of India was:\
-ভাৰতৰ উচ্চতম ন্যায়ালয়ৰ প্ৰথম মহিলা ন্যায়াধীশ আছিল:\
-(A) Leila Seth / লীলা শেঠ\
-(B) Ruma Pal / ৰুমা পাল\
-(C) M. Fathima Beevi / এম. ফাতিমা বিবি\
-(D) Sujata Manohar / সুজাতা মনোহৰ
+**16.** The first Indian woman to win an Olympic medal was:\
+অলিম্পিক পদক লাভ কৰা প্ৰথম ভাৰতীয় মহিলা আছিল:\
+(A) Karnam Malleswari / কৰ্ণম মালেশ্বৰী\
+(B) P.T. Usha / পি. টি. উষা\
+(C) Saina Nehwal / ছাইনা নেহৱাল\
+(D) Mary Kom / মেৰী কম
 
-**19.** The first recipient of the Param Vir Chakra was:\
+**17.** The first recipient of the Param Vir Chakra was:\
 পৰমবীৰ চক্ৰৰ প্ৰথম প্ৰাপক আছিল:\
 (A) Captain Vikram Batra / কেপ্টেইন বিক্ৰম বাত্ৰা\
 (B) Abdul Hamid / আব্দুল হামিদ\
 (C) Major Somnath Sharma / মেজৰ সোমনাথ শৰ্মা\
 (D) Major Shaitan Singh / মেজৰ শয়তান সিং
 
-**20.** India's first research station in Antarctica was:\
+**18.** The first recipient of the Dadasaheb Phalke Award (1969) was:\
+দাদাচাহেব ফাল্কে বঁটাৰ প্ৰথম প্ৰাপক (১৯৬৯) আছিল:\
+(A) Devika Rani / দেৱিকা ৰাণী\
+(B) Prithviraj Kapoor / পৃথ্বীৰাজ কাপুৰ\
+(C) Satyajit Ray / সত্যজিৎ ৰায়\
+(D) Raj Kapoor / ৰাজ কাপুৰ
+
+**19.** India's first research station in Antarctica was:\
 এণ্টাৰ্কটিকাত ভাৰতৰ প্ৰথম গৱেষণা কেন্দ্ৰ আছিল:\
 (A) Dakshin Gangotri / দক্ষিণ গংগোত্ৰী\
 (B) Maitri / মৈত্ৰী\
 (C) Bharati / ভাৰতী\
 (D) Himadri / হিমাদ্ৰি
 
-**21.** The currency of China is officially called the:\
-চীনৰ মুদ্ৰাৰ চৰকাৰী নাম:\
-(A) Renminbi / ৰেনমিনবি\
-(B) Won / ৱন\
-(C) Yen / য়েন\
-(D) Ringgit / ৰিংগিট
+**20.** The first Indian woman to be crowned Miss World (1966) was:\
+১৯৬৬ চনত মিছ ৱৰ্ল্ড খিতাপ লাভ কৰা প্ৰথম ভাৰতীয় মহিলা আছিল:\
+(A) Sushmita Sen / সুস্মিতা সেন\
+(B) Aishwarya Rai / ঐশ্বৰ্য ৰায়\
+(C) Reita Faria / ৰীতা ফাৰিয়া\
+(D) Lara Dutta / লাৰা দত্ত
 
-**22.** In a leap year, 1 Chaitra of the National Calendar falls on:\
-অধিবৰ্ষত ৰাষ্ট্ৰীয় পঞ্জিকাৰ ১ চৈত্ৰ কোন তাৰিখে পৰে?\
-(A) 21 March / ২১ মাৰ্চ\
-(B) 22 March / ২২ মাৰ্চ\
-(C) 14 April / ১৪ এপ্ৰিল\
-(D) 1 January / ১ জানুৱাৰী
+**21.** The first Indian Governor of the Reserve Bank of India was:\
+ভাৰতীয় ৰিজাৰ্ভ বেংকৰ প্ৰথম ভাৰতীয় গৱৰ্ণৰ কোন আছিল?\
+(A) Osborne Smith / অ'চবৰ্ণ স্মিথ\
+(B) Manmohan Singh / মনমোহন সিং\
+(C) Benegal Rama Rau / বেনেগল ৰামা ৰাও\
+(D) C.D. Deshmukh / চি.ডি. দেশমুখ
 
-**23.** The first newspaper published in India, *Hicky's Bengal Gazette* (1780), was started by:\
-ভাৰতত প্ৰকাশিত প্ৰথম বাতৰি কাকত *হিকিজ বেংগল গেজেট* (১৭৮০) কোনে আৰম্ভ কৰিছিল?\
-(A) James Augustus Hicky / জেমছ অগাষ্টাছ হিকি\
-(B) Raja Ram Mohan Roy / ৰাজা ৰামমোহন ৰায়\
-(C) Warren Hastings / ৱাৰেন হেষ্টিংছ\
-(D) William Carey / উইলিয়াম কেৰী
+**22.** The first Indian to join the Indian Civil Service (1863) was:\
+ভাৰতীয় অসামৰিক সেৱাত (১৮৬৩) যোগদান কৰা প্ৰথম ভাৰতীয় কোন?\
+(A) Satyendranath Tagore / সত্যেন্দ্ৰনাথ ঠাকুৰ\
+(B) Surendranath Banerjee / সুৰেন্দ্ৰনাথ বেনাৰ্জী\
+(C) Romesh Chunder Dutt / ৰমেশচন্দ্ৰ দত্ত\
+(D) Subhas Chandra Bose / সুভাষচন্দ্ৰ বসু
 
-**24.** The tenge is the currency of:\
-টেঙ্গে কোনখন দেশৰ মুদ্ৰা?\
-(A) Kazakhstan / কাজাখস্তান\
-(B) Mongolia / মংগোলিয়া\
-(C) Turkmenistan / তুৰ্কমেনিস্তান\
-(D) Georgia / জৰ্জিয়া
+**23.** India's first Chief of Defence Staff, appointed in January 2020, was:\
+২০২০ চনৰ জানুৱাৰীত নিযুক্ত ভাৰতৰ প্ৰথম চীফ অৱ ডিফেন্স ষ্টাফ কোন আছিল?\
+(A) General Manoj Naravane / জেনেৰেল মনোজ নাৰাৱানে\
+(B) General Bipin Rawat / জেনেৰেল বিপিন ৰাৱত\
+(C) General Anil Chauhan / জেনেৰেল অনিল চৌহান\
+(D) Admiral Karambir Singh / এডমিৰেল কৰমবীৰ সিং
 
-**25.** The currency of Sweden is the:\
-ছুইডেনৰ মুদ্ৰা:\
-(A) Euro / ইউৰো\
-(B) Franc / ফ্ৰাংক\
-(C) Krona / ক্ৰোনা\
-(D) Mark / মাৰ্ক
+**24.** The Ganga was declared the National River of India in:\
+কোন চনত গংগাক ভাৰতৰ ৰাষ্ট্ৰীয় নদী ঘোষণা কৰা হৈছিল?\
+(A) 1986 / ১৯৮৬\
+(B) 2008 / ২০০৮\
+(C) 2014 / ২০১৪\
+(D) 1950 / ১৯৫০
+
+**25.** Match the national symbols with their scientific names:\
+ৰাষ্ট্ৰীয় প্ৰতীকসমূহক বৈজ্ঞানিক নামৰ সৈতে মিলোৱা:
+
+| Symbol / প্ৰতীক | Scientific name / বৈজ্ঞানিক নাম |
+| --- | --- |
+| P. Tiger / বাঘ | 1\. *Nelumbo nucifera* |
+| Q. Peacock / ময়ূৰ | 2\. *Ficus benghalensis* |
+| R. Lotus / পদুম | 3\. *Panthera tigris* |
+| S. Banyan / বৰগছ | 4\. *Pavo cristatus* |
+
+(A) P-3, Q-1, R-4, S-2\
+(B) P-4, Q-3, R-1, S-2\
+(C) P-3, Q-4, R-2, S-1\
+(D) P-3, Q-4, R-1, S-2
 
 ---
 
@@ -187,19 +195,19 @@
 
 | Q | Answer / উত্তৰ | Question ID | Q | Answer / উত্তৰ | Question ID |
 | --- | --- | --- | --- | --- | --- |
-| 1 | C | B9-C01-0002 | 14 | C | B9-C02-0060 |
-| 2 | B | B9-C01-0016 | 15 | D | B9-C02-0065 |
-| 3 | B | B9-C01-0023 | 16 | C | B9-C01-0033 |
-| 4 | A | B9-C01-0045 | 17 | D | B9-C01-0039 |
-| 5 | D | B9-C01-0048 | 18 | C | B9-C01-0041 |
-| 6 | B | B9-C02-0001 | 19 | C | B9-C01-0051 |
-| 7 | B | B9-C02-0018 | 20 | A | B9-C01-0057 |
-| 8 | B | B9-C02-0026 | 21 | A | B9-C02-0020 |
-| 9 | B | B9-C02-0031 | 22 | A | B9-C01-0019 |
-| 10 | B | B9-C02-0035 | 23 | A | B9-C01-0059 |
-| 11 | C | B9-C02-0036 | 24 | A | B9-C02-0043 |
-| 12 | C | B9-C02-0040 | 25 | C | B9-C02-0046 |
-| 13 | C | B9-C02-0049 |  |  |  |
+| 1 | C | B9-C01-0002 | 14 | C | B9-C01-0033 |
+| 2 | B | B9-C01-0011 | 15 | A | B9-C01-0035 |
+| 3 | D | B9-C01-0012 | 16 | A | B9-C01-0050 |
+| 4 | B | B9-C01-0023 | 17 | C | B9-C01-0051 |
+| 5 | C | B9-C01-0030 | 18 | A | B9-C01-0053 |
+| 6 | B | B9-C01-0032 | 19 | A | B9-C01-0057 |
+| 7 | A | B9-C01-0042 | 20 | C | B9-C01-0060 |
+| 8 | D | B9-C01-0048 | 21 | D | B9-C01-0071 |
+| 9 | D | B9-C01-0065 | 22 | A | B9-C01-0072 |
+| 10 | C | B9-C01-0073 | 23 | B | B9-C01-0075 |
+| 11 | A | B9-C01-0013 | 24 | B | B9-C01-0028 |
+| 12 | A | B9-C01-0015 | 25 | D | B9-C01-0029 |
+| 13 | D | B9-C01-0022 |  |  |  |
 
 Every question in this paper is from the chapter question banks; its explanation is under the same ID there.\
 এই প্ৰশ্নকাকতৰ প্ৰতিটো প্ৰশ্ন অধ্যায়ৰ প্ৰশ্নৰ ভঁৰালৰ পৰা লোৱা হৈছে; ইয়াৰ ব্যাখ্যা তাত একে ID ৰ তলত পোৱা যাব।

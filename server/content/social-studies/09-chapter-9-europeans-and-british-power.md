@@ -44,8 +44,8 @@
 
 ## 9.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 44 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৪৪টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 59 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৫৯টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. European companies / ইউৰোপীয় কোম্পানী
 
@@ -575,6 +575,174 @@ Explanation: Charles Wood's Despatch laid down a plan from primary schools to un
 ব্যাখ্যা: চাৰ্লছ উডৰ ডেচপেচে প্ৰাথমিক বিদ্যালয়ৰ পৰা বিশ্ববিদ্যালয়লৈ এক পৰিকল্পনা দাঙি ধৰিছিল; ইয়াৰ ফলত ১৮৫৭ৰ বিশ্ববিদ্যালয়সমূহ প্ৰতিষ্ঠা হয়।\
 *B8-C09-0044 · Education · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### G. More practice / অধিক অনুশীলন
+
+**45.** The Dutch East India Company (VOC) was formed in:\
+ডাচ ইষ্ট ইণ্ডিয়া কোম্পানী (ভি.অ'.চি.) কেতিয়া গঠন হৈছিল?\
+(A) 1600 / ১৬০০\
+(B) 1664 / ১৬৬৪\
+(C) 1498 / ১৪৯৮\
+(D) 1602 / ১৬০২\
+**Answer / উত্তৰ: (D) 1602 / ১৬০২**\
+Explanation: The French company was formed later, in 1664. [X1]\
+ব্যাখ্যা: ফৰাচী কোম্পানী পিছত, ১৬৬৪ চনত গঠন হৈছিল।\
+*B8-C09-0045 · Europeans · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**46.** The Danes set up their main trading settlements at Serampore in Bengal and at:\
+ডেনিছসকলে বংগৰ শ্ৰীৰামপুৰ আৰু ক'ত প্ৰধান বাণিজ্য বসতি স্থাপন কৰিছিল?\
+(A) Surat / সুৰাট\
+(B) Tranquebar, Tamil Nadu / তামিলনাডুৰ ট্ৰাংকুবাৰ\
+(C) Goa / গোৱা\
+(D) Chinsura / চুঁচুড়া\
+**Answer / উত্তৰ: (B) Tranquebar, Tamil Nadu / তামিলনাডুৰ ট্ৰাংকুবাৰ**\
+Explanation: Chinsura was a Dutch settlement in Bengal. [X1]\
+ব্যাখ্যা: চুঁচুড়া বংগৰ এটা ডাচ বসতি আছিল।\
+*B8-C09-0046 · Europeans · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**47.** The Treaty of Allahabad (1765) was signed by Robert Clive with the Mughal emperor:\
+এলাহাবাদৰ সন্ধি (১৭৬৫) ৰবাৰ্ট ক্লাইভে কোনজন মোগল সম্ৰাটৰ সৈতে স্বাক্ষৰ কৰিছিল?\
+(A) Aurangzeb / ঔৰংগজেব\
+(B) Shah Alam II / দ্বিতীয় শ্বাহ আলম\
+(C) Bahadur Shah Zafar / বাহাদুৰ শ্বাহ জাফৰ\
+(D) Farrukhsiyar / ফাৰুখছিয়াৰ\
+**Answer / উত্তৰ: (B) Shah Alam II / দ্বিতীয় শ্বাহ আলম**\
+Explanation: It followed the Company's victory at Buxar. [X1]\
+ব্যাখ্যা: কোম্পানীয়ে বক্সাৰত জয়লাভ কৰাৰ পিছত এই সন্ধি হয়।\
+*B8-C09-0047 · British expansion · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**48.** The Third Anglo-Mysore War ended in 1792 with the Treaty of:\
+তৃতীয় ইংৰাজ-মহীশূৰ যুদ্ধ ১৭৯২ চনত কোন সন্ধিৰে শেষ হৈছিল?\
+(A) Mangalore / মংগলোৰ\
+(B) Madras / মাদ্ৰাজ\
+(C) Salbai / চালবাই\
+(D) Seringapatam / শ্ৰীৰংগপট্টনম\
+**Answer / উত্তৰ: (D) Seringapatam / শ্ৰীৰংগপট্টনম**\
+Explanation: Tipu Sultan had to give up half his territory to Cornwallis and his allies. [X1]\
+ব্যাখ্যা: টিপু চুলতানে নিজৰ আধা ৰাজ্য কৰ্ণৱালিছ আৰু তেওঁৰ মিত্ৰসকলক এৰি দিবলগীয়া হৈছিল।\
+*B8-C09-0048 · Mysore · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**49.** Maratha power was finally crushed in the Third Anglo-Maratha War under Governor-General:\
+তৃতীয় ইংৰাজ-মাৰাঠা যুদ্ধত কোনজন গৱৰ্ণৰ-জেনেৰেলৰ অধীনত মাৰাঠা শক্তি সম্পূৰ্ণৰূপে ধ্বংস হৈছিল?\
+(A) Lord Wellesley / লৰ্ড ৱেলেছলী\
+(B) Lord Cornwallis / লৰ্ড কৰ্ণৱালিছ\
+(C) Lord Hastings / লৰ্ড হেষ্টিংছ\
+(D) Lord Dalhousie / লৰ্ড ডালহৌচী\
+**Answer / উত্তৰ: (C) Lord Hastings / লৰ্ড হেষ্টিংছ**\
+Explanation: The office of Peshwa was abolished in 1818. [X1]\
+ব্যাখ্যা: ১৮১৮ চনত পেছোৱাৰ পদ উঠাই দিয়া হয়।\
+*B8-C09-0049 · Marathas · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**50.** How many Anglo-Sikh wars were fought before Punjab was annexed?\
+পঞ্জাব অধিগ্ৰহণৰ আগতে কেইখন ইংৰাজ-শিখ যুদ্ধ হৈছিল?\
+(A) One / এখন\
+(B) Three / তিনিখন\
+(C) Two / দুখন\
+(D) Four / চাৰিখন\
+**Answer / উত্তৰ: (C) Two / দুখন**\
+Explanation: They were fought in 1845–46 and 1848–49. [X1]\
+ব্যাখ্যা: এইবোৰ ১৮৪৫-৪৬ আৰু ১৮৪৮-৪৯ চনত হৈছিল।\
+*B8-C09-0050 · Punjab · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**51.** The Asiatic Society of Bengal was founded in 1784 by:\
+বেংগল এছিয়াটিক ছ'চাইটি ১৭৮৪ চনত কোনে প্ৰতিষ্ঠা কৰিছিল?\
+(A) William Jones / উইলিয়াম জোন্স\
+(B) Warren Hastings / ৱাৰেন হেষ্টিংছ\
+(C) James Prinsep / জেমছ প্ৰিন্সেপ\
+(D) Thomas Macaulay / থমাছ মেকলে\
+**Answer / উত্তৰ: (A) William Jones / উইলিয়াম জোন্স**\
+Explanation: Jones studied Sanskrit and noticed its links with Greek and Latin. [X1]\
+ব্যাখ্যা: জোন্সে সংস্কৃত অধ্যয়ন কৰিছিল আৰু গ্ৰীক আৰু লেটিনৰ সৈতে ইয়াৰ সম্পৰ্ক লক্ষ্য কৰিছিল।\
+*B8-C09-0051 · Orientalism · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**52.** Fort William College in Calcutta (1800), for training Company officials, was set up by:\
+কোম্পানীৰ বিষয়াক প্ৰশিক্ষণ দিবলৈ কলিকতাৰ ফৰ্ট উইলিয়াম কলেজ (১৮০০) কোনে স্থাপন কৰিছিল?\
+(A) Lord Cornwallis / লৰ্ড কৰ্ণৱালিছ\
+(B) Lord Wellesley / লৰ্ড ৱেলেছলী\
+(C) Lord Bentinck / লৰ্ড বেণ্টিংক\
+(D) Lord Curzon / লৰ্ড কাৰ্জন\
+**Answer / উত্তৰ: (B) Lord Wellesley / লৰ্ড ৱেলেছলী**\
+Explanation: It also encouraged the writing of prose in Indian languages. [X1]\
+ব্যাখ্যা: ই ভাৰতীয় ভাষাত গদ্য লিখাও উৎসাহিত কৰিছিল।\
+*B8-C09-0052 · Education · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**53.** The Charter Act of 1813 ended the Company's trade monopoly in India except for:\
+১৮১৩ চনৰ চাৰ্টাৰ আইনে কিহৰ বাহিৰে ভাৰতত কোম্পানীৰ বাণিজ্যিক একচেটিয়া অধিকাৰৰ অন্ত পেলায়?\
+(A) Cotton and indigo / কপাহ আৰু নীল\
+(B) Salt and opium / নিমখ আৰু আফিং\
+(C) Silk and spices / ৰেচম আৰু মছলা\
+(D) Tea and trade with China / চাহ আৰু চীনৰ সৈতে বাণিজ্য\
+**Answer / উত্তৰ: (D) Tea and trade with China / চাহ আৰু চীনৰ সৈতে বাণিজ্য**\
+Explanation: It also set aside ₹1 lakh a year for education. [X1]\
+ব্যাখ্যা: ই শিক্ষাৰ বাবে বছৰি ₹১ লাখ নিৰ্দিষ্ট কৰিছিল।\
+*B8-C09-0053 · Acts · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**54.** The Ramakrishna Mission was founded in 1897 by:\
+ৰামকৃষ্ণ মিছন ১৮৯৭ চনত কোনে প্ৰতিষ্ঠা কৰিছিল?\
+(A) Swami Vivekananda / স্বামী বিবেকানন্দ\
+(B) Ramakrishna Paramahamsa / ৰামকৃষ্ণ পৰমহংস\
+(C) Keshab Chandra Sen / কেশৱচন্দ্ৰ সেন\
+(D) Dayananda Saraswati / দয়ানন্দ সৰস্বতী\
+**Answer / উত্তৰ: (A) Swami Vivekananda / স্বামী বিবেকানন্দ**\
+Explanation: He named it after his guru and stressed social service. [X1]\
+ব্যাখ্যা: তেওঁ গুৰুৰ নামেৰে ইয়াৰ নামকৰণ কৰে আৰু সমাজসেৱাত গুৰুত্ব দিয়ে।\
+*B8-C09-0054 · Reform movements · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**55.** The Muhammadan Anglo-Oriental College (1875), later Aligarh Muslim University, was founded by:\
+মহমেডান এংলো-অৰিয়েণ্টেল কলেজ (১৮৭৫), পিছৰ আলিগড় মুছলিম বিশ্ববিদ্যালয় কোনে প্ৰতিষ্ঠা কৰিছিল?\
+(A) Maulana Abul Kalam Azad / মৌলানা আবুল কালাম আজাদ\
+(B) Muhammad Ali Jinnah / মহম্মদ আলী জিন্না\
+(C) Sir Syed Ahmad Khan / চাৰ ছৈয়দ আহমদ খান\
+(D) Muhammad Iqbal / মহম্মদ ইকবাল\
+**Answer / উত্তৰ: (C) Sir Syed Ahmad Khan / চাৰ ছৈয়দ আহমদ খান**\
+Explanation: He promoted modern Western education among Muslims. [X1]\
+ব্যাখ্যা: তেওঁ মুছলমানসকলৰ মাজত আধুনিক পাশ্চাত্য শিক্ষা প্ৰসাৰ কৰিছিল।\
+*B8-C09-0055 · Reform movements · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**56.** The radical "Young Bengal" movement was inspired by the teacher:\
+উগ্ৰ "ইয়ং বেংগল" আন্দোলন কোনজন শিক্ষকৰ দ্বাৰা অনুপ্ৰাণিত আছিল?\
+(A) David Hare / ডেভিড হেয়াৰ\
+(B) Henry Vivian Derozio / হেনৰী ভিভিয়ান ডিৰোজিঅ'\
+(C) William Carey / উইলিয়াম কেৰী\
+(D) Alexander Duff / আলেকজেণ্ডাৰ ডাফ\
+**Answer / উত্তৰ: (B) Henry Vivian Derozio / হেনৰী ভিভিয়ান ডিৰোজিঅ'**\
+Explanation: He taught at the Hindu College, Calcutta, and urged students to question tradition. [X1]\
+ব্যাখ্যা: তেওঁ কলিকতাৰ হিন্দু কলেজত শিক্ষকতা কৰিছিল আৰু ছাত্ৰক পৰম্পৰাক প্ৰশ্ন কৰিবলৈ উদ্গনি দিছিল।\
+*B8-C09-0056 · Reform movements · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**57.** The Prarthana Samaj was founded in 1867 at:\
+প্ৰাৰ্থনা সমাজ ১৮৬৭ চনত ক'ত প্ৰতিষ্ঠা কৰা হৈছিল?\
+(A) Calcutta / কলিকতা\
+(B) Lahore / লাহোৰ\
+(C) Madras / মাদ্ৰাজ\
+(D) Bombay / বম্বে\
+**Answer / উত্তৰ: (D) Bombay / বম্বে**\
+Explanation: Atmaram Pandurang founded it; M.G. Ranade was a leading member. [X1]\
+ব্যাখ্যা: আত্মাৰাম পাণ্ডুৰংগে ইয়াক প্ৰতিষ্ঠা কৰে; এম.জি. ৰাণাডে এজন প্ৰধান সদস্য আছিল।\
+*B8-C09-0057 · Reform movements · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**58.** The Theosophical Society set up its international headquarters in India at:\
+থিঅ'ছফিকেল ছ'চাইটিয়ে ভাৰতত ক'ত আন্তঃৰাষ্ট্ৰীয় মুখ্য কাৰ্যালয় স্থাপন কৰিছিল?\
+(A) Adyar, Madras / মাদ্ৰাজৰ আড্যাৰ\
+(B) Pune / পুণে\
+(C) Benares / বেনাৰছ\
+(D) Calcutta / কলিকতা\
+**Answer / উত্তৰ: (A) Adyar, Madras / মাদ্ৰাজৰ আড্যাৰ**\
+Explanation: Annie Besant later became its president. [X1]\
+ব্যাখ্যা: পিছত এনী বেছাণ্ট ইয়াৰ সভাপতি হয়।\
+*B8-C09-0058 · Reform movements · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**59.** The French governor at Pondicherry who tried to build French power in south India was:\
+দক্ষিণ ভাৰতত ফৰাচী শক্তি গঢ়িবলৈ চেষ্টা কৰা পণ্ডিচেৰীৰ ফৰাচী গৱৰ্ণৰজন কোন আছিল?\
+(A) Joseph François Dupleix / জোচেফ ফ্ৰাঁচোৱা ডুপ্লে\
+(B) Afonso de Albuquerque / আলফোনছো ডি আলবুকাৰ্ক\
+(C) Comte de Lally / কোঁৎ ডি লালী\
+(D) Francisco de Almeida / ফ্ৰান্সিছকো ডি আলমেইডা\
+**Answer / উত্তৰ: (A) Joseph François Dupleix / জোচেফ ফ্ৰাঁচোৱা ডুপ্লে**\
+Explanation: He was recalled to France in 1754. [X1]\
+ব্যাখ্যা: ১৭৫৪ চনত তেওঁক ফ্ৰান্সলৈ ঘূৰাই নিয়া হয়।\
+*B8-C09-0059 · Europeans · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
 ## 9.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -587,5 +755,6 @@ Explanation: Charles Wood's Despatch laid down a plan from primary schools to un
 | E6 | NCERT, *Our Pasts III* (Class VIII), chapter "Civilising the 'Native', Educating the Nation" | **Book check pending** |
 | E7 | Assam GK (Book 1), Chapter 5; H.K. Barpujari (ed.), *Comprehensive History of Assam*, Vol. IV | **Book check pending** |
 
-All 44 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | NCERT *Our Pasts* III (Class 8) and *Themes in Indian History* Part III (Class 12); Bipan Chandra, *History of Modern India*; Sekhar Bandyopadhyay, *From Plassey to Partition* | Checked December 2026 |
+All 59 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

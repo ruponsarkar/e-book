@@ -20,8 +20,8 @@
 
 ## 8.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 21 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (২১টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 36 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (৩৬টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** An article bought for ₹800 is sold for ₹920. What is the profit percentage?\
 ₹৮০০ত কিনা এটা বস্তু ₹৯২০ত বিক্ৰী কৰা হ'ল। লাভৰ শতাংশ কিমান?\
@@ -253,6 +253,174 @@ Solution: CP = 1,320 × 100/110 = 1,200.\
 Solution: CP = 1,785 × 100/105 = 1,700.\
 সমাধান: ক্ৰয়মূল্য = ১,৭৮৫ × ১০০/১০৫ = ১,৭০০।\
 *B12-C08-0021 · Cost price · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**22.** An article bought for ₹750 is sold for ₹900. What is the profit percentage?\
+₹৭৫০ত কিনা এটা বস্তু ₹৯০০ত বিক্ৰী কৰা হ'ল। লাভৰ শতাংশ কিমান?\
+(A) 15% / ১৫%\
+(B) 20% / ২০%\
+(C) 25% / ২৫%\
+(D) 18% / ১৮%\
+**Answer / উত্তৰ: (B) 20% / ২০%**\
+Solution: Profit = 150; 150/750 × 100 = 20%.\
+সমাধান: লাভ = ১৫০; ১৫০/৭৫০ × ১০০ = ২০%।\
+*B12-C08-0022 · Profit and loss · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**23.** An item costing ₹2,000 is sold at a loss of 12%. What is the selling price?\
+₹২,০০০ দামৰ এটা বস্তু ১২% লোকচানত বিক্ৰী কৰা হ'ল। বিক্ৰী মূল্য কিমান?\
+(A) ₹1,780 / ₹১,৭৮০\
+(B) ₹1,740 / ₹১,৭৪০\
+(C) ₹1,760 / ₹১,৭৬০\
+(D) ₹2,240 / ₹২,২৪০\
+**Answer / উত্তৰ: (C) ₹1,760 / ₹১,৭৬০**\
+Solution: SP = 2000 × 88/100 = ₹1,760.\
+সমাধান: বিক্ৰী মূল্য = ২০০০ × ৮৮/১০০ = ₹১,৭৬০।\
+*B12-C08-0023 · Profit and loss · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**24.** By selling an article for ₹1,150, a trader gains 15%. What is its cost price?\
+এটা বস্তু ₹১,১৫০ত বিক্ৰী কৰি এজন ব্যৱসায়ীয়ে ১৫% লাভ কৰে। ক্ৰয় মূল্য কিমান?\
+(A) ₹977.50 / ₹৯৭৭.৫০\
+(B) ₹1,050 / ₹১,০৫০\
+(C) ₹1,000 / ₹১,০০০\
+(D) ₹1,100 / ₹১,১০০\
+**Answer / উত্তৰ: (C) ₹1,000 / ₹১,০০০**\
+Solution: CP = 1150 × 100/115 = ₹1,000.\
+সমাধান: ক্ৰয় মূল্য = ১১৫০ × ১০০/১১৫ = ₹১,০০০।\
+*B12-C08-0024 · Cost price · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** If the cost price of 15 articles equals the selling price of 12 articles, what is the profit percentage?\
+১৫টা বস্তুৰ ক্ৰয় মূল্য ১২টা বস্তুৰ বিক্ৰী মূল্যৰ সমান হ'লে লাভৰ শতাংশ কিমান?\
+(A) 20% / ২০%\
+(B) 30% / ৩০%\
+(C) 15% / ১৫%\
+(D) 25% / ২৫%\
+**Answer / উত্তৰ: (D) 25% / ২৫%**\
+Solution: Profit = 3 articles on a cost of 12: 3/12 × 100 = 25%.\
+সমাধান: ১২টাৰ ক্ৰয় মূল্যত ৩টাৰ লাভ: ৩/১২ × ১০০ = ২৫%।\
+*B12-C08-0025 · Articles · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**26.** The marked price of a bag is ₹1,800 and a discount of 12.5% is given. What is the selling price?\
+এটা বেগৰ চিহ্নিত মূল্য ₹১,৮০০ আৰু ১২.৫% ৰেহাই দিয়া হ'ল। বিক্ৰী মূল্য কিমান?\
+(A) ₹1,600 / ₹১,৬০০\
+(B) ₹1,550 / ₹১,৫৫০\
+(C) ₹1,620 / ₹১,৬২০\
+(D) ₹1,575 / ₹১,৫৭৫\
+**Answer / উত্তৰ: (D) ₹1,575 / ₹১,৫৭৫**\
+Solution: Discount = 12.5% of 1800 = 225; SP = 1800 − 225 = ₹1,575.\
+সমাধান: ৰেহাই = ১৮০০ৰ ১২.৫% = ২২৫; বিক্ৰী মূল্য = ১৮০০ − ২২৫ = ₹১,৫৭৫।\
+*B12-C08-0026 · Discount · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**27.** Successive discounts of 25% and 20% are equal to a single discount of:\
+২৫% আৰু ২০%ৰ ক্ৰমিক ৰেহাই কিমান একক ৰেহাইৰ সমান?\
+(A) 40% / ৪০%\
+(B) 45% / ৪৫%\
+(C) 35% / ৩৫%\
+(D) 42% / ৪২%\
+**Answer / উত্তৰ: (A) 40% / ৪০%**\
+Solution: Single discount = 25 + 20 − (25 × 20)/100 = 40%.\
+সমাধান: একক ৰেহাই = ২৫ + ২০ − (২৫ × ২০)/১০০ = ৪০%।\
+*B12-C08-0027 · Successive discounts · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** A trader marks his goods 50% above cost and gives a discount of 20%. What is his gain percentage?\
+এজন ব্যৱসায়ীয়ে সামগ্ৰীৰ দাম ক্ৰয় মূল্যতকৈ ৫০% বেছি চিহ্নিত কৰি ২০% ৰেহাই দিয়ে। তেওঁৰ লাভৰ শতাংশ কিমান?\
+(A) 30% / ৩০%\
+(B) 20% / ২০%\
+(C) 25% / ২৫%\
+(D) 10% / ১০%\
+**Answer / উত্তৰ: (B) 20% / ২০%**\
+Solution: CP 100 → MP 150 → SP 120: gain 20%.\
+সমাধান: ক্ৰয় মূল্য ১০০ → চিহ্নিত ১৫০ → বিক্ৰী ১২০: লাভ ২০%।\
+*B12-C08-0028 · Mark-up and discount · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** Two watches are sold for ₹1,200 each, one at 20% gain and the other at 20% loss. What is the overall result?\
+দুটা ঘড়ী প্ৰতিটো ₹১,২০০ত বিক্ৰী কৰা হ'ল, এটা ২০% লাভত আৰু আনটো ২০% লোকচানত। মুঠতে ফল কি?\
+(A) No profit, no loss / লাভো নাই লোকচানো নাই\
+(B) 4% loss / ৪% লোকচান\
+(C) 4% gain / ৪% লাভ\
+(D) 2% loss / ২% লোকচান\
+**Answer / উত্তৰ: (B) 4% loss / ৪% লোকচান**\
+Solution: With equal SPs and equal gain and loss x%, there is always a loss of x²/100 = 400/100 = 4%.\
+সমাধান: বিক্ৰী মূল্য সমান আৰু লাভ-লোকচান একে x% হ'লে সদায় x²/১০০ = ৪০০/১০০ = ৪% লোকচান হয়।\
+*B12-C08-0029 · Two articles · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**30.** A shopkeeper sells at cost price but uses a 950 g weight for 1 kg. What is his gain percentage?\
+এজন দোকানীয়ে ক্ৰয় মূল্যতে বিক্ৰী কৰে কিন্তু ১ কি.গ্ৰা.ৰ ঠাইত ৯৫০ গ্ৰাম জোখ ব্যৱহাৰ কৰে। তেওঁৰ লাভৰ শতাংশ কিমান?\
+(A) 5% / ৫%\
+(B) 5 1/19% / ৫ ১/১৯%\
+(C) 5 5/19% / ৫ ৫/১৯%\
+(D) 4 3/4% / ৪ ৩/৪%\
+**Answer / উত্তৰ: (C) 5 5/19% / ৫ ৫/১৯%**\
+Solution: Gain = 50/950 × 100 = 100/19 = 5 5/19%.\
+সমাধান: লাভ = ৫০/৯৫০ × ১০০ = ১০০/১৯ = ৫ ৫/১৯%।\
+*B12-C08-0030 · False weights · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**31.** A vendor buys oranges at 10 for ₹25 and sells them at 8 for ₹25. What is his profit percentage?\
+এজন বিক্ৰেতাই ₹২৫ত ১০টাকৈ কমলা কিনি ₹২৫ত ৮টাকৈ বিক্ৰী কৰে। তেওঁৰ লাভৰ শতাংশ কিমান?\
+(A) 25% / ২৫%\
+(B) 20% / ২০%\
+(C) 22.5% / ২২.৫%\
+(D) 30% / ৩০%\
+**Answer / উত্তৰ: (A) 25% / ২৫%**\
+Solution: CP of one = ₹2.50, SP of one = ₹3.125; profit = 0.625/2.5 × 100 = 25%.\
+সমাধান: এটাৰ ক্ৰয় মূল্য = ₹২.৫০, বিক্ৰী মূল্য = ₹৩.১২৫; লাভ = ০.৬২৫/২.৫ × ১০০ = ২৫%।\
+*B12-C08-0031 · Articles · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**32.** An article costs ₹960. At what price must it be marked so that after a 20% discount the seller still gains 25%?\
+এটা বস্তুৰ ক্ৰয় মূল্য ₹৯৬০। ২০% ৰেহাই দিয়াৰ পিছতো ২৫% লাভ পাবলৈ ইয়াৰ চিহ্নিত মূল্য কিমান হ'ব লাগিব?\
+(A) ₹1,440 / ₹১,৪৪০\
+(B) ₹1,400 / ₹১,৪০০\
+(C) ₹1,560 / ₹১,৫৬০\
+(D) ₹1,500 / ₹১,৫০০\
+**Answer / উত্তৰ: (D) ₹1,500 / ₹১,৫০০**\
+Solution: Required SP = 960 × 1.25 = 1200, which is 80% of MP: MP = 1200/0.8 = ₹1,500.\
+সমাধান: প্ৰয়োজনীয় বিক্ৰী মূল্য = ৯৬০ × ১.২৫ = ১২০০, যিটো চিহ্নিত মূল্যৰ ৮০%: চিহ্নিত মূল্য = ১২০০/০.৮ = ₹১,৫০০।\
+*B12-C08-0032 · Mark-up and discount · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**33.** A man sells a radio at a 5% loss. Had he sold it for ₹120 more, he would have gained 5%. What is the cost price?\
+এজন মানুহে এটা ৰেডিঅ' ৫% লোকচানত বিক্ৰী কৰে। ₹১২০ বেছিকৈ বেচিলে তেওঁ ৫% লাভ কৰিলেহেঁতেন। ক্ৰয় মূল্য কিমান?\
+(A) ₹1,000 / ₹১,০০০\
+(B) ₹1,500 / ₹১,৫০০\
+(C) ₹2,400 / ₹২,৪০০\
+(D) ₹1,200 / ₹১,২০০\
+**Answer / উত্তৰ: (D) ₹1,200 / ₹১,২০০**\
+Solution: The ₹120 difference equals 5% + 5% = 10% of CP, so CP = ₹1,200.\
+সমাধান: ₹১২০ পাৰ্থক্য ক্ৰয় মূল্যৰ ৫% + ৫% = ১০%, গতিকে ক্ৰয় মূল্য = ₹১,২০০।\
+*B12-C08-0033 · Cost price · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**34.** A shop offers "Buy 4, get 1 free". What is the effective discount percentage?\
+এখন দোকানে "৪টা কিনিলে ১টা বিনামূলীয়া" দিয়ে। কাৰ্যকৰী ৰেহাইৰ শতাংশ কিমান?\
+(A) 25% / ২৫%\
+(B) 20% / ২০%\
+(C) 16 2/3% / ১৬ ২/৩%\
+(D) 15% / ১৫%\
+**Answer / উত্তৰ: (B) 20% / ২০%**\
+Solution: You get 5 items for the price of 4: discount = 1/5 × 100 = 20%.\
+সমাধান: ৪টাৰ দামত ৫টা পোৱা যায়: ৰেহাই = ১/৫ × ১০০ = ২০%।\
+*B12-C08-0034 · Discount · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**35.** By selling an article for ₹1,140, a man loses 5%. What is the cost price?\
+এটা বস্তু ₹১,১৪০ত বিক্ৰী কৰি এজন মানুহৰ ৫% লোকচান হয়। ক্ৰয় মূল্য কিমান?\
+(A) ₹1,197 / ₹১,১৯৭\
+(B) ₹1,083 / ₹১,০৮৩\
+(C) ₹1,200 / ₹১,২০০\
+(D) ₹1,250 / ₹১,২৫০\
+**Answer / উত্তৰ: (C) ₹1,200 / ₹১,২০০**\
+Solution: CP = 1140 × 100/95 = ₹1,200.\
+সমাধান: ক্ৰয় মূল্য = ১১৪০ × ১০০/৯৫ = ₹১,২০০।\
+*B12-C08-0035 · Cost price · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**36.** A sells a cycle to B at 10% profit and B sells it to C at 20% profit. If C pays ₹1,320, what did A pay for it?\
+A-ই B-লৈ ১০% লাভত আৰু B-ই C-লৈ ২০% লাভত এখন চাইকেল বিক্ৰী কৰে। C-ই ₹১,৩২০ দিলে A-ই ইয়াৰ বাবে কিমান দিছিল?\
+(A) ₹1,000 / ₹১,০০০\
+(B) ₹1,056 / ₹১,০৫৬\
+(C) ₹1,100 / ₹১,১০০\
+(D) ₹990 / ₹৯৯০\
+**Answer / উত্তৰ: (A) ₹1,000 / ₹১,০০০**\
+Solution: A's CP × 1.1 × 1.2 = 1320, so A's CP = 1320/1.32 = ₹1,000.\
+সমাধান: A-ৰ ক্ৰয় মূল্য × ১.১ × ১.২ = ১৩২০, গতিকে A-ৰ ক্ৰয় মূল্য = ১৩২০/১.৩২ = ₹১,০০০।\
+*B12-C08-0036 · Chain sales · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
 
 ## 8.3 References and verification status / উৎস আৰু সত্যাপন
 

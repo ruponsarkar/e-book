@@ -1,185 +1,185 @@
 # Test Paper 10 / আৰ্হি প্ৰশ্নকাকত ১০
 
-**Coverage:** Part C — Schemes and Current Affairs (Chapters 17–20) · **Time:** 30 minutes · **Total marks:** 25\
-**পাঠ্যক্ৰম:** খণ্ড গ — আঁচনি আৰু সাম্প্ৰতিক ঘটনা (অধ্যায় ১৭–২০) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
+**Coverage:** Part A — Static GK (Chapters 3–9) · **Time:** 30 minutes · **Total marks:** 25\
+**পাঠ্যক্ৰম:** খণ্ড ক — স্থিৰ সাধাৰণ জ্ঞান (অধ্যায় ৩–৯) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
 
 **Instructions:** Each question carries 1 mark. Choose the one correct option. For ADRE-style practice, deduct 0.25 mark for each wrong answer. The answer key is at the end.\
 **নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ মূল্য ১ নম্বৰ। এটা শুদ্ধ বিকল্প বাছি উলিওৱা। ADRE ধৰণৰ অনুশীলনৰ বাবে প্ৰতিটো ভুল উত্তৰৰ বাবে ০.২৫ নম্বৰ কাটি লওক। উত্তৰমালা শেষত দিয়া আছে।
 
-**1.** Pradhan Mantri Ujjwala Yojana provides:\
-প্ৰধানমন্ত্ৰী উজ্জ্বলা যোজনাত কি দিয়া হয়?\
-(A) Free electricity connections / বিনামূলীয়া বিদ্যুৎ সংযোগ\
-(B) LPG connections to women of poor households / দৰিদ্ৰ পৰিয়ালৰ মহিলাক এলপিজি সংযোগ\
-(C) Solar lamps to students / ছাত্ৰ-ছাত্ৰীক ছ'লাৰ লেম্প\
-(D) Housing loans / গৃহ ঋণ
+**1.** National Youth Day is observed on 12 January to mark the birth anniversary of:\
+১২ জানুৱাৰীত কাৰ জন্ম জয়ন্তী উপলক্ষে ৰাষ্ট্ৰীয় যুৱ দিৱস পালন কৰা হয়?\
+(A) Subhas Chandra Bose / সুভাষচন্দ্ৰ বসু\
+(B) Bhagat Singh / ভগৎ সিং\
+(C) Swami Vivekananda / স্বামী বিবেকানন্দ\
+(D) Rabindranath Tagore / ৰবীন্দ্ৰনাথ ঠাকুৰ
 
-**2.** Under PM-KISAN, eligible farmer families receive:\
-পিএম-কিষাণৰ অধীনত যোগ্য কৃষক পৰিয়ালে কি পায়?\
-(A) ₹12,000 a year in one instalment / বছৰি এটা কিস্তিত ₹১২,০০০\
-(B) ₹2,000 a month / মাহে ₹২,০০০\
-(C) ₹6,000 a year in three instalments / বছৰি তিনিটা কিস্তিত ₹৬,০০০\
-(D) ₹10,000 a year in two instalments / বছৰি দুটা কিস্তিত ₹১০,০০০
+**2.** Which day is observed as the International Day of Non-Violence?\
+কোনটো দিন আন্তৰ্জাতিক অহিংসা দিৱস হিচাপে পালন কৰা হয়?\
+(A) 30 January / ৩০ জানুৱাৰী\
+(B) 2 October / ২ অক্টোবৰ\
+(C) 10 December / ১০ ডিচেম্বৰ\
+(D) 15 August / ১৫ আগষ্ট
 
-**3.** The Swachh Bharat Mission was launched on:\
-স্বচ্ছ ভাৰত মিছন কেতিয়া আৰম্ভ হৈছিল?\
-(A) 15 August 2014 / ১৫ আগষ্ট ২০১৪\
-(B) 26 January 2015 / ২৬ জানুৱাৰী ২০১৫\
-(C) 30 January 2015 / ৩০ জানুৱাৰী ২০১৫\
-(D) 2 October 2014 / ২ অক্টোবৰ ২০১৪
+**3.** International Women's Day is observed on:\
+আন্তঃৰাষ্ট্ৰীয় মহিলা দিৱস কেতিয়া পালন কৰা হয়?\
+(A) 8 March / ৮ মাৰ্চ\
+(B) 8 May / ৮ মে'\
+(C) 24 January / ২৪ জানুৱাৰী\
+(D) 25 November / ২৫ নৱেম্বৰ
 
-**4.** The Nijut Moina scheme of Assam is mainly meant to:\
-অসমৰ নিযুত মইনা আঁচনিৰ মূল উদ্দেশ্য কি?\
-(A) Give laptops to school toppers / বিদ্যালয়ৰ শীৰ্ষ ছাত্ৰক লেপটপ দিয়া\
-(B) Train women as police constables / মহিলাক আৰক্ষী কনিষ্টবল হিচাপে প্ৰশিক্ষণ দিয়া\
-(C) Keep girls in higher education and curb child marriage / ছোৱালীক উচ্চ শিক্ষাত ধৰি ৰখা আৰু বাল্যবিবাহ ৰোধ কৰা\
-(D) Provide free bicycles to boys / ল'ৰাক বিনামূলীয়া চাইকেল দিয়া
+**4.** The Grammy Awards are given for achievement in:\
+গ্ৰেমী বঁটা কোন ক্ষেত্ৰৰ কৃতিত্বৰ বাবে দিয়া হয়?\
+(A) Films / চলচ্চিত্ৰ\
+(B) Television / দূৰদৰ্শন\
+(C) Theatre / নাট্য\
+(D) Music / সংগীত
 
-**5.** Gunotsav in Assam is a programme for:\
-অসমৰ গুণোৎসৱ কিহৰ কাৰ্যসূচী?\
-(A) Celebrating Bihu / বিহু উদযাপন\
-(B) Recruiting teachers / শিক্ষক নিযুক্তি\
-(C) Assessing and grading government schools / চৰকাৰী বিদ্যালয়ৰ মূল্যায়ন আৰু শ্ৰেণী নিৰ্ধাৰণ\
-(D) Distributing textbooks / পাঠ্যপুথি বিতৰণ
+**5.** Amartya Sen won the Nobel Prize in 1998 in:\
+অমৰ্ত্য সেনে ১৯৯৮ চনত কোন বিষয়ত নোবেল বঁটা লাভ কৰিছিল?\
+(A) Literature / সাহিত্য\
+(B) Economic Sciences / অৰ্থনীতি\
+(C) Peace / শান্তি\
+(D) Physics / পদাৰ্থ বিজ্ঞান
 
-**6.** Mukhya Mantri Mahila Udyamita Abhiyan (MMUA) gives seed capital to:\
-মুখ্যমন্ত্ৰী মহিলা উদ্যমিতা অভিযানে কাক বীজ মূলধন দিয়ে?\
-(A) Women members of self-help groups / আত্মসহায়ক গোটৰ মহিলা সদস্য\
-(B) Retired soldiers / অৱসৰপ্ৰাপ্ত সৈনিক\
-(C) College teachers / মহাবিদ্যালয়ৰ শিক্ষক\
-(D) Large industries / ডাঙৰ উদ্যোগ
+**6.** Which country won the FIFA World Cup 2026?\
+২০২৬ চনৰ ফিফা বিশ্বকাপ কোন দেশে জিকিলে?\
+(A) Argentina / আৰ্জেণ্টিনা\
+(B) Spain / স্পেইন\
+(C) France / ফ্ৰান্স\
+(D) England / ইংলেণ্ড
 
-**7.** Who is the Vice-President of India (as of November 2026)?\
-ভাৰতৰ উপ-ৰাষ্ট্ৰপতি কোন (২০২৬ৰ নৱেম্বৰ অনুসৰি)?\
-(A) Jagdeep Dhankhar / জগদীপ ধনখৰ\
-(B) M. Venkaiah Naidu / এম. ভেংকাইয়া নাইডু\
-(C) Om Birla / ওম বিৰলা\
-(D) C.P. Radhakrishnan / চি. পি. ৰাধাকৃষ্ণন
+**7.** India hosted the Commonwealth Games in 2010 in:\
+ভাৰতে ২০১০ চনত কমনৱেলথ গেমছ ক'ত আয়োজন কৰিছিল?\
+(A) Mumbai / মুম্বাই\
+(B) Kolkata / কলকাতা\
+(C) Hyderabad / হায়দৰাবাদ\
+(D) Delhi / দিল্লী
 
-**8.** In the Assam Assembly election results declared on 4 May 2026, how many seats did the NDA win?\
-৪ মে' ২০২৬ত ঘোষিত অসম বিধানসভা নিৰ্বাচনৰ ফলাফলত এনডিএই কিমানটা আসন লাভ কৰে?\
-(A) 75 / ৭৫\
-(B) 86 / ৮৬\
-(C) 64 / ৬৪\
-(D) 102 / ১০২
+**8.** The International Court of Justice sits at:\
+আন্তৰ্জাতিক ন্যায়ালয় ক'ত অৱস্থিত?\
+(A) Geneva / জেনেভা\
+(B) Brussels / ব্ৰাছেলছ\
+(C) The Hague / হেগ\
+(D) Strasbourg / ষ্ট্ৰাছবুৰ্গ
 
-**9.** Pradhan Mantri Jan Dhan Yojana was launched on:\
-প্ৰধানমন্ত্ৰী জন ধন যোজনা কেতিয়া আৰম্ভ হৈছিল?\
-(A) 2 October 2014 / ২ অক্টোবৰ ২০১৪\
-(B) 15 August 2015 / ১৫ আগষ্ট ২০১৫\
-(C) 28 August 2014 / ২৮ আগষ্ট ২০১৪\
-(D) 1 July 2015 / ১ জুলাই ২০১৫
+**9.** The headquarters of the United Nations is in:\
+ৰাষ্ট্ৰসংঘৰ মুখ্য কাৰ্যালয় ক'ত?\
+(A) Geneva / জেনেভা\
+(B) Paris / পেৰিছ\
+(C) New York / নিউয়ৰ্ক\
+(D) Washington, D.C. / ৱাশ্বিংটন ডি.চি.
 
-**10.** PM Vishwakarma Yojana, launched on 17 September 2023, supports:\
-১৭ ছেপ্তেম্বৰ ২০২৩ত আৰম্ভ হোৱা প্ৰধানমন্ত্ৰী বিশ্বকৰ্মা যোজনাই কাক সহায় কৰে?\
-(A) Software start-ups / ছফ্টৱেৰ ষ্টাৰ্ট-আপ\
-(B) Large manufacturers / ডাঙৰ উৎপাদক\
-(C) Traditional artisans and craftspeople / পৰম্পৰাগত শিল্পী আৰু কাৰিকৰ\
-(D) Exporters of farm produce / কৃষিজাত সামগ্ৰীৰ ৰপ্তানিকাৰক
+**10.** Pandit Ravi Shankar is best known for playing the:\
+পণ্ডিত ৰবিশংকৰ কোন বাদ্যযন্ত্ৰ বজোৱাৰ বাবে বিখ্যাত?\
+(A) Tabla / তবলা\
+(B) Flute / বাঁহী\
+(C) Sitar / চেতাৰ\
+(D) Veena / বীণা
 
-**11.** Under Orunodoi 3.0, launched in October 2025, the regular monthly assistance is:\
-২০২৫ৰ অক্টোবৰত আৰম্ভ হোৱা অৰুণোদয় ৩.০ত নিয়মীয়া মাহিলী সাহায্য কিমান?\
-(A) ₹830 / ₹৮৩০\
-(B) ₹1,000 / ₹১,০০০\
-(C) ₹2,500 / ₹২,৫০০\
-(D) ₹1,250 / ₹১,২৫০
+**11.** The Kamakhya Temple stands on which hill in Guwahati?\
+গুৱাহাটীৰ কোন পাহাৰত কামাখ্যা মন্দিৰ অৱস্থিত?\
+(A) Chitrachal Hill / চিত্ৰাচল পাহাৰ\
+(B) Sukreswar Hill / শুক্ৰেশ্বৰ পাহাৰ\
+(C) Nilachal Hill / নীলাচল পাহাৰ\
+(D) Narakasur Hill / নৰকাসুৰ পাহাৰ
 
-**12.** Mission Basundhara of the Assam government deals with:\
-অসম চৰকাৰৰ মিছন বসুন্ধৰা কিহৰ সৈতে জড়িত?\
-(A) Flood control / বান নিয়ন্ত্ৰণ\
-(B) Tea-garden wages / চাহ বাগিচাৰ মজুৰি\
-(C) Forest conservation / বন সংৰক্ষণ\
-(D) Land records and land-related services / মাটিৰ নথি আৰু মাটি সম্পৰ্কীয় সেৱা
+**12.** Odissi is a classical dance of:\
+অড়িছী কোন ৰাজ্যৰ শাস্ত্ৰীয় নৃত্য?\
+(A) West Bengal / পশ্চিমবংগ\
+(B) Andhra Pradesh / অন্ধ্ৰপ্ৰদেশ\
+(C) Odisha / ওড়িশা\
+(D) Kerala / কেৰেলা
 
-**13.** Census 2027 is India's first census to:\
-২০২৭ৰ লোকপিয়ল ভাৰতৰ প্ৰথম লোকপিয়ল, যিটোত:\
-(A) Be held without a houselisting phase / গৃহ তালিকাভুক্তিৰ পৰ্যায় নাই\
-(B) Count only urban areas / কেৱল চহৰ অঞ্চল গণনা কৰা হয়\
-(C) Be conducted by the Election Commission / নিৰ্বাচন আয়োগে সম্পন্ন কৰে\
-(D) Use digital data collection with a self-enumeration option / ডিজিটেল তথ্য সংগ্ৰহ আৰু নিজে তথ্য দিয়াৰ সুবিধা আছে
+**13.** Lavani, a folk form with powerful rhythm, is associated with:\
+শক্তিশালী ছন্দৰ লোকনৃত্য লাৱণী কোন ৰাজ্যৰ সৈতে জড়িত?\
+(A) Gujarat / গুজৰাট\
+(B) Maharashtra / মহাৰাষ্ট্ৰ\
+(C) Haryana / হাৰিয়ানা\
+(D) Tamil Nadu / তামিলনাডু
 
-**14.** The Nobel Peace Prize 2026 was awarded to Navi Pillay, a jurist from:\
-২০২৬ৰ ন'বেল শান্তি বঁটা লাভ কৰা বিচাৰপতি নাভি পিল্লাই কোন দেশৰ?\
-(A) India / ভাৰত\
-(B) Malaysia / মালয়েছিয়া\
-(C) South Africa / দক্ষিণ আফ্ৰিকা\
-(D) Kenya / কেনিয়া
+**14.** Sualkuchi, called the "Manchester of the East", is famous for:\
+"প্ৰাচ্যৰ মেনচেষ্টাৰ" বুলি কোৱা শুৱালকুছি কিহৰ বাবে বিখ্যাত?\
+(A) Tea processing / চাহ প্ৰস্তুতি\
+(B) Brass utensils / কাঁহ-পিতলৰ বাচন\
+(C) Silk weaving / ৰেচম বোৱা\
+(D) Mask making / মুখা নিৰ্মাণ
 
-**15.** At the 2026 Asian Games, which country topped the medal table?\
-২০২৬ৰ এছিয়ান গেমছত কোন দেশ পদক তালিকাৰ শীৰ্ষত আছিল?\
-(A) Japan / জাপান\
-(B) India / ভাৰত\
-(C) China / চীন\
-(D) South Korea / দক্ষিণ কোৰিয়া
+**15.** The capital of Assam is:\
+অসমৰ ৰাজধানী কি?\
+(A) Shillong / শ্বিলং\
+(B) Jorhat / যোৰহাট\
+(C) Tezpur / তেজপুৰ\
+(D) Dispur / দিছপুৰ
 
-**16.** Pradhan Mantri Suraksha Bima Yojana (PMSBY) provides accident cover of ₹2 lakh for an annual premium of:\
-প্ৰধানমন্ত্ৰী সুৰক্ষা বীমা যোজনাত কিমান বাৰ্ষিক প্ৰিমিয়ামত ₹২ লাখৰ দুৰ্ঘটনা বীমা পোৱা যায়?\
-(A) ₹436 / ₹৪৩৬\
-(B) ₹20 / ₹২০\
-(C) ₹100 / ₹১০০\
-(D) ₹12 / ₹১২
+**16.** National Doctors' Day (1 July) honours:\
+ৰাষ্ট্ৰীয় চিকিৎসক দিৱস (১ জুলাই) কাৰ সন্মানত?\
+(A) Dr A.P.J. Abdul Kalam / ড° এ. পি. জে. আব্দুল কালাম\
+(B) Dr B.R. Ambedkar / ড° বি. আৰ. আম্বেদকাৰ\
+(C) Dr Har Gobind Khorana / ড° হৰগোবিন্দ খোৰানা\
+(D) Dr Bidhan Chandra Roy / ড° বিধানচন্দ্ৰ ৰায়
 
-**17.** Pradhan Mantri Garib Kalyan Anna Yojana provides free foodgrains; in 2024 it was extended for:\
-প্ৰধানমন্ত্ৰী গৰীব কল্যাণ অন্ন যোজনাত বিনামূলীয়া খাদ্যশস্য দিয়া হয়; ২০২৪ত ইয়াৰ ম্যাদ কিমান বছৰ বঢ়োৱা হয়?\
-(A) Five years from 1 January 2024 / ১ জানুৱাৰী ২০২৪ৰ পৰা পাঁচ বছৰ\
-(B) One year from 1 January 2024 / ১ জানুৱাৰী ২০২৪ৰ পৰা এক বছৰ\
-(C) Ten years from 1 April 2024 / ১ এপ্ৰিল ২০২৪ৰ পৰা দহ বছৰ\
-(D) Until the 2027 Census / ২০২৭ৰ লোকপিয়ললৈকে
+**17.** *Gita Govinda*, a Sanskrit poem on Radha and Krishna, was written by:\
+ৰাধা-কৃষ্ণৰ সংস্কৃত কাব্য *গীতগোবিন্দ* কোনে লিখিছিল?\
+(A) Tulsidas / তুলসীদাস\
+(B) Surdas / সূৰদাস\
+(C) Jayadeva / জয়দেৱ\
+(D) Bhavabhuti / ভৱভূতি
 
-**18.** In January 2026, Assam began monthly assistance of ₹1,500 for:\
-২০২৬ৰ জানুৱাৰীত অসমে কাৰ বাবে মাহে ₹১,৫০০ সাহায্য আৰম্ভ কৰে?\
-(A) Bihu artistes / বিহু শিল্পী\
-(B) Udasin bhakats of recognised satras / স্বীকৃত সত্ৰৰ উদাসীন ভকত\
-(C) Retired teachers / অৱসৰপ্ৰাপ্ত শিক্ষক\
-(D) Fishermen / মাছমৰীয়া
+**18.** *Train to Pakistan*, a novel on the Partition, was written by:\
+দেশ বিভাজনৰ উপন্যাস *ট্ৰেইন টু পাকিস্তান* কোনে লিখিছিল?\
+(A) Mulk Raj Anand / মুলক ৰাজ আনন্দ\
+(B) Raja Rao / ৰাজা ৰাও\
+(C) Bhisham Sahni / ভীষ্ম সাহনী\
+(D) Khushwant Singh / খুশৱন্ত সিং
 
-**19.** The reference date for population enumeration in Census 2027 (for most of India) is:\
-২০২৭ৰ লোকপিয়লত (ভাৰতৰ বেছিভাগ অঞ্চলৰ বাবে) জনগণনাৰ প্ৰসংগ তাৰিখ কি?\
-(A) 1 March 2027 / ১ মাৰ্চ ২০২৭\
-(B) 1 April 2026 / ১ এপ্ৰিল ২০২৬\
-(C) 1 January 2027 / ১ জানুৱাৰী ২০২৭\
-(D) 1 October 2026 / ১ অক্টোবৰ ২০২৬
+**19.** Which film actor received the Padma Vibhushan 2026 posthumously?\
+কোনজন চলচ্চিত্ৰ অভিনেতাই মৰণোত্তৰভাৱে পদ্মবিভূষণ ২০২৬ লাভ কৰে?\
+(A) Rajinikanth / ৰজনীকান্ত\
+(B) Mithun Chakraborty / মিঠুন চক্ৰৱৰ্তী\
+(C) Amitabh Bachchan / অমিতাভ বচ্চন\
+(D) Dharmendra / ধৰ্মেন্দ্ৰ
 
-**20.** The International Booker Prize 2026 went to *Taiwan Travelogue*, the first winner translated from:\
-২০২৬ৰ আন্তৰ্জাতিক বুকাৰ বঁটা পোৱা *টাইৱান ট্ৰেভেল'গ* কোন ভাষাৰ পৰা অনুবাদিত প্ৰথম বিজয়ী গ্ৰন্থ?\
-(A) Japanese / জাপানী\
-(B) Korean / কোৰিয়ান\
-(C) Kannada / কানাড়া\
-(D) Mandarin Chinese / মেণ্ডাৰিন চীনা
+**20.** Who won the Nobel Peace Prize 2026?\
+২০২৬ চনৰ ন'বেল শান্তি বঁটা কোনে লাভ কৰে?\
+(A) María Corina Machado / মাৰিয়া কৰিনা মাচাডো\
+(B) Narges Mohammadi / নাৰ্গিছ মহম্মদী\
+(C) Nihon Hidankyo / নিহন হিদাংকিও\
+(D) Navanethem (Navi) Pillay / নৱনীথম (নাভি) পিল্লাই
 
-**21.** The Assam Cabinet decision of 4 October 2026 introduced a Green Cess of ₹3,000 on:\
-৪ অক্টোবৰ ২০২৬ৰ অসম কেবিনেটৰ সিদ্ধান্তত কিহৰ ওপৰত ₹৩,০০০ সেউজ কৰ আৰোপ কৰা হয়?\
-(A) New electric vehicles / নতুন বৈদ্যুতিক বাহন\
-(B) Specified transfers of older vehicles / পুৰণি বাহনৰ নিৰ্দিষ্ট হস্তান্তৰ\
-(C) Plastic bags / প্লাষ্টিকৰ মোনা\
-(D) Tea exports / চাহ ৰপ্তানি
+**21.** Hima Das of Assam, called the "Dhing Express", became the first Indian to win a world-level track gold in 2018 at:\
+"ঢিং এক্সপ্ৰেছ" অসমৰ হিমা দাসে ২০১৮ত কোন প্ৰতিযোগিতাত বিশ্বস্তৰৰ ট্ৰেক সোণ জিকা প্ৰথম ভাৰতীয় হয়?\
+(A) The World U20 Championships (400 m) / বিশ্ব অনূৰ্ধ্ব-২০ চেম্পিয়নশ্বিপ (৪০০ মিটাৰ)\
+(B) The Olympic Games (100 m) / অলিম্পিক (১০০ মিটাৰ)\
+(C) The Commonwealth Games (200 m) / কমনৱেলথ গেমছ (২০০ মিটাৰ)\
+(D) The Asian Games (800 m) / এছিয়ান গেমছ (৮০০ মিটাৰ)
 
-**22.** The first commercial auction of Indian-grown matcha tea, held in Guwahati in July 2026, featured matcha from:\
-২০২৬ৰ জুলাইত গুৱাহাটীত অনুষ্ঠিত ভাৰতত উৎপাদিত মেটচা চাহৰ প্ৰথম বাণিজ্যিক নিলামত কোন চাহ বাগিচাৰ মেটচা আছিল?\
-(A) Chota Tingrai Tea Estate, Tinsukia / চোটা টিংৰাই চাহ বাগিচা, তিনিচুকীয়া\
-(B) Halmari Tea Estate, Dibrugarh / হালমাৰী চাহ বাগিচা, ডিব্ৰুগড়\
-(C) Manohari Tea Estate, Dibrugarh / মনোহাৰী চাহ বাগিচা, ডিব্ৰুগড়\
-(D) Doomni Tea Estate, Udalguri / দুমনি চাহ বাগিচা, ওদালগুৰি
+**22.** The first Asian Games were held in 1951 at:\
+১৯৫১ চনত প্ৰথম এছিয়ান গেমছ ক'ত অনুষ্ঠিত হৈছিল?\
+(A) Tokyo / টোকিঅ'\
+(B) Manila / মানিলা\
+(C) New Delhi / নতুন দিল্লী\
+(D) Bangkok / বেংকক
 
-**23.** The four-lane NH-15 corridor approved by the Union Cabinet in August 2026 runs from:\
-২০২৬ৰ আগষ্টত কেন্দ্ৰীয় কেবিনেটে অনুমোদন জনোৱা চাৰিলেনৰ ৰাষ্ট্ৰীয় ঘাইপথ-১৫ক'ৰ পৰা ক'লৈ?\
-(A) Guwahati to Nagaon / গুৱাহাটীৰ পৰা নগাঁওলৈ\
-(B) Jorhat to Dibrugarh / যোৰহাটৰ পৰা ডিব্ৰুগড়লৈ\
-(C) Silchar to Lumding / শিলচৰৰ পৰা লামডিংলৈ\
-(D) Baihata Chariali to Tezpur / বাইহাটা চাৰিআলিৰ পৰা তেজপুৰলৈ
+**23.** The Food and Agriculture Organization (FAO) has its headquarters in:\
+খাদ্য আৰু কৃষি সংস্থাৰ (এফএঅ') মুখ্য কাৰ্যালয় ক'ত?\
+(A) Paris / পেৰিছ\
+(B) Rome / ৰোম\
+(C) Washington, D.C. / ৱাশ্বিংটন ডি. চি.\
+(D) Nairobi / নাইৰ'বি
 
-**24.** Bongaigaon Medical College and Hospital, inaugurated on 5 October 2026, is affiliated to:\
-৫ অক্টোবৰ ২০২৬ত উদ্বোধন কৰা বঙাইগাঁও চিকিৎসা মহাবিদ্যালয় আৰু চিকিৎসালয় কোন বিশ্ববিদ্যালয়ৰ অধীনত?\
-(A) Gauhati University / গুৱাহাটী বিশ্ববিদ্যালয়\
-(B) Srimanta Sankaradeva University of Health Sciences / শ্ৰীমন্ত শংকৰদেৱ স্বাস্থ্য বিজ্ঞান বিশ্ববিদ্যালয়\
-(C) Dibrugarh University / ডিব্ৰুগড় বিশ্ববিদ্যালয়\
-(D) Cotton University / কটন বিশ্ববিদ্যালয়
+**24.** The Gauhati High Court was established in:\
+গুৱাহাটী উচ্চ ন্যায়ালয় কেতিয়া প্ৰতিষ্ঠা কৰা হয়?\
+(A) 1950 / ১৯৫০\
+(B) 1972 / ১৯৭২\
+(C) 1935 / ১৯৩৫\
+(D) 1948 / ১৯৪৮
 
-**25.** The Silchar Municipal Corporation, which went to the polls on 3 October 2026, has how many wards?\
-৩ অক্টোবৰ ২০২৬ত নিৰ্বাচন হোৱা শিলচৰ পৌৰ নিগমত কিমানটা ৱাৰ্ড আছে?\
-(A) 31 / ৩১\
-(B) 60 / ৬০\
-(C) 25 / ২৫\
-(D) 42 / ৪২
+**25.** The International Booker Prize 2025 went to *Heart Lamp*, a collection of stories by:\
+২০২৫ চনৰ আন্তৰ্জাতিক বুকাৰ বঁটা পোৱা গল্প সংকলন *হাৰ্ট লেম্প*ৰ লেখিকা কোন?\
+(A) Banu Mushtaq / বানু মুস্তাক\
+(B) Geetanjali Shree / গীতাঞ্জলি শ্ৰী\
+(C) Arundhati Roy / অৰুন্ধতী ৰয়\
+(D) Kiran Desai / কিৰণ দেশাই
 
 ---
 
@@ -187,19 +187,19 @@
 
 | Q | Answer / উত্তৰ | Question ID | Q | Answer / উত্তৰ | Question ID |
 | --- | --- | --- | --- | --- | --- |
-| 1 | B | B9-C17-0007 | 14 | C | B9-C19-0007 |
-| 2 | C | B9-C17-0010 | 15 | C | B9-C19-0013 |
-| 3 | D | B9-C17-0014 | 16 | B | B9-C17-0003 |
-| 4 | C | B9-C18-0004 | 17 | A | B9-C17-0013 |
-| 5 | C | B9-C18-0007 | 18 | B | B9-C18-0011 |
-| 6 | A | B9-C18-0008 | 19 | A | B9-C19-0004 |
-| 7 | D | B9-C19-0002 | 20 | D | B9-C19-0009 |
-| 8 | D | B9-C20-0001 | 21 | B | B9-C20-0006 |
-| 9 | C | B9-C17-0001 | 22 | A | B9-C20-0008 |
-| 10 | C | B9-C17-0012 | 23 | D | B9-C20-0009 |
-| 11 | D | B9-C18-0002 | 24 | B | B9-C20-0011 |
-| 12 | D | B9-C18-0010 | 25 | D | B9-C20-0015 |
-| 13 | D | B9-C19-0003 |  |  |  |
+| 1 | C | B9-C03-0001 | 14 | C | B9-C09-0014 |
+| 2 | B | B9-C03-0015 | 15 | D | B9-C09-0017 |
+| 3 | A | B9-C03-0033 | 16 | D | B9-C03-0009 |
+| 4 | D | B9-C05-0027 | 17 | C | B9-C04-0023 |
+| 5 | B | B9-C05-0032 | 18 | D | B9-C04-0032 |
+| 6 | B | B9-C06-0015 | 19 | D | B9-C05-0004 |
+| 7 | D | B9-C06-0029 | 20 | D | B9-C05-0013 |
+| 8 | C | B9-C07-0004 | 21 | A | B9-C06-0009 |
+| 9 | C | B9-C07-0019 | 22 | C | B9-C06-0028 |
+| 10 | C | B9-C08-0008 | 23 | B | B9-C07-0003 |
+| 11 | C | B9-C08-0017 | 24 | D | B9-C09-0023 |
+| 12 | C | B9-C08-0020 | 25 | A | B9-C04-0015 |
+| 13 | B | B9-C08-0024 |  |  |  |
 
 Every question in this paper is from the chapter question banks; its explanation is under the same ID there.\
 এই প্ৰশ্নকাকতৰ প্ৰতিটো প্ৰশ্ন অধ্যায়ৰ প্ৰশ্নৰ ভঁৰালৰ পৰা লোৱা হৈছে; ইয়াৰ ব্যাখ্যা তাত একে ID ৰ তলত পোৱা যাব।

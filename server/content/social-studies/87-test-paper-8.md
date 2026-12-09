@@ -1,179 +1,151 @@
 # Test Paper 8 / আৰ্হি প্ৰশ্নকাকত ৮
 
-**Coverage:** Part B — Geography (Chapters 16–20) · **Time:** 30 minutes · **Total marks:** 25\
-**পাঠ্যক্ৰম:** খণ্ড খ — ভূগোল (অধ্যায় ১৬–২০) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
+**Coverage:** Part A — History (Chapters 1–15) · **Time:** 30 minutes · **Total marks:** 25\
+**পাঠ্যক্ৰম:** খণ্ড ক — ইতিহাস (অধ্যায় ১–১৫) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
 
 **Instructions:** Each question carries 1 mark. Choose the one correct option. For ADRE-style practice, deduct 0.25 mark for each wrong answer. The answer key is at the end.\
 **নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ মূল্য ১ নম্বৰ। এটা শুদ্ধ বিকল্প বাছি উলিওৱা। ADRE ধৰণৰ অনুশীলনৰ বাবে প্ৰতিটো ভুল উত্তৰৰ বাবে ০.২৫ নম্বৰ কাটি লওক। উত্তৰমালা শেষত দিয়া আছে।
 
-**1.** The Himalayan rivers are perennial mainly because they are fed by:\
-হিমালয়ৰ নদীবোৰ প্ৰধানকৈ কিহৰ বাবে বাৰমহীয়া?\
-(A) Both rain and melting snow / বৰষুণ আৰু গলি যোৱা বৰফ দুয়োটা\
-(B) Rain alone / কেৱল বৰষুণ\
-(C) Underground springs alone / কেৱল ভূগৰ্ভস্থ ভুমুকি\
-(D) Sea water / সাগৰৰ পানী
+**1.** The Third Buddhist Council under Ashoka was held at:\
+অশোকৰ সময়ত তৃতীয় বৌদ্ধ সংগীতি ক'ত অনুষ্ঠিত হৈছিল?\
+(A) Rajagriha / ৰাজগৃহ\
+(B) Vaishali / বৈশালী\
+(C) Pataliputra / পাটলিপুত্ৰ\
+(D) Kashmir / কাশ্মীৰ
 
-**2.** In Tibet the Brahmaputra is known as the:\
-তিব্বতত ব্ৰহ্মপুত্ৰক কি নামে জনা যায়?\
-(A) Siang / চিয়াং\
-(B) Jamuna / যমুনা\
-(C) Tsangpo / চাংপো\
-(D) Padma / পদ্মা
+**2.** The capital of the Pallavas was:\
+পল্লৱসকলৰ ৰাজধানী আছিল:\
+(A) Badami / বাদামী\
+(B) Kanchipuram / কাঞ্চীপুৰম\
+(C) Thanjavur / তাঞ্জাভুৰ\
+(D) Madurai / মাদুৰাই
 
-**3.** The longest river of peninsular India, called the "Dakshin Ganga", is the:\
-"দক্ষিণ গংগা" বুলি জনাজাত উপদ্বীপীয় ভাৰতৰ দীঘলতম নদীখন হ'ল:\
-(A) Krishna / কৃষ্ণা\
-(B) Kaveri / কাবেৰী\
-(C) Mahanadi / মহানদী\
-(D) Godavari / গোদাৱৰী
+**3.** The only woman to rule the Delhi Sultanate was:\
+দিল্লী ছুলতানী শাসন কৰা একমাত্ৰ মহিলাগৰাকী আছিল:\
+(A) Nur Jahan / নূৰজাহান\
+(B) Chand Bibi / চান্দ বিবি\
+(C) Rani Durgavati / ৰাণী দুৰ্গাৱতী\
+(D) Razia Sultan / ৰাজিয়া ছুলতান
 
-**4.** The south-west monsoon normally reaches the Kerala coast around:\
-দক্ষিণ-পশ্চিম মৌচুমী সাধাৰণতে কেতিয়া কেৰালাৰ উপকূল পায়?\
-(A) 1 May / ১ মে'\
-(B) 15 July / ১৫ জুলাই\
-(C) 1 June / ১ জুন\
-(D) 1 April / ১ এপ্ৰিল
+**4.** The Second Battle of Panipat (1556) was fought between Akbar's forces and:\
+পানীপথৰ দ্বিতীয় যুদ্ধ (১৫৫৬) আকবৰৰ সেনা আৰু কাৰ মাজত হৈছিল?\
+(A) Ibrahim Lodi / ইব্ৰাহিম লোদী\
+(B) Ahmad Shah Abdali / আহমদ শ্বাহ আবদালী\
+(C) Hemu / হিমু\
+(D) Maharana Pratap / মহাৰাণা প্ৰতাপ
 
-**5.** The place in India that receives among the highest average rainfall in the world is:\
-পৃথিৱীৰ সৰ্বাধিক গড় বৰষুণ পোৱা ঠাইবোৰৰ এটা ভাৰতৰ কোন ঠাই?\
-(A) Cherrapunji (Assam) / চেৰাপুঞ্জী (অসম)\
-(B) Mawsynram (Meghalaya) / মৌচিনৰাম (মেঘালয়)\
-(C) Agumbe (Karnataka) / আগুম্বে (কৰ্ণাটক)\
-(D) Mahabaleshwar (Maharashtra) / মহাবলেশ্বৰ (মহাৰাষ্ট্ৰ)
+**5.** The dargah of Khwaja Moinuddin Chishti is at:\
+খাজা মইনুদ্দিন চিস্তীৰ দৰগাহ ক'ত আছে?\
+(A) Delhi / দিল্লী\
+(B) Multan / মুলতান\
+(C) Ajmer / আজমীৰ\
+(D) Fatehpur Sikri / ফতেহপুৰ চিক্ৰী
 
-**6.** The violent pre-monsoon thunderstorms of Bengal and Assam, called "Bordoisila" in Assam, are known as:\
-বংগ আৰু অসমৰ প্ৰাক্-মৌচুমী প্ৰবল ধুমুহা, যাক অসমত "বৰদৈচিলা" বোলে, তাক কি নামে জনা যায়?\
-(A) Mango showers / আম বৰষুণ\
-(B) Loo / লু\
-(C) Western disturbances / পশ্চিমীয়া বিক্ষোভ\
-(D) Kalbaisakhi (Nor'westers) / কালবৈশাখী (নৰ্ৱেষ্টাৰ)
+**6.** The chief disciple and successor of Srimanta Sankardeva was:\
+শ্ৰীমন্ত শংকৰদেৱৰ প্ৰধান শিষ্য আৰু উত্তৰাধিকাৰী কোন আছিল?\
+(A) Damodardeva / দামোদৰদেৱ\
+(B) Ajan Fakir / আজান ফকীৰ\
+(C) Madhavdeva / মাধৱদেৱ\
+(D) Harideva / হৰিদেৱ
 
-**7.** The most widespread and agriculturally important soil of India is:\
-ভাৰতৰ আটাইতকৈ বিস্তৃত আৰু কৃষিৰ বাবে গুৰুত্বপূৰ্ণ মাটি কোনবিধ?\
-(A) Black soil / কলা মাটি\
-(B) Laterite soil / লেটেৰাইট মাটি\
-(C) Desert soil / মৰুভূমিৰ মাটি\
-(D) Alluvial soil / পলসুৱা মাটি
+**7.** Assam came under British control by the treaty of:\
+কোন সন্ধিৰ দ্বাৰা অসম ব্ৰিটিছৰ অধীনলৈ আহিছিল?\
+(A) Yandabo (1826) / ইয়াণ্ডাবু (১৮২৬)\
+(B) Salbai (1782) / চালবাই (১৭৮২)\
+(C) Sugauli (1816) / চুগাউলি (১৮১৬)\
+(D) Allahabad (1765) / এলাহাবাদ (১৭৬৫)
 
-**8.** Black soil, which is ideal for cotton, is also called:\
-কপাহৰ বাবে উপযোগী কলা মাটিক আন কি নামে জনা যায়?\
-(A) Khadar / খাদৰ\
-(B) Bhangar / ভাংগৰ\
-(C) Kankar / কংকৰ\
-(D) Regur / ৰেগুৰ
+**8.** Who, as Director-General of the ASI, announced the discovery of a new civilisation in the Indus valley in 1924?\
+১৯২৪ চনত ASI-ৰ সঞ্চালক-প্ৰধান হিচাপে কোনে সিন্ধু উপত্যকাত এটা নতুন সভ্যতা আৱিষ্কাৰৰ কথা ঘোষণা কৰিছিল?\
+(A) John Marshall / জন মাৰ্শ্বেল\
+(B) Alexander Cunningham / আলেকজেণ্ডাৰ কানিংহাম\
+(C) Mortimer Wheeler / মৰ্টিমাৰ হুইলাৰ\
+(D) Daya Ram Sahni / দয়াৰাম সাহনী
 
-**9.** Red soil gets its colour from:\
-ৰঙা মাটিয়ে কিহৰ পৰা ৰং পায়?\
-(A) Humus / হিউমাছ\
-(B) Calcium carbonate / কেলচিয়াম কাৰ্বনেট\
-(C) Aluminium oxide / এলুমিনিয়াম অক্সাইড\
-(D) Iron oxide / আইৰণ অক্সাইড
+**9.** The Harappans obtained copper mainly from:\
+হৰপ্পাবাসীয়ে প্ৰধানকৈ ক'ৰ পৰা তাম সংগ্ৰহ কৰিছিল?\
+(A) Kolar, Karnataka / কোলাৰ, কৰ্ণাটক\
+(B) Shortughai, Afghanistan / শ্বৰ্টুগাই, আফগানিস্তান\
+(C) Khetri, Rajasthan / খেত্ৰী, ৰাজস্থান\
+(D) Bharuch, Gujarat / ভাৰুচ, গুজৰাট
 
-**10.** Soil erosion on hill slopes is best reduced by:\
-পাহাৰৰ ঢালত মাটিৰ খহনীয়া কমোৱাৰ উত্তম উপায় কি?\
-(A) Overgrazing / অতিচাৰণ\
-(B) Terrace farming and contour ploughing / থাকবন্দী খেতি আৰু সমোন্নতি ৰেখা বৰাবৰ হাল বোৱা\
-(C) Cutting forests / হাবি কটা\
-(D) Ploughing down the slope / ঢালৰ তললৈ হাল বোৱা
+**10.** In the Rigvedic period, *bali* was:\
+ঋগ্বেদৰ যুগত *বলি* কি আছিল?\
+(A) A fixed land tax / নিৰ্দিষ্ট ভূমি কৰ\
+(B) A type of chariot / এবিধ ৰথ\
+(C) An iron tool / লোৰ এবিধ সঁজুলি\
+(D) A voluntary offering made to the chief / মুখিয়ালক দিয়া স্বেচ্ছামূলক উপহাৰ
 
-**11.** The most widespread forests of India are the:\
-ভাৰতৰ আটাইতকৈ বিস্তৃত অৰণ্য কোনবিধ?\
-(A) Tropical evergreen forests / ক্ৰান্তীয় চিৰসেউজ অৰণ্য\
-(B) Thorn forests / কাঁইটীয়া অৰণ্য\
-(C) Tropical deciduous (monsoon) forests / ক্ৰান্তীয় পৰ্ণপাতী (মৌচুমী) অৰণ্য\
-(D) Mangrove forests / মেংগ্ৰোভ অৰণ্য
+**11.** In Jainism, the supreme knowledge attained by Mahavira is called:\
+জৈন ধৰ্মত মহাবীৰে লাভ কৰা পৰম জ্ঞানক কি বোলা হয়?\
+(A) Nirvana / নিৰ্বাণ\
+(B) Kevala jnana / কেৱল জ্ঞান\
+(C) Samadhi / সমাধি\
+(D) Bodhi / বোধি
 
-**12.** The Sundarbans delta is named after the:\
-সুন্দৰবন ব-দ্বীপৰ নাম কিহৰ নামত ৰখা হৈছে?\
-(A) Sundari tree / সুন্দৰী গছ\
-(B) Royal Bengal tiger / ৰয়েল বেংগল বাঘ\
-(C) Sundari river / সুন্দৰী নদী\
-(D) A Mughal governor / এজন মোগল ৰাজ্যপাল
+**12.** The Tamil epic Manimekalai was written by:\
+তামিল মহাকাব্য *মণিমেকলাই* কোনে লিখিছিল?\
+(A) Ilango Adigal / ইলাংগো আদিগাল\
+(B) Tiruvalluvar / তিৰুৱল্লুৱৰ\
+(C) Sattanar / চাত্তানাৰ\
+(D) Avvaiyar / অৱ্বৈয়াৰ
 
-**13.** The Hirakud dam is built on the:\
-হীৰাকুদ বান্ধ কোন নদীত নিৰ্মিত?\
-(A) Godavari / গোদাৱৰী\
-(B) Krishna / কৃষ্ণা\
-(C) Mahanadi / মহানদী\
-(D) Satluj / শতদ্ৰু
+**13.** Match the visitors with the rulers in whose time they came:\
+পৰিব্ৰাজকসকলক তেওঁলোক অহা সময়ৰ শাসকৰ সৈতে মিলোৱা:
 
-**14.** Which of these is NOT a tributary of the Indus?\
-তলৰ কোনটো সিন্ধুৰ উপনদী নহয়?\
-(A) Jhelum / ঝেলাম\
-(B) Gandak / গণ্ডক\
-(C) Chenab / চেনাব\
-(D) Satluj / শতদ্ৰু
-
-**15.** The two major west-flowing rivers that flow through rift valleys are:\
-গ্ৰস্ত উপত্যকাৰ মাজেৰে বোৱা দুখন প্ৰধান পশ্চিমমুখী নদী হ'ল:\
-(A) Narmada and Tapi / নৰ্মদা আৰু তাপী\
-(B) Godavari and Krishna / গোদাৱৰী আৰু কৃষ্ণা\
-(C) Mahanadi and Kaveri / মহানদী আৰু কাবেৰী\
-(D) Ganga and Yamuna / গংগা আৰু যমুনা
-
-**16.** Match the lakes with their states or union territories:\
-হ্ৰদবোৰক তেওঁলোকৰ ৰাজ্য বা কেন্দ্ৰীয় অঞ্চলৰ সৈতে মিলোৱা:
-
-| Lake / হ্ৰদ | State/UT / ৰাজ্য/কেন্দ্ৰীয় অঞ্চল |
+| Visitor / পৰিব্ৰাজক | Ruler / শাসক |
 | --- | --- |
-| P. Wular / উলাৰ | 1\. Manipur / মণিপুৰ |
-| Q. Chilika / চিল্কা | 2\. Rajasthan / ৰাজস্থান |
-| R. Loktak / লকটাক | 3\. Jammu and Kashmir / জম্মু আৰু কাশ্মীৰ |
-| S. Sambhar / সম্ভৰ | 4\. Odisha / ওড়িশা |
+| P. Megasthenes / মেগাস্থিনিছ | 1\. Harshavardhana / হৰ্ষবৰ্ধন |
+| Q. Fa-Hien / ফা-হিয়েন | 2\. Chandragupta Maurya / চন্দ্ৰগুপ্ত মৌৰ্য |
+| R. Hiuen Tsang / হিউৱেন চাং | 3\. Chandragupta II / দ্বিতীয় চন্দ্ৰগুপ্ত |
 
-(A) P-3, Q-4, R-1, S-2\
-(B) P-4, Q-3, R-1, S-2\
-(C) P-3, Q-4, R-2, S-1\
-(D) P-3, Q-1, R-4, S-2
+(A) P-3, Q-2, R-1\
+(B) P-2, Q-1, R-3\
+(C) P-1, Q-3, R-2\
+(D) P-2, Q-3, R-1
 
-**17.** Keibul Lamjao, the world's only floating national park, is on:\
-পৃথিৱীৰ একমাত্ৰ ওপঙা ৰাষ্ট্ৰীয় উদ্যান কেইবুল লামজাও ক'ত আছে?\
-(A) Dal Lake / ডাল হ্ৰদ\
-(B) Loktak Lake / লকটাক হ্ৰদ\
-(C) Chilika Lake / চিল্কা হ্ৰদ\
-(D) Deepor Beel / দীপৰ বিল
+**14.** Shah Jahan built the Red Fort and the Jama Masjid in his new capital:\
+শ্বাহজাহানে নতুন ৰাজধানী কোনখনত লালকিলা আৰু জামা মছজিদ নিৰ্মাণ কৰিছিল?\
+(A) Fatehpur Sikri / ফতেহপুৰ চিক্ৰী\
+(B) Shahjahanabad (Delhi) / শ্বাহজাহানাবাদ (দিল্লী)\
+(C) Lahore / লাহোৰ\
+(D) Aurangabad / ঔৰংগাবাদ
 
-**18.** Tamil Nadu gets most of its rainfall from the:\
-তামিলনাডুৱে বেছিভাগ বৰষুণ কিহৰ পৰা পায়?\
-(A) South-west monsoon in July / জুলাইৰ দক্ষিণ-পশ্চিম মৌচুমী\
-(B) Western disturbances in winter / শীতকালৰ পশ্চিমীয়া বিক্ষোভ\
-(C) Retreating (north-east) monsoon in October–November / অক্টোবৰ–নৱেম্বৰৰ উভতি যোৱা (উত্তৰ-পূব) মৌচুমী\
-(D) Mango showers in April / এপ্ৰিলৰ আম বৰষুণ
+**15.** The first permanent English factory in India, set up in 1613 with Mughal permission, was at:\
+মোগলৰ অনুমতি লৈ ১৬১৩ চনত স্থাপন কৰা ভাৰতৰ প্ৰথম স্থায়ী ইংৰাজ কুঠি ক'ত আছিল?\
+(A) Madras / মাদ্ৰাজ\
+(B) Calcutta / কলকাতা\
+(C) Hooghly / হুগলী\
+(D) Surat / সুৰাট
 
-**19.** The warming of the eastern Pacific that is often linked with weak Indian monsoons is called:\
-পূব প্ৰশান্ত মহাসাগৰৰ যি উষ্ণতা প্ৰায়ে দুৰ্বল ভাৰতীয় মৌচুমীৰ সৈতে জড়িত, তাক কি বোলে?\
-(A) La Niña / লা নিনা\
-(B) Jet stream / জেট প্ৰবাহ\
-(C) El Niño / এল নিনো\
-(D) Western disturbance / পশ্চিমীয়া বিক্ষোভ
+**16.** The revolt at Bareilly was led by:\
+বেৰেলীত বিদ্ৰোহৰ নেতৃত্ব কোনে দিছিল?\
+(A) Khan Bahadur Khan / খান বাহাদুৰ খান\
+(B) Kunwar Singh / কুঁৱৰ সিং\
+(C) Tantia Tope / টাণ্টিয়া টোপী\
+(D) Begum Hazrat Mahal / বেগম হজৰত মহল
 
-**20.** Laterite soil develops in areas of:\
-লেটেৰাইট মাটি কেনেকুৱা অঞ্চলত গঠন হয়?\
-(A) Low rainfall and cold climate / কম বৰষুণ আৰু শীতল জলবায়ু\
-(B) River flood plains / নদীৰ বানপানীৰ সমভূমি\
-(C) High temperature and heavy rainfall, causing leaching / উচ্চ উষ্ণতা আৰু প্ৰবল বৰষুণ, যাৰ ফলত পুষ্টি ধোৱাই যায়\
-(D) Deserts / মৰুভূমি
+**17.** Match the movements with their leaders:\
+আন্দোলনসমূহক নেতাৰ সৈতে মিলোৱা:
 
-**21.** Match the soils with the crops they are best known for:\
-মাটিবোৰক সেইবোৰৰ বাবে বিখ্যাত শস্যৰ সৈতে মিলোৱা:
-
-| Soil / মাটি | Crop / শস্য |
+| Movement / আন্দোলন | Leader / নেতা |
 | --- | --- |
-| P. Alluvial / পলসুৱা | 1\. Cotton / কপাহ |
-| Q. Black / কলা | 2\. Tea and cashew / চাহ আৰু কাজু |
-| R. Laterite / লেটেৰাইট | 3\. Rice and wheat / ধান আৰু ঘেঁহু |
+| P. Home Rule League / হোমৰুল লীগ | 1\. Subhas Chandra Bose / সুভাষ চন্দ্ৰ বসু |
+| Q. Khilafat Movement / খিলাফত আন্দোলন | 2\. Annie Besant / এনী বেছান্ত |
+| R. Azad Hind Fauj / আজাদ হিন্দ ফৌজ | 3\. Ali brothers / আলী ভাতৃদ্বয় |
+| S. Bardoli Satyagraha / বাৰদোলী সত্যাগ্ৰহ | 4\. Vallabhbhai Patel / বল্লভভাই পেটেল |
 
-(A) P-1, Q-3, R-2\
-(B) P-3, Q-1, R-2\
-(C) P-3, Q-2, R-1\
-(D) P-2, Q-1, R-3
+(A) P-3, Q-2, R-1, S-4\
+(B) P-2, Q-1, R-3, S-4\
+(C) P-2, Q-3, R-1, S-4\
+(D) P-2, Q-3, R-4, S-1
 
-**22.** Consider the following statements:\
+**18.** Consider the following statements:\
 তলৰ বিবৃতিকেইটা বিবেচনা কৰা:\
-1. The Narmada flows west into the Arabian Sea.\
-১. নৰ্মদা পশ্চিমলৈ বৈ আৰৱ সাগৰত পৰে।\
-2. The Narmada forms a large delta at its mouth.\
-২. নৰ্মদাই মোহনাত এখন ডাঙৰ ব-দ্বীপ গঠন কৰে।\
+1. The Gandhi–Irwin Pact (1931) led to the suspension of the Civil Disobedience Movement.\
+১. গান্ধী–আৰউইন চুক্তিৰ (১৯৩১) ফলত আইন অমান্য আন্দোলন স্থগিত হৈছিল।\
+2. Jawaharlal Nehru presided over the Lahore session of 1929.\
+২. জৱাহৰলাল নেহৰুৱে ১৯২৯ৰ লাহোৰ অধিৱেশনত সভাপতিত্ব কৰিছিল।\
 Which of the statements given above is/are correct?\
 ওপৰৰ কোনটো/কোনকেইটা বিবৃতি শুদ্ধ?\
 (A) 1 only / কেৱল ১\
@@ -181,36 +153,56 @@ Which of the statements given above is/are correct?\
 (C) Both 1 and 2 / ১ আৰু ২ দুয়োটা\
 (D) Neither 1 nor 2 / ১ বা ২ কোনোটোৱেই নহয়
 
-**23.** Assertion (A): Black soil needs little irrigation for cotton.\
-উক্তি (A): কপাহৰ বাবে কলা মাটিত কম জলসিঞ্চন লাগে।\
-Reason (R): Black soil has a high capacity to hold moisture.\
-কাৰণ (R): কলা মাটিৰ জলীয় অংশ ধৰি ৰখাৰ ক্ষমতা বেছি।\
+**19.** India's second series of nuclear tests at Pokhran (1998) was code-named:\
+১৯৯৮ চনত প'খৰানত ভাৰতৰ দ্বিতীয় পাৰমাণৱিক পৰীক্ষাৰ সাংকেতিক নাম আছিল:\
+(A) Smiling Buddha / স্মাইলিং বুদ্ধ\
+(B) Operation Shakti / অপাৰেচন শক্তি\
+(C) Operation Vijay / অপাৰেচন বিজয়\
+(D) Operation Parakram / অপাৰেচন পৰাক্ৰম
+
+**20.** The Assam Movement (1979–85) was led mainly by:\
+অসম আন্দোলনৰ (১৯৭৯–৮৫) প্ৰধান নেতৃত্ব কোনে দিছিল?\
+(A) The Indian National Congress / ভাৰতীয় ৰাষ্ট্ৰীয় কংগ্ৰেছ\
+(B) The All Assam Students' Union (AASU) and AAGSP / সদৌ অসম ছাত্ৰ সন্থা (আছু) আৰু অসম গণ সংগ্ৰাম পৰিষদ\
+(C) The Asom Sahitya Sabha alone / কেৱল অসম সাহিত্য সভা\
+(D) The Communist Party / কমিউনিষ্ট পাৰ্টি
+
+**21.** The Moamoria rebellion was a revolt of the followers of the:\
+মোৱামৰীয়া বিদ্ৰোহ কাৰ অনুগামীসকলৰ বিদ্ৰোহ আছিল?\
+(A) Moamara sattra / মোৱামৰা সত্ৰ\
+(B) Auniati sattra / আউনীআটী সত্ৰ\
+(C) Barpeta sattra / বৰপেটা সত্ৰ\
+(D) Kamakhya temple / কামাখ্যা মন্দিৰ
+
+**22.** Kot Diji, which shows pre-Harappan and Harappan layers, is in:\
+প্ৰাক্-হৰপ্পীয় আৰু হৰপ্পীয় স্তৰ থকা কোট ডিজি ক'ত?\
+(A) Punjab, India / পঞ্জাব, ভাৰত\
+(B) Sindh, Pakistan / ছিন্ধ, পাকিস্তান\
+(C) Gujarat, India / গুজৰাট, ভাৰত\
+(D) Afghanistan / আফগানিস্তান
+
+**23.** Brahmagiri, a well-known megalithic burial site, is in:\
+বিখ্যাত বৃহৎ শিলাস্মাৰক সমাধিস্থল ব্ৰহ্মগিৰি ক'ত অৱস্থিত?\
+(A) Kerala / কেৰালা\
+(B) Assam / অসম\
+(C) Karnataka / কৰ্ণাটক\
+(D) Gujarat / গুজৰাট
+
+**24.** Assertion (A): After 1765 the Company no longer needed to bring gold and silver from Britain to buy Indian goods.\
+উক্তি (A): ১৭৬৫ৰ পিছত ভাৰতীয় সামগ্ৰী কিনিবলৈ কোম্পানীয়ে ব্ৰিটেইনৰ পৰা সোণ-ৰূপ আনিব লগা নহ'ল।\
+Reason (R): Revenue from the Diwani of Bengal was used to buy goods for export.\
+কাৰণ (R): ৰপ্তানিৰ সামগ্ৰী কিনিবলৈ বংগৰ দেৱানীৰ ৰাজহ ব্যৱহাৰ কৰা হৈছিল।\
 (A) Both A and R are true, and R is the correct explanation of A / A আৰু R দুয়োটা শুদ্ধ, আৰু R হৈছে A-ৰ শুদ্ধ ব্যাখ্যা\
 (B) Both A and R are true, but R is not the correct explanation of A / A আৰু R দুয়োটা শুদ্ধ, কিন্তু R, A-ৰ শুদ্ধ ব্যাখ্যা নহয়\
 (C) A is true, but R is false / A শুদ্ধ, কিন্তু R অশুদ্ধ\
 (D) A is false, but R is true / A অশুদ্ধ, কিন্তু R শুদ্ধ
 
-**24.** The Kaveri river rises in the:\
-কাবেৰী নদীৰ উৎপত্তি ক'ত?\
-(A) Brahmagiri hills (Karnataka) / ব্ৰহ্মগিৰি পাহাৰ (কৰ্ণাটক)\
-(B) Amarkantak plateau / অমৰকণ্টক মালভূমি\
-(C) Mahabaleshwar / মহাবলেশ্বৰ\
-(D) Nilgiri hills / নীলগিৰি পাহাৰ
-
-**25.** Arrange these rivers from north to south by where they meet the sea:\
-সাগৰত পৰা স্থান অনুসৰি এই নদীবোৰ উত্তৰৰ পৰা দক্ষিণলৈ সজোৱা:\
-1. Krishna\
-১. কৃষ্ণা\
-2. Mahanadi\
-২. মহানদী\
-3. Kaveri\
-৩. কাবেৰী\
-4. Godavari\
-৪. গোদাৱৰী\
-(A) 4, 2, 1, 3\
-(B) 2, 4, 1, 3\
-(C) 2, 1, 4, 3\
-(D) 2, 4, 3, 1
+**25.** The Tezpur rock inscription (829–830 CE) belongs to the Salastambha king:\
+তেজপুৰ শিলালিপি (৮২৯–৮৩০ খ্ৰীষ্টাব্দ) কোনজন শালস্তম্ভ ৰজাৰ?\
+(A) Harjaravarman / হৰ্জৰবৰ্মন\
+(B) Salastambha / শালস্তম্ভ\
+(C) Bhaskaravarman / ভাস্কৰবৰ্মন\
+(D) Ratnapala / ৰত্নপাল
 
 ---
 
@@ -218,19 +210,19 @@ Reason (R): Black soil has a high capacity to hold moisture.\
 
 | Q | Answer / উত্তৰ | Question ID | Q | Answer / উত্তৰ | Question ID |
 | --- | --- | --- | --- | --- | --- |
-| 1 | A | B8-C18-0001 | 14 | B | B8-C18-0006 |
-| 2 | C | B8-C18-0003 | 15 | A | B8-C18-0008 |
-| 3 | D | B8-C18-0007 | 16 | A | B8-C18-0010 |
-| 4 | C | B8-C18-0012 | 17 | B | B8-C18-0011 |
-| 5 | B | B8-C18-0013 | 18 | C | B8-C18-0014 |
-| 6 | D | B8-C18-0015 | 19 | C | B8-C18-0018 |
-| 7 | D | B8-C18-0019 | 20 | C | B8-C18-0022 |
-| 8 | D | B8-C18-0020 | 21 | B | B8-C18-0023 |
-| 9 | D | B8-C18-0021 | 22 | A | B8-C18-0030 |
-| 10 | B | B8-C18-0024 | 23 | A | B8-C18-0031 |
-| 11 | C | B8-C18-0025 | 24 | A | B8-C18-0034 |
-| 12 | A | B8-C18-0027 | 25 | B | B8-C18-0032 |
-| 13 | C | B8-C18-0033 |  |  |  |
+| 1 | C | B8-C04-0021 | 14 | B | B8-C07-0027 |
+| 2 | B | B8-C05-0033 | 15 | D | B8-C09-0004 |
+| 3 | D | B8-C06-0007 | 16 | A | B8-C10-0037 |
+| 4 | C | B8-C07-0009 | 17 | C | B8-C11-0056 |
+| 5 | C | B8-C08-0015 | 18 | C | B8-C11-0057 |
+| 6 | C | B8-C08-0041 | 19 | B | B8-C12-0030 |
+| 7 | A | B8-C15-0001 | 20 | B | B8-C12-0032 |
+| 8 | A | B8-C01-0007 | 21 | A | B8-C14-0022 |
+| 9 | C | B8-C01-0018 | 22 | B | B8-C01-0054 |
+| 10 | D | B8-C02-0046 | 23 | C | B8-C02-0037 |
+| 11 | B | B8-C03-0052 | 24 | A | B8-C09-0041 |
+| 12 | C | B8-C04-0044 | 25 | A | B8-C13-0007 |
+| 13 | D | B8-C05-0044 |  |  |  |
 
 Every question in this paper is from the chapter question banks; its explanation is under the same ID there.\
 এই প্ৰশ্নকাকতৰ প্ৰতিটো প্ৰশ্ন অধ্যায়ৰ প্ৰশ্নৰ ভঁৰালৰ পৰা লোৱা হৈছে; ইয়াৰ ব্যাখ্যা তাত একে ID ৰ তলত পোৱা যাব।

@@ -26,8 +26,8 @@
 
 ## 8.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and the rule it tests follow each question. All 17 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সংশ্লিষ্ট নিয়ম দিয়া হৈছে। আটাইকেইটা (১৭টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন। প্ৰশ্ন আৰু বিকল্প পৰীক্ষাৰ দৰে ইংৰাজীত ৰখা হৈছে।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and the rule it tests follow each question. All 32 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সংশ্লিষ্ট নিয়ম দিয়া হৈছে। আটাইকেইটা (৩২টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন। প্ৰশ্ন আৰু বিকল্প পৰীক্ষাৰ দৰে ইংৰাজীত ৰখা হৈছে।
 
 ### A. Choosing the conjunction / সংযোজক বাছনি
 
@@ -220,6 +220,174 @@ Explanation: Rule: It describes the noun 'house'.\
 ব্যাখ্যা: নিয়ম: ই বিশেষ্য 'house'-ৰ বৰ্ণনা দিয়ে।\
 *B11-C08-0017 · Kinds of clauses · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### C. More practice / অধিক অনুশীলন
+
+**18.** Choose the correct option to fill in the blank: **Wait here ___ I come back.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) unless\
+(B) lest\
+(C) until\
+(D) whether\
+**Answer / উত্তৰ: (C) until**\
+Explanation: Rule: 'Until' means up to the time when.\
+ব্যাখ্যা: নিয়ম: 'Until' মানে যেতিয়ালৈকে।\
+*B11-C08-0018 · Conjunctions · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**19.** Choose the correct option to fill in the blank: **He is as tall ___ his brother.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) as\
+(B) than\
+(C) so\
+(D) like\
+**Answer / উত্তৰ: (A) as**\
+Explanation: Rule: Equal comparison uses 'as … as'.\
+ব্যাখ্যা: নিয়ম: সমান তুলনাত 'as … as' বহে।\
+*B11-C08-0019 · Conjunctions · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**20.** Choose the correct option to fill in the blank: **Either you apologise ___ you leave the room.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) nor\
+(B) and\
+(C) or\
+(D) but\
+**Answer / উত্তৰ: (C) or**\
+Explanation: Rule: 'Either' pairs with 'or'.\
+ব্যাখ্যা: নিয়ম: 'Either'ৰ সৈতে 'or' বহে।\
+*B11-C08-0020 · Conjunctions · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**21.** Choose the correct option to fill in the blank: **Neither he ___ his wife came to the party.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) or\
+(B) and\
+(C) but\
+(D) nor\
+**Answer / উত্তৰ: (D) nor**\
+Explanation: Rule: 'Neither' pairs with 'nor'.\
+ব্যাখ্যা: নিয়ম: 'Neither'ৰ সৈতে 'nor' বহে।\
+*B11-C08-0021 · Conjunctions · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**22.** Choose the correct option to fill in the blank: **I don't know ___ he will come.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) unless\
+(B) whether\
+(C) lest\
+(D) until\
+**Answer / উত্তৰ: (B) whether**\
+Explanation: Rule: 'Whether' (or 'if') introduces an indirect yes/no question.\
+ব্যাখ্যা: নিয়ম: পৰোক্ষ হয়/নহয় প্ৰশ্ন 'whether' (বা 'if')-ৰে আৰম্ভ হয়।\
+*B11-C08-0022 · Conjunctions · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**23.** Choose the correct option to fill in the blank: **He ran fast ___ he might catch the bus.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) so as\
+(B) so that\
+(C) in order\
+(D) such that\
+**Answer / উত্তৰ: (B) so that**\
+Explanation: Rule: 'So that' expresses purpose and is often followed by 'may/might' or 'can/could'.\
+ব্যাখ্যা: নিয়ম: 'So that'-এ উদ্দেশ্য বুজায় আৰু ইয়াৰ পিছত সাধাৰণতে 'may/might' বা 'can/could' বহে।\
+*B11-C08-0023 · Conjunctions · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**24.** Choose the correct option to fill in the blank: **Though he is poor, ___ he is honest.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) but\
+(B) and\
+(C) so\
+(D) yet\
+**Answer / উত্তৰ: (D) yet**\
+Explanation: Rule: 'Though/Although' may pair with 'yet', but never with 'but'.\
+ব্যাখ্যা: নিয়ম: 'Though/Although'ৰ সৈতে 'yet' বহিব পাৰে, কিন্তু 'but' কেতিয়াও নবহে।\
+*B11-C08-0024 · Conjunctions · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**25.** Choose the correct option to fill in the blank: **He came ___ I was having dinner.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) while\
+(B) until\
+(C) unless\
+(D) lest\
+**Answer / উত্তৰ: (A) while**\
+Explanation: Rule: 'While' means during the time that.\
+ব্যাখ্যা: নিয়ম: 'While' মানে যিটো সময়ত।\
+*B11-C08-0025 · Conjunctions · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**26.** Choose the correct option to fill in the blank: **Both Ravi ___ Mohan were absent.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) or\
+(B) and\
+(C) nor\
+(D) as well\
+**Answer / উত্তৰ: (B) and**\
+Explanation: Rule: 'Both' pairs with 'and'.\
+ব্যাখ্যা: নিয়ম: 'Both'ৰ সৈতে 'and' বহে।\
+*B11-C08-0026 · Conjunctions · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**27.** Choose the correct option to fill in the blank: **The thief ran away ___ he saw the police.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) as soon as\
+(B) as long as\
+(C) so that\
+(D) unless\
+**Answer / উত্তৰ: (A) as soon as**\
+Explanation: Rule: 'As soon as' means immediately after.\
+ব্যাখ্যা: নিয়ম: 'As soon as' মানে লগে লগে।\
+*B11-C08-0027 · Conjunctions · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** Choose the correct option to fill in the blank: **I still remember the day ___ we first met.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) where\
+(B) when\
+(C) which\
+(D) whom\
+**Answer / উত্তৰ: (B) when**\
+Explanation: Rule: 'When' introduces a clause about a time ('the day').\
+ব্যাখ্যা: নিয়ম: সময় ('the day') বুজোৱা খণ্ডবাক্য 'when'-ৰে আৰম্ভ হয়।\
+*B11-C08-0028 · Conjunctions · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** Choose the correct option to fill in the blank: **She is wise, ___ she is young.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) because\
+(B) unless\
+(C) though\
+(D) so\
+**Answer / উত্তৰ: (C) though**\
+Explanation: Rule: 'Though' shows contrast between two facts.\
+ব্যাখ্যা: নিয়ম: 'Though'-এ দুটা তথ্যৰ মাজৰ বৈপৰীত্য দেখুৱায়।\
+*B11-C08-0029 · Conjunctions · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**30.** In 'He left when the bell rang', the part 'when the bell rang' is a:\
+'He left when the bell rang' বাক্যত 'when the bell rang' অংশটো কি?\
+(A) Adverb clause\
+(B) Noun clause\
+(C) Adjective clause\
+(D) Main clause\
+**Answer / উত্তৰ: (A) Adverb clause**\
+Explanation: Rule: The clause tells when he left, so it does the work of an adverb.\
+ব্যাখ্যা: নিয়ম: খণ্ডবাক্যটোৱে তেওঁ কেতিয়া গ'ল কয়, গতিকে ই ক্ৰিয়া-বিশেষণৰ কাম কৰে।\
+*B11-C08-0030 · Clauses · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**31.** The sentence 'I tried hard, but I failed' is a:\
+'I tried hard, but I failed' বাক্যটো কি প্ৰকাৰৰ?\
+(A) Simple sentence\
+(B) Complex sentence\
+(C) Exclamatory sentence\
+(D) Compound sentence\
+**Answer / উত্তৰ: (D) Compound sentence**\
+Explanation: Rule: Two main clauses joined by a coordinating conjunction form a compound sentence.\
+ব্যাখ্যা: নিয়ম: সমতুল্য সংযোজকে সংযোগ কৰা দুটা মুখ্য খণ্ডবাক্যই যৌগিক বাক্য গঠন কৰে।\
+*B11-C08-0031 · Kinds of sentences · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**32.** The sentence 'Although it rained, we played the match' is a:\
+'Although it rained, we played the match' বাক্যটো কি প্ৰকাৰৰ?\
+(A) Simple sentence\
+(B) Compound sentence\
+(C) Imperative sentence\
+(D) Complex sentence\
+**Answer / উত্তৰ: (D) Complex sentence**\
+Explanation: Rule: A main clause with a dependent (subordinate) clause forms a complex sentence.\
+ব্যাখ্যা: নিয়ম: এটা মুখ্য খণ্ডবাক্য আৰু এটা অধীন খণ্ডবাক্যই জটিল বাক্য গঠন কৰে।\
+*B11-C08-0032 · Kinds of sentences · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
 ## 8.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -228,5 +396,5 @@ Explanation: Rule: It describes the noun 'house'.\
 | E2 | NCERT/SEBA English grammar textbooks (Classes VI–X) | **Book check pending** |
 | E3 | Cambridge / Oxford learner's dictionaries (meanings, spellings, usage) | **Check pending** |
 
-All 17 questions are **\[Practice\]** questions written for this book; none is a previous-year question. They stay at status Fact-checked (not Verified) until the checks above are done.\
-আটাইকেইটা (১৭টা) প্ৰশ্ন এই কিতাপৰ বাবে লিখা **\[অনুশীলনী\]** প্ৰশ্ন; কোনোটোৱেই পূৰ্বৰ বছৰৰ প্ৰশ্ন নহয়। ওপৰৰ পৰীক্ষাসমূহ নোহোৱালৈকে এইবোৰ "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।
+All 32 questions are **\[Practice\]** questions written for this book; none is a previous-year question. They stay at status Fact-checked (not Verified) until the checks above are done.\
+আটাইকেইটা (৩২টা) প্ৰশ্ন এই কিতাপৰ বাবে লিখা **\[অনুশীলনী\]** প্ৰশ্ন; কোনোটোৱেই পূৰ্বৰ বছৰৰ প্ৰশ্ন নহয়। ওপৰৰ পৰীক্ষাসমূহ নোহোৱালৈকে এইবোৰ "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

@@ -25,8 +25,8 @@
 
 ## 4.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 11 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১১টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 26 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২৬টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Assam / অসম
 
@@ -155,6 +155,174 @@ Explanation: It was scheduled for 26–29 March 2026. [CA1]\
 ব্যাখ্যা: ইয়াক ২৬–২৯ মাৰ্চ ২০২৬ত অনুষ্ঠিত কৰাৰ সূচী আছিল।\
 *B3-C04-0011 · International organisations · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
 
+<!-- supplement-2026-12 -->
+### D. More practice / অধিক অনুশীলন
+
+**12.** In early March 2026, the Prime Minister launched Micron's semiconductor assembly and test (ATMP) plant in which state?\
+মাৰ্চ ২০২৬ৰ আৰম্ভণিতে প্ৰধানমন্ত্ৰীয়ে কোন ৰাজ্যত মাইক্ৰনৰ ছেমিকণ্ডাক্টৰ এছেম্বলী আৰু টেষ্ট (এ.টি.এম.পি.) কাৰখানা মুকলি কৰিছিল?\
+(A) Gujarat / গুজৰাট\
+(B) Assam / অসম\
+(C) Karnataka / কৰ্ণাটক\
+(D) Uttar Pradesh / উত্তৰ প্ৰদেশ\
+**Answer / উত্তৰ: (A) Gujarat / গুজৰাট**\
+Explanation: The Centre gave a 50% capital subsidy for the project. [X1]\
+ব্যাখ্যা: কেন্দ্ৰই প্ৰকল্পটোৰ বাবে ৫০% মূলধনী ৰাজসাহায্য দিছিল।\
+*B3-C04-0012 · Economy · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**13.** Which north-eastern state launched India's first State Innovation Mission under Atal Innovation Mission 2.0, around 28 February 2026?\
+প্ৰায় ২৮ ফেব্ৰুৱাৰী ২০২৬ত অটল ইন'ভেচন মিছন ২.০ৰ অধীনত ভাৰতৰ প্ৰথম ৰাজ্যিক উদ্ভাৱন মিছন কোন উত্তৰ-পূৰ্বাঞ্চলীয় ৰাজ্যই আৰম্ভ কৰিছিল?\
+(A) Assam / অসম\
+(B) Meghalaya / মেঘালয়\
+(C) Tripura / ত্ৰিপুৰা\
+(D) Sikkim / ছিকিম\
+**Answer / উত্তৰ: (C) Tripura / ত্ৰিপুৰা**\
+Explanation: The mission is called T-NEST. [X1]\
+ব্যাখ্যা: মিছনটোৰ নাম টি-নেষ্ট।\
+*B3-C04-0013 · North-East · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**14.** Tamil Nadu opened its first Dark Sky Park in March 2026 at:\
+মাৰ্চ ২০২৬ত তামিলনাডুৱে ইয়াৰ প্ৰথম ডাৰ্ক স্কাই পাৰ্ক ক'ত মুকলি কৰিছিল?\
+(A) Ooty / উটি\
+(B) Kolli Hills / কোল্লি পাহাৰ\
+(C) Kodaikanal / কোদাইকানাল\
+(D) Rameswaram / ৰামেশ্বৰম\
+**Answer / উত্তৰ: (B) Kolli Hills / কোল্লি পাহাৰ**\
+Explanation: Dark-sky parks limit light pollution so the night sky can be studied. [X1]\
+ব্যাখ্যা: ডাৰ্ক-স্কাই পাৰ্কে পোহৰৰ প্ৰদূষণ সীমিত কৰি নিশাৰ আকাশ অধ্যয়ন কৰিবলৈ দিয়ে।\
+*B3-C04-0014 · Science and technology · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**15.** The mascots of Census 2027, unveiled on 6 March 2026, are named:\
+৬ মাৰ্চ ২০২৬ত উন্মোচন কৰা লোকপিয়ল ২০২৭ৰ মাস্কটৰ নাম কি?\
+(A) Shubh and Laabh / শুভ আৰু লাভ\
+(B) Jan and Gan / জন আৰু গণ\
+(C) Pragati and Vikas / প্ৰগতি আৰু বিকাশ\
+(D) Bharat and Bharati / ভাৰত আৰু ভাৰতী\
+**Answer / উত্তৰ: (C) Pragati and Vikas / প্ৰগতি আৰু বিকাশ**\
+Explanation: They were unveiled by the Home Minister in New Delhi. [X1]\
+ব্যাখ্যা: গৃহমন্ত্ৰীয়ে নতুন দিল্লীত এইবোৰ উন্মোচন কৰিছিল।\
+*B3-C04-0015 · Governance · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**16.** SHINE, launched by Indian Railways on International Women's Day 2026, is an app for:\
+আন্তঃৰাষ্ট্ৰীয় মহিলা দিৱস ২০২৬ত ভাৰতীয় ৰেলৱেই মুকলি কৰা শ্বাইন এপটো কিহৰ বাবে?\
+(A) Booking tatkal tickets / তৎকাল টিকট বুকিং কৰিবলৈ\
+(B) Tracking freight / মালবাহী অনুসৰণ কৰিবলৈ\
+(C) Ordering food / খাদ্য অৰ্ডাৰ কৰিবলৈ\
+(D) Reporting workplace harassment / কৰ্মস্থলীত হাৰাশাস্তিৰ অভিযোগ কৰিবলৈ\
+**Answer / উত্তৰ: (D) Reporting workplace harassment / কৰ্মস্থলীত হাৰাশাস্তিৰ অভিযোগ কৰিবলৈ**\
+Explanation: It was launched on 8 March 2026. [X1]\
+ব্যাখ্যা: ২০২৬ চনৰ ৮ মাৰ্চত ইয়াক আৰম্ভ কৰা হৈছিল।\
+*B3-C04-0016 · Social issues · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**17.** In March 2026, Bank of Baroda raised ₹10,000 crore through:\
+মাৰ্চ ২০২৬ত বেংক অৱ বৰোদাই কিহৰ জৰিয়তে ₹১০,০০০ কোটি সংগ্ৰহ কৰিছিল?\
+(A) An IPO / আই.পি.অ'\
+(B) Gold loans / সোণৰ ঋণ\
+(C) Foreign aid / বিদেশী সাহায্য\
+(D) Green infrastructure bonds / সেউজ আন্তঃগাঁথনি বণ্ড\
+**Answer / উত্তৰ: (D) Green infrastructure bonds / সেউজ আন্তঃগাঁথনি বণ্ড**\
+Explanation: The cut-off coupon was 7.1%. [X1]\
+ব্যাখ্যা: কাট-অফ কুপন ৭.১% আছিল।\
+*B3-C04-0017 · Banking · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**18.** In March 2026, the Supreme Court applied its passive euthanasia framework for the first time in the case of:\
+মাৰ্চ ২০২৬ত উচ্চতম ন্যায়ালয়ে প্ৰথমবাৰৰ বাবে কোন গোচৰত ইয়াৰ নিষ্ক্ৰিয় ইচ্ছামৃত্যুৰ কাঠামো প্ৰয়োগ কৰিছিল?\
+(A) Aruna Shanbaug / অৰুণা শানবাগ\
+(B) Shah Bano / শ্বাহ বানো\
+(C) Navtej Johar / নৱতেজ জোহাৰ\
+(D) Harish Rana / হৰিশ ৰাণা\
+**Answer / উত্তৰ: (D) Harish Rana / হৰিশ ৰাণা**\
+Explanation: The framework was laid down in the Common Cause case (2018). [X1]\
+ব্যাখ্যা: কমন কজ গোচৰত (২০১৮) কাঠামোটো নিৰ্ধাৰণ কৰা হৈছিল।\
+*B3-C04-0018 · Judiciary · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**19.** In March 2026, UIDAI launched its first structured:\
+মাৰ্চ ২০২৬ত ইউ.আই.ডি.এ.আই.য়ে ইয়াৰ প্ৰথম গাঁথনিবদ্ধ কি আৰম্ভ কৰিছিল?\
+(A) Bug Bounty Programme for Aadhaar cybersecurity / আধাৰৰ চাইবাৰ সুৰক্ষাৰ বাবে বাগ বাউণ্টি কাৰ্যসূচী\
+(B) Aadhaar for pets / পোহনীয়া জন্তুৰ বাবে আধাৰ\
+(C) Free smartphones scheme / বিনামূলীয়া স্মাৰ্টফোন আঁচনি\
+(D) Aadhaar lottery / আধাৰ লটাৰী\
+**Answer / উত্তৰ: (A) Bug Bounty Programme for Aadhaar cybersecurity / আধাৰৰ চাইবাৰ সুৰক্ষাৰ বাবে বাগ বাউণ্টি কাৰ্যসূচী**\
+Explanation: Ethical hackers are rewarded for reporting security flaws. [X1]\
+ব্যাখ্যা: সুৰক্ষাৰ ত্ৰুটি জনোৱাৰ বাবে নৈতিক হেকাৰক পুৰস্কৃত কৰা হয়।\
+*B3-C04-0019 · Science and technology · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**20.** On 18 March 2026, Fitch raised its forecast of India's GDP growth for FY26 to:\
+১৮ মাৰ্চ ২০২৬ত ফিচে ২০২৫-২৬ বিত্তীয় বৰ্ষৰ বাবে ভাৰতৰ জি.ডি.পি. বৃদ্ধিৰ পূৰ্বানুমান কিমানলৈ বঢ়াইছিল?\
+(A) 5.5% / ৫.৫%\
+(B) 6.0% / ৬.০%\
+(C) 7.5% / ৭.৫%\
+(D) 9.0% / ৯.০%\
+**Answer / উত্তৰ: (C) 7.5% / ৭.৫%**\
+Explanation: Fitch is one of the three major global credit-rating agencies. [X1]\
+ব্যাখ্যা: ফিচ বিশ্বৰ তিনিটা প্ৰধান ঋণ-ক্ৰমাংকন সংস্থাৰ অন্যতম।\
+*B3-C04-0020 · Economy · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**21.** On 20 March 2026, the rupee hit a record low against the US dollar of about:\
+২০ মাৰ্চ ২০২৬ত আমেৰিকান ডলাৰৰ বিপৰীতে টকাই প্ৰায় কিমানৰ অভিলেখ নিম্ন স্তৰ স্পৰ্শ কৰিছিল?\
+(A) ₹83.50 / ₹৮৩.৫০\
+(B) ₹93.72 / ₹৯৩.৭২\
+(C) ₹90.00 / ₹৯০.০০\
+(D) ₹99.10 / ₹৯৯.১০\
+**Answer / উত্তৰ: (B) ₹93.72 / ₹৯৩.৭২**\
+Explanation: A weaker rupee makes imports such as crude oil costlier. [X1]\
+ব্যাখ্যা: দুৰ্বল টকাই খাৰুৱা তেলৰ দৰে আমদানি ব্যয়বহুল কৰে।\
+*B3-C04-0021 · Economy · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**22.** The RBI Central Board met on 23 March 2026 in which city and approved the Utkarsh 3.0 strategy for 2026–29?\
+২৩ মাৰ্চ ২০২৬ত ৰিজাৰ্ভ বেংকৰ কেন্দ্ৰীয় পৰিষদে কোন চহৰত বহি ২০২৬-২৯ৰ বাবে উৎকৰ্ষ ৩.০ ৰণনীতি অনুমোদন কৰিছিল?\
+(A) Patna / পাটনা\
+(B) Guwahati / গুৱাহাটী\
+(C) Mumbai / মুম্বাই\
+(D) Jaipur / জয়পুৰ\
+**Answer / উত্তৰ: (A) Patna / পাটনা**\
+Explanation: It also approved the RBI's budget for 2026–27. [X1]\
+ব্যাখ্যা: ই ৰিজাৰ্ভ বেংকৰ ২০২৬-২৭ৰ বাজেটো অনুমোদন কৰিছিল।\
+*B3-C04-0022 · Banking · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**23.** In the Global Terrorism Index 2026, released in March 2026, India was ranked:\
+মাৰ্চ ২০২৬ত প্ৰকাশিত গ্ল'বেল টেৰৰিজম সূচকাংক ২০২৬ত ভাৰতৰ স্থান কিমান আছিল?\
+(A) 1st / প্ৰথম\
+(B) 13th / ১৩তম\
+(C) 30th / ৩০তম\
+(D) 50th / ৫০তম\
+**Answer / উত্তৰ: (B) 13th / ১৩তম**\
+Explanation: The index is published by the Institute for Economics and Peace. [X1]\
+ব্যাখ্যা: ইনষ্টিটিউট ফৰ ইক'নমিক্স এণ্ড পিচে সূচকাংকটো প্ৰকাশ কৰে।\
+*B3-C04-0023 · Reports · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**24.** Defence contracts signed in March 2026 included the Shtil missile system for:\
+মাৰ্চ ২০২৬ত স্বাক্ষৰিত প্ৰতিৰক্ষা চুক্তিত কাৰ বাবে শ্তিল ক্ষেপণাস্ত্ৰ ব্যৱস্থা অন্তৰ্ভুক্ত আছিল?\
+(A) Army tanks / সেনাৰ টেংক\
+(B) Air Force helicopters / বায়ুসেনাৰ হেলিকপ্টাৰ\
+(C) Indian Navy warships / ভাৰতীয় নৌসেনাৰ যুদ্ধজাহাজ\
+(D) Coast Guard aircraft / উপকূল ৰক্ষী বাহিনীৰ বিমান\
+**Answer / উত্তৰ: (C) Indian Navy warships / ভাৰতীয় নৌসেনাৰ যুদ্ধজাহাজ**\
+Explanation: The contracts together were worth about ₹5,083 crore. [X1]\
+ব্যাখ্যা: চুক্তিবোৰৰ মুঠ মূল্য প্ৰায় ₹৫,০৮৩ কোটি আছিল।\
+*B3-C04-0024 · Defence · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**25.** NITI Aayog's second annual Fiscal Health Index, released in March 2026, covers which financial year?\
+মাৰ্চ ২০২৬ত প্ৰকাশিত নীতি আয়োগৰ দ্বিতীয় বাৰ্ষিক ৰাজকোষীয় স্বাস্থ্য সূচকাংকে কোন বিত্তীয় বৰ্ষ সামৰিছে?\
+(A) 2019–20 / ২০১৯-২০\
+(B) 2025–26 / ২০২৫-২৬\
+(C) 2023–24 / ২০২৩-২৪\
+(D) 2015–16 / ২০১৫-১৬\
+**Answer / উত্তৰ: (C) 2023–24 / ২০২৩-২৪**\
+Explanation: The index assesses major states' finances. [X1]\
+ব্যাখ্যা: সূচকাংকটোৱে প্ৰধান ৰাজ্যসমূহৰ বিত্তীয় অৱস্থাৰ মূল্যায়ন কৰে।\
+*B3-C04-0025 · Reports · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**26.** India's Index of Industrial Production (IIP) growth for January 2026, reported in March 2026, was:\
+মাৰ্চ ২০২৬ত প্ৰকাশিত জানুৱাৰী ২০২৬ৰ ভাৰতৰ ঔদ্যোগিক উৎপাদন সূচকাংক (আই.আই.পি.) বৃদ্ধি কিমান আছিল?\
+(A) 1.2% / ১.২%\
+(B) 4.8% / ৪.৮%\
+(C) 9.6% / ৯.৬%\
+(D) 12.5% / ১২.৫%\
+**Answer / উত্তৰ: (B) 4.8% / ৪.৮%**\
+Explanation: IIP measures the growth of industrial output. [X1]\
+ব্যাখ্যা: আই.আই.পি.য়ে ঔদ্যোগিক উৎপাদনৰ বৃদ্ধি জোখে।\
+*B3-C04-0026 · Economy · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
 ## 4.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -162,5 +330,6 @@ Explanation: It was scheduled for 26–29 March 2026. [CA1]\
 | CA1 | C4S Courses, *Current Affairs March 2026 revision sheet* (compiled from PIB, The Hindu, Indian Express and official sites) | Checked online 21 November 2026 |
 | CA2 | Free Press Journal, India Today NE and ANI on the ECI schedule for Assam, 15 March 2026 | Checked online 21 November 2026 |
 
-All 11 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | C4S Courses, *Current Affairs March 2026 revision notes* (compiled from PIB, RBI, NITI Aayog, Supreme Court, UIDAI and official releases) | Checked online 9 December 2026 |
+All 26 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

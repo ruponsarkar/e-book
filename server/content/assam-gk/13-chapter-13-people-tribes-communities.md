@@ -23,8 +23,8 @@
 
 ## 13.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 12 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১২টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 27 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২৭টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Tribes / জনজাতি
 
@@ -162,11 +162,180 @@ Explanation: Bodo, Mising, Karbi, Dimasa and Rabha are Tibeto-Burman; Assamese i
 ব্যাখ্যা: বড়ো, মিচিং, কাৰ্বি, ডিমাচা আৰু ৰাভা তিব্বত-বৰ্মী; অসমীয়া নিজে ইণ্ডো-আৰ্য।\
 *B1-C13-0012 · Languages · Moderate · ADRE-III, APC, APSI*
 
+<!-- supplement-2026-12 -->
+### C. B. More practice / অধিক অনুশীলন
+
+**13.** According to the 2011 Census, the second largest Scheduled Tribe of Assam is the:\
+২০১১ চনৰ লোকপিয়ল মতে অসমৰ দ্বিতীয় বৃহত্তম অনুসূচীত জনজাতি কোনটো?\
+(A) Mising / মিচিং\
+(B) Rabha / ৰাভা\
+(C) Deori / দেউৰী\
+(D) Tiwa / তিৱা\
+**Answer / উত্তৰ: (A) Mising / মিচিং**\
+Explanation: The Bodos are the largest and the Misings the second largest tribe of Assam. [X1]\
+ব্যাখ্যা: বড়োসকল আটাইতকৈ ডাঙৰ আৰু মিচিংসকল দ্বিতীয় ডাঙৰ জনজাতি।\
+*B1-C13-0013 · Tribes · Moderate · ADRE-III, APC, APSI*
+
+**14.** The name of the Sonowal Kacharis is linked with their traditional occupation of:\
+চোণোৱাল কছাৰীসকলৰ নামটো তেওঁলোকৰ কোন পৰম্পৰাগত বৃত্তিৰ সৈতে জড়িত?\
+(A) Making bell-metal utensils / কাঁহৰ বাচন সজা\
+(B) Washing gold from river sand / নদীৰ বালিৰ পৰা সোণ ধোৱা\
+(C) Weaving muga silk / মুগা পাট বোৱা\
+(D) Fishing in beels / বিলত মাছ ধৰা\
+**Answer / উত্তৰ: (B) Washing gold from river sand / নদীৰ বালিৰ পৰা সোণ ধোৱা**\
+Explanation: "Sonowal" comes from *sona* (gold); they washed gold for the Ahom kings. [X1]\
+ব্যাখ্যা: "চোণোৱাল" শব্দটো *সোণ*ৰ পৰা আহিছে; তেওঁলোকে আহোম ৰজাৰ বাবে সোণ ধুইছিল।\
+*B1-C13-0014 · Tribes · Moderate · ADRE-III, APC, APSI*
+
+**15.** The traditional women's dress of the Bodos, wrapped from the chest to the ankles, is the:\
+বুকুৰ পৰা গোৰোহালৈকে মেৰিয়াই পিন্ধা বড়ো মহিলাৰ পৰম্পৰাগত সাজটোক কি বোলে?\
+(A) Mekhela / মেখেলা\
+(B) Pheta / ফেটা\
+(C) Dokhona / দখনা\
+(D) Riha / ৰিহা\
+**Answer / উত্তৰ: (C) Dokhona / দখনা**\
+Explanation: The dokhona, often yellow (*agor* patterns), is the Bodo women's dress. [X1]\
+ব্যাখ্যা: প্ৰায়ে হালধীয়া আৰু *আগৰ* নক্সাযুক্ত দখনা বড়ো মহিলাৰ সাজ।\
+*B1-C13-0015 · Bodo · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**16.** Bathouism, the traditional faith of the Bodos, worships Bathou, symbolised by the:\
+বড়োসকলৰ পৰম্পৰাগত ধৰ্ম বাথৌত বাথৌক কিহৰ দ্বাৰা প্ৰতীকিত কৰা হয়?\
+(A) Sijou (cactus-like euphorbia) plant / চিজৌ (ঔ-টেঙা জাতীয় কাঁইটীয়া) গছ\
+(B) Tulsi plant / তুলসী গছ\
+(C) Banyan tree / বৰগছ\
+(D) Bamboo pole / বাঁহৰ খুঁটি\
+**Answer / উত্তৰ: (A) Sijou (cactus-like euphorbia) plant / চিজৌ (ঔ-টেঙা জাতীয় কাঁইটীয়া) গছ**\
+Explanation: The sijou plant, fenced on the altar, represents Bathou Bwrai. [X1]\
+ব্যাখ্যা: বেদীত বেৰ দি ৰখা চিজৌ গছে বাথৌ বৰাইক প্ৰতিনিধিত্ব কৰে।\
+*B1-C13-0016 · Bodo · Moderate · ADRE-III, APC, APSI*
+
+**17.** The Bodo Sahitya Sabha adopted which script for writing Bodo in 1975?\
+১৯৭৫ চনত বড়ো সাহিত্য সভাই বড়ো ভাষা লিখিবলৈ কোনটো লিপি গ্ৰহণ কৰে?\
+(A) Roman / ৰোমান\
+(B) Assamese / অসমীয়া\
+(C) Devanagari / দেৱনাগৰী\
+(D) Bengali / বাংলা\
+**Answer / উত্তৰ: (C) Devanagari / দেৱনাগৰী**\
+Explanation: After a long debate over Roman script, Devanagari was adopted in 1975. [X1]\
+ব্যাখ্যা: ৰোমান লিপিক লৈ দীঘলীয়া বিতৰ্কৰ পিছত ১৯৭৫ চনত দেৱনাগৰী লিপি গ্ৰহণ কৰা হয়।\
+*B1-C13-0017 · Bodo · Moderate · ADRE-III, APC, APSI*
+
+**18.** *Apong*, served at Mising festivals, is:\
+মিচিংসকলৰ উৎসৱত দিয়া *আপং* কি?\
+(A) A bamboo flute / বাঁহৰ বাঁহী\
+(B) A woven shawl / এখন বোৱা চাদৰ\
+(C) A dance form / এবিধ নৃত্য\
+(D) A traditional rice beer / এবিধ পৰম্পৰাগত চাউলৰ মদ\
+**Answer / উত্তৰ: (D) A traditional rice beer / এবিধ পৰম্পৰাগত চাউলৰ মদ**\
+Explanation: Apong is rice beer brewed by Mising households and offered at Ali-Aye-Ligang. [X1]\
+ব্যাখ্যা: আপং মিচিং ঘৰত তৈয়াৰ কৰা চাউলৰ মদ; আলি-আয়ে-লৃগাংত ইয়াক আগবঢ়োৱা হয়।\
+*B1-C13-0018 · Mising · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**19.** The tea community of Assam was brought mainly from:\
+অসমৰ চাহ জনগোষ্ঠীক মূলতঃ ক'ৰ পৰা অনা হৈছিল?\
+(A) Nepal and Sikkim / নেপাল আৰু ছিকিম\
+(B) The Chotanagpur region and nearby parts of central and eastern India / ছোটনাগপুৰ অঞ্চল আৰু মধ্য-পূব ভাৰতৰ ওচৰৰ অঞ্চল\
+(C) Burma / বাৰ্মা\
+(D) Punjab and Rajasthan / পঞ্জাব আৰু ৰাজস্থান\
+**Answer / উত্তৰ: (B) The Chotanagpur region and nearby parts of central and eastern India / ছোটনাগপুৰ অঞ্চল আৰু মধ্য-পূব ভাৰতৰ ওচৰৰ অঞ্চল**\
+Explanation: From the 1850s, planters brought labourers from present Jharkhand, Odisha, Chhattisgarh and nearby areas. [X1]\
+ব্যাখ্যা: ১৮৫০ৰ দশকৰ পৰা বাগিচাৰ মালিকে বৰ্তমানৰ ঝাৰখণ্ড, ওড়িশা, ছত্তীশগড় আদি অঞ্চলৰ পৰা শ্ৰমিক আনিছিল।\
+*B1-C13-0019 · Tea community · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**20.** Karam Puja is a major festival of the:\
+কৰম পূজা কাৰ মুখ্য উৎসৱ?\
+(A) Karbis / কাৰ্বি\
+(B) Tai Phakes / টাই ফাকে\
+(C) Deoris / দেউৰী\
+(D) Tea community (Adivasis) / চাহ জনগোষ্ঠী (আদিবাসী)\
+**Answer / উত্তৰ: (D) Tea community (Adivasis) / চাহ জনগোষ্ঠী (আদিবাসী)**\
+Explanation: Karam, honouring the karam tree, is celebrated with jhumur dances in the tea gardens. [X1]\
+ব্যাখ্যা: কৰম গছক সন্মান জনোৱা এই উৎসৱ চাহ বাগিচাত ঝুমুৰ নাচেৰে পালন কৰা হয়।\
+*B1-C13-0020 · Tea community · Moderate · ADRE-III, APC, APSI*
+
+**21.** Namphake village near Naharkatia is known for its:\
+নাহৰকটীয়াৰ ওচৰৰ নামফাকে গাঁও কিহৰ বাবে জনাজাত?\
+(A) Satra of Sankaradeva / শংকৰদেৱৰ সত্ৰ\
+(B) Tai Phake Buddhist community and monastery / টাই ফাকে বৌদ্ধ জনগোষ্ঠী আৰু বিহাৰ\
+(C) Oil wells / তেলৰ কূপ\
+(D) Bell-metal industry / কাঁহ উদ্যোগ\
+**Answer / উত্তৰ: (B) Tai Phake Buddhist community and monastery / টাই ফাকে বৌদ্ধ জনগোষ্ঠী আৰু বিহাৰ**\
+Explanation: The Tai Phakes follow Theravada Buddhism; Namphake has a well-known monastery. [X1]\
+ব্যাখ্যা: টাই ফাকেসকল থেৰৱাদী বৌদ্ধ; নামফাকেত এটা জনাজাত বিহাৰ আছে।\
+*B1-C13-0021 · Tai groups · Moderate · ADRE-III, APC, APSI*
+
+**22.** The Tai languages of Assam, such as Tai Phake and Tai Khamti, belong to the:\
+টাই ফাকে আৰু টাই খামতিৰ দৰে অসমৰ টাই ভাষাবোৰ কোন ভাষা-পৰিয়ালৰ?\
+(A) Indo-Aryan family / ইণ্ডো-আৰ্য পৰিয়াল\
+(B) Austro-Asiatic family / অষ্ট্ৰো-এছিয়াটিক পৰিয়াল\
+(C) Tai-Kadai family / টাই-কাদাই পৰিয়াল\
+(D) Dravidian family / দ্ৰাবিড় পৰিয়াল\
+**Answer / উত্তৰ: (C) Tai-Kadai family / টাই-কাদাই পৰিয়াল**\
+Explanation: They are related to Thai and Shan; Khasi is Austro-Asiatic and Assamese is Indo-Aryan. [X1]\
+ব্যাখ্যা: এইবোৰ থাই আৰু শ্যানৰ সম্পৰ্কীয়; খাছী অষ্ট্ৰো-এছিয়াটিক আৰু অসমীয়া ইণ্ডো-আৰ্য।\
+*B1-C13-0022 · Languages · Moderate · ADRE-III, APC, APSI*
+
+**23.** The Assamese Sikhs of Barkola (Nagaon) are descendants of soldiers sent in about 1820 by:\
+নগাঁৱৰ বৰকলাৰ অসমীয়া শিখসকল প্ৰায় ১৮২০ চনত কোনে পঠোৱা সৈন্যৰ বংশধৰ?\
+(A) Guru Gobind Singh / গুৰু গোবিন্দ সিং\
+(B) The East India Company / ইষ্ট ইণ্ডিয়া কোম্পানী\
+(C) Mir Jumla / মীৰজুমলা\
+(D) Maharaja Ranjit Singh / মহাৰাজা ৰণজিৎ সিং\
+**Answer / উত্তৰ: (D) Maharaja Ranjit Singh / মহাৰাজা ৰণজিৎ সিং**\
+Explanation: Ranjit Singh sent troops to help the Ahom king against the Burmese; some stayed and settled. [X1]\
+ব্যাখ্যা: মানৰ বিৰুদ্ধে আহোম ৰজাক সহায় কৰিবলৈ ৰণজিৎ সিঙে সৈন্য পঠাইছিল; তাৰে কিছুমান ইয়াতে থাকি যায়।\
+*B1-C13-0023 · Communities · Hard · ADRE-III, APSI*
+
+**24.** Which of these is NOT among the six communities of Assam that have long sought Scheduled Tribe status?\
+দীৰ্ঘদিনৰ পৰা অনুসূচীত জনজাতিৰ মৰ্যাদা বিচৰা অসমৰ ছটা জনগোষ্ঠীৰ ভিতৰত তলৰ কোনটো নপৰে?\
+(A) Bodo / বড়ো\
+(B) Tai-Ahom / টাই-আহোম\
+(C) Moran / মৰাণ\
+(D) Koch-Rajbongshi / কোচ-ৰাজবংশী\
+**Answer / উত্তৰ: (A) Bodo / বড়ো**\
+Explanation: The six are Tai-Ahom, Moran, Matak, Chutiya, Koch-Rajbongshi and the tea tribes; the Bodos are already an ST. [X1]\
+ব্যাখ্যা: ছটা জনগোষ্ঠী হ'ল টাই-আহোম, মৰাণ, মটক, চুতীয়া, কোচ-ৰাজবংশী আৰু চাহ জনজাতি; বড়োসকল ইতিমধ্যে অনুসূচীত জনজাতি।\
+*B1-C13-0024 · Communities · Moderate · ADRE-III, APC, APSI*
+
+**25.** Chomangkan, an elaborate ceremony of the Karbis, is performed:\
+কাৰ্বিসকলৰ বিস্তৃত অনুষ্ঠান চমাংকান কি উপলক্ষে পালন কৰা হয়?\
+(A) At harvest time to thank the gods / শস্য চপোৱাৰ সময়ত দেৱতাক ধন্যবাদ দিবলৈ\
+(B) To welcome the new year / নৱবৰ্ষক আদৰিবলৈ\
+(C) At the wedding of a chief / মুখিয়ালৰ বিয়াত\
+(D) For the departed, as a death ceremony / মৃতকৰ বাবে, মৃত্যু-অনুষ্ঠান হিচাপে\
+**Answer / উত্তৰ: (D) For the departed, as a death ceremony / মৃতকৰ বাবে, মৃত্যু-অনুষ্ঠান হিচাপে**\
+Explanation: Chomangkan honours the dead with days of rituals, songs and dances. [X1]\
+ব্যাখ্যা: চমাংকানত কেইবাদিনো ধৰি অনুষ্ঠান, গীত আৰু নৃত্যৰে মৃতকক সন্মান জনোৱা হয়।\
+*B1-C13-0025 · Karbi · Moderate · ADRE-III, APC, APSI*
+
+**26.** The Moriyas, a community of Assamese Muslims, are traditionally known as:\
+অসমীয়া মুছলমানৰ এটা গোষ্ঠী মৰিয়াসকল পৰম্পৰাগতভাৱে কিহৰ বাবে জনাজাত?\
+(A) Boat builders / নাও নিৰ্মাতা\
+(B) Brass and bell-metal craftsmen / পিতল আৰু কাঁহৰ শিল্পী\
+(C) Silk weavers / পাট বোৱনী\
+(D) Potters / কুমাৰ\
+**Answer / উত্তৰ: (B) Brass and bell-metal craftsmen / পিতল আৰু কাঁহৰ শিল্পী**\
+Explanation: Moriyas worked in brass, notably around Hajo; the Goriyas are another old Assamese Muslim group. [X1]\
+ব্যাখ্যা: মৰিয়াসকলে বিশেষকৈ হাজোৰ আশে-পাশে পিতলৰ কাম কৰিছিল; গৰিয়াসকল আন এটা পুৰণি অসমীয়া মুছলমান গোষ্ঠী।\
+*B1-C13-0026 · Communities · Hard · ADRE-III, APSI*
+
+**27.** The Karbis are classified in Assam as:\
+অসমত কাৰ্বিসকলক কি হিচাপে শ্ৰেণীভুক্ত কৰা হৈছে?\
+(A) Scheduled Tribe (Plains) / অনুসূচীত জনজাতি (ভৈয়াম)\
+(B) Scheduled Caste / অনুসূচীত জাতি\
+(C) Scheduled Tribe (Hills) / অনুসূচীত জনজাতি (পাহাৰ)\
+(D) Other Backward Class / অন্যান্য পিছপৰা শ্ৰেণী\
+**Answer / উত্তৰ: (C) Scheduled Tribe (Hills) / অনুসূচীত জনজাতি (পাহাৰ)**\
+Explanation: Tribes of the hill districts, such as Karbis and Dimasas, are ST (Hills); Bodos and Misings are ST (Plains). [X1]\
+ব্যাখ্যা: পাহাৰীয়া জিলাৰ কাৰ্বি আৰু ডিমাছাৰ দৰে জনজাতি অ.জ. (পাহাৰ); বড়ো আৰু মিচিং অ.জ. (ভৈয়াম)।\
+*B1-C13-0027 · Karbi · Moderate · ADRE-III, APC, APSI*
+
 ## 13.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
 | --- | --- | --- |
 | A1 | Assam Institute of Research for Tribals and Scheduled Castes (AIRTSC); Directorate of Cultural Affairs, Assam; Constitution (92nd Amendment) Act, 2003; SEBA Social Science | Standard reference facts; page check before print |
 
-All 12 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | Census of India 2011 (Scheduled Tribes of Assam); Government of Assam, Directorate of Research (Tribals and Scheduled Castes); B.N. Bordoloi et al., *Tribes of Assam*, Parts I–III | Standard reference facts |
+All 27 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

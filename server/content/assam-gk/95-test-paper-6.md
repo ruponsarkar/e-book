@@ -6,159 +6,159 @@
 **Instructions:** Each question carries 1 mark. Choose the one correct option. For ADRE-style practice, deduct 0.25 mark for each wrong answer. The answer key is at the end.\
 **নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ মূল্য ১ নম্বৰ। এটা শুদ্ধ বিকল্প বাছি উলিওৱা। ADRE ধৰণৰ অনুশীলনৰ বাবে প্ৰতিটো ভুল উত্তৰৰ বাবে ০.২৫ নম্বৰ কাটি লওক। উত্তৰমালা শেষত দিয়া আছে।
 
-**1.** The Chutiya kingdom had its centre at:\
-চুতীয়া ৰাজ্যৰ কেন্দ্ৰ ক'ত আছিল?\
-(A) Dimapur / ডিমাপুৰ\
-(B) Kamatapur / কমতাপুৰ\
-(C) Sadiya / শদিয়া\
-(D) Garhgaon / গড়গাঁও
+**1.** The first permanent capital of the Ahoms was:\
+আহোমৰ প্ৰথম স্থায়ী ৰাজধানী কোনখন আছিল?\
+(A) Garhgaon / গড়গাঁও\
+(B) Rangpur / ৰংপুৰ\
+(C) Charaideo / চৰাইদেউ\
+(D) Jorhat / যোৰহাট
 
-**2.** The Bhuyans of medieval Assam were:\
-মধ্যযুগৰ অসমৰ ভূঞাসকল কোন আছিল?\
-(A) Ahom ministers / আহোম মন্ত্ৰী\
-(B) Local landed chiefs who ruled small territories / সৰু অঞ্চল শাসন কৰা স্থানীয় ভূস্বামী মুখিয়াল\
-(C) Mughal governors / মোগল শাসনকৰ্তা\
-(D) Buddhist monks / বৌদ্ধ ভিক্ষু
-
-**3.** The Battle of Saraighat (1671) was fought on the:\
+**2.** The Battle of Saraighat (1671) was fought on the:\
 শৰাইঘাটৰ যুদ্ধ (১৬৭১) ক'ত হৈছিল?\
 (A) Dikhow river near Sivasagar / শিৱসাগৰৰ ওচৰৰ দিখৌ নদীত\
 (B) Subansiri near North Lakhimpur / উত্তৰ লখিমপুৰৰ ওচৰৰ সোৱণশিৰিত\
 (C) Barak near Silchar / শিলচৰৰ ওচৰৰ বৰাকত\
 (D) Brahmaputra near Guwahati / গুৱাহাটীৰ ওচৰত ব্ৰহ্মপুত্ৰত
 
-**4.** In 1874 Assam was made a Chief Commissioner's province with its capital at:\
-১৮৭৪ত অসমক মুখ্য আযুক্তৰ প্ৰদেশ কৰা হয়; ইয়াৰ ৰাজধানী ক'ত আছিল?\
-(A) Guwahati / গুৱাহাটী\
-(B) Shillong / শ্বিলং\
-(C) Jorhat / যোৰহাট\
-(D) Dhaka / ঢাকা
+**3.** The Treaty of Yandabo, which ended Ahom rule and brought Assam under British control, was signed on:\
+আহোম শাসনৰ অন্ত পেলাই অসমক ব্ৰিটিছৰ অধীন কৰা ইয়াণ্ডাবু সন্ধি কেতিয়া স্বাক্ষৰিত হয়?\
+(A) 15 August 1826 / ১৫ আগষ্ট ১৮২৬\
+(B) 24 February 1838 / ২৪ ফেব্ৰুৱাৰী ১৮৩৮\
+(C) 24 February 1826 / ২৪ ফেব্ৰুৱাৰী ১৮২৬\
+(D) 1 April 1874 / ১ এপ্ৰিল ১৮৭৪
 
-**5.** Kanaklata Barua was shot dead while trying to hoist the national flag at the police station of:\
-কনকলতা বৰুৱাক কোন থানাত ৰাষ্ট্ৰীয় পতাকা উত্তোলন কৰিবলৈ যাওঁতে গুলীয়াই হত্যা কৰা হয়?\
-(A) Gohpur / গহপুৰ\
-(B) Dhekiajuli / ঢেকিয়াজুলি\
-(C) Barhampur / বৰহমপুৰ\
-(D) Tezpur / তেজপুৰ
+**4.** Sukapha reached the Brahmaputra valley from Mong Mao by crossing the:\
+চুকাফাই মং মাওৰ পৰা কি পাৰ হৈ ব্ৰহ্মপুত্ৰ উপত্যকা পাইছিল?\
+(A) Patkai hills / পাটকাই পাহাৰ\
+(B) Barail range / বৰাইল পৰ্বতমালা\
+(C) Mikir hills / মিকিৰ পাহাৰ\
+(D) Garo hills / গাৰো পাহাৰ
 
-**6.** Which state was the first to be carved out of Assam after independence?\
-স্বাধীনতাৰ পিছত অসমৰ পৰা প্ৰথমে কোন ৰাজ্য গঠন কৰা হয়?\
-(A) Meghalaya (1972) / মেঘালয় (১৯৭২)\
-(B) Mizoram (1987) / মিজোৰাম (১৯৮৭)\
-(C) Nagaland (1963) / নাগালেণ্ড (১৯৬৩)\
-(D) Arunachal Pradesh (1987) / অৰুণাচল প্ৰদেশ (১৯৮৭)
+**5.** The Mughal commander defeated by Lachit Borphukan at Saraighat was:\
+শৰাইঘাটত লাচিত বৰফুকনৰ হাতত পৰাজিত মোগল সেনাপতিজন কোন?\
+(A) Mir Jumla / মীৰজুমলা\
+(B) Man Singh / মান সিংহ\
+(C) Shaista Khan / শ্বায়েস্তা খাঁ\
+(D) Raja Ram Singh of Amber / অম্বৰৰ ৰজা ৰাম সিংহ
 
-**7.** Assam's capital moved from Shillong to Dispur because:\
-অসমৰ ৰাজধানী শ্বিলঙৰ পৰা দিছপুৰলৈ কিয় স্থানান্তৰ কৰা হৈছিল?\
-(A) An earthquake destroyed Shillong / ভূমিকম্পত শ্বিলং ধ্বংস হয়\
-(B) Shillong became the capital of the new state of Meghalaya / শ্বিলং নতুন ৰাজ্য মেঘালয়ৰ ৰাজধানী হয়\
-(C) Dispur was the old Ahom capital / দিছপুৰ পুৰণি আহোম ৰাজধানী আছিল\
-(D) The British chose Dispur / ব্ৰিটিছে দিছপুৰ বাছি লৈছিল
+**6.** "Lachit Divas", in honour of Lachit Borphukan, is observed on:\
+লাচিত বৰফুকনৰ সন্মানত "লাচিত দিৱস" কেতিয়া পালন কৰা হয়?\
+(A) 2 December / ২ ডিচেম্বৰ\
+(B) 24 November / ২৪ নৱেম্বৰ\
+(C) 20 September / ২০ ছেপ্তেম্বৰ\
+(D) 15 June / ১৫ জুন
 
-**8.** After the Assam Accord, the Asom Gana Parishad formed the government with Chief Minister:\
-অসম চুক্তিৰ পিছত অসম গণ পৰিষদে কোনজন মুখ্যমন্ত্ৰীৰ সৈতে চৰকাৰ গঠন কৰে?\
-(A) Hiteswar Saikia / হিতেশ্বৰ শইকীয়া\
-(B) Bhrigu Kumar Phukan / ভৃগুকুমাৰ ফুকন\
-(C) Prafulla Kumar Mahanta / প্ৰফুল্লকুমাৰ মহন্ত\
-(D) Golap Borbora / গোলাপ বৰবৰা
+**7.** The Charaideo Moidams were inscribed as a UNESCO World Heritage Site in:\
+চৰাইদেউৰ মৈদামক কেতিয়া ইউনেস্কোৰ বিশ্ব ঐতিহ্য স্থান হিচাপে স্বীকৃতি দিয়া হয়?\
+(A) 2024 / ২০২৪\
+(B) 1985 / ১৯৮৫\
+(C) 2014 / ২০১৪\
+(D) 2021 / ২০২১
 
-**9.** The Chutiya kingdom was annexed by the Ahoms during the reign of:\
-কোন আহোম ৰজাৰ দিনত চুতীয়া ৰাজ্য আহোম ৰাজ্যৰ অন্তৰ্ভুক্ত হয়?\
+**8.** The Joysagar tank near Sivasagar was dug by Rudra Singha in memory of his:\
+শিৱসাগৰৰ ওচৰৰ জয়সাগৰ পুখুৰী ৰুদ্ৰ সিংহই কাৰ স্মৃতিত খন্দাইছিল?\
+(A) Wife, Phuleswari / পত্নী ফুলেশ্বৰী\
+(B) Mother, Joymoti / মাতৃ জয়মতী\
+(C) Father, Gadadhar Singha / পিতৃ গদাধৰ সিংহ\
+(D) Teacher, Momai Tamuli / গুৰু মোমাই তামুলী
+
+**9.** The first Ahom king to adopt a Hindu title (Swarganarayan) was:\
+হিন্দু উপাধি (স্বৰ্গনাৰায়ণ) গ্ৰহণ কৰা প্ৰথম আহোম ৰজা কোন?\
 (A) Sukapha / চুকাফা\
-(B) Suhungmung (Dihingia Raja) / চুহুংমুং (দিহিঙীয়া ৰজা)\
-(C) Pratap Singha / প্ৰতাপ সিংহ\
+(B) Pratap Singha / প্ৰতাপ সিংহ\
+(C) Suhungmung (Dihingia Raja) / চুহুংমুং (দিহিঙীয়া ৰজা)\
 (D) Rudra Singha / ৰুদ্ৰ সিংহ
 
-**10.** Chilarai, the famous general of the Koch kingdom, was also known as:\
-কোচ ৰাজ্যৰ বিখ্যাত সেনাপতি চিলাৰায়ক আন কি নামেৰে জনা যায়?\
-(A) Malladev / মল্লদেৱ\
-(B) Chakradhwaj / চক্ৰধ্বজ\
-(C) Shukladhwaj / শুক্লধ্বজ\
-(D) Gadadhar / গদাধৰ
-
-**11.** The Koch kingdom later split into:\
-কোচ ৰাজ্য পিছত কেইটা ভাগত বিভক্ত হয়?\
-(A) Kamata and Sadiya / কমতা আৰু শদিয়া\
-(B) Dimapur and Maibong / ডিমাপুৰ আৰু মাইবং\
-(C) Garhgaon and Rangpur / গড়গাঁও আৰু ৰংপুৰ\
-(D) Koch Behar and Koch Hajo / কোচবিহাৰ আৰু কোচ হাজো
-
-**12.** The paik system was reorganised under Pratap Singha with the help of:\
+**10.** The paik system was reorganised under Pratap Singha with the help of:\
 প্ৰতাপ সিংহৰ দিনত কাৰ সহায়ত পাইক প্ৰথা পুনৰ গঠন কৰা হয়?\
 (A) Momai Tamuli Borbarua / মোমাই তামুলী বৰবৰুৱা\
 (B) Lachit Borphukan / লাচিত বৰফুকন\
 (C) Atan Burhagohain / আতন বুঢ়াগোহাঁই\
 (D) Purnananda Burhagohain / পূৰ্ণানন্দ বুঢ়াগোহাঁই
 
-**13.** Joymoti, who was tortured to death at Jerenga Pathar rather than reveal her husband's hiding place, was the wife of:\
+**11.** Under the paik system, four paiks formed a:\
+পাইক প্ৰথাত চাৰিজন পাইক মিলি কি গঠন হৈছিল?\
+(A) Khel / খেল\
+(B) Mel / মেল\
+(C) Got / গোট\
+(D) Pargana / পৰগণা
+
+**12.** The Mughal general who occupied the Ahom capital Garhgaon in 1662 was:\
+১৬৬২ত আহোম ৰাজধানী গড়গাঁও দখল কৰা মোগল সেনাপতি কোন?\
+(A) Mir Jumla / মীৰ জুমলা\
+(B) Ram Singh / ৰাম সিংহ\
+(C) Turbak / তুৰবক\
+(D) Man Singh / মান সিংহ
+
+**13.** The Ahoms defeated the Mughals finally at the Battle of Itakhuli (1682) during the reign of:\
+কোন ৰজাৰ দিনত ইটাখুলিৰ যুদ্ধত (১৬৮২) আহোমে মোগলক চূড়ান্তভাৱে পৰাস্ত কৰে?\
+(A) Gadadhar Singha / গদাধৰ সিংহ\
+(B) Rudra Singha / ৰুদ্ৰ সিংহ\
+(C) Udayaditya Singha / উদয়াদিত্য সিংহ\
+(D) Siva Singha / শিৱ সিংহ
+
+**14.** Joymoti, who was tortured to death at Jerenga Pathar rather than reveal her husband's hiding place, was the wife of:\
 স্বামীৰ লুকাই থকা ঠাই প্ৰকাশ নকৰি জেৰেঙা পথাৰত নিৰ্যাতিত হৈ মৃত্যুবৰণ কৰা জয়মতী কাৰ পত্নী আছিল?\
 (A) Rudra Singha / ৰুদ্ৰ সিংহ\
 (B) Lachit Borphukan / লাচিত বৰফুকন\
 (C) Gadapani (later Gadadhar Singha) / গদাপাণি (পিছৰ গদাধৰ সিংহ)\
 (D) Sulikphaa (Lora Raja) / চুলিক্ফা (লৰা ৰজা)
 
-**14.** The Sivadol at Sivasagar was built by Bar Raja Ambika, queen of:\
+**15.** The Sivadol at Sivasagar was built by Bar Raja Ambika, queen of:\
 শিৱসাগৰৰ শিৱদৌল কোন ৰজাৰ ৰাণী বৰ ৰজা অম্বিকাই নিৰ্মাণ কৰিছিল?\
 (A) Rudra Singha / ৰুদ্ৰ সিংহ\
 (B) Rajeswar Singha / ৰাজেশ্বৰ সিংহ\
 (C) Pramatta Singha / প্ৰমত্ত সিংহ\
 (D) Siva Singha / শিৱ সিংহ
 
-**15.** The first revolt against British rule in Assam (1828) was led by:\
-অসমত ব্ৰিটিছ শাসনৰ বিৰুদ্ধে প্ৰথম বিদ্ৰোহৰ (১৮২৮) নেতৃত্ব কোনে দিছিল?\
-(A) Maniram Dewan / মণিৰাম দেৱান\
-(B) Piyoli Phukan / পিয়লি ফুকন\
-(C) Gomdhar Konwar / গোমধৰ কোঁৱৰ\
-(D) Kushal Konwar / কুশল কোঁৱৰ
+**16.** The Kareng Ghar and Talatal Ghar at Rangpur were built by:\
+ৰংপুৰৰ কাৰেংঘৰ আৰু তলাতল ঘৰ কোনে নিৰ্মাণ কৰিছিল?\
+(A) Pramatta Singha / প্ৰমত্ত সিংহ\
+(B) Gadadhar Singha / গদাধৰ সিংহ\
+(C) Lakshmi Singha / লক্ষ্মী সিংহ\
+(D) Rajeswar Singha / ৰাজেশ্বৰ সিংহ
 
-**16.** Wild tea plants in Assam were identified in 1823 by Robert Bruce with the help of:\
-১৮২৩ত ৰবাৰ্ট ব্ৰুছে কাৰ সহায়ত অসমৰ বনৰীয়া চাহ গছ চিনাক্ত কৰে?\
-(A) Maniram Dewan / মণিৰাম দেৱান\
-(B) Purandar Singha / পুৰন্দৰ সিংহ\
-(C) Singpho chief Bessa Gam / ছিংফৌ মুখিয়াল বেছা গাম\
-(D) U Tirot Singh / উ তিৰোত সিং
+**17.** The Moamoria rebellion against the Ahom state broke out during the reign of:\
+আহোম ৰাজ্যৰ বিৰুদ্ধে মোৱামৰীয়া বিদ্ৰোহ কোন ৰজাৰ দিনত আৰম্ভ হয়?\
+(A) Lakshmi Singha / লক্ষ্মী সিংহ\
+(B) Rudra Singha / ৰুদ্ৰ সিংহ\
+(C) Gadadhar Singha / গদাধৰ সিংহ\
+(D) Purandar Singha / পুৰন্দৰ সিংহ
 
-**17.** Oil was struck at Digboi in:\
-ডিগবৈত কেতিয়া তেল পোৱা গৈছিল?\
-(A) 1901 / ১৯০১\
-(B) 1867 / ১৮৬৭\
-(C) 1953 / ১৯৫৩\
-(D) 1889 / ১৮৮৯
+**18.** Sukapha brought under his rule and assimilated which local communities of Upper Assam?\
+চুকাফাই উজনি অসমৰ কোন স্থানীয় জনগোষ্ঠীক নিজৰ শাসনলৈ আনি আপোন কৰি লৈছিল?\
+(A) Morans and Borahis / মৰাণ আৰু বৰাহী\
+(B) Khasis and Jaintias / খাছী আৰু জয়ন্তীয়া\
+(C) Koches and Meches / কোচ আৰু মেচ\
+(D) Nagas and Kukis / নগা আৰু কুকি
 
-**18.** The 41st session of the Indian National Congress (1926) was held in Assam at:\
-ভাৰতীয় ৰাষ্ট্ৰীয় কংগ্ৰেছৰ ৪১তম অধিৱেশন (১৯২৬) অসমৰ ক'ত অনুষ্ঠিত হৈছিল?\
-(A) Jorhat / যোৰহাট\
-(B) Tezpur / তেজপুৰ\
-(C) Pandu, Guwahati / পাণ্ডু, গুৱাহাটী\
-(D) Shillong / শ্বিলং
+**19.** The post of Borpatrogohain, the third great Gohain of the Ahom state, was created by:\
+আহোম ৰাজ্যৰ তৃতীয়জন ডাঙৰ গোহাঁই বৰপাত্ৰগোহাঁইৰ পদ কোনে সৃষ্টি কৰিছিল?\
+(A) Sukapha / চুকাফা\
+(B) Pratap Singha / প্ৰতাপ সিংহ\
+(C) Suhungmung (Dihingia Raja) / চুহুংমুং (দিহিঙীয়া ৰজা)\
+(D) Rudra Singha / ৰুদ্ৰ সিংহ
 
-**19.** Ambikagiri Raichoudhury, a poet and freedom fighter, is known as:\
-কবি আৰু স্বাধীনতা সংগ্ৰামী অম্বিকাগিৰি ৰায়চৌধুৰীক কি নামেৰে জনা যায়?\
-(A) Lokapriya / লোকপ্ৰিয়\
-(B) Assam Kesari / অসম কেশৰী\
-(C) Deshbhakta / দেশভক্ত\
-(D) Karmaveer / কৰ্মবীৰ
+**20.** The posts of Borbarua and Borphukan were created by:\
+বৰবৰুৱা আৰু বৰফুকনৰ পদ কোনে সৃষ্টি কৰিছিল?\
+(A) Suhungmung / চুহুংমুং\
+(B) Gadadhar Singha / গদাধৰ সিংহ\
+(C) Siva Singha / শিৱ সিংহ\
+(D) Pratap Singha (Susengpha) / প্ৰতাপ সিংহ (চুচেংফা)
 
-**20.** Gopinath Bordoloi is remembered for saving Assam from being placed in "Group C" under the:\
-গোপীনাথ বৰদলৈয়ে কিহৰ অধীনত অসমক "গ্ৰুপ চি"ত অন্তৰ্ভুক্ত হোৱাৰ পৰা ৰক্ষা কৰাৰ বাবে স্মৰণীয়?\
-(A) Cripps Mission, 1942 / ক্ৰিপছ মিছন, ১৯৪২\
-(B) Simon Commission, 1928 / চাইমন আয়োগ, ১৯২৮\
-(C) Mountbatten Plan, 1947 / মাউণ্টবেটেন পৰিকল্পনা, ১৯৪৭\
-(D) Cabinet Mission Plan, 1946 / কেবিনেট মিছন পৰিকল্পনা, ১৯৪৬
+**21.** The treaty signed by the Ahoms with Mir Jumla in January 1663 is known as the Treaty of:\
+১৬৬৩ চনৰ জানুৱাৰীত মীৰজুমলাৰ সৈতে আহোমে স্বাক্ষৰ কৰা সন্ধিখনক কি বোলা হয়?\
+(A) Yandabo / ইয়াণ্ডাবু\
+(B) Itakhuli / ইটাখুলি\
+(C) Saraighat / শৰাইঘাট\
+(D) Ghilajharighat / ঘিলাঝাৰিঘাট
 
-**21.** The great earthquake that changed the course of rivers in Assam struck on:\
-অসমৰ নদীৰ গতিপথ সলনি কৰা ভয়ংকৰ ভূমিকম্প কেতিয়া হৈছিল?\
-(A) 15 August 1950 / ১৫ আগষ্ট ১৯৫০\
-(B) 12 June 1897 / ১২ জুন ১৮৯৭\
-(C) 26 January 1950 / ২৬ জানুৱাৰী ১৯৫০\
-(D) 15 August 1947 / ১৫ আগষ্ট ১৯৪৭
-
-**22.** The Assam Official Language Act, making Assamese the state's official language, was passed in:\
-অসমীয়াক ৰাজ্যৰ চৰকাৰী ভাষা কৰা অসম চৰকাৰী ভাষা আইন কেতিয়া গৃহীত হয়?\
-(A) 1950 / ১৯৫০\
-(B) 1960 / ১৯৬০\
-(C) 1972 / ১৯৭২\
-(D) 1985 / ১৯৮৫
+**22.** The Rang Ghar, an amphitheatre at Sivasagar used to watch games during Bihu, was built by:\
+বিহুৰ সময়ত খেল-ধেমালি চাবলৈ ব্যৱহৃত শিৱসাগৰৰ ৰংঘৰ কোনে নিৰ্মাণ কৰিছিল?\
+(A) Pramatta Singha / প্ৰমত্ত সিংহ\
+(B) Rudra Singha / ৰুদ্ৰ সিংহ\
+(C) Rajeswar Singha / ৰাজেশ্বৰ সিংহ\
+(D) Gaurinath Singha / গৌৰীনাথ সিংহ
 
 **23.** Mula Gabharu, who died fighting the Muslim general Turbak, was the wife of:\
 তুৰবকৰ বিৰুদ্ধে যুঁজি প্ৰাণ দিয়া মূলা গাভৰু কাৰ পত্নী আছিল?\
@@ -167,19 +167,19 @@
 (C) Momai Tamuli Borbarua / মোমাই তামুলী বৰবৰুৱা\
 (D) Badan Borphukan / বদন বৰফুকন
 
-**24.** The Jorhat Sarbajanik Sabha, an early political body of Assam, was founded in:\
-অসমৰ প্ৰাৰম্ভিক ৰাজনৈতিক সংগঠন যোৰহাট সাৰ্বজনিক সভা কেতিয়া প্ৰতিষ্ঠা হৈছিল?\
-(A) 1884 / ১৮৮৪\
-(B) 1903 / ১৯০৩\
-(C) 1921 / ১৯২১\
-(D) 1857 / ১৮৫৭
+**24.** An Ahom officer called a Hazarika commanded how many paiks?\
+আহোমৰ হাজৰিকা বিষয়াজনে কিমানজন পাইকৰ নেতৃত্ব দিছিল?\
+(A) 100 / ১০০\
+(B) 1,000 / ১,০০০\
+(C) 20 / ২০\
+(D) 6,000 / ৬,০০০
 
-**25.** Tileswari Barua, among the youngest martyrs of the Quit India Movement, was killed at:\
-ভাৰত ত্যাগ আন্দোলনৰ আটাইতকৈ কম বয়সীয়া শ্বহীদসকলৰ এগৰাকী তিলেশ্বৰী বৰুৱা ক'ত শ্বহীদ হয়?\
-(A) Gohpur / গহপুৰ\
-(B) Dhekiajuli / ঢেকিয়াজুলি\
-(C) Jorhat / যোৰহাট\
-(D) Barpeta / বৰপেটা
+**25.** At the time of the Battle of Saraighat, the Ahom king was:\
+শৰাইঘাটৰ যুদ্ধৰ সময়ত আহোম ৰজা কোন আছিল?\
+(A) Udayaditya Singha / উদয়াদিত্য সিংহ\
+(B) Chakradhwaj Singha / চক্ৰধ্বজ সিংহ\
+(C) Gadadhar Singha / গদাধৰ সিংহ\
+(D) Jayadhwaj Singha / জয়ধ্বজ সিংহ
 
 ---
 
@@ -187,19 +187,19 @@
 
 | Q | Answer / উত্তৰ | Question ID | Q | Answer / উত্তৰ | Question ID |
 | --- | --- | --- | --- | --- | --- |
-| 1 | C | B1-C03-0001 | 14 | D | B1-C04-0015 |
-| 2 | B | B1-C03-0011 | 15 | C | B1-C05-0002 |
-| 3 | D | B1-C04-0010 | 16 | C | B1-C05-0006 |
-| 4 | B | B1-C05-0011 | 17 | D | B1-C05-0008 |
-| 5 | A | B1-C06-0006 | 18 | C | B1-C06-0003 |
-| 6 | C | B1-C07-0002 | 19 | B | B1-C06-0005 |
-| 7 | B | B1-C07-0003 | 20 | D | B1-C06-0011 |
-| 8 | C | B1-C07-0009 | 21 | A | B1-C07-0001 |
-| 9 | B | B1-C03-0002 | 22 | B | B1-C07-0004 |
-| 10 | C | B1-C03-0008 | 23 | B | B1-C04-0005 |
-| 11 | D | B1-C03-0010 | 24 | A | B1-C05-0013 |
-| 12 | A | B1-C04-0006 | 25 | B | B1-C06-0009 |
-| 13 | C | B1-C04-0013 |  |  |  |
+| 1 | C | B1-C04-0002 | 14 | C | B1-C04-0013 |
+| 2 | D | B1-C04-0010 | 15 | D | B1-C04-0015 |
+| 3 | C | B1-C04-0019 | 16 | D | B1-C04-0016 |
+| 4 | A | B1-C04-0020 | 17 | A | B1-C04-0017 |
+| 5 | D | B1-C04-0029 | 18 | A | B1-C04-0022 |
+| 6 | B | B1-C04-0031 | 19 | C | B1-C04-0023 |
+| 7 | A | B1-C04-0032 | 20 | D | B1-C04-0024 |
+| 8 | B | B1-C04-0034 | 21 | D | B1-C04-0028 |
+| 9 | C | B1-C04-0004 | 22 | A | B1-C04-0033 |
+| 10 | A | B1-C04-0006 | 23 | B | B1-C04-0005 |
+| 11 | C | B1-C04-0007 | 24 | B | B1-C04-0008 |
+| 12 | A | B1-C04-0009 | 25 | A | B1-C04-0011 |
+| 13 | A | B1-C04-0012 |  |  |  |
 
 Every question in this paper is from the chapter question banks; its explanation is under the same ID there.\
 এই প্ৰশ্নকাকতৰ প্ৰতিটো প্ৰশ্ন অধ্যায়ৰ প্ৰশ্নৰ ভঁৰালৰ পৰা লোৱা হৈছে; ইয়াৰ ব্যাখ্যা তাত একে ID ৰ তলত পোৱা যাব।

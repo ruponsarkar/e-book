@@ -1,197 +1,201 @@
 # Test Paper 12 / আৰ্হি প্ৰশ্নকাকত ১২
 
-**Coverage:** Parts C and D — Polity and Economics (Chapters 21–29) · **Time:** 30 minutes · **Total marks:** 25\
-**পাঠ্যক্ৰম:** খণ্ড গ আৰু ঘ — ৰাজনীতি বিজ্ঞান আৰু অৰ্থনীতি (অধ্যায় ২১–২৯) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
+**Coverage:** Part A — History (Chapters 1–15) · **Time:** 30 minutes · **Total marks:** 25\
+**পাঠ্যক্ৰম:** খণ্ড ক — ইতিহাস (অধ্যায় ১–১৫) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
 
 **Instructions:** Each question carries 1 mark. Choose the one correct option. For ADRE-style practice, deduct 0.25 mark for each wrong answer. The answer key is at the end.\
 **নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ মূল্য ১ নম্বৰ। এটা শুদ্ধ বিকল্প বাছি উলিওৱা। ADRE ধৰণৰ অনুশীলনৰ বাবে প্ৰতিটো ভুল উত্তৰৰ বাবে ০.২৫ নম্বৰ কাটি লওক। উত্তৰমালা শেষত দিয়া আছে।
 
-**1.** India follows a system of:\
-ভাৰতে কি ধৰণৰ নাগৰিকত্ব ব্যৱস্থা অনুসৰণ কৰে?\
-(A) Single citizenship / একক নাগৰিকত্ব\
-(B) Dual citizenship (Union and state) / দ্বৈত নাগৰিকত্ব (কেন্দ্ৰ আৰু ৰাজ্য)\
-(C) State citizenship only / কেৱল ৰাজ্যিক নাগৰিকত্ব\
-(D) Commonwealth citizenship only / কেৱল কমনৱেলথ নাগৰিকত্ব
+**1.** Harappa is situated on the bank of the river:\
+হৰপ্পা কোন নদীৰ পাৰত অৱস্থিত?\
+(A) Indus / সিন্ধু\
+(B) Sutlej / শতদ্ৰু\
+(C) Ghaggar / ঘাগৰ\
+(D) Ravi / ৰাভী
 
-**2.** Assertion (A): India is called a republic.\
-উক্তি (A): ভাৰতক গণৰাজ্য বোলা হয়।\
-Reason (R): The head of state, the President, is elected and not hereditary.\
-কাৰণ (R): ৰাষ্ট্ৰৰ মুৰব্বী ৰাষ্ট্ৰপতি নিৰ্বাচিত, বংশানুক্ৰমিক নহয়।\
-(A) Both A and R are true, and R is the correct explanation of A / A আৰু R দুয়োটা শুদ্ধ, আৰু R হৈছে A-ৰ শুদ্ধ ব্যাখ্যা\
-(B) Both A and R are true, but R is not the correct explanation of A / A আৰু R দুয়োটা শুদ্ধ, কিন্তু R, A-ৰ শুদ্ধ ব্যাখ্যা নহয়\
-(C) A is true, but R is false / A শুদ্ধ, কিন্তু R অশুদ্ধ\
-(D) A is false, but R is true / A অশুদ্ধ, কিন্তু R শুদ্ধ
+**2.** In the Rigvedic period, wealth was measured mainly in terms of:\
+ঋগ্বৈদিক যুগত সম্পদ প্ৰধানকৈ কিহৰ দ্বাৰা জোখা হৈছিল?\
+(A) Land / মাটি\
+(B) Cattle / গৰু-ম'হ\
+(C) Gold coins / সোণৰ মুদ্ৰা\
+(D) Iron tools / লোৰ সঁজুলি
 
-**3.** Consider the following statements:\
-তলৰ বিবৃতিকেইটা বিবেচনা কৰা:\
-1. Fundamental Rights are enforceable by courts.\
-১. মৌলিক অধিকাৰ ন্যায়ালয়ৰ দ্বাৰা বলবৎযোগ্য।\
-2. Directive Principles are enforceable by courts.\
-২. নিৰ্দেশাত্মক নীতি ন্যায়ালয়ৰ দ্বাৰা বলবৎযোগ্য।\
-Which of the statements given above is/are correct?\
-ওপৰৰ কোনটো/কোনকেইটা বিবৃতি শুদ্ধ?\
-(A) 1 only / কেৱল ১\
-(B) 2 only / কেৱল ২\
-(C) Both 1 and 2 / ১ আৰু ২ দুয়োটা\
-(D) Neither 1 nor 2 / ১ বা ২ কোনোটোৱেই নহয়
+**3.** The three Tamil kingdoms of the Sangam age were:\
+সংগম যুগৰ তিনিখন তামিল ৰাজ্য আছিল:\
+(A) Chola, Chera and Pandya / চোল, চেৰ আৰু পাণ্ড্য\
+(B) Chola, Pallava and Chalukya / চোল, পল্লৱ আৰু চালুক্য\
+(C) Satavahana, Chera and Kadamba / সাতবাহন, চেৰ আৰু কদম্ব\
+(D) Pandya, Rashtrakuta and Hoysala / পাণ্ড্য, ৰাষ্ট্ৰকূট আৰু হয়শাল
 
-**4.** The ex officio Chairman of the Rajya Sabha is the:\
-ৰাজ্যসভাৰ পদাধিকাৰবলে সভাপতি কোন?\
-(A) President / ৰাষ্ট্ৰপতি\
-(B) Vice-President / উপ-ৰাষ্ট্ৰপতি\
-(C) Speaker of the Lok Sabha / লোকসভাৰ অধ্যক্ষ\
-(D) Prime Minister / প্ৰধানমন্ত্ৰী
+**4.** The ruler of Jammu and Kashmir who acceded to India in October 1947 was:\
+১৯৪৭ চনৰ অক্টোবৰত ভাৰতত যোগ দিয়া জম্মু-কাশ্মীৰৰ শাসকজন কোন?\
+(A) Sheikh Abdullah / শ্বেখ আব্দুল্লা\
+(B) Karan Singh / কৰণ সিং\
+(C) Maharaja Hari Singh / মহাৰাজা হৰি সিং\
+(D) Gulab Singh / গুলাব সিং
 
-**5.** Members of the Rajya Sabha are elected for a term of:\
-ৰাজ্যসভাৰ সদস্যসকল কিমান বছৰৰ বাবে নিৰ্বাচিত হয়?\
-(A) 5 years / ৫ বছৰ\
-(B) 4 years / ৪ বছৰ\
-(C) 6 years / ৬ বছৰ\
-(D) 2 years / ২ বছৰ
+**5.** Moidams were:\
+মৈদাম আছিল:\
+(A) Ahom military camps / আহোম সামৰিক শিবিৰ\
+(B) Burial mounds of Ahom kings and nobles / আহোম ৰজা আৰু অভিজাতসকলৰ সমাধি-স্তূপ\
+(C) Royal granaries / ৰাজকীয় ভঁৰাল\
+(D) Temples of the Ahom gods / আহোম দেৱতাৰ মন্দিৰ
 
-**6.** How many Lok Sabha seats does Assam have?\
-অসমৰ লোকসভাৰ আসন কেইটা?\
-(A) 7 / ৭\
-(B) 12 / ১২\
-(C) 16 / ১৬\
-(D) 14 / ১৪
+**6.** *Orunodoi*, the first Assamese periodical, was started in 1846 by:\
+প্ৰথম অসমীয়া আলোচনী *অৰুণোদই* ১৮৪৬ চনত কোনে আৰম্ভ কৰিছিল?\
+(A) Anandaram Dhekial Phukan at Guwahati / গুৱাহাটীত আনন্দৰাম ঢেকিয়াল ফুকন\
+(B) The Assam Sahitya Sabha / অসম সাহিত্য সভা\
+(C) Lakshminath Bezbaroa in Calcutta / কলিকতাত লক্ষ্মীনাথ বেজবৰুৱা\
+(D) American Baptist missionaries at Sibsagar / শিৱসাগৰৰ আমেৰিকান বেপ্টিষ্ট মিছনেৰীসকল
 
-**7.** The paper slip that lets a voter verify the vote cast on an EVM is produced by the:\
-ইভিএমত দিয়া ভোট ভোটাৰে পৰীক্ষা কৰিব পৰা কাগজৰ স্লিপটো কিহে উলিয়ায়?\
-(A) VVPAT / ভিভিপেট\
-(B) NOTA / নোটা\
-(C) EPIC / ইপিক\
-(D) ECI-Net / ইচিআই-নেট
+**7.** Banawali, a Harappan site, is in present-day:\
+হৰপ্পীয় স্থল বনৱালী বৰ্তমানৰ ক'ত?\
+(A) Rajasthan / ৰাজস্থান\
+(B) Gujarat / গুজৰাট\
+(C) Sindh / ছিন্ধ\
+(D) Haryana / হাৰিয়ানা
 
-**8.** Which of these is NOT a constitutional body?\
-তলৰ কোনটো সাংবিধানিক সংস্থা নহয়?\
-(A) Election Commission / নিৰ্বাচন আয়োগ\
-(B) Finance Commission / বিত্ত আয়োগ\
-(C) Union Public Service Commission / কেন্দ্ৰীয় লোকসেৱা আয়োগ\
-(D) NITI Aayog / নীতি আয়োগ
+**8.** Mahavira was born at:\
+মহাবীৰৰ জন্ম ক'ত হৈছিল?\
+(A) Kundagrama near Vaishali / বৈশালীৰ ওচৰৰ কুণ্ডগ্ৰাম\
+(B) Lumbini / লুম্বিনী\
+(C) Pataliputra / পাটলিপুত্ৰ\
+(D) Ujjayini / উজ্জয়িনী
 
-**9.** The first general elections of independent India were held in:\
-স্বাধীন ভাৰতৰ প্ৰথম সাধাৰণ নিৰ্বাচন কেতিয়া অনুষ্ঠিত হৈছিল?\
-(A) 1947–48 / ১৯৪৭–৪৮\
-(B) 1951–52 / ১৯৫১–৫২\
-(C) 1950 / ১৯৫০\
-(D) 1955 / ১৯৫৫
+**9.** Which two schools of sculpture flourished under the Kushanas?\
+কুষাণসকলৰ সময়ত কোনদুটা ভাস্কৰ্য শৈলী বিকশিত হৈছিল?\
+(A) Pala and Sena / পাল আৰু সেন\
+(B) Chola and Pandya / চোল আৰু পাণ্ড্য\
+(C) Gandhara and Mathura / গান্ধাৰ আৰু মথুৰা\
+(D) Mughal and Rajput / মোগল আৰু ৰাজপুত
 
-**10.** Three-tier Panchayati Raj was first recommended by the:\
-তিনিস্তৰীয় পঞ্চায়তী ৰাজ প্ৰথমে কোনে পৰামৰ্শ দিছিল?\
-(A) Balwant Rai Mehta Committee (1957) / বলৱন্ত ৰায় মেহতা সমিতি (১৯৫৭)\
-(B) Ashok Mehta Committee (1977) / অশোক মেহতা সমিতি (১৯৭৭)\
-(C) L.M. Singhvi Committee (1986) / এল. এম. সিংভী সমিতি (১৯৮৬)\
-(D) Sarkaria Commission (1983) / চৰকাৰিয়া আয়োগ (১৯৮৩)
+**10.** The rules for calculating with zero were first set out clearly by:\
+শূন্যৰ সৈতে গণনাৰ নিয়ম প্ৰথম স্পষ্টকৈ কোনে লিপিবদ্ধ কৰিছিল?\
+(A) Varahamihira / বৰাহমিহিৰ\
+(B) Charaka / চৰক\
+(C) Brahmagupta / ব্ৰহ্মগুপ্ত\
+(D) Sushruta / সুশ্ৰুত
 
-**11.** The body of all registered voters of a village is called the:\
-এখন গাঁৱৰ সকলো পঞ্জীয়নভুক্ত ভোটাৰক লৈ গঠিত সংস্থাক কি বোলে?\
-(A) Gaon Panchayat / গাঁও পঞ্চায়ত\
-(B) Zilla Parishad / জিলা পৰিষদ\
-(C) Anchalik Panchayat / আঞ্চলিক পঞ্চায়ত\
-(D) Gram Sabha / গ্ৰাম সভা
+**11.** The Aihole inscription of Pulakeshin II was composed by:\
+দ্বিতীয় পুলকেশীৰ আইহোল অভিলেখ কোনে ৰচনা কৰিছিল?\
+(A) Harishena / হৰিষেণ\
+(B) Ravikirti / ৰৱিকীৰ্তি\
+(C) Banabhatta / বাণভট্ট\
+(D) Dandin / দণ্ডী
 
-**12.** The Human Development Index is published by the:\
-মানৱ উন্নয়ন সূচক কোনে প্ৰকাশ কৰে?\
-(A) World Bank / বিশ্ব বেংক\
-(B) United Nations Development Programme (UNDP) / ৰাষ্ট্ৰসংঘৰ উন্নয়ন কাৰ্যসূচী (UNDP)\
-(C) International Monetary Fund / আন্তৰ্জাতিক মুদ্ৰা ভাণ্ডাৰ\
-(D) World Trade Organization / বিশ্ব বাণিজ্য সংস্থা
+**12.** Samudragupta issued special gold coins to commemorate which sacrifice?\
+সমুদ্ৰগুপ্তই কোন যজ্ঞৰ স্মৃতিত বিশেষ সোণৰ মুদ্ৰা প্ৰচলন কৰিছিল?\
+(A) Ashvamedha (horse sacrifice) / অশ্বমেধ\
+(B) Rajasuya / ৰাজসূয়\
+(C) Vajapeya / বাজপেয়\
+(D) Agnihotra / অগ্নিহোত্ৰ
 
-**13.** NITI Aayog replaced the Planning Commission on:\
-নীতি আয়োগে কেতিয়া পৰিকল্পনা আয়োগৰ ঠাই লৈছিল?\
-(A) 1 January 2015 / ১ জানুৱাৰী ২০১৫\
-(B) 15 August 2014 / ১৫ আগষ্ট ২০১৪\
-(C) 1 April 2017 / ১ এপ্ৰিল ২০১৭\
-(D) 26 January 2015 / ২৬ জানুৱাৰী ২০১৫
+**13.** The first capital of the Bahmani Sultanate was:\
+বাহমনী চুলতানীৰ প্ৰথম ৰাজধানী কি আছিল?\
+(A) Gulbarga / গুলবৰ্গা\
+(B) Bijapur / বিজাপুৰ\
+(C) Golconda / গোলকোণ্ডা\
+(D) Hampi / হাম্পি
 
-**14.** The First Five-Year Plan (1951–56) gave top priority to:\
-প্ৰথম পঞ্চবাৰ্ষিক পৰিকল্পনাই (১৯৫১–৫৬) কিহক সৰ্বোচ্চ অগ্ৰাধিকাৰ দিছিল?\
-(A) Heavy industry / গধুৰ উদ্যোগ\
-(B) Information technology / তথ্য প্ৰযুক্তি\
-(C) Agriculture and irrigation / কৃষি আৰু জলসিঞ্চন\
-(D) Defence / প্ৰতিৰক্ষা
+**14.** Kabir's verses are collected in two forms called:\
+কবীৰৰ পদবোৰ কি দুটা ৰূপত সংগ্ৰহ কৰা হৈছে?\
+(A) Abhang and Ovi / অভংগ আৰু ওৱী\
+(B) Sakhi and Pad / সাখী আৰু পদ\
+(C) Vachana and Bargit / বচন আৰু বৰগীত\
+(D) Doha and Kirtan only / কেৱল দোহা আৰু কীৰ্তন
 
-**15.** The Reserve Bank of India was established on:\
-ভাৰতীয় ৰিজাৰ্ভ বেংক কেতিয়া প্ৰতিষ্ঠা হৈছিল?\
-(A) 1 January 1949 / ১ জানুৱাৰী ১৯৪৯\
-(B) 15 August 1947 / ১৫ আগষ্ট ১৯৪৭\
-(C) 1 July 1955 / ১ জুলাই ১৯৫৫\
-(D) 1 April 1935 / ১ এপ্ৰিল ১৯৩৫
+**15.** Robert Clive was the British commander at:\
+ৰবাৰ্ট ক্লাইভ কোন যুদ্ধৰ ব্ৰিটিছ সেনাপতি আছিল?\
+(A) Plassey / পলাশী\
+(B) Buxar / বক্সাৰ\
+(C) Srirangapatnam / শ্ৰীৰংগপট্টনম\
+(D) Wandiwash / বান্দিৱাছ
 
-**16.** The rate at which the RBI lends short-term money to commercial banks is the:\
-যি হাৰত ৰিজাৰ্ভ বেংকে বাণিজ্যিক বেংকক চুটি ম্যাদী ধাৰ দিয়ে, তাক কি বোলে?\
-(A) Reverse repo rate / বিপৰীত ৰেপ' হাৰ\
-(B) Cash Reserve Ratio / নগদ সঞ্চয় অনুপাত\
-(C) Repo rate / ৰেপ' হাৰ\
-(D) Statutory Liquidity Ratio / বিধিবদ্ধ তৰলতা অনুপাত
+**16.** Under the Permanent Settlement, the revenue was fixed with the:\
+চিৰস্থায়ী বন্দোবস্তত কাৰ সৈতে ৰাজহ নিৰ্ধাৰণ কৰা হৈছিল?\
+(A) Ryots (cultivators) directly / পোনপটীয়াকৈ ৰায়ত (খেতিয়ক)\
+(B) Zamindars / জমিদাৰ\
+(C) Village communities (mahals) / গাঁও সমাজ (মহল)\
+(D) Mughal emperor / মোগল সম্ৰাট
 
-**17.** GST was introduced in India on:\
-ভাৰতত কেতিয়া জি এছ টি প্ৰৱৰ্তন কৰা হৈছিল?\
-(A) 1 July 2017 / ১ জুলাই ২০১৭\
-(B) 1 April 2016 / ১ এপ্ৰিল ২০১৬\
-(C) 1 January 2018 / ১ জানুৱাৰী ২০১৮\
-(D) 15 August 2017 / ১৫ আগষ্ট ২০১৭
+**17.** Match the Governors-General with the measures linked to them:\
+গৱৰ্ণৰ-জেনেৰেলসকলক তেওঁলোকৰ সৈতে জড়িত পদক্ষেপৰ সৈতে মিলোৱা:
 
-**18.** The main food crop of Assam is:\
-অসমৰ মুখ্য খাদ্য শস্য কোনবিধ?\
-(A) Wheat / ঘেঁহু\
-(B) Maize / মাকৈ\
-(C) Rice / ধান\
-(D) Millet / মিলেট
+| Governor-General / গৱৰ্ণৰ-জেনেৰেল | Measure / পদক্ষেপ |
+| --- | --- |
+| P. Cornwallis / কৰ্ণৱালিছ | 1\. Doctrine of Lapse / স্বত্ববিলোপ নীতি |
+| Q. Wellesley / ৱেলেছলি | 2\. Abolition of sati / সতীদাহ নিষিদ্ধ |
+| R. Bentinck / বেণ্টিংক | 3\. Subsidiary Alliance / অধীনতামূলক মিত্ৰতা |
+| S. Dalhousie / ডালহৌচী | 4\. Permanent Settlement / চিৰস্থায়ী বন্দোবস্ত |
 
-**19.** Assertion (A): Many small industries in Assam are based on agriculture and forests.\
-উক্তি (A): অসমৰ বহু ক্ষুদ্ৰ উদ্যোগ কৃষি আৰু অৰণ্যৰ ওপৰত নিৰ্ভৰশীল।\
-Reason (R): Assam has rich agricultural and forest resources such as tea, bamboo, cane and silk.\
-কাৰণ (R): অসমত চাহ, বাঁহ, বেত আৰু ৰেচমৰ দৰে প্ৰচুৰ কৃষি আৰু অৰণ্য সম্পদ আছে।\
-(A) Both A and R are true, and R is the correct explanation of A / A আৰু R দুয়োটা শুদ্ধ, আৰু R হৈছে A-ৰ শুদ্ধ ব্যাখ্যা\
-(B) Both A and R are true, but R is not the correct explanation of A / A আৰু R দুয়োটা শুদ্ধ, কিন্তু R, A-ৰ শুদ্ধ ব্যাখ্যা নহয়\
-(C) A is true, but R is false / A শুদ্ধ, কিন্তু R অশুদ্ধ\
-(D) A is false, but R is true / A অশুদ্ধ, কিন্তু R শুদ্ধ
+(A) P-4, Q-3, R-2, S-1\
+(B) P-3, Q-4, R-2, S-1\
+(C) P-4, Q-3, R-1, S-2\
+(D) P-4, Q-2, R-3, S-1
 
-**20.** Separation of the judiciary from the executive is a Directive Principle under Article:\
-ন্যায়পালিকাক কাৰ্যপালিকাৰ পৰা পৃথক কৰাটো কোন অনুচ্ছেদৰ অধীনত নিৰ্দেশাত্মক নীতি?\
-(A) 50 / ৫০\
-(B) 51 / ৫১\
-(C) 39 / ৩৯\
-(D) 47 / ৪৭
+**18.** In 1929, Bhagat Singh and Batukeshwar Dutt threw bombs in the:\
+১৯২৯ চনত ভগত সিং আৰু বটুকেশ্বৰ দত্তই ক'ত বোমা দলিয়াইছিল?\
+(A) Central Legislative Assembly, Delhi / কেন্দ্ৰীয় বিধানসভা, দিল্লী\
+(B) Writers' Building, Calcutta / ৰাইটাৰ্ছ বিল্ডিং, কলকাতা\
+(C) Viceroy's train / ভাইচৰয়ৰ ৰেলগাড়ী\
+(D) Chittagong armoury / চট্টগ্ৰাম অস্ত্ৰাগাৰ
 
-**21.** Elections to panchayats and municipalities are conducted by the:\
-পঞ্চায়ত আৰু পৌৰসভাৰ নিৰ্বাচন কোনে পৰিচালনা কৰে?\
-(A) Election Commission of India / ভাৰতৰ নিৰ্বাচন আয়োগ\
-(B) District Magistrate / জিলা দণ্ডাধীশ\
-(C) Governor / ৰাজ্যপাল\
-(D) State Election Commission / ৰাজ্যিক নিৰ্বাচন আয়োগ
+**19.** Match the years with the states formed:\
+বছৰসমূহক গঠিত ৰাজ্যৰ সৈতে মিলোৱা:
 
-**22.** Assertion (A): Per capita income alone is not a complete measure of development.\
-উক্তি (A): কেৱল মাথাপিছু আয় উন্নয়নৰ সম্পূৰ্ণ জোখ নহয়।\
-Reason (R): An average income does not show how income is distributed or the levels of health and education.\
-কাৰণ (R): গড় আয়ে আয় কেনেকৈ বিতৰণ হৈছে বা স্বাস্থ্য আৰু শিক্ষাৰ মান নেদেখুৱায়।\
-(A) Both A and R are true, and R is the correct explanation of A / A আৰু R দুয়োটা শুদ্ধ, আৰু R হৈছে A-ৰ শুদ্ধ ব্যাখ্যা\
-(B) Both A and R are true, but R is not the correct explanation of A / A আৰু R দুয়োটা শুদ্ধ, কিন্তু R, A-ৰ শুদ্ধ ব্যাখ্যা নহয়\
-(C) A is true, but R is false / A শুদ্ধ, কিন্তু R অশুদ্ধ\
-(D) A is false, but R is true / A অশুদ্ধ, কিন্তু R শুদ্ধ
+| Year / বছৰ | State / ৰাজ্য |
+| --- | --- |
+| P. 1963 / ১৯৬৩ | 1\. Telangana / তেলেংগানা |
+| Q. 1972 / ১৯৭২ | 2\. Mizoram / মিজোৰাম |
+| R. 1987 / ১৯৮৭ | 3\. Meghalaya / মেঘালয় |
+| S. 2014 / ২০১৪ | 4\. Nagaland / নাগালেণ্ড |
 
-**23.** The immediate cause of the 1991 economic reforms was a:\
-১৯৯১ৰ অৰ্থনৈতিক সংস্কাৰৰ তাৎক্ষণিক কাৰণ আছিল:\
-(A) Bumper harvest / বিপুল শস্য উৎপাদন\
-(B) Fall in oil prices / তেলৰ দাম হ্ৰাস\
-(C) Balance-of-payments crisis / লেনদেন সমতাৰ সংকট\
-(D) Rapid rise in exports / ৰপ্তানিৰ দ্ৰুত বৃদ্ধি
+(A) P-3, Q-4, R-2, S-1\
+(B) P-4, Q-2, R-3, S-1\
+(C) P-4, Q-3, R-2, S-1\
+(D) P-4, Q-3, R-1, S-2
 
-**24.** The Tata Semiconductor Assembly and Test facility in Assam is being built at:\
-অসমত টাটা ছেমিকণ্ডাক্টৰ এছেম্বলী এণ্ড টেষ্ট কেন্দ্ৰ ক'ত নিৰ্মাণ কৰা হৈছে?\
-(A) Jagiroad (Morigaon) / জাগীৰোড (মৰিগাঁও)\
-(B) Numaligarh (Golaghat) / নুমলীগড় (গোলাঘাট)\
-(C) Amingaon (Kamrup) / আমিনগাঁও (কামৰূপ)\
-(D) Silchar (Cachar) / শিলচৰ (কাছাৰ)
+**20.** The Koch general who led campaigns against the Ahoms, Kacharis, Jaintias and Tripura in the 1560s was:\
+১৫৬০ৰ দশকত আহোম, কছাৰী, জয়ন্তীয়া আৰু ত্ৰিপুৰাৰ বিৰুদ্ধে অভিযান চলোৱা কোচ সেনাপতিজন আছিল:\
+(A) Lachit Borphukan / লাচিত বৰফুকন\
+(B) Momai Tamuli / মোমাই তামুলি\
+(C) Raghudev / ৰঘুদেৱ\
+(D) Chilarai / চিলাৰায়
 
-**25.** Article 19 originally guaranteed seven freedoms; how many does it guarantee now?\
-অনুচ্ছেদ ১৯ এ মূলতে সাতটা স্বাধীনতা নিশ্চিত কৰিছিল; এতিয়া কেইটা নিশ্চিত কৰে?\
-(A) Seven / সাতটা\
-(B) Six / ছটা\
-(C) Five / পাঁচটা\
-(D) Four / চাৰিটা
+**21.** On his first long pilgrimage, Sankardeva visited:\
+প্ৰথম দীঘলীয়া তীৰ্থযাত্ৰাত শংকৰদেৱে ক'লৈ গৈছিল?\
+(A) Mecca / মক্কা\
+(B) Puri and other holy places of north and east India / পুৰী আৰু উত্তৰ-পূব ভাৰতৰ আন তীৰ্থস্থান\
+(C) Sri Lanka / শ্ৰীলংকা\
+(D) Kashmir only / কেৱল কাশ্মীৰ
+
+**22.** Assam was annexed to the Bengal Presidency in:\
+অসমক কেতিয়া বংগ প্ৰেচিডেন্সীৰ লগত সংযুক্ত কৰা হৈছিল?\
+(A) 1826 / ১৮২৬\
+(B) 1874 / ১৮৭৪\
+(C) 1905 / ১৯০৫\
+(D) 1838 / ১৮৩৮
+
+**23.** Muhammad bin Tughlaq set up the *Diwan-i-Kohi*, a department for:\
+মহম্মদ বিন তুঘলকে কিহৰ বাবে *দিৱান-ই-কোহী* বিভাগ স্থাপন কৰিছিল?\
+(A) The army / সেনাবাহিনী\
+(B) Agriculture / কৃষি\
+(C) Foreign affairs / বৈদেশিক পৰিক্ৰমা\
+(D) Justice / ন্যায়
+
+**24.** The tomb of Itimad-ud-Daula at Agra, an early example of white marble with pietra dura inlay, was built by:\
+শ্বেতমৰ্মৰ আৰু পিয়েট্ৰা ডুৰা খচিত কামৰ প্ৰাৰম্ভিক উদাহৰণ আগ্ৰাৰ ইতিমাদ-উদ-দৌলাৰ সমাধি কোনে নিৰ্মাণ কৰাইছিল?\
+(A) Nur Jahan / নূৰজাহান\
+(B) Shah Jahan / শ্বাহজাহান\
+(C) Akbar / আকবৰ\
+(D) Mumtaz Mahal / মমতাজ মহল
+
+**25.** The General Service Enlistment Act (1856), which angered sepoys, required them to:\
+চিপাহীক ক্ষুব্ধ কৰা সাধাৰণ সেৱা ভৰ্তি আইনে (১৮৫৬) তেওঁলোকক কি কৰিবলৈ বাধ্য কৰিছিল?\
+(A) Pay a tax on their land / মাটিৰ ওপৰত কৰ দিয়া\
+(B) Serve overseas if ordered / আদেশ দিলে সাগৰপাৰৰ দেশত সেৱা কৰা\
+(C) Learn English / ইংৰাজী শিকা\
+(D) Wear British uniforms only on Sundays / কেৱল দেওবাৰে ব্ৰিটিছ পোচাক পিন্ধা
 
 ---
 
@@ -199,19 +203,19 @@ Reason (R): An average income does not show how income is distributed or the lev
 
 | Q | Answer / উত্তৰ | Question ID | Q | Answer / উত্তৰ | Question ID |
 | --- | --- | --- | --- | --- | --- |
-| 1 | A | B8-C21-0028 | 14 | C | B8-C27-0005 |
-| 2 | A | B8-C21-0031 | 15 | D | B8-C28-0001 |
-| 3 | A | B8-C22-0024 | 16 | C | B8-C28-0004 |
-| 4 | B | B8-C23-0007 | 17 | A | B8-C28-0014 |
-| 5 | C | B8-C23-0015 | 18 | C | B8-C29-0001 |
-| 6 | D | B8-C23-0016 | 19 | A | B8-C29-0016 |
-| 7 | A | B8-C24-0015 | 20 | A | B8-C22-0017 |
-| 8 | D | B8-C24-0021 | 21 | D | B8-C25-0017 |
-| 9 | B | B8-C24-0026 | 22 | A | B8-C26-0022 |
-| 10 | A | B8-C25-0013 | 23 | C | B8-C27-0012 |
-| 11 | D | B8-C25-0018 | 24 | A | B8-C29-0010 |
-| 12 | B | B8-C26-0011 | 25 | B | B8-C22-0026 |
-| 13 | A | B8-C27-0002 |  |  |  |
+| 1 | D | B8-C01-0003 | 14 | B | B8-C08-0007 |
+| 2 | B | B8-C02-0017 | 15 | A | B8-C09-0013 |
+| 3 | A | B8-C04-0041 | 16 | B | B8-C09-0025 |
+| 4 | C | B8-C12-0044 | 17 | A | B8-C09-0039 |
+| 5 | B | B8-C14-0032 | 18 | A | B8-C11-0036 |
+| 6 | D | B8-C15-0016 | 19 | C | B8-C12-0038 |
+| 7 | D | B8-C01-0053 | 20 | D | B8-C13-0036 |
+| 8 | A | B8-C03-0042 | 21 | B | B8-C13-0048 |
+| 9 | C | B8-C04-0036 | 22 | D | B8-C15-0006 |
+| 10 | C | B8-C05-0021 | 23 | B | B8-C06-0054 |
+| 11 | B | B8-C05-0031 | 24 | A | B8-C07-0064 |
+| 12 | A | B8-C05-0050 | 25 | B | B8-C10-0005 |
+| 13 | A | B8-C06-0057 |  |  |  |
 
 Every question in this paper is from the chapter question banks; its explanation is under the same ID there.\
 এই প্ৰশ্নকাকতৰ প্ৰতিটো প্ৰশ্ন অধ্যায়ৰ প্ৰশ্নৰ ভঁৰালৰ পৰা লোৱা হৈছে; ইয়াৰ ব্যাখ্যা তাত একে ID ৰ তলত পোৱা যাব।

@@ -4,182 +4,190 @@
 **পাঠ্যক্ৰম:** অধ্যায় ১–২ (উৎস, আদিম আৰু প্ৰাচীন অসম) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
 
 **Instructions:** Each question carries 1 mark. Choose the one correct option. For ADRE-style practice, deduct 0.25 mark for each wrong answer. The answer key is at the end.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ মূল্য ১ নম্বৰ। এটা শুদ্ধ বিকল্প বাছি উলিওৱা। ADRE ধৰণৰ অনুশীলনৰ বাবে প্ৰতিটো ভুল উত্তৰৰ বাবে ০.২৫ নম্বৰ কাটক কৰক। উত্তৰমালা শেষত দিয়া আছে।
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ মূল্য ১ নম্বৰ। এটা শুদ্ধ বিকল্প বাছি উলিওৱা। ADRE ধৰণৰ অনুশীলনৰ বাবে প্ৰতিটো ভুল উত্তৰৰ বাবে ০.২৫ নম্বৰ কাটি লওক। উত্তৰমালা শেষত দিয়া আছে।
 
-**1.** Which work of Banabhatta refers to Bhaskaravarman of Kamarupa?\
-বাণভট্টৰ কোনখন গ্ৰন্থত কামৰূপৰ ভাস্কৰবৰ্মনৰ উল্লেখ আছে?\
-(A) Kadambari / কাদম্বৰী\
-(B) Harshacharita / হৰ্ষচৰিত\
-(C) Rajatarangini / ৰাজতৰংগিণী\
-(D) Mudrarakshasa / মুদ্ৰাৰাক্ষস
+**1.** Who founded the Varman dynasty of Kamarupa?\
+কামৰূপৰ বৰ্মন ৰাজবংশৰ প্ৰতিষ্ঠাপক কোন?\
+(A) Bhaskaravarman / ভাস্কৰবৰ্মন\
+(B) Pushyavarman / পুষ্যবৰ্মন\
+(C) Mahendravarman / মহেন্দ্ৰবৰ্মন\
+(D) Bhutivarman / ভূতিবৰ্মন
 
-**2.** The legendary city of Sonitpur, capital of Bana, is identified with present-day:\
-বাণৰ কিংবদন্তিমূলক ৰাজধানী শোণিতপুৰক বৰ্তমানৰ কোনখন ঠাইৰ সৈতে চিনাক্ত কৰা হয়?\
-(A) Guwahati / গুৱাহাটী\
-(B) Sivasagar / শিৱসাগৰ\
-(C) Tezpur / তেজপুৰ\
-(D) Hajo / হাজো
+**2.** The successor of Brahmapala, founder of the Pala dynasty of Kamarupa, was:\
+কামৰূপৰ পাল ৰাজবংশৰ প্ৰতিষ্ঠাপক ব্ৰহ্মপালৰ পিছত কোন ৰজা হয়?\
+(A) Indrapala / ইন্দ্ৰপাল\
+(B) Gopala / গোপাল\
+(C) Ratnapala / ৰত্নপাল\
+(D) Dharmapala / ধৰ্মপাল
 
-**3.** The Usha–Aniruddha legend is associated with which hill in Tezpur?\
-ঊষা–অনিৰুদ্ধৰ কাহিনী তেজপুৰৰ কোনটো পাহাৰৰ সৈতে জড়িত?\
-(A) Agnigarh / অগ্নিগড়\
-(B) Nilachal / নীলাচল\
-(C) Chitrachal / চিত্ৰাচল\
-(D) Umananda / উমানন্দ
+**3.** The Varman dynasty ruled Kamarupa approximately during:\
+বৰ্মন ৰাজবংশই প্ৰায় কোন সময়ছোৱাত কামৰূপ শাসন কৰিছিল?\
+(A) c. 350–650 CE / প্ৰায় ৩৫০–৬৫০ খ্ৰীষ্টাব্দ\
+(B) c. 650–900 CE / প্ৰায় ৬৫০–৯০০ খ্ৰীষ্টাব্দ\
+(C) c. 900–1100 CE / প্ৰায় ৯০০–১১০০ খ্ৰীষ্টাব্দ\
+(D) c. 1228–1826 CE / প্ৰায় ১২২৮–১৮২৬ খ্ৰীষ্টাব্দ
 
-**4.** The Kamakhya temple is situated on which hill?\
-কামাখ্যা মন্দিৰ কোনটো পাহাৰত অৱস্থিত?\
-(A) Agnigarh / অগ্নিগড়\
-(B) Nilachal / নীলাচল\
-(C) Sukreswar / শুক্ৰেশ্বৰ\
-(D) Navagraha / নৱগ্ৰহ
-
-**5.** The chronicles of the Ahom court are called:\
-আহোম ৰাজসভাৰ ইতিহাস-গ্ৰন্থসমূহক কি বোলা হয়?\
-(A) Charitputhi / চৰিতপুথি\
-(B) Vamsavali / বংশাৱলী\
-(C) Buranji / বুৰঞ্জী\
-(D) Bakhar / বখৰ
-
-**6.** Which is regarded as the earliest inscription so far found in Assam?\
-অসমত এতিয়ালৈকে পোৱা আটাইতকৈ পুৰণি অভিলেখ কোনখন বুলি গণ্য কৰা হয়?\
-(A) Umachal rock inscription / উমাচল শিলালিপি\
-(B) Tezpur rock inscription / তেজপুৰ শিলালিপি\
-(C) Nidhanpur copper plate / নিধানপুৰ তাম্ৰফলক\
-(D) Bargaon copper plate / বৰগাঁও তাম্ৰফলক
-
-**7.** The Umachal rock inscription is located in:\
-উমাচল শিলালিপি ক'ত অৱস্থিত?\
-(A) Tezpur / তেজপুৰ\
-(B) Golaghat / গোলাঘাট\
-(C) Nagaon / নগাঁও\
-(D) Guwahati / গুৱাহাটী
-
-**8.** How many lines of writing does the Umachal rock inscription have?\
-উমাচল শিলালিপিখনত কেইটা শাৰী লিখনি আছে?\
-(A) 2 / ২\
-(B) 12 / ১২\
-(C) 76 / ৭৬\
-(D) 4 / ৪
-
-**9.** The Umachal rock inscription records the construction of a cave temple for:\
-উমাচল শিলালিপিত কোন দেৱতাৰ বাবে এটা গুহা-মন্দিৰ নিৰ্মাণৰ কথা লিখা আছে?\
-(A) Shiva / শিৱ\
-(B) Balabhadra / বলভদ্ৰ\
-(C) Surya / সূৰ্য\
-(D) The Buddha / বুদ্ধ
-
-**10.** The Tezpur rock inscription is located in which present-day district?\
-তেজপুৰ শিলালিপি বৰ্তমানৰ কোনখন জিলাত অৱস্থিত?\
-(A) Sonitpur / শোণিতপুৰ\
-(B) Darrang / দৰং\
-(C) Nagaon / নগাঁও\
-(D) Biswanath / বিশ্বনাথ
-
-**11.** The Gupta Era, used to date the Tezpur rock inscription, began in:\
-তেজপুৰ শিলালিপিৰ তাৰিখত ব্যৱহৃত গুপ্ত অব্দ কেতিয়াৰ পৰা আৰম্ভ হৈছিল?\
-(A) 57 BCE / খ্ৰীষ্টপূৰ্ব ৫৭\
-(B) 78 CE / ৭৮ খ্ৰীষ্টাব্দ\
-(C) 319–320 CE / ৩১৯–৩২০ খ্ৰীষ্টাব্দ\
-(D) 606 CE / ৬০৬ খ্ৰীষ্টাব্দ
-
-**12.** The Kamarupi script later developed into the:\
-কামৰূপী লিপিৰ পৰা পিছলৈ কোনটো লিপিৰ বিকাশ ঘটে?\
-(A) Kharosthi script / খৰোষ্ঠী লিপি\
-(B) Tai-Ahom script / টাই-আহোম লিপি\
-(C) Tamil script / তামিল লিপি\
-(D) Assamese script / অসমীয়া লিপি
-
-**13.** The Kanai-Boroxiboa inscription, one of the last Kamarupa inscriptions, uses which script?\
-কামৰূপৰ শেষৰ ফালৰ অভিলেখৰ এখন কানাই-বৰশীবোৱা শিলালিপি কোন লিপিত লিখা?\
-(A) Proto-Assamese script / আদি-অসমীয়া লিপি\
-(B) Kharosthi script / খৰোষ্ঠী লিপি\
-(C) Eastern Gupta script / পূবৰ গুপ্ত লিপি\
-(D) Tai-Ahom script / টাই-আহোম লিপি
-
-**14.** The colloquial Indo-Aryan language seen beneath the Sanskrit of the Kamarupa inscriptions is called:\
-কামৰূপৰ অভিলেখৰ সংস্কৃতৰ আঁৰত থকা স্থানীয় কথিত ইণ্ডো-আৰ্য ভাষাটোক কি বোলা হয়?\
-(A) Pali / পালি\
-(B) Tai / টাই\
-(C) Brajabuli / ব্ৰজবুলি\
-(D) Kamarupi Prakrit / কামৰূপী প্ৰাকৃত
-
-**15.** The Kamarupa inscriptions belong to which period?\
-কামৰূপৰ অভিলেখসমূহ কোন সময়ছোৱাৰ?\
-(A) 3rd century BCE to 1st century CE / খ্ৰীষ্টপূৰ্ব ৩য় শতিকাৰ পৰা খ্ৰীষ্টীয় ১ম শতিকালৈ\
-(B) 10th to 16th century CE / খ্ৰীষ্টীয় ১০মৰ পৰা ১৬শ শতিকালৈ\
-(C) 5th to early 13th century CE / খ্ৰীষ্টীয় ৫ম শতিকাৰ পৰা ১৩শ শতিকাৰ আৰম্ভণিলৈ\
-(D) 13th to 19th century CE / খ্ৰীষ্টীয় ১৩শৰ পৰা ১৯শ শতিকালৈ
-
-**16.** Bhaskaravarman ruled approximately during:\
-ভাস্কৰবৰ্মনে প্ৰায় কোন সময়ছোৱাত ৰাজত্ব কৰিছিল?\
-(A) c. 350–374 CE / প্ৰায় ৩৫০–৩৭৪ খ্ৰীষ্টাব্দ\
-(B) c. 518–542 CE / প্ৰায় ৫১৮–৫৪২ খ্ৰীষ্টাব্দ\
-(C) c. 600–650 CE / প্ৰায় ৬০০–৬৫০ খ্ৰীষ্টাব্দ\
-(D) c. 815–832 CE / প্ৰায় ৮১৫–৮৩২ খ্ৰীষ্টাব্দ
-
-**17.** Bhaskaravarman formed an alliance with:\
-ভাস্কৰবৰ্মনে কাৰ সৈতে মিত্ৰতা গঢ়িছিল?\
-(A) Harshavardhana / হৰ্ষবৰ্ধন\
-(B) Pulakeshin II / দ্বিতীয় পুলকেশী\
-(C) Sasanka / শশাংক\
-(D) Dharmapala of Bengal / বংগৰ ধৰ্মপাল
-
-**18.** The common enemy of Bhaskaravarman and Harshavardhana was:\
-ভাস্কৰবৰ্মন আৰু হৰ্ষবৰ্ধনৰ সাধাৰণ শত্ৰু কোন আছিল?\
-(A) Pulakeshin II / দ্বিতীয় পুলকেশী\
-(B) Sasanka of Gauda / গৌড়ৰ শশাংক\
-(C) Mahasenagupta / মহাসেনগুপ্ত\
-(D) Yasovarman / যশোবৰ্মন
-
-**19.** Bhaskaravarman is remembered as "Kumara" because he:\
+**4.** Bhaskaravarman is remembered as "Kumara" because he:\
 ভাস্কৰবৰ্মনক "কুমাৰ" বুলি কিয় মনত ৰখা হয়?\
 (A) Was the youngest son / তেওঁ আটাইতকৈ সৰু পুত্ৰ আছিল\
 (B) Remained unmarried / তেওঁ আজীৱন অবিবাহিত আছিল\
 (C) Was crowned as a child / শিশু অৱস্থাতে তেওঁৰ ৰাজ্যাভিষেক হৈছিল\
 (D) Worshipped Kartikeya / তেওঁ কাৰ্তিকেয়ৰ উপাসক আছিল
 
-**20.** A clay seal of Bhaskaravarman has been found at:\
-ভাস্কৰবৰ্মনৰ এটা মাটিৰ মোহৰ ক'ত পোৱা গৈছে?\
-(A) Taxila / তক্ষশিলা\
-(B) Nalanda / নালন্দা\
-(C) Sarnath / সাৰনাথ\
-(D) Vikramashila / বিক্ৰমশীলা
-
-**21.** Bhaskaravarman came to the throne after the death of his brother:\
-ভাস্কৰবৰ্মন তেওঁৰ কোনজন ভাতৃৰ মৃত্যুৰ পিছত সিংহাসনত বহিছিল?\
-(A) Supratisthitavarman / সুপ্ৰতিষ্ঠিতবৰ্মন\
-(B) Susthitavarman / সুস্থিতবৰ্মন\
-(C) Bhutivarman / ভূতিবৰ্মন\
-(D) Salastambha / শালস্তম্ভ
-
-**22.** During his father's reign, Bhaskaravarman was taken captive by the king of:\
-পিতৃৰ ৰাজত্বকালত ভাস্কৰবৰ্মনক কোন ৰাজ্যৰ ৰজাই বন্দী কৰিছিল?\
-(A) Gauda / গৌড়\
-(B) The Chalukyas / চালুক্য\
-(C) The Maukharis / মৌখৰি\
-(D) The Hunas / হূণ
-
-**23.** Bhaskaravarman accompanied Harsha in religious processions from Pataliputra to:\
+**5.** Bhaskaravarman accompanied Harsha in religious processions from Pataliputra to:\
 ভাস্কৰবৰ্মনে পাটলিপুত্ৰৰ পৰা কোন ঠাইলৈ হৰ্ষৰ ধৰ্মীয় শোভাযাত্ৰাত সংগ দিছিল?\
 (A) Ujjain / উজ্জয়িনী\
 (B) Kannauj / কনৌজ\
 (C) Prayag / প্ৰয়াগ\
 (D) Thanesar / থানেশ্বৰ
 
-**24.** Which dynasty ruled Kamarupa immediately after the Varmans?\
-বৰ্মনসকলৰ ঠিক পিছতে কোনটো ৰাজবংশই কামৰূপ শাসন কৰিছিল?\
-(A) Pala / পাল\
-(B) Salastambha / শালস্তম্ভ\
-(C) Chutiya / চুতীয়া\
-(D) Kachari / কছাৰী
+**6.** How did Brahmapala become king?\
+ব্ৰহ্মপাল কেনেকৈ ৰজা হৈছিল?\
+(A) By conquering Tezpur / তেজপুৰ জয় কৰি\
+(B) By inheriting the throne from Tyagasimha / ত্যাগসিংহৰ পৰা উত্তৰাধিকাৰসূত্ৰে সিংহাসন পাই\
+(C) He was chosen by the subjects after Tyagasimha died without an heir / ত্যাগসিংহ নিঃসন্তান অৱস্থাত মৃত্যু হোৱাৰ পিছত প্ৰজাসকলে তেওঁক বাছি লৈছিল\
+(D) He was appointed by the Bengal Palas / বংগৰ পাল ৰজাসকলে তেওঁক নিযুক্ত কৰিছিল
 
-**25.** The capital of the Salastambha kings was:\
-শালস্তম্ভ ৰজাসকলৰ ৰাজধানী আছিল:\
-(A) Pragjyotishpura / প্ৰাগজ্যোতিষপুৰ\
-(B) Durjaya / দুৰ্জয়া\
-(C) Haruppeshvara / হাৰুপ্পেশ্বৰ\
+**7.** The Bargaon and Sualkuchi copper-plate grants belong to:\
+বৰগাঁও আৰু চুৱালকুছি তাম্ৰফলক দান-পত্ৰ কাৰ?\
+(A) Indrapala / ইন্দ্ৰপাল\
+(B) Brahmapala / ব্ৰহ্মপাল\
+(C) Ratnapala / ৰত্নপাল\
+(D) Jayapala / জয়পাল
+
+**8.** Consider the following statements:\
+তলৰ উক্তিসমূহ বিবেচনা কৰা:\
+1\. The Salastambha line was not related by blood to the Varmans.\
+১. শালস্তম্ভ বংশৰ বৰ্মনসকলৰ সৈতে তেজৰ সম্পৰ্ক নাছিল।\
+2\. Brahmapala was chosen as king by his subjects.\
+২. ব্ৰহ্মপালক প্ৰজাসকলে ৰজা হিচাপে বাছি লৈছিল।\
+3\. The Palas of Kamarupa were Buddhists.\
+৩. কামৰূপৰ পালসকল বৌদ্ধ আছিল।\
+Which of the statements given above is/are correct?\
+ওপৰত দিয়া কোনটো/কেইটা উক্তি শুদ্ধ?\
+(A) 1 only / কেৱল ১\
+(B) 1 and 2 only / কেৱল ১ আৰু ২\
+(C) 2 and 3 only / কেৱল ২ আৰু ৩\
+(D) 1, 2 and 3 / ১, ২ আৰু ৩
+
+**9.** The temple ruins of the Bamuni hills, dated to about the 9th–10th century, are at:\
+প্ৰায় নৱম–দশম শতিকাৰ বামুণী পাহাৰৰ মন্দিৰৰ ধ্বংসাৱশেষ ক'ত আছে?\
+(A) Hajo / হাজো\
+(B) Tezpur / তেজপুৰ\
+(C) Sivasagar / শিৱসাগৰ\
+(D) Dhubri / ধুবুৰী
+
+**10.** Arrange these kings of ancient Assam in chronological order (earliest first): 1. Brahmapala, 2. Bhaskaravarman, 3. Pushyavarman, 4. Harjaravarman\
+প্ৰাচীন অসমৰ এই ৰজাসকলক কালানুক্ৰমে সজোৱা (আগৰজন প্ৰথমে): ১. ব্ৰহ্মপাল, ২. ভাস্কৰবৰ্মন, ৩. পুষ্যবৰ্মন, ৪. হৰ্জৰবৰ্মন\
+(A) 2, 3, 4, 1 / ২, ৩, ৪, ১\
+(B) 3, 2, 4, 1 / ৩, ২, ৪, ১\
+(C) 3, 4, 2, 1 / ৩, ৪, ২, ১\
+(D) 1, 3, 2, 4 / ১, ৩, ২, ৪
+
+**11.** Which Kamarupa king had both Harsha's court poet Banabhatta and the pilgrim Hiuen Tsang write about him?\
+কামৰূপৰ কোন ৰজাৰ বিষয়ে হৰ্ষৰ সভাকবি বাণভট্ট আৰু পৰিব্ৰাজক হিউৱেন চাং দুয়োজনে লিখি গৈছে?\
+(A) Bhaskaravarman / ভাস্কৰবৰ্মন\
+(B) Mahendravarman / মহেন্দ্ৰবৰ্মন\
+(C) Harjaravarman / হৰ্জৰবৰ্মন\
+(D) Brahmapala / ব্ৰহ্মপাল
+
+**12.** Which Varman king performed two horse sacrifices (ashvamedha)?\
+কোনজন বৰ্মন ৰজাই দুবাৰ অশ্বমেধ যজ্ঞ কৰিছিল?\
+(A) Mahendravarman / মহেন্দ্ৰবৰ্মন\
+(B) Pushyavarman / পুষ্যবৰ্মন\
+(C) Susthitavarman / সুস্থিতবৰ্মন\
+(D) Balavarman / বলবৰ্মন
+
+**13.** According to the Apsad inscription of Adityasena, Susthitavarman of Kamarupa was defeated by:\
+আদিত্যসেনৰ আফচাদ অভিলেখ অনুসৰি কামৰূপৰ সুস্থিতবৰ্মনক কোনে পৰাস্ত কৰিছিল?\
+(A) Sasanka / শশাংক\
+(B) Mahasenagupta / মহাসেনগুপ্ত\
+(C) Harshavardhana / হৰ্ষবৰ্ধন\
+(D) Yasovarman / যশোবৰ্মন
+
+**14.** Bhaskaravarman came to the throne after the death of his brother:\
+ভাস্কৰবৰ্মন তেওঁৰ কোনজন ভাতৃৰ মৃত্যুৰ পিছত সিংহাসনত বহিছিল?\
+(A) Supratisthitavarman / সুপ্ৰতিষ্ঠিতবৰ্মন\
+(B) Susthitavarman / সুস্থিতবৰ্মন\
+(C) Bhutivarman / ভূতিবৰ্মন\
+(D) Salastambha / শালস্তম্ভ
+
+**15.** During his father's reign, Bhaskaravarman was taken captive by the king of:\
+পিতৃৰ ৰাজত্বকালত ভাস্কৰবৰ্মনক কোন ৰাজ্যৰ ৰজাই বন্দী কৰিছিল?\
+(A) Gauda / গৌড়\
+(B) The Chalukyas / চালুক্য\
+(C) The Maukharis / মৌখৰি\
+(D) The Hunas / হূণ
+
+**16.** According to tradition, Haruppeshvara was named after the dynasty's deity:\
+পৰম্পৰা অনুসৰি হাৰুপ্পেশ্বৰৰ নাম বংশটোৰ কোন আৰাধ্য দেৱতাৰ নামেৰে ৰখা হৈছিল?\
+(A) Kamakhya / কামাখ্যা\
+(B) Hatakasulin / হাটকশূলী\
+(C) Balabhadra / বলভদ্ৰ\
+(D) Surya / সূৰ্য
+
+**17.** Vanamalavarman was the son of:\
+বনমালবৰ্মন কাৰ পুত্ৰ আছিল?\
+(A) Salastambha / শালস্তম্ভ\
+(B) Tyagasimha / ত্যাগসিংহ\
+(C) Harjaravarman / হৰ্জৰবৰ্মন\
+(D) Brahmapala / ব্ৰহ্মপাল
+
+**18.** Which scholars proposed that Salastambha was a chief of the Mech (Bodo-Kachari) people?\
+কোনসকল পণ্ডিতে শালস্তম্ভক মেচ (বড়ো-কছাৰী) জনগোষ্ঠীৰ মুখিয়াল বুলি মত দিছিল?\
+(A) E.A. Gait and S.K. Bhuyan / ই. এ. গেইট আৰু এছ. কে. ভূঞা\
+(B) S.K. Chatterji and D.C. Sircar / এছ. কে. চেটাৰ্জী আৰু ডি. চি. চৰকাৰ\
+(C) R.C. Majumdar and K.L. Barua / আৰ. চি. মজুমদাৰ আৰু কে. এল. বৰুৱা\
+(D) T.C. Sharma and M.C. Goswami / টি. চি. শৰ্মা আৰু এম. চি. গোস্বামী
+
+**19.** The Gauhati and Guwakuchi copper-plate grants were issued by:\
+গুৱাহাটী আৰু গুৱাকুচি তাম্ৰফলক দান-পত্ৰ কোনে জাৰি কৰিছিল?\
+(A) Indrapala / ইন্দ্ৰপাল\
+(B) Ratnapala / ৰত্নপাল\
+(C) Harjaravarman / হৰ্জৰবৰ্মন\
+(D) Vanamalavarman / বনমালবৰ্মন
+
+**20.** The Pala king Dharmapala ruled from:\
+পাল ৰজা ধৰ্মপালে ক'ৰ পৰা শাসন কৰিছিল?\
+(A) Durjaya / দুৰ্জয়া\
+(B) Pragjyotishpura / প্ৰাগজ্যোতিষপুৰ\
+(C) Kamarupanagara / কামৰূপনগৰ\
 (D) Kamatapur / কমতাপুৰ
+
+**21.** Which king of the Bengal Pala dynasty conquered Kamarupa after Jayapala?\
+জয়পালৰ পিছত বংগৰ পাল ৰাজবংশৰ কোনজন ৰজাই কামৰূপ জয় কৰিছিল?\
+(A) Devapala / দেৱপাল\
+(B) Ramapala / ৰামপাল\
+(C) Mahipala / মহীপাল\
+(D) Dharmapala / ধৰ্মপাল
+
+**22.** Chinese records say that a king of eastern India, identified with Bhaskaravarman (Kumara), asked the Tang court for a Sanskrit translation of:\
+চীনা অভিলেখ মতে পূব ভাৰতৰ এজন ৰজাই, যাক ভাস্কৰবৰ্মন (কুমাৰ) বুলি চিনাক্ত কৰা হয়, টাং ৰাজসভাৰ পৰা কিহৰ সংস্কৃত অনুবাদ বিচাৰিছিল?\
+(A) The Analects of Confucius / কনফুচিয়াছৰ এনালেক্টছ\
+(B) The Tao Te Ching of Laozi / লাওজুৰ তাও তে চিং\
+(C) The Lotus Sutra / পদ্ম সূত্ৰ\
+(D) The Art of War / দ্য আৰ্ট অৱ ৱাৰ
+
+**23.** Harjaravarman of the Salastambha line was the son of:\
+শালস্তম্ভ বংশৰ হৰ্জৰবৰ্মন কাৰ পুত্ৰ আছিল?\
+(A) Pralambha / প্ৰলম্ভ\
+(B) Salastambha / শালস্তম্ভ\
+(C) Vanamalavarman / বনমালবৰ্মন\
+(D) Tyagasimha / ত্যাগসিংহ
+
+**24.** Vanamalavarman was succeeded by his son:\
+বনমালবৰ্মনৰ পিছত তেওঁৰ কোন পুত্ৰ ৰজা হয়?\
+(A) Jayamala (Viravahu) / জয়মাল (বীৰবাহু)\
+(B) Balavarman III / তৃতীয় বলবৰ্মন\
+(C) Harjaravarman / হৰ্জৰবৰ্মন\
+(D) Tyagasimha / ত্যাগসিংহ
+
+**25.** Indrapala of Kamarupa was the grandson of:\
+কামৰূপৰ ইন্দ্ৰপাল কাৰ নাতি আছিল?\
+(A) Brahmapala / ব্ৰহ্মপাল\
+(B) Jayapala / জয়পাল\
+(C) Harshapala / হৰ্ষপাল\
+(D) Ratnapala / ৰত্নপাল
 
 ---
 
@@ -187,19 +195,19 @@
 
 | Q | Answer / উত্তৰ | Question ID | Q | Answer / উত্তৰ | Question ID |
 | --- | --- | --- | --- | --- | --- |
-| 1 | B | B1-C01-0009 | 14 | D | B1-C01-0051 (new) |
-| 2 | C | B1-C01-0010 | 15 | C | B1-C01-0052 (new) |
-| 3 | A | B1-C01-0011 | 16 | C | B1-C02-0010 |
-| 4 | B | B1-C01-0012 | 17 | A | B1-C02-0011 |
-| 5 | C | B1-C01-0013 | 18 | B | B1-C02-0012 |
-| 6 | A | B1-C01-0014 | 19 | B | B1-C02-0013 |
-| 7 | D | B1-C01-0015 | 20 | B | B1-C02-0014 |
-| 8 | D | B1-C01-0046 (new) | 21 | A | B1-C02-0015 |
-| 9 | B | B1-C01-0016 | 22 | A | B1-C02-0016 |
-| 10 | A | B1-C01-0047 (new) | 23 | B | B1-C02-0017 |
-| 11 | C | B1-C01-0048 (new) | 24 | B | B1-C02-0018 |
-| 12 | D | B1-C01-0049 (new) | 25 | C | B1-C02-0019 |
-| 13 | A | B1-C01-0050 (new) |  |  |  |
+| 1 | B | B1-C02-0002 | 14 | A | B1-C02-0015 |
+| 2 | C | B1-C02-0056 | 15 | A | B1-C02-0016 |
+| 3 | A | B1-C02-0004 | 16 | B | B1-C02-0021 |
+| 4 | B | B1-C02-0013 | 17 | C | B1-C02-0025 |
+| 5 | B | B1-C02-0017 | 18 | B | B1-C02-0028 |
+| 6 | C | B1-C02-0030 | 19 | A | B1-C02-0036 |
+| 7 | C | B1-C02-0035 | 20 | C | B1-C02-0037 |
+| 8 | B | B1-C02-0044 | 21 | B | B1-C02-0039 |
+| 9 | B | B1-C02-0059 | 22 | B | B1-C02-0051 |
+| 10 | B | B1-C02-0060 | 23 | A | B1-C02-0053 |
+| 11 | A | B1-C02-0062 | 24 | A | B1-C02-0054 |
+| 12 | A | B1-C02-0006 | 25 | D | B1-C02-0057 |
+| 13 | B | B1-C02-0007 |  |  |  |
 
-Explanations for questions already in the chapter banks are under the same ID there. **Sources for the new questions:** Q8 — Ch 1 ref. S1 (the inscription has four lines); Q10, Q11 — Ch 1 ref. S2 (ASI lists the district as Sonitpur; Gupta Era 510 = 829–830 CE); Q12–Q15 — Ch 1 ref. S3.\
-অধ্যায়ৰ প্ৰশ্নৰ ভঁৰালত থকা প্ৰশ্নৰ ব্যাখ্যা একে ID ৰ তলত পোৱা যাব।
+Every question in this paper is from the chapter question banks; its explanation is under the same ID there.\
+এই প্ৰশ্নকাকতৰ প্ৰতিটো প্ৰশ্ন অধ্যায়ৰ প্ৰশ্নৰ ভঁৰালৰ পৰা লোৱা হৈছে; ইয়াৰ ব্যাখ্যা তাত একে ID ৰ তলত পোৱা যাব।

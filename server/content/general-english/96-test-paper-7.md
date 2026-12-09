@@ -1,185 +1,185 @@
 # Test Paper 7 / আৰ্হি প্ৰশ্নকাকত ৭
 
-**Coverage:** Part A Grammar II — Chapters 8–11 (conjunctions, voice, narration, tags, modals, conditionals) · **Time:** 30 minutes · **Total marks:** 25\
-**পাঠ্যক্ৰম:** খণ্ড A ব্যাকৰণ ২ — অধ্যায় ৮–১১ · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
+**Coverage:** Part A Grammar I — Chapters 4–7 (agreement, articles, adjectives and adverbs, prepositions) · **Time:** 30 minutes · **Total marks:** 25\
+**পাঠ্যক্ৰম:** খণ্ড A ব্যাকৰণ ১ — অধ্যায় ৪–৭ · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
 
 **Instructions:** Each question carries 1 mark. Choose the one correct option. For ADRE-style practice, deduct 0.25 mark for each wrong answer. The answer key is at the end.\
 **নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ মূল্য ১ নম্বৰ। এটা শুদ্ধ বিকল্প বাছি উলিওৱা। ADRE ধৰণৰ অনুশীলনৰ বাবে প্ৰতিটো ভুল উত্তৰৰ বাবে ০.২৫ নম্বৰ কাটি লওক। উত্তৰমালা শেষত দিয়া আছে।
 
-**1.** Choose the correct option to fill in the blank: **I stayed at home ___ it was raining.**\
+**1.** Choose the correct option to fill in the blank: **The box of apples ___ on the table.**\
 খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) although\
-(B) because\
-(C) unless\
-(D) but
+(A) is\
+(B) are\
+(C) were\
+(D) have been
 
-**2.** Choose the correct option to fill in the blank: **The box was so heavy ___ I could not lift it.**\
+**2.** Choose the correct option to fill in the blank: **He is ___ honest man.**\
 খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) than\
-(B) as\
-(C) which\
-(D) that
+(A) a\
+(B) an\
+(C) the\
+(D) no article
 
-**3.** Choose the correct option to fill in the blank: **That is the girl ___ father is a doctor.**\
+**3.** Choose the correct option to fill in the blank: **This is ___ best book on Assamese history.**\
 খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) who\
-(B) whom\
-(C) which\
-(D) whose
+(A) the\
+(B) a\
+(C) an\
+(D) no article
 
-**4.** Choose the correct passive voice form of: **She sings a song.**\
-তলৰ বাক্যটোৰ শুদ্ধ কৰ্মবাচ্য ৰূপটো বাছি উলিওৱা:\
-(A) A song is sung by her.\
-(B) A song was sung by her.\
-(C) A song is being sung by her.\
-(D) A song has been sung by her.
-
-**5.** Choose the correct passive voice form of: **The boy broke the window.**\
-তলৰ বাক্যটোৰ শুদ্ধ কৰ্মবাচ্য ৰূপটো বাছি উলিওৱা:\
-(A) The window is broken by the boy.\
-(B) The window was broken by the boy.\
-(C) The window has been broken by the boy.\
-(D) The window was break by the boy.
-
-**6.** Choose the correct passive voice form of: **I will write a letter.**\
-তলৰ বাক্যটোৰ শুদ্ধ কৰ্মবাচ্য ৰূপটো বাছি উলিওৱা:\
-(A) A letter will written by me.\
-(B) A letter would be written by me.\
-(C) A letter will be wrote by me.\
-(D) A letter will be written by me.
-
-**7.** Choose the correct indirect (reported) speech form of: **He said, "I am tired."**\
-তলৰ বাক্যটোৰ শুদ্ধ পৰোক্ষ উক্তি ৰূপটো বাছি উলিওৱা:\
-(A) He said that I was tired.\
-(B) He said that he is tired.\
-(C) He said that he was tired.\
-(D) He said that he had been tired today.
-
-**8.** Choose the correct indirect (reported) speech form of: **The boy said, "I can swim."**\
-তলৰ বাক্যটোৰ শুদ্ধ পৰোক্ষ উক্তি ৰূপটো বাছি উলিওৱা:\
-(A) The boy said that he can swim.\
-(B) The boy said that I could swim.\
-(C) The boy said that he could swim.\
-(D) The boy said that he could swam.
-
-**9.** Choose the correct option to fill in the blank: **You will not pass ___ you study regularly.**\
+**4.** Choose the correct option to fill in the blank: **He wants to be ___ engineer.**\
 খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) if\
-(B) because\
-(C) unless\
-(D) although
+(A) a\
+(B) the\
+(C) an\
+(D) no article
 
-**10.** Choose the correct option to fill in the blank: **Hardly had I left home ___ it started to rain.**\
+**5.** Choose the correct option to fill in the blank: **Rina is ___ than her sister.**\
 খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) than\
-(B) then\
-(C) when\
-(D) as
+(A) tall\
+(B) taller\
+(C) tallest\
+(D) more tall
 
-**11.** Choose the grammatically correct sentence:\
-ব্যাকৰণগতভাৱে শুদ্ধ বাক্যটো বাছি উলিওৱা:\
-(A) Although he is rich, but he is not happy.\
-(B) Although he is rich, yet but he is not happy.\
-(C) Although he is rich, so he is not happy.\
-(D) Although he is rich, he is not happy.
+**6.** Choose the correct option to fill in the blank: **He has been ill ___ Monday.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) for\
+(B) from\
+(C) since\
+(D) by
 
-**12.** Choose the correct passive voice form of: **He has finished the work.**\
-তলৰ বাক্যটোৰ শুদ্ধ কৰ্মবাচ্য ৰূপটো বাছি উলিওৱা:\
-(A) The work had been finished by him.\
-(B) The work has been finished by him.\
-(C) The work is finished by him.\
-(D) The work has finished by him.
+**7.** Choose the correct option to fill in the blank: **She is suffering ___ fever.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) from\
+(B) of\
+(C) with\
+(D) by
 
-**13.** Choose the correct passive voice form of: **Open the window.**\
-তলৰ বাক্যটোৰ শুদ্ধ কৰ্মবাচ্য ৰূপটো বাছি উলিওৱা:\
-(A) The window is opened.\
-(B) Let the window opened.\
-(C) Let the window be opened.\
-(D) The window be opened by you.
+**8.** Choose the correct option to fill in the blank: **He is proud ___ his success.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) for\
+(B) with\
+(C) of\
+(D) on
 
-**14.** Choose the correct active voice form of: **The house is being painted by the workers.**\
-তলৰ বাক্যটোৰ শুদ্ধ কৰ্তৃবাচ্য ৰূপটো বাছি উলিওৱা:\
-(A) The workers were painting the house.\
-(B) The workers paint the house.\
-(C) The workers are painting the house.\
-(D) The workers have painted the house.
+**9.** Choose the correct option to fill in the blank: **She is fond ___ music.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) with\
+(B) for\
+(C) of\
+(D) in
 
-**15.** Choose the correct indirect (reported) speech form of: **She said, "I will come tomorrow."**\
-তলৰ বাক্যটোৰ শুদ্ধ পৰোক্ষ উক্তি ৰূপটো বাছি উলিওৱা:\
-(A) She said that she will come tomorrow.\
-(B) She said that she would come the next day.\
-(C) She said that she would come tomorrow.\
-(D) She said that I would come the next day.
+**10.** Choose the correct option to fill in the blank: **The police ___ arrested the thief.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) have\
+(B) has\
+(C) is\
+(D) was
 
-**16.** Choose the correct indirect (reported) speech form of: **Ram said, "I have finished my work."**\
-তলৰ বাক্যটোৰ শুদ্ধ পৰোক্ষ উক্তি ৰূপটো বাছি উলিওৱা:\
-(A) Ram said that he had finished his work.\
-(B) Ram said that he has finished his work.\
-(C) Ram said that he finished my work.\
-(D) Ram said that I had finished his work.
+**11.** Choose the correct option to fill in the blank: **Neither the teacher nor the students ___ present.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) was\
+(B) is\
+(C) were\
+(D) has been
 
-**17.** Choose the correct question tag: **Let's go to the market, ___?**\
-শুদ্ধ প্ৰশ্ন-টেগটো বাছি উলিওৱা:\
-(A) will we\
-(B) don't we\
-(C) shall we\
-(D) let we
+**12.** Choose the correct option to fill in the blank: **The captain, as well as the players, ___ happy with the result.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) is\
+(B) are\
+(C) were\
+(D) have been
 
-**18.** Choose the correct question tag: **Close the door, ___?**\
-শুদ্ধ প্ৰশ্ন-টেগটো বাছি উলিওৱা:\
-(A) do you\
-(B) shall we\
-(C) will you\
-(D) don't you
+**13.** Choose the correct option to fill in the blank: **Measles ___ a contagious disease.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) are\
+(B) were\
+(C) have\
+(D) is
 
-**19.** Choose the correct option to fill in the blank: **We ought ___ help the poor.**\
+**14.** Choose the correct option to fill in the blank: **There is ___ milk in the bottle; we must buy more.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) few\
+(B) little\
+(C) many\
+(D) a few
+
+**15.** Choose the correct option to fill in the blank: **I have ___ friends in Silchar, so I am not lonely there.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) few\
+(B) a little\
+(C) little\
+(D) a few
+
+**16.** Choose the correct option to fill in the blank: **She is the ___ member of the family.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) elder\
+(B) older\
+(C) eldest\
+(D) oldest than
+
+**17.** Choose the correct option to fill in the blank: **He looked ___ at the stranger.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) angry\
+(B) anger\
+(C) angrily\
+(D) angriest
+
+**18.** Choose the correct option to fill in the blank: **She is ___ to travel alone.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) old enough\
+(B) enough old\
+(C) enough older\
+(D) old too
+
+**19.** Choose the correct option to fill in the blank: **Rain prevented us ___ going out.**\
 খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
 (A) to\
-(B) for\
-(C) that\
-(D) be
+(B) of\
+(C) for\
+(D) from
 
-**20.** Choose the correct option to fill in the blank: **If you heat water to 100 °C, it ___.**\
+**20.** Choose the correct option to fill in the blank: **The murderer was sentenced ___ death.**\
 খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) will boiled\
-(B) would boil\
-(C) boils\
-(D) boiled
+(A) for\
+(B) to\
+(C) with\
+(D) at
 
-**21.** Choose the correct option to fill in the blank: **Walk carefully lest you ___ fall.**\
+**21.** Choose the grammatically correct sentence:\
+ব্যাকৰণগতভাৱে শুদ্ধ বাক্যটো বাছি উলিওৱা:\
+(A) The committee have submitted its report.\
+(B) The committee has submitted their report.\
+(C) The committee are submitted its report.\
+(D) The committee has submitted its report.
+
+**22.** Choose the correct option to fill in the blank: **Every boy and every girl ___ given a prize.**\
 খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) will\
-(B) should\
-(C) would not\
-(D) may not
+(A) was\
+(B) were\
+(C) are\
+(D) have been
 
-**22.** Choose the correct indirect (reported) speech form of: **She said, "I bought this saree yesterday."**\
-তলৰ বাক্যটোৰ শুদ্ধ পৰোক্ষ উক্তি ৰূপটো বাছি উলিওৱা:\
-(A) She said that she bought this saree yesterday.\
-(B) She said that she has bought that saree the previous day.\
-(C) She said that she had bought this saree yesterday.\
-(D) She said that she had bought that saree the previous day.
+**23.** Choose the correct option to fill in the blank: **The children go to ___ bed at nine o'clock.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) the\
+(B) a\
+(C) no article\
+(D) an
 
-**23.** Choose the correct indirect (reported) speech form of: **He said, "Let us go for a walk."**\
-তলৰ বাক্যটোৰ শুদ্ধ পৰোক্ষ উক্তি ৰূপটো বাছি উলিওৱা:\
-(A) He told let us go for a walk.\
-(B) He suggested that they should go for a walk.\
-(C) He suggested that let them go for a walk.\
-(D) He said that we should went for a walk.
+**24.** Choose the correct option to fill in the blank: **Of the two proposals, the ___ is better.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) later\
+(B) latest\
+(C) last\
+(D) latter
 
-**24.** Choose the correct question tag: **He never tells a lie, ___?**\
-শুদ্ধ প্ৰশ্ন-টেগটো বাছি উলিওৱা:\
-(A) doesn't he\
-(B) is he\
-(C) did he\
-(D) does he
-
-**25.** Choose the correct question tag: **Everyone was present, ___?**\
-শুদ্ধ প্ৰশ্ন-টেগটো বাছি উলিওৱা:\
-(A) wasn't he\
-(B) was they\
-(C) weren't everyone\
-(D) weren't they
+**25.** Choose the grammatically correct sentence:\
+ব্যাকৰণগতভাৱে শুদ্ধ বাক্যটো বাছি উলিওৱা:\
+(A) Guwahati is bigger than any city in Assam.\
+(B) Guwahati is biggest than any other city in Assam.\
+(C) Guwahati is bigger than any other city in Assam.\
+(D) Guwahati is more bigger than any other city in Assam.
 
 ---
 
@@ -187,19 +187,19 @@
 
 | Q | Answer / উত্তৰ | Question ID | Q | Answer / উত্তৰ | Question ID |
 | --- | --- | --- | --- | --- | --- |
-| 1 | B | B11-C08-0002 | 14 | C | B11-C09-0015 |
-| 2 | D | B11-C08-0009 | 15 | B | B11-C10-0002 |
-| 3 | D | B11-C08-0014 | 16 | A | B11-C10-0003 |
-| 4 | A | B11-C09-0001 | 17 | C | B11-C11-0004 |
-| 5 | B | B11-C09-0002 | 18 | C | B11-C11-0005 |
-| 6 | D | B11-C09-0006 | 19 | A | B11-C11-0012 |
-| 7 | C | B11-C10-0001 | 20 | C | B11-C11-0016 |
-| 8 | C | B11-C10-0014 | 21 | B | B11-C08-0005 |
-| 9 | C | B11-C08-0004 | 22 | D | B11-C10-0006 |
-| 10 | C | B11-C08-0007 | 23 | B | B11-C10-0013 |
-| 11 | D | B11-C08-0010 | 24 | D | B11-C11-0006 |
-| 12 | B | B11-C09-0004 | 25 | D | B11-C11-0007 |
-| 13 | C | B11-C09-0008 |  |  |  |
+| 1 | A | B11-C04-0002 | 14 | B | B11-C05-0012 |
+| 2 | B | B11-C05-0001 | 15 | D | B11-C05-0013 |
+| 3 | A | B11-C05-0007 | 16 | C | B11-C06-0019 |
+| 4 | C | B11-C05-0017 | 17 | C | B11-C06-0023 |
+| 5 | B | B11-C06-0001 | 18 | A | B11-C06-0026 |
+| 6 | C | B11-C07-0004 | 19 | D | B11-C07-0020 |
+| 7 | A | B11-C07-0012 | 20 | B | B11-C07-0032 |
+| 8 | C | B11-C07-0021 | 21 | D | B11-C04-0019 |
+| 9 | C | B11-C07-0022 | 22 | A | B11-C04-0022 |
+| 10 | A | B11-C04-0007 | 23 | C | B11-C05-0010 |
+| 11 | C | B11-C04-0009 | 24 | D | B11-C06-0008 |
+| 12 | A | B11-C04-0011 | 25 | C | B11-C06-0009 |
+| 13 | D | B11-C04-0027 |  |  |  |
 
 Every question in this paper is from the chapter question banks; its explanation is under the same ID there.\
 এই প্ৰশ্নকাকতৰ প্ৰতিটো প্ৰশ্ন অধ্যায়ৰ প্ৰশ্নৰ ভঁৰালৰ পৰা লোৱা হৈছে; ইয়াৰ ব্যাখ্যা তাত একে ID ৰ তলত পোৱা যাব।

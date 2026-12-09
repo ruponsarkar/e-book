@@ -44,44 +44,44 @@ Labels, exam tags and difficulty levels follow the same scheme as the other book
 | Ch | Chapter / অধ্যায় | Target Qs | Status |
 | --- | --- | --- | --- |
 |  | **Part A — Arithmetic Foundations / পাটীগণিতৰ ভেটি** |  |  |
-| 1 | Number System and Divisibility / সংখ্যা প্ৰণালী আৰু বিভাজ্যতা | 60 | Drafted (48) |
-| 2 | HCF and LCM / গ.সা.গু. আৰু ল.সা.গু. | 50 | Drafted (40) |
-| 3 | Simplification, BODMAS, Fractions and Decimals / সৰলীকৰণ, ভগ্নাংশ আৰু দশমিক | 50 | Drafted (40) |
-| 4 | Squares, Square Roots, Cubes, Indices and Surds / বৰ্গ, বৰ্গমূল, ঘন, সূচক আৰু কৰণী | 50 | Drafted (33) |
+| 1 | Number System and Divisibility / সংখ্যা প্ৰণালী আৰু বিভাজ্যতা | 60 | Drafted (63) |
+| 2 | HCF and LCM / গ.সা.গু. আৰু ল.সা.গু. | 50 | Drafted (55) |
+| 3 | Simplification, BODMAS, Fractions and Decimals / সৰলীকৰণ, ভগ্নাংশ আৰু দশমিক | 50 | Drafted (55) |
+| 4 | Squares, Square Roots, Cubes, Indices and Surds / বৰ্গ, বৰ্গমূল, ঘন, সূচক আৰু কৰণী | 50 | Drafted (48) |
 |  | **Part B — Commercial Arithmetic / বাণিজ্যিক পাটীগণিত** |  |  |
-| 5 | Percentage / শতাংশ | 60 | Drafted (26) |
-| 6 | Ratio and Proportion / অনুপাত আৰু সমানুপাত | 50 | Drafted (22) |
-| 7 | Average / গড় | 40 | Drafted (20) |
-| 8 | Profit, Loss and Discount / লাভ, লোকচান আৰু ৰেহাই | 60 | Drafted (21) |
-| 9 | Simple Interest / সৰল সুত | 40 | Drafted (18) |
-| 10 | Compound Interest / চক্ৰবৃদ্ধি সুত | 40 | Drafted (17) |
-| 11 | Partnership, Mixture and Alligation / অংশীদাৰিত্ব, মিশ্ৰণ | 40 | Drafted (14) |
-| 12 | Problems on Ages / বয়সৰ অংক | 30 | Drafted (14) |
+| 5 | Percentage / শতাংশ | 60 | Drafted (41) |
+| 6 | Ratio and Proportion / অনুপাত আৰু সমানুপাত | 50 | Drafted (37) |
+| 7 | Average / গড় | 40 | Drafted (35) |
+| 8 | Profit, Loss and Discount / লাভ, লোকচান আৰু ৰেহাই | 60 | Drafted (36) |
+| 9 | Simple Interest / সৰল সুত | 40 | Drafted (33) |
+| 10 | Compound Interest / চক্ৰবৃদ্ধি সুত | 40 | Drafted (32) |
+| 11 | Partnership, Mixture and Alligation / অংশীদাৰিত্ব, মিশ্ৰণ | 40 | Drafted (29) |
+| 12 | Problems on Ages / বয়সৰ অংক | 30 | Drafted (29) |
 |  | **Part C — Time, Work and Motion / সময়, কাম আৰু গতি** |  |  |
-| 13 | Time and Work / সময় আৰু কাম | 50 | Drafted (17) |
-| 14 | Pipes and Cisterns / নল আৰু চৌবাচ্চা | 30 | Drafted (12) |
-| 15 | Time, Speed and Distance / সময়, দ্ৰুতি আৰু দূৰত্ব | 50 | Drafted (17) |
-| 16 | Trains, Boats and Streams / ৰেল, নাও আৰু সোঁত | 40 | Drafted (16) |
+| 13 | Time and Work / সময় আৰু কাম | 50 | Drafted (32) |
+| 14 | Pipes and Cisterns / নল আৰু চৌবাচ্চা | 30 | Drafted (27) |
+| 15 | Time, Speed and Distance / সময়, দ্ৰুতি আৰু দূৰত্ব | 50 | Drafted (32) |
+| 16 | Trains, Boats and Streams / ৰেল, নাও আৰু সোঁত | 40 | Drafted (31) |
 |  | **Part D — Algebra and Sets / বীজগণিত আৰু সংহতি** |  |  |
-| 17 | Algebraic Identities and Expressions / বীজগণিতীয় অভেদ | 40 | Drafted (22) |
-| 18 | Linear and Quadratic Equations / একঘাত আৰু দ্বিঘাত সমীকৰণ | 50 | Drafted (19) |
-| 19 | Sets, Relations and Functions / সংহতি, সম্বন্ধ আৰু ফলন | 40 | Drafted (17) |
-| 20 | Arithmetic Progression / সমান্তৰ প্ৰগতি | 30 | Drafted (17) |
+| 17 | Algebraic Identities and Expressions / বীজগণিতীয় অভেদ | 40 | Drafted (37) |
+| 18 | Linear and Quadratic Equations / একঘাত আৰু দ্বিঘাত সমীকৰণ | 50 | Drafted (34) |
+| 19 | Sets, Relations and Functions / সংহতি, সম্বন্ধ আৰু ফলন | 40 | Drafted (32) |
+| 20 | Arithmetic Progression / সমান্তৰ প্ৰগতি | 30 | Drafted (32) |
 |  | **Part E — Geometry, Mensuration and Trigonometry / জ্যামিতি, পৰিমিতি আৰু ত্ৰিকোণমিতি** |  |  |
-| 21 | Lines, Angles, Triangles and Circles / ৰেখা, কোণ, ত্ৰিভুজ আৰু বৃত্ত | 60 | Drafted (22) |
-| 22 | Coordinate Geometry / স্থানাংক জ্যামিতি | 30 | Drafted (16) |
-| 23 | Mensuration 2D: Area and Perimeter / পৰিমিতি: কালি আৰু পৰিসীমা | 50 | Drafted (17) |
-| 24 | Mensuration 3D: Surface Area and Volume / পৰিমিতি: পৃষ্ঠকালি আৰু আয়তন | 50 | Drafted (16) |
-| 25 | Trigonometry, Heights and Distances / ত্ৰিকোণমিতি, উচ্চতা আৰু দূৰত্ব | 40 | Drafted (16) |
+| 21 | Lines, Angles, Triangles and Circles / ৰেখা, কোণ, ত্ৰিভুজ আৰু বৃত্ত | 60 | Drafted (37) |
+| 22 | Coordinate Geometry / স্থানাংক জ্যামিতি | 30 | Drafted (31) |
+| 23 | Mensuration 2D: Area and Perimeter / পৰিমিতি: কালি আৰু পৰিসীমা | 50 | Drafted (32) |
+| 24 | Mensuration 3D: Surface Area and Volume / পৰিমিতি: পৃষ্ঠকালি আৰু আয়তন | 50 | Drafted (31) |
+| 25 | Trigonometry, Heights and Distances / ত্ৰিকোণমিতি, উচ্চতা আৰু দূৰত্ব | 40 | Drafted (31) |
 |  | **Part F — Data / তথ্য** |  |  |
-| 26 | Statistics: Mean, Median, Mode / পৰিসংখ্যা | 40 | Drafted (15) |
-| 27 | Permutation, Combination and Probability / বিন্যাস, সমাবেশ আৰু সম্ভাৱিতা | 40 | Drafted (18) |
-| 28 | Data Interpretation: Tables, Bar and Pie Charts / তথ্য বিশ্লেষণ | 40 | Drafted (11) |
-|  | **Back matter:** 10 test papers (25 Qs each); formula sheet and full ADRE-pattern sections | — | Papers drafted; rest planned |
-|  | **Total** | **1,300** | **Drafted: 581** |
+| 26 | Statistics: Mean, Median, Mode / পৰিসংখ্যা | 40 | Drafted (30) |
+| 27 | Permutation, Combination and Probability / বিন্যাস, সমাবেশ আৰু সম্ভাৱিতা | 40 | Drafted (33) |
+| 28 | Data Interpretation: Tables, Bar and Pie Charts / তথ্য বিশ্লেষণ | 40 | Drafted (26) |
+|  | **Back matter:** 40 test papers (25 Qs each); formula sheet and full ADRE-pattern sections | — | Papers drafted; rest planned |
+|  | **Total** | **1,300** | **Drafted: 1001** |
 
-**Test Papers 1–5** (Chapters 1–3) and **Test Papers 6–10** (6: Arithmetic I, Ch 4–12; 7: Arithmetic II, Ch 4–16; 8: Algebra, Ch 17–20; 9: Geometry, Mensuration and Trigonometry, Ch 21–25; 10: Statistics, Probability and DI, Ch 26–28). Each has 25 questions with the answer key at the end, and no question repeats across papers — drafted.\
-**আৰ্হি প্ৰশ্নকাকত ১–৫** (অধ্যায় ১–৩) আৰু **আৰ্হি প্ৰশ্নকাকত ৬–১০** (৬: পাটীগণিত ১, অধ্যায় ৪–১২; ৭: পাটীগণিত ২, অধ্যায় ৪–১৬; ৮: বীজগণিত, অধ্যায় ১৭–২০; ৯: জ্যামিতি, পৰিমিতি আৰু ত্ৰিকোণমিতি, অধ্যায় ২১–২৫; ১০: পৰিসংখ্যা, সম্ভাৱিতা আৰু তথ্য বিশ্লেষণ, অধ্যায় ২৬–২৮)। প্ৰতিখনত ২৫টা প্ৰশ্ন আৰু শেষত উত্তৰমালা আছে; কোনো প্ৰশ্ন দুবাৰ নাই — প্ৰস্তুত।
+**Test Papers 1–6** (Chapters 1–3), **7–18** (Arithmetic I, Ch 4–12), **19–22** (Arithmetic II — time, work, speed and distance, Ch 13–16), **23–27** (Algebra, Ch 17–20), **28–33** (Geometry, Mensuration and Trigonometry, Ch 21–25), **34–36** (Statistics, Probability and DI, Ch 26–28) and **37–40** (full mixed practice, Ch 1–28). Each has 25 questions with the answer key at the end; no question repeats within a paper or across papers — drafted.\
+**আৰ্হি প্ৰশ্নকাকত ১–৬** (অধ্যায় ১–৩), **৭–১৮** (পাটীগণিত ১, অধ্যায় ৪–১২), **১৯–২২** (পাটীগণিত ২ — সময়, কাম, দ্ৰুতি আৰু দূৰত্ব, অধ্যায় ১৩–১৬), **২৩–২৭** (বীজগণিত, অধ্যায় ১৭–২০), **২৮–৩৩** (জ্যামিতি, পৰিমিতি আৰু ত্ৰিকোণমিতি, অধ্যায় ২১–২৫), **৩৪–৩৬** (পৰিসংখ্যা, সম্ভাৱিতা আৰু তথ্য বিশ্লেষণ, অধ্যায় ২৬–২৮) আৰু **৩৭–৪০** (সম্পূৰ্ণ মিশ্ৰিত অনুশীলন, অধ্যায় ১–২৮)। প্ৰতিখনত ২৫টা প্ৰশ্ন আৰু শেষত উত্তৰমালা আছে; কোনো প্ৰশ্ন এখন প্ৰশ্নকাকতত বা বেলেগ প্ৰশ্নকাকতত দুবাৰ নাই — প্ৰস্তুত।
 
 ## Exam syllabus map / পৰীক্ষাৰ পাঠ্যক্ৰম মানচিত্ৰ
 

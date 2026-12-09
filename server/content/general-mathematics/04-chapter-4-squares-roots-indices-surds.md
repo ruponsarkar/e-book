@@ -21,8 +21,8 @@
 
 ## 4.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 33 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (৩৩টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 48 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (৪৮টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** What is the value of 47²?\
 ৪৭²ৰ মান কিমান?\
@@ -386,6 +386,174 @@ Solution: 81^(3/4) = (4√81)^3 = 27.\
 Solution: 32^(2/5) = (5√32)^2 = 4.\
 সমাধান: ৩২^(২/৫) = (৫√৩২)^২ = ৪।\
 *B12-C04-0033 · Indices · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**34.** What is the value of 63²?\
+৬৩²ৰ মান কিমান?\
+(A) 3969 / ৩৯৬৯\
+(B) 3869 / ৩৮৬৯\
+(C) 3699 / ৩৬৯৯\
+(D) 4069 / ৪০৬৯\
+**Answer / উত্তৰ: (A) 3969 / ৩৯৬৯**\
+Solution: 63² = (60 + 3)² = 3600 + 360 + 9 = 3969.\
+সমাধান: ৬৩² = (৬০ + ৩)² = ৩৬০০ + ৩৬০ + ৯ = ৩৯৬৯।\
+*B12-C04-0034 · Squares · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**35.** Find the square root of 7056.\
+৭০৫৬ৰ বৰ্গমূল উলিওৱা।\
+(A) 86 / ৮৬\
+(B) 74 / ৭৪\
+(C) 96 / ৯৬\
+(D) 84 / ৮৪\
+**Answer / উত্তৰ: (D) 84 / ৮৪**\
+Solution: 84 × 84 = 7056.\
+সমাধান: ৮৪ × ৮৪ = ৭০৫৬।\
+*B12-C04-0035 · Square roots · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**36.** Find the cube root of 2744.\
+২৭৪৪ৰ ঘনমূল উলিওৱা।\
+(A) 12 / ১২\
+(B) 16 / ১৬\
+(C) 14 / ১৪\
+(D) 24 / ২৪\
+**Answer / উত্তৰ: (C) 14 / ১৪**\
+Solution: 2744 = 2³ × 7³, so the cube root is 2 × 7 = 14.\
+সমাধান: ২৭৪৪ = ২³ × ৭³, গতিকে ঘনমূল ২ × ৭ = ১৪।\
+*B12-C04-0036 · Cube roots · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**37.** What is ∛0.000343?\
+∛০.০০০৩৪৩ কিমান?\
+(A) 0.7 / ০.৭\
+(B) 0.007 / ০.০০৭\
+(C) 0.0007 / ০.০০০৭\
+(D) 0.07 / ০.০৭\
+**Answer / উত্তৰ: (D) 0.07 / ০.০৭**\
+Solution: 343 = 7³ and 0.000343 has six decimal places, so its cube root has two: 0.07.\
+সমাধান: ৩৪৩ = ৭³ আৰু ০.০০০৩৪৩ৰ ছটা দশমিক স্থান, গতিকে ঘনমূলৰ দুটা: ০.০৭।\
+*B12-C04-0037 · Cube roots · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**38.** What is the smallest number by which 1350 must be multiplied to make it a perfect cube?\
+১৩৫০ক পূৰ্ণ ঘন কৰিবলৈ আটাইতকৈ সৰু কোন সংখ্যাৰে পূৰণ কৰিব লাগিব?\
+(A) 20 / ২০\
+(B) 10 / ১০\
+(C) 4 / ৪\
+(D) 50 / ৫০\
+**Answer / উত্তৰ: (A) 20 / ২০**\
+Solution: 1350 = 2 × 3³ × 5². To complete cubes, multiply by 2² × 5 = 20 (giving 27000 = 30³).\
+সমাধান: ১৩৫০ = ২ × ৩³ × ৫²। ঘন সম্পূৰ্ণ কৰিবলৈ ২² × ৫ = ২০ৰে পূৰণ কৰিব লাগে (২৭০০০ = ৩০³)।\
+*B12-C04-0038 · Perfect cubes · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**39.** What least number must be subtracted from 2000 to make it a perfect square?\
+২০০০ক পূৰ্ণ বৰ্গ কৰিবলৈ ইয়াৰ পৰা আটাইতকৈ সৰু কোন সংখ্যা বিয়োগ কৰিব লাগিব?\
+(A) 36 / ৩৬\
+(B) 44 / ৪৪\
+(C) 64 / ৬৪\
+(D) 55 / ৫৫\
+**Answer / উত্তৰ: (C) 64 / ৬৪**\
+Solution: 44² = 1936 is the largest square below 2000; 2000 − 1936 = 64.\
+সমাধান: ২০০০ৰ তলৰ আটাইতকৈ ডাঙৰ বৰ্গ ৪৪² = ১৯৩৬; ২০০০ − ১৯৩৬ = ৬৪।\
+*B12-C04-0039 · Perfect squares · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**40.** What is the value of 64^(−1/2)?\
+৬৪^(−১/২)ৰ মান কিমান?\
+(A) 8 / ৮\
+(B) 1/8 / ১/৮\
+(C) -8 / -৮\
+(D) 1/4 / ১/৪\
+**Answer / উত্তৰ: (B) 1/8 / ১/৮**\
+Solution: 64^(1/2) = 8, and the negative index gives the reciprocal: 1/8.\
+সমাধান: ৬৪^(১/২) = ৮, আৰু ঋণাত্মক ঘাতে প্ৰতিক্ৰম দিয়ে: ১/৮।\
+*B12-C04-0040 · Indices · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**41.** What is the value of 125^(2/3)?\
+১২৫^(২/৩)ৰ মান কিমান?\
+(A) 5 / ৫\
+(B) 15 / ১৫\
+(C) 25 / ২৫\
+(D) 625 / ৬২৫\
+**Answer / উত্তৰ: (C) 25 / ২৫**\
+Solution: 125^(1/3) = 5, and 5² = 25.\
+সমাধান: ১২৫^(১/৩) = ৫, আৰু ৫² = ২৫।\
+*B12-C04-0041 · Indices · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**42.** If 5^(x − 2) = 625, find x.\
+৫^(x − ২) = ৬২৫ হ'লে x উলিওৱা।\
+(A) 4 / ৪\
+(B) 6 / ৬\
+(C) 5 / ৫\
+(D) 8 / ৮\
+**Answer / উত্তৰ: (B) 6 / ৬**\
+Solution: 625 = 5⁴, so x − 2 = 4 and x = 6.\
+সমাধান: ৬২৫ = ৫⁴, গতিকে x − ২ = ৪ আৰু x = ৬।\
+*B12-C04-0042 · Exponential equations · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**43.** Simplify: √72 − √32\
+সৰল কৰা: √৭২ − √৩২\
+(A) √40 / √৪০\
+(B) 2√2 / ২√২\
+(C) 2√10 / ২√১০\
+(D) 4√2 / ৪√২\
+**Answer / উত্তৰ: (B) 2√2 / ২√২**\
+Solution: √72 = 6√2 and √32 = 4√2; difference = 2√2.\
+সমাধান: √৭২ = ৬√২ আৰু √৩২ = ৪√২; পাৰ্থক্য = ২√২।\
+*B12-C04-0043 · Surds · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**44.** What is the value of (2√3 + √2)(2√3 − √2)?\
+(২√৩ + √২)(২√৩ − √২)ৰ মান কিমান?\
+(A) 14 / ১৪\
+(B) 8 / ৮\
+(C) 10 / ১০\
+(D) 4√6 / ৪√৬\
+**Answer / উত্তৰ: (C) 10 / ১০**\
+Solution: (a + b)(a − b) = a² − b² = 12 − 2 = 10.\
+সমাধান: (a + b)(a − b) = a² − b² = ১২ − ২ = ১০।\
+*B12-C04-0044 · Surds · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**45.** Rationalise the denominator: 6 / (√5 + √3)\
+হৰটো মূলদ কৰা: ৬ / (√৫ + √৩)\
+(A) 3(√5 − √3) / ৩(√৫ − √৩)\
+(B) 6(√5 − √3) / ৬(√৫ − √৩)\
+(C) 3(√5 + √3) / ৩(√৫ + √৩)\
+(D) (√5 − √3)/3 / (√৫ − √৩)/৩\
+**Answer / উত্তৰ: (A) 3(√5 − √3) / ৩(√৫ − √৩)**\
+Solution: Multiply by (√5 − √3): 6(√5 − √3)/(5 − 3) = 3(√5 − √3).\
+সমাধান: (√৫ − √৩)ৰে পূৰণ কৰি: ৬(√৫ − √৩)/(৫ − ৩) = ৩(√৫ − √৩)।\
+*B12-C04-0045 · Rationalisation · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**46.** Which of these is the largest?\
+তলৰ কোনটো আটাইতকৈ ডাঙৰ?\
+(A) 3^20 / ৩^২০\
+(B) 2^30 / ২^৩০\
+(C) 4^15 / ৪^১৫\
+(D) 8^10 / ৮^১০\
+**Answer / উত্তৰ: (A) 3^20 / ৩^২০**\
+Solution: 2^30, 4^15 and 8^10 are all equal to 2^30 = (2³)^10 = 8^10, while 3^20 = (3²)^10 = 9^10, which is larger.\
+সমাধান: ২^৩০, ৪^১৫ আৰু ৮^১০ সকলো ২^৩০ = (২³)^১০ = ৮^১০ৰ সমান, কিন্তু ৩^২০ = (৩²)^১০ = ৯^১০, যিটো ডাঙৰ।\
+*B12-C04-0046 · Comparing powers · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**47.** What is √0.0144?\
+√০.০১৪৪ কিমান?\
+(A) 0.012 / ০.০১২\
+(B) 1.2 / ১.২\
+(C) 0.0012 / ০.০০১২\
+(D) 0.12 / ০.১২\
+**Answer / উত্তৰ: (D) 0.12 / ০.১২**\
+Solution: √144 = 12; 0.0144 has four decimal places, so the root has two: 0.12.\
+সমাধান: √১৪৪ = ১২; ০.০১৪৪ৰ চাৰিটা দশমিক স্থান, গতিকে মূলৰ দুটা: ০.১২।\
+*B12-C04-0047 · Square roots · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**48.** Simplify: 2^10 ÷ 2^7 × 2^2\
+সৰল কৰা: ২^১০ ÷ ২^৭ × ২^২\
+(A) 16 / ১৬\
+(B) 32 / ৩২\
+(C) 64 / ৬৪\
+(D) 8 / ৮\
+**Answer / উত্তৰ: (B) 32 / ৩২**\
+Solution: Indices: 10 − 7 + 2 = 5, and 2^5 = 32.\
+সমাধান: ঘাত: ১০ − ৭ + ২ = ৫, আৰু ২^৫ = ৩২।\
+*B12-C04-0048 · Indices · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
 
 ## 4.3 References and verification status / উৎস আৰু সত্যাপন
 

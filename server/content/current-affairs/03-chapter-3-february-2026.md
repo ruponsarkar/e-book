@@ -21,8 +21,8 @@
 
 ## 3.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 12 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১২টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 27 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২৭টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Assam / অসম
 
@@ -162,6 +162,174 @@ Explanation: It won Best Children's & Family Film. [CA2]\
 ব্যাখ্যা: ই শ্ৰেষ্ঠ শিশু আৰু পাৰিবাৰিক চলচ্চিত্ৰৰ বঁটা লাভ কৰে।\
 *B3-C03-0012 · Awards · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### D. More practice / অধিক অনুশীলন
+
+**13.** In early February 2026, which two sites were added to India's Ramsar list, taking the total to 98?\
+ফেব্ৰুৱাৰী ২০২৬ৰ আৰম্ভণিতে কোন দুটা স্থল ভাৰতৰ ৰামচাৰ তালিকাত যোগ কৰি মুঠ সংখ্যা ৯৮ কৰা হৈছিল?\
+(A) Deepor Beel and Chilika / দীপৰ বিল আৰু চিল্কা\
+(B) Patna Bird Sanctuary (Uttar Pradesh) and Chhari Dhand (Gujarat) / পাটনা পক্ষী অভয়াৰণ্য (উত্তৰ প্ৰদেশ) আৰু ছাৰি ধাণ্ড (গুজৰাট)\
+(C) Loktak and Wular / লোকটাক আৰু উলাৰ\
+(D) Sambhar and Pulicat / সম্ভৰ আৰু পুলিকট\
+**Answer / উত্তৰ: (B) Patna Bird Sanctuary (Uttar Pradesh) and Chhari Dhand (Gujarat) / পাটনা পক্ষী অভয়াৰণ্য (উত্তৰ প্ৰদেশ) আৰু ছাৰি ধাণ্ড (গুজৰাট)**\
+Explanation: Chhari Dhand lies in the Kutch region. [X1]\
+ব্যাখ্যা: ছাৰি ধাণ্ড কচ্ছ অঞ্চলত অৱস্থিত।\
+*B3-C03-0013 · Environment · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**14.** In February 2026, which defence public sector company received Miniratna Category-I status?\
+ফেব্ৰুৱাৰী ২০২৬ত কোন প্ৰতিৰক্ষা ৰাজহুৱা খণ্ডৰ কোম্পানীয়ে মিনিৰত্ন শ্ৰেণী-১ মৰ্যাদা লাভ কৰিছিল?\
+(A) HAL / হাল\
+(B) BEL / বি.ই.এল.\
+(C) Mazagon Dock / মাজগাঁও ডক\
+(D) Yantra India Limited / যন্ত্ৰ ইণ্ডিয়া লিমিটেড\
+**Answer / উত্তৰ: (D) Yantra India Limited / যন্ত্ৰ ইণ্ডিয়া লিমিটেড**\
+Explanation: It is one of the companies formed from the old Ordnance Factory Board. [X1]\
+ব্যাখ্যা: পুৰণি অৰ্ডনেন্স ফেক্টৰী ব'ৰ্ডৰ পৰা গঠিত কোম্পানীসমূহৰ ই অন্যতম।\
+*B3-C03-0014 · Economy · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**15.** In February 2026, India successfully tested which intermediate-range ballistic missile with a range of about 3,000 km?\
+ফেব্ৰুৱাৰী ২০২৬ত ভাৰতে প্ৰায় ৩,০০০ কি.মি. পাল্লাৰ কোন মধ্যমীয়া পাল্লাৰ বেলিষ্টিক ক্ষেপণাস্ত্ৰ সফলতাৰে পৰীক্ষা কৰিছিল?\
+(A) Agni-3 / অগ্নি-৩\
+(B) Prithvi-II / পৃথ্বী-২\
+(C) Agni-Prime / অগ্নি-প্ৰাইম\
+(D) Shaurya / শৌৰ্য\
+**Answer / উত্তৰ: (A) Agni-3 / অগ্নি-৩**\
+Explanation: It is a two-stage solid-fuel missile. [X1]\
+ব্যাখ্যা: ই দুটা স্তৰৰ কঠিন ইন্ধনৰ ক্ষেপণাস্ত্ৰ।\
+*B3-C03-0015 · Defence · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**16.** In February 2026, which port became India's first to begin installing an advanced anti-drone system?\
+ফেব্ৰুৱাৰী ২০২৬ত কোন বন্দৰ উন্নত ড্ৰ'ন-বিৰোধী ব্যৱস্থা স্থাপন আৰম্ভ কৰা ভাৰতৰ প্ৰথম বন্দৰ হৈছিল?\
+(A) Kolkata Port / কলকাতা বন্দৰ\
+(B) Paradip Port / পাৰাদ্বীপ বন্দৰ\
+(C) V.O. Chidambaranar Port, Thoothukudi / ভি.অ'. চিদম্বৰনাৰ বন্দৰ, থুথুকুডি\
+(D) Kandla Port / কাণ্ডলা বন্দৰ\
+**Answer / উত্তৰ: (C) V.O. Chidambaranar Port, Thoothukudi / ভি.অ'. চিদম্বৰনাৰ বন্দৰ, থুথুকুডি**\
+Explanation: Thoothukudi is in Tamil Nadu. [X1]\
+ব্যাখ্যা: থুথুকুডি তামিলনাডুত অৱস্থিত।\
+*B3-C03-0016 · Security · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**17.** In the Network Readiness Index 2025, released in February 2026, India's rank was:\
+ফেব্ৰুৱাৰী ২০২৬ত প্ৰকাশিত নেটৱৰ্ক ৰেডিনেছ সূচকাংক ২০২৫ত ভাৰতৰ স্থান কিমান আছিল?\
+(A) 49th / ৪৯তম\
+(B) 45th / ৪৫তম\
+(C) 25th / ২৫তম\
+(D) 60th / ৬০তম\
+**Answer / উত্তৰ: (B) 45th / ৪৫তম**\
+Explanation: India improved from 49th the year before. [X1]\
+ব্যাখ্যা: আগৰ বছৰৰ ৪৯তম স্থানৰ পৰা ভাৰত উন্নতি কৰে।\
+*B3-C03-0017 · Reports · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**18.** The new Consumer Price Index series released on 13 February 2026 uses which base year?\
+১৩ ফেব্ৰুৱাৰী ২০২৬ত প্ৰকাশিত নতুন উপভোক্তা মূল্য সূচকাংক শৃংখলাৰ ভিত্তি বছৰ কোনটো?\
+(A) 2012 / ২০১২\
+(B) 2018 / ২০১৮\
+(C) 2022–23 / ২০২২-২৩\
+(D) 2024 / ২০২৪\
+**Answer / উত্তৰ: (D) 2024 / ২০২৪**\
+Explanation: Retail inflation for January 2026 under the new series was 2.75%. [X1]\
+ব্যাখ্যা: নতুন শৃংখলাত জানুৱাৰী ২০২৬ৰ খুচুৰা মুদ্ৰাস্ফীতি ২.৭৫% আছিল।\
+*B3-C03-0018 · Economy · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**19.** Odisha's dolphin census of 2026, reported in February 2026, counted about how many marine dolphins, the highest in five years?\
+ফেব্ৰুৱাৰী ২০২৬ত প্ৰকাশিত ওড়িশাৰ ২০২৬ চনৰ শিহু লোকপিয়লে প্ৰায় কিমান সাগৰীয় শিহু গণনা কৰিছিল, যিটো পাঁচ বছৰত সৰ্বাধিক?\
+(A) 165 / ১৬৫\
+(B) 1,765 / ১,৭৬৫\
+(C) 76 / ৭৬\
+(D) 765 / ৭৬৫\
+**Answer / উত্তৰ: (D) 765 / ৭৬৫**\
+Explanation: Chilika Lake is famous for its Irrawaddy dolphins. [X1]\
+ব্যাখ্যা: চিল্কা হ্ৰদ ইৰাৱতী শিহুৰ বাবে বিখ্যাত।\
+*B3-C03-0019 · Environment · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**20.** In February 2026, inscriptions in Tamil Brahmi, Prakrit and Sanskrit were reported from tombs in:\
+ফেব্ৰুৱাৰী ২০২৬ত তামিল ব্ৰাহ্মী, প্ৰাকৃত আৰু সংস্কৃত ভাষাৰ শিলালিপি ক'ৰ সমাধিৰ পৰা পোৱা বুলি জনোৱা হৈছিল?\
+(A) The Valley of the Kings, Egypt / ৰজাসকলৰ উপত্যকা, ইজিপ্ত\
+(B) Angkor, Cambodia / আংকোৰ, কম্বোডিয়া\
+(C) Anuradhapura, Sri Lanka / অনুৰাধাপুৰ, শ্ৰীলংকা\
+(D) Persepolis, Iran / পাৰ্চিপলিছ, ইৰান\
+**Answer / উত্তৰ: (A) The Valley of the Kings, Egypt / ৰজাসকলৰ উপত্যকা, ইজিপ্ত**\
+Explanation: About 30 inscriptions point to ancient Indian visitors to Egypt. [X1]\
+ব্যাখ্যা: প্ৰায় ৩০টা শিলালিপিয়ে ইজিপ্তলৈ প্ৰাচীন ভাৰতীয় আগন্তুকৰ ইংগিত দিয়ে।\
+*B3-C03-0020 · History and culture · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**21.** On 14 February 2026, the Union Cabinet approved the Startup India Fund of Funds 2.0 with a corpus of:\
+১৪ ফেব্ৰুৱাৰী ২০২৬ত কেন্দ্ৰীয় কেবিনেটে কিমান পুঁজিৰ ষ্টাৰ্টআপ ইণ্ডিয়া ফাণ্ড অৱ ফাণ্ডছ ২.০ অনুমোদন কৰিছিল?\
+(A) ₹1,000 crore / ₹১,০০০ কোটি\
+(B) ₹10,000 crore / ₹১০,০০০ কোটি\
+(C) ₹50,000 crore / ₹৫০,০০০ কোটি\
+(D) ₹1 lakh crore / ₹১ লাখ কোটি\
+**Answer / উত্তৰ: (B) ₹10,000 crore / ₹১০,০০০ কোটি**\
+Explanation: The fund invests in venture funds that back start-ups. [X1]\
+ব্যাখ্যা: পুঁজিখনে ষ্টাৰ্ট-আপক সহায় কৰা ভেঞ্চাৰ ফাণ্ডত বিনিয়োগ কৰে।\
+*B3-C03-0021 · Economy · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**22.** In February 2026, the Defence Ministry signed a contract with HAL for eight Dornier 228 aircraft for:\
+ফেব্ৰুৱাৰী ২০২৬ত প্ৰতিৰক্ষা মন্ত্ৰালয়ে কাৰ বাবে আঠখন ড'ৰ্নিয়াৰ ২২৮ বিমানৰ চুক্তি হালৰ সৈতে স্বাক্ষৰ কৰিছিল?\
+(A) The Indian Coast Guard / ভাৰতীয় উপকূল ৰক্ষী বাহিনী\
+(B) The Indian Army / ভাৰতীয় সেনা\
+(C) Air India / এয়াৰ ইণ্ডিয়া\
+(D) The BSF / বি.এছ.এফ.\
+**Answer / উত্তৰ: (A) The Indian Coast Guard / ভাৰতীয় উপকূল ৰক্ষী বাহিনী**\
+Explanation: The contract is worth about ₹2,312 crore. [X1]\
+ব্যাখ্যা: চুক্তিখনৰ মূল্য প্ৰায় ₹২,৩১২ কোটি।\
+*B3-C03-0022 · Defence · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**23.** INS Krishna, launched by the Indian Navy on 19 February 2026, is the first indigenous:\
+১৯ ফেব্ৰুৱাৰী ২০২৬ত ভাৰতীয় নৌসেনাই জলাৱতৰণ কৰা আই.এন.এছ. কৃষ্ণা প্ৰথম থলুৱা কি?\
+(A) Aircraft carrier / বিমানবাহী জাহাজ\
+(B) Nuclear submarine / পাৰমাণৱিক ডুবজাহাজ\
+(C) Cadet Training Ship / কেডেট প্ৰশিক্ষণ জাহাজ\
+(D) Hospital ship / চিকিৎসালয় জাহাজ\
+**Answer / উত্তৰ: (C) Cadet Training Ship / কেডেট প্ৰশিক্ষণ জাহাজ**\
+Explanation: It was built by L&T. [X1]\
+ব্যাখ্যা: এল.এণ্ড.টি.য়ে ইয়াক নিৰ্মাণ কৰিছিল।\
+*B3-C03-0023 · Defence · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**24.** How many countries and organisations endorsed the New Delhi Declaration at the close of the AI Impact Summit on 24 February 2026?\
+২৪ ফেব্ৰুৱাৰী ২০২৬ত এআই ইমপেক্ট শিখৰ সন্মিলনৰ সামৰণিত কিমান দেশ আৰু সংস্থাই নতুন দিল্লী ঘোষণাপত্ৰ সমৰ্থন কৰিছিল?\
+(A) 89 / ৮৯\
+(B) 20 / ২০\
+(C) 45 / ৪৫\
+(D) 193 / ১৯৩\
+**Answer / উত্তৰ: (A) 89 / ৮৯**\
+Explanation: The declaration set out shared principles on using AI for development. [X1]\
+ব্যাখ্যা: ঘোষণাপত্ৰখনে উন্নয়নৰ বাবে এআই ব্যৱহাৰৰ সমূহীয়া নীতি নিৰ্ধাৰণ কৰিছিল।\
+*B3-C03-0024 · Summits · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**25.** Indian AI company Sarvam launched large language models of which sizes in February 2026?\
+ভাৰতীয় এআই কোম্পানী সৰ্বমে ফেব্ৰুৱাৰী ২০২৬ত কিমান আকাৰৰ বৃহৎ ভাষা মডেল মুকলি কৰিছিল?\
+(A) 1 billion and 2 billion / ১ বিলিয়ন আৰু ২ বিলিয়ন\
+(B) 500 billion and 1 trillion / ৫০০ বিলিয়ন আৰু ১ ট্ৰিলিয়ন\
+(C) 30 billion and 105 billion parameters / ৩০ বিলিয়ন আৰু ১০৫ বিলিয়ন পেৰামিটাৰ\
+(D) 7 million / ৭ মিলিয়ন\
+**Answer / উত্তৰ: (C) 30 billion and 105 billion parameters / ৩০ বিলিয়ন আৰু ১০৫ বিলিয়ন পেৰামিটাৰ**\
+Explanation: These models focus on Indian languages. [X1]\
+ব্যাখ্যা: এই মডেলবোৰে ভাৰতীয় ভাষাৰ ওপৰত গুৰুত্ব দিয়ে।\
+*B3-C03-0025 · Science and technology · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**26.** Wings India 2026, held on 28–31 January 2026, took place at:\
+২৮-৩১ জানুৱাৰী ২০২৬ত অনুষ্ঠিত ৱিংছ ইণ্ডিয়া ২০২৬ ক'ত হৈছিল?\
+(A) Yelahanka, Bengaluru / য়েলাহাংকা, বেংগালুৰু\
+(B) IGI Airport, New Delhi / আই.জি.আই. বিমানবন্দৰ, নতুন দিল্লী\
+(C) Begumpet Airport, Hyderabad / বেগমপেট বিমানবন্দৰ, হায়দৰাবাদ\
+(D) LGBI Airport, Guwahati / এল.জি.বি.আই. বিমানবন্দৰ, গুৱাহাটী\
+**Answer / উত্তৰ: (C) Begumpet Airport, Hyderabad / বেগমপেট বিমানবন্দৰ, হায়দৰাবাদ**\
+Explanation: It is a civil aviation event; Aero India is held at Yelahanka. [X1]\
+ব্যাখ্যা: ই অসামৰিক বিমান চলাচলৰ অনুষ্ঠান; এৰো ইণ্ডিয়া য়েলাহাংকাত অনুষ্ঠিত হয়।\
+*B3-C03-0026 · Events · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**27.** On 21 February 2026, ISRO successfully tested which component for the Gaganyaan mission?\
+২১ ফেব্ৰুৱাৰী ২০২৬ত ইছৰোৱে গগনযান অভিযানৰ বাবে কোন অংশ সফলতাৰে পৰীক্ষা কৰিছিল?\
+(A) Cryogenic engine / ক্ৰায়'জেনিক ইঞ্জিন\
+(B) Drogue parachute / ড্ৰ'গ পেৰাচুট\
+(C) Moon lander / চন্দ্ৰ অৱতৰণকাৰী\
+(D) Solar panel / সৌৰ পেনেল\
+**Answer / উত্তৰ: (B) Drogue parachute / ড্ৰ'গ পেৰাচুট**\
+Explanation: Drogue parachutes slow and stabilise the crew module during descent. [X1]\
+ব্যাখ্যা: ড্ৰ'গ পেৰাচুটে নমাৰ সময়ত ক্ৰু মডিউলক লেহেমীয়া আৰু স্থিৰ কৰে।\
+*B3-C03-0027 · Space · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
 ## 3.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -172,5 +340,6 @@ Explanation: It won Best Children's & Family Film. [CA2]\
 | CA4 | The Assam Tribune, Deccan Herald and Drishti IAS on the Assam interim budget, 17–18 February 2026 | Checked online 21 November 2026 |
 | CA5 | Outlook India and NBC Olympics on the Milan–Cortina 2026 medal table | Checked online 21 November 2026 |
 
-All 12 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | C4S Courses, *Current Affairs February 2026 revision notes* (compiled from PIB, MoSPI, Ministry of Defence, ISRO, MoEFCC and official releases) | Checked online 9 December 2026 |
+All 27 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

@@ -59,8 +59,8 @@
 
 ## 1.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 60 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৬০টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 75 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৭৫টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. National Flag and State Emblem / ৰাষ্ট্ৰীয় পতাকা আৰু প্ৰতীক-চিহ্ন
 
@@ -740,6 +740,174 @@ Explanation: Reita Faria won Miss World in 1966; Sushmita Sen was the first Indi
 ব্যাখ্যা: ৰীতা ফাৰিয়াই ১৯৬৬ চনত মিছ ৱৰ্ল্ড খিতাপ লাভ কৰে; সুস্মিতা সেন প্ৰথম ভাৰতীয় মিছ ইউনিভাৰ্চ (১৯৯৪)।\
 *B9-C01-0060 · Firsts · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, SSC*
 
+<!-- supplement-2026-12 -->
+### F. More practice / অধিক অনুশীলন
+
+**61.** The Flag Code of India, which governs display of the National Flag, came into effect on:\
+ৰাষ্ট্ৰীয় পতাকা প্ৰদৰ্শনৰ নিয়ম নিৰ্ধাৰণ কৰা ভাৰতৰ পতাকা সংহিতা কেতিয়াৰ পৰা কাৰ্যকৰী হয়?\
+(A) 15 August 1947 / ১৫ আগষ্ট ১৯৪৭\
+(B) 26 January 2002 / ২৬ জানুৱাৰী ২০০২\
+(C) 26 January 1950 / ২৬ জানুৱাৰী ১৯৫০\
+(D) 22 July 1997 / ২২ জুলাই ১৯৯৭\
+**Answer / উত্তৰ: (B) 26 January 2002 / ২৬ জানুৱাৰী ২০০২**\
+Explanation: The 2002 Code allowed citizens to fly the flag on all days, with due respect. [X1]\
+ব্যাখ্যা: ২০০২ চনৰ সংহিতাই সন্মান ৰক্ষা কৰি নাগৰিকক সকলো দিনতে পতাকা উত্তোলনৰ অনুমতি দিয়ে।\
+*B9-C01-0061 · National flag · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**62.** After the 2022 amendment to the Flag Code, the National Flag may be made of:\
+২০২২ চনৰ সংশোধনৰ পিছত ৰাষ্ট্ৰীয় পতাকা কিহেৰে তৈয়াৰ কৰিব পাৰি?\
+(A) Hand-spun, hand-woven or machine-made cotton, polyester, wool, silk or khadi / হাতেৰে কটা, হাতেৰে বোৱা বা যন্ত্ৰেৰে তৈয়াৰী কপাহ, পলিয়েষ্টাৰ, উল, ৰেচম বা খাদী\
+(B) Khadi only / কেৱল খাদী\
+(C) Paper only / কেৱল কাগজ\
+(D) Plastic only / কেৱল প্লাষ্টিক\
+**Answer / উত্তৰ: (A) Hand-spun, hand-woven or machine-made cotton, polyester, wool, silk or khadi / হাতেৰে কটা, হাতেৰে বোৱা বা যন্ত্ৰেৰে তৈয়াৰী কপাহ, পলিয়েষ্টাৰ, উল, ৰেচম বা খাদী**\
+Explanation: The change widened the material allowed, ahead of the Har Ghar Tiranga campaign. [X1]\
+ব্যাখ্যা: হৰ ঘৰ তিৰংগা অভিযানৰ আগতে এই সংশোধনে অনুমোদিত সামগ্ৰীৰ পৰিসৰ বঢ়ায়।\
+*B9-C01-0062 · National flag · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**63.** The first woman Chief Election Commissioner of India was:\
+ভাৰতৰ প্ৰথম মহিলা মুখ্য নিৰ্বাচন আয়ুক্ত কোন আছিল?\
+(A) V.S. Ramadevi / ভি.এছ. ৰমাদেৱী\
+(B) Kiran Bedi / কিৰণ বেদী\
+(C) Leila Seth / লীলা শেঠ\
+(D) Meira Kumar / মীৰা কুমাৰ\
+**Answer / উত্তৰ: (A) V.S. Ramadevi / ভি.এছ. ৰমাদেৱী**\
+Explanation: V.S. Ramadevi held the post briefly in 1990 and later became Governor of Karnataka. [X1]\
+ব্যাখ্যা: ভি.এছ. ৰমাদেৱীয়ে ১৯৯০ চনত চমু সময়ৰ বাবে এই পদত আছিল আৰু পিছত কৰ্ণাটকৰ ৰাজ্যপাল হয়।\
+*B9-C01-0063 · Firsts · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**64.** The national aquatic animal of India, declared in 2009, is the:\
+২০০৯ চনত ঘোষিত ভাৰতৰ ৰাষ্ট্ৰীয় জলজ প্ৰাণী কোনটো?\
+(A) Saltwater crocodile / লুণীয়া পানীৰ কুম্ভীৰ\
+(B) Olive ridley turtle / অলিভ ৰিডলি কাছ\
+(C) Mahseer fish / মহাশোল মাছ\
+(D) Gangetic river dolphin / গাংগেয় নদীৰ শিহু\
+**Answer / উত্তৰ: (D) Gangetic river dolphin / গাংগেয় নদীৰ শিহু**\
+Explanation: The Gangetic dolphin (*Platanista gangetica*), locally called *xihu* in Assam, is found in the Brahmaputra and Ganga. [X1]\
+ব্যাখ্যা: অসমত *শিহু* নামেৰে জনাজাত গাংগেয় শিহু (*প্লাটানিষ্টা গেঞ্জেটিকা*) ব্ৰহ্মপুত্ৰ আৰু গংগাত পোৱা যায়।\
+*B9-C01-0064 · National symbols · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**65.** The first Indian woman to receive a Nobel Prize was:\
+নোবেল বঁটা লাভ কৰা প্ৰথম ভাৰতীয় মহিলা কোন?\
+(A) Sarojini Naidu / সৰোজিনী নাইডু\
+(B) Indira Gandhi / ইন্দিৰা গান্ধী\
+(C) Arundhati Roy / অৰুন্ধতী ৰয়\
+(D) Mother Teresa / মাদাৰ টেৰেছা\
+**Answer / উত্তৰ: (D) Mother Teresa / মাদাৰ টেৰেছা**\
+Explanation: Mother Teresa received the Nobel Peace Prize in 1979 for her work in Kolkata. [X1]\
+ব্যাখ্যা: কলকাতাত কৰা সেৱাৰ বাবে মাদাৰ টেৰেছাই ১৯৭৯ চনত নোবেল শান্তি বঁটা লাভ কৰে।\
+*B9-C01-0065 · Firsts · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**66.** The first Indian woman to travel into space was:\
+মহাকাশলৈ যোৱা প্ৰথম ভাৰতীয় মূলৰ মহিলা কোন?\
+(A) Sunita Williams / সুনীতা উইলিয়ামছ\
+(B) Tessy Thomas / টেছী থমাছ\
+(C) Kalpana Chawla / কল্পনা চাওলা\
+(D) Ritu Karidhal / ঋতু কাৰিধাল\
+**Answer / উত্তৰ: (C) Kalpana Chawla / কল্পনা চাওলা**\
+Explanation: She flew on the US Space Shuttle Columbia in 1997 and died in the Columbia disaster of 2003. [X1]\
+ব্যাখ্যা: ১৯৯৭ চনত তেওঁ আমেৰিকাৰ স্পেচ শ্বাটল কলম্বিয়াত উৰিছিল আৰু ২০০৩ চনৰ কলম্বিয়া দুৰ্ঘটনাত তেওঁৰ মৃত্যু হয়।\
+*B9-C01-0066 · Firsts · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**67.** The first Indian to win an Academy Award (Oscar) was:\
+একাডেমী বঁটা (অস্কাৰ) লাভ কৰা প্ৰথম ভাৰতীয় কোন?\
+(A) Bhanu Athaiya / ভানু আথাইয়া\
+(B) Satyajit Ray / সত্যজিৎ ৰায়\
+(C) A.R. Rahman / এ.আৰ. ৰহমান\
+(D) Resul Pookutty / ৰেছুল পুকুট্টি\
+**Answer / উত্তৰ: (A) Bhanu Athaiya / ভানু আথাইয়া**\
+Explanation: Bhanu Athaiya won for costume design for *Gandhi* (1983); Satyajit Ray got an honorary Oscar in 1992. [X1]\
+ব্যাখ্যা: ভানু আথাইয়াই *গান্ধী* (১৯৮৩)ৰ সাজ-পোচাক পৰিকল্পনাৰ বাবে বঁটা পায়; সত্যজিৎ ৰায়ে ১৯৯২ চনত সন্মানীয় অস্কাৰ পায়।\
+*B9-C01-0067 · Firsts · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**68.** The first woman Chief Justice of a High Court in India was:\
+ভাৰতৰ এখন উচ্চ ন্যায়ালয়ৰ প্ৰথম মহিলা মুখ্য ন্যায়াধীশ কোন আছিল?\
+(A) M. Fathima Beevi / এম. ফাতিমা বিবি\
+(B) Leila Seth / লীলা শেঠ\
+(C) Anna Chandy / আন্না চাণ্ডী\
+(D) Sujata Manohar / সুজাতা মনোহৰ\
+**Answer / উত্তৰ: (B) Leila Seth / লীলা শেঠ**\
+Explanation: Leila Seth became Chief Justice of the Himachal Pradesh High Court in 1991. [X1]\
+ব্যাখ্যা: ১৯৯১ চনত লীলা শেঠ হিমাচল প্ৰদেশ উচ্চ ন্যায়ালয়ৰ মুখ্য ন্যায়াধীশ হয়।\
+*B9-C01-0068 · Firsts · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**69.** The first Indian to be made a Field Marshal was:\
+ভাৰতৰ প্ৰথম ফিল্ড মাৰ্শ্বাল কোন আছিল?\
+(A) K.M. Cariappa / কে.এম. কাৰিয়াপ্পা\
+(B) Sam Manekshaw / চেম মানেকশ্ব\
+(C) Arjan Singh / অৰ্জন সিং\
+(D) Bipin Rawat / বিপিন ৰাৱত\
+**Answer / উত্তৰ: (B) Sam Manekshaw / চেম মানেকশ্ব**\
+Explanation: Manekshaw became Field Marshal in 1973; Cariappa received the rank in 1986. [X1]\
+ব্যাখ্যা: মানেকশ্ব ১৯৭৩ চনত ফিল্ড মাৰ্শ্বাল হয়; কাৰিয়াপ্পাই ১৯৮৬ চনত এই পদ পায়।\
+*B9-C01-0069 · Firsts · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**70.** The first Indian Commander-in-Chief of the Indian Army (1949) was:\
+ভাৰতীয় সেনাৰ প্ৰথম ভাৰতীয় সৰ্বাধিনায়ক (১৯৪৯) কোন আছিল?\
+(A) Sam Manekshaw / চেম মানেকশ্ব\
+(B) Rajendrasinhji Jadeja / ৰাজেন্দ্ৰসিংহজী জাডেজা\
+(C) K.M. Cariappa / কে.এম. কাৰিয়াপ্পা\
+(D) K.S. Thimayya / কে.এছ. থিমায়া\
+**Answer / উত্তৰ: (C) K.M. Cariappa / কে.এম. কাৰিয়াপ্পা**\
+Explanation: He took over on 15 January 1949, now observed as Army Day. [X1]\
+ব্যাখ্যা: তেওঁ ১৯৪৯ চনৰ ১৫ জানুৱাৰীত দায়িত্ব লয়; এই দিনটো এতিয়া সেনা দিৱস হিচাপে পালন কৰা হয়।\
+*B9-C01-0070 · Firsts · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**71.** The first Indian Governor of the Reserve Bank of India was:\
+ভাৰতীয় ৰিজাৰ্ভ বেংকৰ প্ৰথম ভাৰতীয় গৱৰ্ণৰ কোন আছিল?\
+(A) Osborne Smith / অ'চবৰ্ণ স্মিথ\
+(B) Manmohan Singh / মনমোহন সিং\
+(C) Benegal Rama Rau / বেনেগল ৰামা ৰাও\
+(D) C.D. Deshmukh / চি.ডি. দেশমুখ\
+**Answer / উত্তৰ: (D) C.D. Deshmukh / চি.ডি. দেশমুখ**\
+Explanation: C.D. Deshmukh took charge in 1943; Osborne Smith was the first Governor (1935). [X1]\
+ব্যাখ্যা: ১৯৪৩ চনত চি.ডি. দেশমুখে দায়িত্ব লয়; প্ৰথম গৱৰ্ণৰ আছিল অ'চবৰ্ণ স্মিথ (১৯৩৫)।\
+*B9-C01-0071 · Firsts · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**72.** The first Indian to join the Indian Civil Service (1863) was:\
+ভাৰতীয় অসামৰিক সেৱাত (১৮৬৩) যোগদান কৰা প্ৰথম ভাৰতীয় কোন?\
+(A) Satyendranath Tagore / সত্যেন্দ্ৰনাথ ঠাকুৰ\
+(B) Surendranath Banerjee / সুৰেন্দ্ৰনাথ বেনাৰ্জী\
+(C) Romesh Chunder Dutt / ৰমেশচন্দ্ৰ দত্ত\
+(D) Subhas Chandra Bose / সুভাষচন্দ্ৰ বসু\
+**Answer / উত্তৰ: (A) Satyendranath Tagore / সত্যেন্দ্ৰনাথ ঠাকুৰ**\
+Explanation: Satyendranath, elder brother of Rabindranath, cleared the ICS in 1863. [X1]\
+ব্যাখ্যা: ৰবীন্দ্ৰনাথৰ ককায়েক সত্যেন্দ্ৰনাথে ১৮৬৩ চনত আই.চি.এছ. উত্তীৰ্ণ হয়।\
+*B9-C01-0072 · Firsts · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**73.** The first woman Speaker of the Lok Sabha was:\
+লোকসভাৰ প্ৰথম মহিলা অধ্যক্ষ কোন আছিল?\
+(A) Sumitra Mahajan / সুমিত্ৰা মহাজন\
+(B) Sushma Swaraj / সুষমা স্বৰাজ\
+(C) Meira Kumar / মীৰা কুমাৰ\
+(D) Najma Heptulla / নাজমা হেপ্টুল্লা\
+**Answer / উত্তৰ: (C) Meira Kumar / মীৰা কুমাৰ**\
+Explanation: Meira Kumar was Speaker from 2009 to 2014; Sumitra Mahajan was the second. [X1]\
+ব্যাখ্যা: মীৰা কুমাৰ ২০০৯ৰ পৰা ২০১৪লৈ অধ্যক্ষ আছিল; সুমিত্ৰা মহাজন দ্বিতীয়গৰাকী।\
+*B9-C01-0073 · Firsts · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**74.** The first Indian to climb Mount Everest, in 1965, was:\
+১৯৬৫ চনত মাউণ্ট এভাৰেষ্ট আৰোহণ কৰা প্ৰথম ভাৰতীয় কোন?\
+(A) Bachendri Pal / বাচেন্দ্ৰী পাল\
+(B) Nawang Gombu / নৱাং গম্বু\
+(C) Arunima Sinha / অৰুণিমা সিনহা\
+(D) Avtar Singh Cheema / অৱতাৰ সিং চীমা\
+**Answer / উত্তৰ: (D) Avtar Singh Cheema / অৱতাৰ সিং চীমা**\
+Explanation: Cheema reached the summit on 20 May 1965 during the first successful Indian expedition. [X1]\
+ব্যাখ্যা: প্ৰথম সফল ভাৰতীয় অভিযানত ১৯৬৫ চনৰ ২০ মে'ত চীমা শিখৰত উপনীত হয়।\
+*B9-C01-0074 · Firsts · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**75.** India's first Chief of Defence Staff, appointed in January 2020, was:\
+২০২০ চনৰ জানুৱাৰীত নিযুক্ত ভাৰতৰ প্ৰথম চীফ অৱ ডিফেন্স ষ্টাফ কোন আছিল?\
+(A) General Manoj Naravane / জেনেৰেল মনোজ নাৰাৱানে\
+(B) General Bipin Rawat / জেনেৰেল বিপিন ৰাৱত\
+(C) General Anil Chauhan / জেনেৰেল অনিল চৌহান\
+(D) Admiral Karambir Singh / এডমিৰেল কৰমবীৰ সিং\
+**Answer / উত্তৰ: (B) General Bipin Rawat / জেনেৰেল বিপিন ৰাৱত**\
+Explanation: General Bipin Rawat died in a helicopter crash in December 2021; General Anil Chauhan became the next CDS in 2022. [X1]\
+ব্যাখ্যা: ২০২১ চনৰ ডিচেম্বৰত হেলিকপ্টাৰ দুৰ্ঘটনাত জেনেৰেল বিপিন ৰাৱতৰ মৃত্যু হয়; ২০২২ চনত জেনেৰেল অনিল চৌহান পৰৱৰ্তী চি.ডি.এছ. হয়।\
+*B9-C01-0075 · Firsts · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
 ## 1.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -749,5 +917,6 @@ Explanation: Reita Faria won Miss World in 1966; Sushmita Sen was the first Indi
 | G3 | Standard reference for firsts and awards: *Manorama Yearbook 2026* / Lok Sabha, Supreme Court, ISRO and Ministry of Defence websites | **Book/site check pending** for Q21, Q33–Q60 |
 | G4 | Lok Sabha answer (eparlib.nic.in): Gangetic dolphin declared on 5 Oct 2009 and notified on 10 May 2010; elephant made National Heritage Animal in 2010; Ganga made National River in November 2008 | Checked online, 18 Nov 2026 |
 
-All 60 questions are **\[Practice\]**. Questions relying on G3 and G4 stay at status Fact-checked (not Verified) until those checks are done.\
+| X1 | Ministry of Home Affairs, *Flag Code of India, 2002* (amended 2022); Know India portal (national symbols); standard GK references (firsts) | Checked December 2026 |
+All 75 questions are **\[Practice\]**. Questions relying on G3 and G4 stay at status Fact-checked (not Verified) until those checks are done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। G3 আৰু G4ৰ ওপৰত নিৰ্ভৰশীল প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

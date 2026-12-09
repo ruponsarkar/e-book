@@ -60,50 +60,50 @@ Question IDs follow the pattern **B8-C01-0001** (book, chapter, serial number).\
 
 ## Table of contents / সূচীপত্ৰ
 
-All 29 chapters (1,051 questions) and Test Papers 1–20 are drafted in this version.\
-এই সংস্কৰণত অধ্যায় ১–৩ আৰু আৰ্হি প্ৰশ্নকাকত ১–৫ প্ৰস্তুত কৰা হৈছে। বাকী অধ্যায়বোৰ ক্ৰমে যোগ কৰা হ'ব।
+All 29 chapters (1,486 questions) and Test Papers 1–59 are drafted in this version.\
+এই সংস্কৰণত আটাইকেইটা ২৯টা অধ্যায় (১,৪৮৬টা প্ৰশ্ন) আৰু আৰ্হি প্ৰশ্নকাকত ১–৫৯ প্ৰস্তুত কৰা হৈছে।
 
 | Ch | Chapter / অধ্যায় | Target Qs | Status |
 | --- | --- | --- | --- |
 |  | **Part A — History of India / ভাৰতৰ ইতিহাস** |  |  |
-| 1 | The Harappan Civilisation / হৰপ্পা সভ্যতা | 40 | Drafted (40) |
-| 2 | The Vedic Age / বৈদিক যুগ | 40 | Drafted (40) |
-| 3 | Mahajanapadas, Jainism and Buddhism / মহাজনপদ, জৈন আৰু বৌদ্ধ ধৰ্ম | 50 | Drafted (45) |
-| 4 | The Mauryas and After / মৌৰ্য আৰু পৰৱৰ্তী যুগ | 50 | Drafted (50) |
-| 5 | The Guptas and Post-Gupta Kingdoms / গুপ্ত আৰু গুপ্তোত্তৰ ৰাজ্য | 50 | Drafted (48) |
-| 6 | The Delhi Sultanate / দিল্লী ছুলতানী | 50 | Drafted (46) |
-| 7 | The Mughal Empire / মোগল সাম্ৰাজ্য | 60 | Drafted (50) |
-| 8 | Bhakti and Sufi Movements / ভক্তি আৰু ছুফী আন্দোলন | 30 | Drafted (30) |
-| 9 | Europeans and the Rise of British Power / ইউৰোপীয় আৰু ব্ৰিটিছ শক্তিৰ উত্থান | 50 | Drafted (44) |
-| 10 | The Revolt of 1857 / ১৮৫৭ৰ বিদ্ৰোহ | 30 | Drafted (29) |
-| 11 | The National Movement, 1885–1947 / জাতীয় আন্দোলন | 90 | Drafted (63) |
-| 12 | India after Independence / স্বাধীনতাৰ পিছৰ ভাৰত | 40 | Drafted (42) |
+| 1 | The Harappan Civilisation / হৰপ্পা সভ্যতা | 40 | Drafted (55) |
+| 2 | The Vedic Age / বৈদিক যুগ | 40 | Drafted (55) |
+| 3 | Mahajanapadas, Jainism and Buddhism / মহাজনপদ, জৈন আৰু বৌদ্ধ ধৰ্ম | 50 | Drafted (60) |
+| 4 | The Mauryas and After / মৌৰ্য আৰু পৰৱৰ্তী যুগ | 50 | Drafted (65) |
+| 5 | The Guptas and Post-Gupta Kingdoms / গুপ্ত আৰু গুপ্তোত্তৰ ৰাজ্য | 50 | Drafted (63) |
+| 6 | The Delhi Sultanate / দিল্লী ছুলতানী | 50 | Drafted (61) |
+| 7 | The Mughal Empire / মোগল সাম্ৰাজ্য | 60 | Drafted (65) |
+| 8 | Bhakti and Sufi Movements / ভক্তি আৰু ছুফী আন্দোলন | 30 | Drafted (45) |
+| 9 | Europeans and the Rise of British Power / ইউৰোপীয় আৰু ব্ৰিটিছ শক্তিৰ উত্থান | 50 | Drafted (59) |
+| 10 | The Revolt of 1857 / ১৮৫৭ৰ বিদ্ৰোহ | 30 | Drafted (44) |
+| 11 | The National Movement, 1885–1947 / জাতীয় আন্দোলন | 90 | Drafted (78) |
+| 12 | India after Independence / স্বাধীনতাৰ পিছৰ ভাৰত | 40 | Drafted (57) |
 |  | **Part B — History of Assam (summary) / অসমৰ ইতিহাস (চমু)** |  |  |
-| 13 | Ancient and Medieval Assam / প্ৰাচীন আৰু মধ্যযুগৰ অসম | 40 | Drafted (36) |
-| 14 | The Ahom Kingdom / আহোম ৰাজ্য | 50 | Drafted (42) |
-| 15 | Colonial Assam and the Freedom Struggle / ঔপনিৱেশিক অসম আৰু স্বাধীনতা সংগ্ৰাম | 50 | Drafted (41) |
+| 13 | Ancient and Medieval Assam / প্ৰাচীন আৰু মধ্যযুগৰ অসম | 40 | Drafted (51) |
+| 14 | The Ahom Kingdom / আহোম ৰাজ্য | 50 | Drafted (57) |
+| 15 | Colonial Assam and the Freedom Struggle / ঔপনিৱেশিক অসম আৰু স্বাধীনতা সংগ্ৰাম | 50 | Drafted (56) |
 |  | **Part C — Geography / ভূগোল** |  |  |
-| 16 | The Earth: Physical Geography Basics / পৃথিৱী: প্ৰাকৃতিক ভূগোলৰ মূল কথা | 60 | Drafted (50) |
-| 17 | India: Location and Physical Features / ভাৰত: অৱস্থান আৰু প্ৰাকৃতিক গঠন | 50 | Drafted (39) |
-| 18 | India: Rivers, Climate, Soils and Vegetation / ভাৰত: নদী, জলবায়ু, মাটি আৰু উদ্ভিদ | 60 | Drafted (34) |
-| 19 | India: Resources, Agriculture, Industry and Transport / ভাৰত: সম্পদ, কৃষি, উদ্যোগ আৰু পৰিবহণ | 60 | Drafted (32) |
-| 20 | Geography of Assam / অসমৰ ভূগোল | 50 | Drafted (32) |
+| 16 | The Earth: Physical Geography Basics / পৃথিৱী: প্ৰাকৃতিক ভূগোলৰ মূল কথা | 60 | Drafted (65) |
+| 17 | India: Location and Physical Features / ভাৰত: অৱস্থান আৰু প্ৰাকৃতিক গঠন | 50 | Drafted (54) |
+| 18 | India: Rivers, Climate, Soils and Vegetation / ভাৰত: নদী, জলবায়ু, মাটি আৰু উদ্ভিদ | 60 | Drafted (49) |
+| 19 | India: Resources, Agriculture, Industry and Transport / ভাৰত: সম্পদ, কৃষি, উদ্যোগ আৰু পৰিবহণ | 60 | Drafted (47) |
+| 20 | Geography of Assam / অসমৰ ভূগোল | 50 | Drafted (47) |
 |  | **Part D — Indian Polity / ভাৰতীয় ৰাজনীতি** |  |  |
-| 21 | Making and Features of the Constitution / সংবিধান প্ৰণয়ন আৰু বৈশিষ্ট্য | 50 | Drafted (32) |
-| 22 | Fundamental Rights, Duties and Directive Principles / মৌলিক অধিকাৰ, কৰ্তব্য আৰু নিৰ্দেশাত্মক নীতি | 50 | Drafted (27) |
-| 23 | Union Government: President, Parliament, Executive / কেন্দ্ৰীয় চৰকাৰ | 60 | Drafted (28) |
-| 24 | Judiciary, Elections and Constitutional Bodies / ন্যায়পালিকা, নিৰ্বাচন আৰু সাংবিধানিক সংস্থা | 50 | Drafted (26) |
-| 25 | State and Local Government (incl. Sixth Schedule, Assam) / ৰাজ্য আৰু স্থানীয় চৰকাৰ | 50 | Drafted (24) |
+| 21 | Making and Features of the Constitution / সংবিধান প্ৰণয়ন আৰু বৈশিষ্ট্য | 50 | Drafted (47) |
+| 22 | Fundamental Rights, Duties and Directive Principles / মৌলিক অধিকাৰ, কৰ্তব্য আৰু নিৰ্দেশাত্মক নীতি | 50 | Drafted (42) |
+| 23 | Union Government: President, Parliament, Executive / কেন্দ্ৰীয় চৰকাৰ | 60 | Drafted (43) |
+| 24 | Judiciary, Elections and Constitutional Bodies / ন্যায়পালিকা, নিৰ্বাচন আৰু সাংবিধানিক সংস্থা | 50 | Drafted (41) |
+| 25 | State and Local Government (incl. Sixth Schedule, Assam) / ৰাজ্য আৰু স্থানীয় চৰকাৰ | 50 | Drafted (39) |
 |  | **Part E — Economy / অৰ্থনীতি** |  |  |
-| 26 | Basic Concepts: GDP, Sectors, Inflation / মূল ধাৰণা | 50 | Drafted (23) |
-| 27 | Planning, NITI Aayog and the 1991 Reforms / পৰিকল্পনা, নীতি আয়োগ আৰু ১৯৯১ৰ সংস্কাৰ | 40 | Drafted (20) |
-| 28 | Money, Banking, RBI and Public Finance / ধন, বেংক, RBI আৰু ৰাজহুৱা বিত্ত | 50 | Drafted (21) |
-| 29 | Economy of Assam / অসমৰ অৰ্থনীতি | 30 | Drafted (17) |
-|  | **Back matter:** 20 test papers (25 Qs each) — 5 per Part plus 5 full-syllabus papers | — | Drafted (500) |
+| 26 | Basic Concepts: GDP, Sectors, Inflation / মূল ধাৰণা | 50 | Drafted (38) |
+| 27 | Planning, NITI Aayog and the 1991 Reforms / পৰিকল্পনা, নীতি আয়োগ আৰু ১৯৯১ৰ সংস্কাৰ | 40 | Drafted (35) |
+| 28 | Money, Banking, RBI and Public Finance / ধন, বেংক, RBI আৰু ৰাজহুৱা বিত্ত | 50 | Drafted (36) |
+| 29 | Economy of Assam / অসমৰ অৰ্থনীতি | 30 | Drafted (32) |
+|  | **Back matter:** 59 test papers (25 Qs each) — by Part plus one full-syllabus paper | — | Drafted (1,475) |
 |  | **Total** | **1,450** |  |
 
-**Test Papers 1–20** (25 questions each, answer key at the end of each) — drafted: Papers 1–5 cover History (Ch 1–15), 6–10 Geography (Ch 16–20), 11–15 Polity and Economics (Ch 21–29), and 16–20 the full syllabus. No question is repeated across the 20 papers.\
-**আৰ্হি প্ৰশ্নকাকত ১–৫** (প্ৰতিখনত ২৫টা প্ৰশ্ন, অধ্যায় ১–৩ৰ পৰা, প্ৰতিখনৰ শেষত উত্তৰমালা) — প্ৰস্তুত।
+**Test Papers 1–59** (25 questions each, answer key at the end of each) — drafted: Papers 1–34 cover History (Ch 1–15), 35–44 Geography (Ch 16–20), 45–58 Polity and Economics (Ch 21–29), and 59 the full syllabus. No question is repeated within a paper or across the 59 papers.\
+**আৰ্হি প্ৰশ্নকাকত ১–৫৯** (প্ৰতিখনত ২৫টা প্ৰশ্ন, প্ৰতিখনৰ শেষত উত্তৰমালা) — প্ৰস্তুত: ১–৩৪ ইতিহাস (অধ্যায় ১–১৫), ৩৫–৪৪ ভূগোল (অধ্যায় ১৬–২০), ৪৫–৫৮ ৰাজনীতি বিজ্ঞান আৰু অৰ্থনীতি (অধ্যায় ২১–২৯), আৰু ৫৯ সম্পূৰ্ণ পাঠ্যক্ৰম। কোনো প্ৰশ্ন একেখন বা বেলেগ প্ৰশ্নকাকতত দুবাৰ নাই।
 
 ## Exam syllabus map / পৰীক্ষাৰ পাঠ্যক্ৰম মানচিত্ৰ
 

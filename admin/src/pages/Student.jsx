@@ -26,7 +26,7 @@ export default function Student({ id }) {
       title={u.name || u.email.split('@')[0]}
       sub={
         <>
-          {u.email} · joined {date(u.createdAt)} · last seen {ago(u.lastSeenAt)}{' '}
+          {u.email}{u.code ? ` · Student ID ${u.code}` : ''} · joined {date(u.createdAt)} · last seen {ago(u.lastSeenAt)}{' '}
           {u.disabled ? <Badge kind="red">Disabled</Badge> : u.signedIn ? <Badge kind="green">Signed in</Badge> : <Badge>Signed out</Badge>}
           {u.role === 'admin' ? <Badge kind="gold">Admin</Badge> : u.premium ? <Badge kind="gold">★ Premium</Badge> : <Badge>Free</Badge>}
           {u.source === 'app' ? <Badge kind="blue">Signed up in app</Badge> : null}

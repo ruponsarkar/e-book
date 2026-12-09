@@ -17,8 +17,8 @@
 
 ## 12.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 13 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১৩টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 28 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২৮টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** In an email address, the symbol that separates the user name from the domain is:\
 ইমেইল ঠিকনাত ব্যৱহাৰকাৰীৰ নাম আৰু ড'মেইন কোন চিনে পৃথক কৰে?\
@@ -163,6 +163,174 @@ Explanation: After sending they move to Sent Items. [C2]\
 ব্যাখ্যা: পঠোৱাৰ পিছত চেণ্ট আইটেমছলৈ যায়।\
 *B7-C12-0013 · Email folders · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
 
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**14.** The protocol that downloads emails from the server to one device, usually removing them from the server, is:\
+ছাৰ্ভাৰৰ পৰা এটা ডিভাইচলৈ ইমেইল ডাউনল'ড কৰা, আৰু সাধাৰণতে ছাৰ্ভাৰৰ পৰা আঁতৰোৱা প্ৰ'ট'কলটো কি?\
+(A) POP3 / পি.অ'.পি.৩\
+(B) HTTP / এইচ.টি.টি.পি.\
+(C) FTP / এফ.টি.পি.\
+(D) DNS / ডি.এন.এছ.\
+**Answer / উত্তৰ: (A) POP3 / পি.অ'.পি.৩**\
+Explanation: It suits people who read mail on only one computer. [X1]\
+ব্যাখ্যা: কেৱল এটা কম্পিউটাৰত মেইল পঢ়া লোকৰ বাবে ই উপযোগী।\
+*B7-C12-0014 · Protocols · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**15.** "Reply All" sends your reply to:\
+"ৰিপ্লাই অল"এ আপোনাৰ উত্তৰ কালৈ পঠিয়ায়?\
+(A) Only the sender / কেৱল প্ৰেৰক\
+(B) Everyone in your contacts / আপোনাৰ সকলো সম্পৰ্ক\
+(C) Only Bcc recipients / কেৱল বি.চি.চি. প্ৰাপক\
+(D) The sender and all other visible recipients / প্ৰেৰক আৰু আন সকলো দৃশ্যমান প্ৰাপক\
+**Answer / উত্তৰ: (D) The sender and all other visible recipients / প্ৰেৰক আৰু আন সকলো দৃশ্যমান প্ৰাপক**\
+Explanation: Use it with care to avoid sending unwanted mail to many people. [X1]\
+ব্যাখ্যা: বহু লোকলৈ অনাকাংক্ষিত মেইল নপঠাবলৈ ইয়াক সাৱধানে ব্যৱহাৰ কৰক।\
+*B7-C12-0015 · Email basics · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**16.** The block of text with your name and contact details added automatically at the end of emails is the:\
+ইমেইলৰ শেষত স্বয়ংক্ৰিয়ভাৱে যোগ হোৱা আপোনাৰ নাম আৰু যোগাযোগৰ বিৱৰণ থকা অংশটো কি?\
+(A) Signature / স্বাক্ষৰ (চিগনেচাৰ)\
+(B) Subject / বিষয়\
+(C) Header / হেডাৰ\
+(D) Attachment / সংলগ্নক\
+**Answer / উত্তৰ: (A) Signature / স্বাক্ষৰ (চিগনেচাৰ)**\
+Explanation: It can be set up once in the mail settings. [X1]\
+ব্যাখ্যা: মেইল ছেটিংছত ইয়াক এবাৰতে ছেট কৰিব পাৰি।\
+*B7-C12-0016 · Email basics · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**17.** Gmail, Google's email service, was launched in:\
+গুগলৰ ইমেইল সেৱা জিমেইল কেতিয়া আৰম্ভ হৈছিল?\
+(A) 1996 / ১৯৯৬\
+(B) 2010 / ২০১০\
+(C) 2004 / ২০০৪\
+(D) 1999 / ১৯৯৯\
+**Answer / উত্তৰ: (C) 2004 / ২০০৪**\
+Explanation: It was launched on 1 April 2004. [X1]\
+ব্যাখ্যা: ২০০৪ চনৰ ১ এপ্ৰিলত ইয়াক আৰম্ভ কৰা হৈছিল।\
+*B7-C12-0017 · History · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**18.** The Indian-born co-founder of Hotmail (1996) is:\
+হটমেইলৰ (১৯৯৬) ভাৰতত জন্ম হোৱা সহ-প্ৰতিষ্ঠাপকজন কোন?\
+(A) Sundar Pichai / সুন্দৰ পিচাই\
+(B) Satya Nadella / সত্য নাদেলা\
+(C) Vinod Khosla / বিনোদ খোছলা\
+(D) Sabeer Bhatia / চাবিৰ ভাটিয়া\
+**Answer / উত্তৰ: (D) Sabeer Bhatia / চাবিৰ ভাটিয়া**\
+Explanation: Microsoft bought Hotmail in 1997. [X1]\
+ব্যাখ্যা: ১৯৯৭ চনত মাইক্ৰ'ছফ্টে হটমেইল কিনি লয়।\
+*B7-C12-0018 · History · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**19.** Symbols such as :-) used to show feelings in text are called:\
+লিখনিত অনুভূতি প্ৰকাশ কৰিবলৈ ব্যৱহৃত :-)ৰ দৰে চিহ্নক কি বোলা হয়?\
+(A) Hashtags / হেচটেগ\
+(B) Hyperlinks / হাইপাৰলিংক\
+(C) Emoticons / ইম'টিকন\
+(D) Cookies / কুকি\
+**Answer / উত্তৰ: (C) Emoticons / ইম'টিকন**\
+Explanation: Picture characters such as 😊 are called emoji. [X1]\
+ব্যাখ্যা: 😊ৰ দৰে ছবিৰ আখৰক ইম'জি বোলা হয়।\
+*B7-C12-0019 · Online communication · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**20.** The set of good-manners rules for communicating online is called:\
+অনলাইন যোগাযোগৰ ভদ্ৰতাৰ নিয়মৰ গোটক কি বোলা হয়?\
+(A) Phishing / ফিচিং\
+(B) Netiquette / নেটিকেট\
+(C) Spamming / স্পামিং\
+(D) Hacking / হেকিং\
+**Answer / উত্তৰ: (B) Netiquette / নেটিকেট**\
+Explanation: It combines "network" and "etiquette". [X1]\
+ব্যাখ্যা: ই "নেটৱৰ্ক" আৰু "শিষ্টাচাৰ"ৰ সংমিশ্ৰণ।\
+*B7-C12-0020 · Online communication · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**21.** In netiquette, typing a whole message in CAPITAL LETTERS is considered:\
+নেটিকেট অনুসৰি গোটেই বাৰ্তা ডাঙৰ আখৰত টাইপ কৰাটো কি বুলি গণ্য কৰা হয়?\
+(A) Polite / ভদ্ৰ\
+(B) Encrypted / এনক্ৰিপ্টেড\
+(C) Formal / আনুষ্ঠানিক\
+(D) Shouting / চিঞৰা\
+**Answer / উত্তৰ: (D) Shouting / চিঞৰা**\
+Explanation: Use capitals only for short emphasis. [X1]\
+ব্যাখ্যা: কেৱল চমু গুৰুত্বৰ বাবে ডাঙৰ আখৰ ব্যৱহাৰ কৰক।\
+*B7-C12-0021 · Online communication · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**22.** Making voice calls over the internet instead of a phone line is called:\
+ফোন লাইনৰ সলনি ইণ্টাৰনেটৰ জৰিয়তে কণ্ঠস্বৰ কল কৰাক কি বোলা হয়?\
+(A) SMTP / এছ.এম.টি.পি.\
+(B) VoIP / ভি.অ'.আই.পি.\
+(C) GPS / জি.পি.এছ.\
+(D) OCR / অ'.চি.আৰ.\
+**Answer / উত্তৰ: (B) VoIP / ভি.অ'.আই.পি.**\
+Explanation: VoIP stands for Voice over Internet Protocol. [X1]\
+ব্যাখ্যা: ভি.অ'.আই.পি.ৰ সম্পূৰ্ণ ৰূপ ভইচ অভাৰ ইণ্টাৰনেট প্ৰ'ট'কল।\
+*B7-C12-0022 · Online communication · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**23.** Moving an email out of the inbox without deleting it is called:\
+ইমেইল এটা মচি নেপেলোৱাকৈ ইনবক্সৰ পৰা আঁতৰোৱাক কি বোলা হয়?\
+(A) Archiving / আৰ্কাইভিং\
+(B) Spamming / স্পামিং\
+(C) Forwarding / ফৰৱাৰ্ডিং\
+(D) Composing / কম্প'জিং\
+**Answer / উত্তৰ: (A) Archiving / আৰ্কাইভিং**\
+Explanation: Archived mail can still be searched later. [X1]\
+ব্যাখ্যা: আৰ্কাইভ কৰা মেইল পিছতো বিচাৰিব পাৰি।\
+*B7-C12-0023 · Email basics · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**24.** The standard that lets emails carry attachments such as images and non-English text is:\
+ইমেইলে ছবি আৰু ইংৰাজীৰ বাহিৰে আন ভাষাৰ লিখনিৰ দৰে সংলগ্নক কঢ়িয়াব পৰাকৈ কৰা মানদণ্ডটো কি?\
+(A) MIME / মাইম (MIME)\
+(B) HTML / এইচ.টি.এম.এল.\
+(C) TCP / টি.চি.পি.\
+(D) URL / ইউ.আৰ.এল.\
+**Answer / উত্তৰ: (A) MIME / মাইম (MIME)**\
+Explanation: MIME stands for Multipurpose Internet Mail Extensions. [X1]\
+ব্যাখ্যা: মাইমৰ সম্পূৰ্ণ ৰূপ মাল্টিপাৰপাছ ইণ্টাৰনেট মেইল এক্সটেনচনছ।\
+*B7-C12-0024 · Protocols · Hard · ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**25.** Reading and sending email through a web browser, without a separate mail program, is called:\
+পৃথক মেইল প্ৰ'গ্ৰাম অবিহনে ৱেব ব্ৰাউজাৰৰ জৰিয়তে ইমেইল পঢ়া আৰু পঠোৱাক কি বোলা হয়?\
+(A) Snail mail / স্নেইল মেইল\
+(B) Spam / স্পাম\
+(C) Telnet / টেলনেট\
+(D) Webmail / ৱেবমেইল\
+**Answer / উত্তৰ: (D) Webmail / ৱেবমেইল**\
+Explanation: Gmail in a browser is an example. [X1]\
+ব্যাখ্যা: ব্ৰাউজাৰত জিমেইল ইয়াৰ উদাহৰণ।\
+*B7-C12-0025 · Email basics · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**26.** Copies of emails you have sent are kept in the:\
+আপুনি পঠোৱা ইমেইলৰ প্ৰতিলিপি ক'ত থাকে?\
+(A) Inbox / ইনবক্স\
+(B) Sent Items (Sent) folder / ছেণ্ট আইটেমছ (ছেণ্ট) ফ'ল্ডাৰ\
+(C) Spam folder / স্পাম ফ'ল্ডাৰ\
+(D) Trash only / কেৱল ট্ৰেছ্ব\
+**Answer / উত্তৰ: (B) Sent Items (Sent) folder / ছেণ্ট আইটেমছ (ছেণ্ট) ফ'ল্ডাৰ**\
+Explanation: The Inbox holds received mail. [X1]\
+ব্যাখ্যা: ইনবক্সত পোৱা মেইল থাকে।\
+*B7-C12-0026 · Email basics · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**27.** Gmail lets you attach files of up to what total size directly to an email?\
+জিমেইলত এটা ইমেইলত পোনপটীয়াকৈ মুঠ কিমান আকাৰলৈকে ফাইল সংলগ্ন কৰিব পাৰি?\
+(A) 5 MB / ৫ এম.বি.\
+(B) 1 GB / ১ জি.বি.\
+(C) 25 MB / ২৫ এম.বি.\
+(D) 250 MB / ২৫০ এম.বি.\
+**Answer / উত্তৰ: (C) 25 MB / ২৫ এম.বি.**\
+Explanation: Larger files are shared as Google Drive links. [X1]\
+ব্যাখ্যা: ডাঙৰ ফাইল গুগল ড্ৰাইভৰ লিংক হিচাপে শ্বেয়াৰ কৰা হয়।\
+*B7-C12-0027 · Email basics · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**28.** The short line that tells the receiver what an email is about is the:\
+ইমেইলটো কিহৰ বিষয়ে, প্ৰাপকক জনোৱা চমু শাৰীটো কি?\
+(A) Subject / বিষয় (চাবজেক্ট)\
+(B) Signature / স্বাক্ষৰ\
+(C) Footer / ফুটাৰ\
+(D) Domain / ড'মেইন\
+**Answer / উত্তৰ: (A) Subject / বিষয় (চাবজেক্ট)**\
+Explanation: A clear subject helps the email get read. [X1]\
+ব্যাখ্যা: স্পষ্ট বিষয়ে ইমেইলটো পঢ়াত সহায় কৰে।\
+*B7-C12-0028 · Email basics · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
 ## 12.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -171,5 +339,6 @@ Explanation: After sending they move to Sent Items. [C2]\
 | C2 | Vendor documentation (Microsoft Support for Office and Windows) and standards bodies (IETF, W3C) | **Page check pending** |
 | C3 | Government sources: MeitY, CERT-In, NPCI, UIDAI, Digital India and Sewa Setu portals | Checked online 19 November 2026 where marked |
 
-All 13 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | NIELIT CCC study material; Google Workspace Help (Gmail limits); standard internet history references | Checked December 2026 |
+All 28 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

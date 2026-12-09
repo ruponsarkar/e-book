@@ -17,8 +17,8 @@ Look for one change at a time: **rotation** (45°, 90°, 180°), **movement** of
 
 ## 20.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a step-by-step solution follow each question. All 14 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু ধাপে ধাপে সমাধান দিয়া হৈছে। আটাইকেইটা (১৪টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a step-by-step solution follow each question. All 29 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু ধাপে ধাপে সমাধান দিয়া হৈছে। আটাইকেইটা (২৯টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** Which arrow comes next? **↑  ↗  →  ↘  ?**\
 পিছত কোনটো কাঁড় চিহ্ন আহিব? **↑  ↗  →  ↘  ?**\
@@ -173,6 +173,174 @@ Solution: The arrow turns 90° clockwise. So ↓ → **←**.\
 Solution: The figure is doubled. So ▲ → **▲▲**.\
 সমাধান: চিত্ৰটো দুগুণ কৰা হৈছে। সেয়ে ▲ → **▲▲**।\
 *B10-C20-0014 · Figure analogy · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**15.** Which arrow comes next? **↓  ↙  ←  ↖  ?**\
+পিছত কোনটো কাঁড় চিহ্ন আহিব? **↓  ↙  ←  ↖  ?**\
+(A) ↑\
+(B) ↗\
+(C) →\
+(D) ↓\
+**Answer / উত্তৰ: (A) ↑**\
+Solution: Each arrow turns 45° clockwise. Next: **↑**.\
+সমাধান: প্ৰতিটো কাঁড় ৪৫° ঘড়ীৰ কাঁটাৰ দিশত ঘূৰে। পিছৰটো: **↑**।\
+*B10-C20-0015 · Rotation series · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**16.** Which arrow comes next? **→  ↓  ←  ?**\
+পিছত কোনটো কাঁড় চিহ্ন আহিব? **→  ↓  ←  ?**\
+(A) →\
+(B) ↓\
+(C) ↗\
+(D) ↑\
+**Answer / উত্তৰ: (D) ↑**\
+Solution: Each arrow turns 90° clockwise. Next: **↑**.\
+সমাধান: প্ৰতিটো কাঁড় ৯০° ঘড়ীৰ কাঁটাৰ দিশত ঘূৰে। পিছৰটো: **↑**।\
+*B10-C20-0016 · Rotation series · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**17.** Which arrow comes next? **↑  ↘  ←  ?**\
+পিছত কোনটো কাঁড় চিহ্ন আহিব? **↑  ↘  ←  ?**\
+(A) ↙\
+(B) ↗\
+(C) →\
+(D) ↖\
+**Answer / উত্তৰ: (B) ↗**\
+Solution: Each arrow turns 135° clockwise: ← (270°) + 135° = 405° = 45°, i.e. **↗**.\
+সমাধান: প্ৰতিটো কাঁড় ১৩৫° ঘড়ীৰ কাঁটাৰ দিশত ঘূৰে: ← (২৭০°) + ১৩৫° = ৪০৫° = ৪৫°, অৰ্থাৎ **↗**।\
+*B10-C20-0017 · Rotation series · Hard · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**18.** Which figure comes next? **◐   ◓   ◑   ◒   ?**\
+পিছত কোনটো চিত্ৰ আহিব? **◐   ◓   ◑   ◒   ?**\
+(A) ◓\
+(B) ◑\
+(C) ●\
+(D) ◐\
+**Answer / উত্তৰ: (D) ◐**\
+Solution: The shaded half moves clockwise: left, top, right, bottom, then left again.\
+সমাধান: ক'লা আধা অংশ ঘড়ীৰ কাঁটাৰ দিশত ঘূৰে: বাওঁ, ওপৰ, সোঁ, তল, তাৰ পিছত আকৌ বাওঁ।\
+*B10-C20-0018 · Rotation series · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**19.** Which figure comes next? **●   ●●   ●●●   ?**\
+পিছত কোনটো চিত্ৰ আহিব? **●   ●●   ●●●   ?**\
+(A) ●●●\
+(B) ●●●●●\
+(C) ●●●●\
+(D) ○○○○\
+**Answer / উত্তৰ: (C) ●●●●**\
+Solution: One dot is added each time.\
+সমাধান: প্ৰতিবাৰ এটা ফুট যোগ হয়।\
+*B10-C20-0019 · Counting series · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**20.** Which figure comes next? **★   ★★★   ★★★★★   ?**\
+পিছত কোনটো চিত্ৰ আহিব? **★   ★★★   ★★★★★   ?**\
+(A) ★★★★★★\
+(B) ★★★★★★★★\
+(C) ★★★★★★★★★\
+(D) ★★★★★★★\
+**Answer / উত্তৰ: (D) ★★★★★★★**\
+Solution: Two stars are added each time: 1, 3, 5, 7.\
+সমাধান: প্ৰতিবাৰ দুটা তৰা যোগ হয়: ১, ৩, ৫, ৭।\
+*B10-C20-0020 · Counting series · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**21.** Which figure comes next? **■□□□   □■□□   □□■□   ?**\
+পিছত কোনটো চিত্ৰ আহিব? **■□□□   □■□□   □□■□   ?**\
+(A) □□□■\
+(B) ■□□□\
+(C) □■□□\
+(D) □□■■\
+**Answer / উত্তৰ: (A) □□□■**\
+Solution: The black square moves one place to the right each time.\
+সমাধান: ক'লা বৰ্গটো প্ৰতিবাৰ এঘৰ সোঁফালে যায়।\
+*B10-C20-0021 · Position series · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**22.** Which figure comes next? **○   △   □   ○   △   ?**\
+পিছত কোনটো চিত্ৰ আহিব? **○   △   □   ○   △   ?**\
+(A) □\
+(B) ○\
+(C) △\
+(D) ◇\
+**Answer / উত্তৰ: (A) □**\
+Solution: The three shapes repeat in the same order.\
+সমাধান: তিনিটা আকৃতি একে ক্ৰমত পুনৰাবৃত্তি হয়।\
+*B10-C20-0022 · Repeating series · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**23.** Complete the analogy: **↑ : ↓ :: ← : ?**\
+সাদৃশ্যটো সম্পূৰ্ণ কৰা: **↑ : ↓ :: ← : ?**\
+(A) ↑\
+(B) ↓\
+(C) →\
+(D) ←\
+**Answer / উত্তৰ: (C) →**\
+Solution: The arrow is reversed (turned through 180°).\
+সমাধান: কাঁড়টো উলটাই দিয়া হৈছে (১৮০° ঘূৰোৱা)।\
+*B10-C20-0023 · Figure analogy · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**24.** Complete the analogy: **● : ○ :: ■ : ?**\
+সাদৃশ্যটো সম্পূৰ্ণ কৰা: **● : ○ :: ■ : ?**\
+(A) ■\
+(B) ○\
+(C) □\
+(D) ▲\
+**Answer / উত্তৰ: (C) □**\
+Solution: The filled shape becomes the same shape unfilled.\
+সমাধান: ভৰা আকৃতিটো একে আকৃতিৰ খালী ৰূপ হয়।\
+*B10-C20-0024 · Figure analogy · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**25.** Complete the analogy: **▲ : ▲▲▲ :: ● : ?**\
+সাদৃশ্যটো সম্পূৰ্ণ কৰা: **▲ : ▲▲▲ :: ● : ?**\
+(A) ●●\
+(B) ●●●\
+(C) ●●●●\
+(D) ▲▲▲\
+**Answer / উত্তৰ: (B) ●●●**\
+Solution: One shape becomes three of the same shape.\
+সমাধান: এটা আকৃতি একে আকৃতিৰ তিনিটা হয়।\
+*B10-C20-0025 · Figure analogy · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**26.** Complete the analogy: **◑ : ◐ :: ◒ : ?**\
+সাদৃশ্যটো সম্পূৰ্ণ কৰা: **◑ : ◐ :: ◒ : ?**\
+(A) ◒\
+(B) ◑\
+(C) ○\
+(D) ◓\
+**Answer / উত্তৰ: (D) ◓**\
+Solution: The shaded half moves to the opposite side.\
+সমাধান: ক'লা আধা অংশ বিপৰীত ফাললৈ যায়।\
+*B10-C20-0026 · Figure analogy · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**27.** Complete the analogy: **▷ : ◁ :: △ : ?**\
+সাদৃশ্যটো সম্পূৰ্ণ কৰা: **▷ : ◁ :: △ : ?**\
+(A) ▽\
+(B) △\
+(C) ▷\
+(D) ◁\
+**Answer / উত্তৰ: (A) ▽**\
+Solution: The triangle is flipped to point the opposite way.\
+সমাধান: ত্ৰিভুজটো উলটাই বিপৰীত দিশমুৱা কৰা হৈছে।\
+*B10-C20-0027 · Figure analogy · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**28.** Complete the analogy: **↗ : ↙ :: ↖ : ?**\
+সাদৃশ্যটো সম্পূৰ্ণ কৰা: **↗ : ↙ :: ↖ : ?**\
+(A) ↗\
+(B) ↘\
+(C) ↙\
+(D) ↖\
+**Answer / উত্তৰ: (B) ↘**\
+Solution: The arrow is reversed (turned through 180°).\
+সমাধান: কাঁড়টো উলটাই দিয়া হৈছে (১৮০° ঘূৰোৱা)।\
+*B10-C20-0028 · Figure analogy · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** Which figure comes next? **■   □   ■   □   ■   ?**\
+পিছত কোনটো চিত্ৰ আহিব? **■   □   ■   □   ■   ?**\
+(A) ■\
+(B) □\
+(C) ▲\
+(D) ○\
+**Answer / উত্তৰ: (B) □**\
+Solution: Filled and empty squares alternate.\
+সমাধান: ভৰা আৰু খালী বৰ্গ একান্তৰভাৱে আহে।\
+*B10-C20-0029 · Repeating series · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
 
 ## 20.3 References and verification status / উৎস আৰু সত্যাপন
 

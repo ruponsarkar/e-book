@@ -22,8 +22,8 @@
 
 ## 12.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 12 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১২টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 27 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২৭টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. National parks / ৰাষ্ট্ৰীয় উদ্যান
 
@@ -161,6 +161,174 @@ Explanation: Conservation Assured\
 ব্যাখ্যা: Tiger Standards checks protection, habitat, monitoring and community work; with Nameri, all four tiger reserves of Assam are approved. [A2] | কনজাৰভেচন এচিওৰড | টাইগাৰ ষ্টেণ্ডাৰ্ডছে সুৰক্ষা, বাসস্থান, নিৰীক্ষণ আৰু সমাজৰ অংশগ্ৰহণ পৰীক্ষা কৰে; নামেৰিৰ সৈতে অসমৰ চাৰিওটা বাঘ সংৰক্ষিত অঞ্চল অনুমোদিত।\
 *B1-C12-0012 · Conservation · Moderate · ADRE-III, APC, APSI*
 
+<!-- supplement-2026-12 -->
+### C. B. More practice / অধিক অনুশীলন
+
+**13.** How many national parks does Assam have?\
+অসমত কেইখন ৰাষ্ট্ৰীয় উদ্যান আছে?\
+(A) Five / পাঁচখন\
+(B) Nine / নখন\
+(C) Twelve / বাৰখন\
+(D) Seven / সাতখন\
+**Answer / উত্তৰ: (D) Seven / সাতখন**\
+Explanation: Kaziranga, Manas, Nameri, Orang, Dibru-Saikhowa, Raimona and Dehing Patkai. [X1]\
+ব্যাখ্যা: কাজিৰঙা, মানাহ, নামেৰি, ওৰাং, ডিব্ৰু-চৈখোৱা, ৰায়মনা আৰু দিহিং পাটকাই।\
+*B1-C12-0013 · National parks · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**14.** Kaziranga and Manas were inscribed as UNESCO World Heritage Sites in:\
+কাজিৰঙা আৰু মানাহক কেতিয়া ইউনেস্কোৰ বিশ্ব ঐতিহ্য স্থান হিচাপে ঘোষণা কৰা হয়?\
+(A) 1974 / ১৯৭৪\
+(B) 1985 / ১৯৮৫\
+(C) 1992 / ১৯৯২\
+(D) 2011 / ২০১১\
+**Answer / উত্তৰ: (B) 1985 / ১৯৮৫**\
+Explanation: Both were inscribed as natural World Heritage Sites in 1985. [X1]\
+ব্যাখ্যা: দুয়োখনকে ১৯৮৫ চনত প্ৰাকৃতিক বিশ্ব ঐতিহ্য স্থান হিচাপে তালিকাভুক্ত কৰা হয়।\
+*B1-C12-0014 · National parks · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**15.** Manas National Park adjoins which protected area in Bhutan?\
+মানাহ ৰাষ্ট্ৰীয় উদ্যানৰ সৈতে ভূটানৰ কোনখন সুৰক্ষিত অঞ্চল লগ লাগি আছে?\
+(A) Royal Manas National Park / ৰয়েল মানাহ ৰাষ্ট্ৰীয় উদ্যান\
+(B) Jigme Dorji National Park / জিগমে দৰ্জি ৰাষ্ট্ৰীয় উদ্যান\
+(C) Phibsoo Wildlife Sanctuary / ফিবছু বন্যপ্ৰাণী অভয়াৰণ্য\
+(D) Bumdeling Wildlife Sanctuary / বুমডেলিং বন্যপ্ৰাণী অভয়াৰণ্য\
+**Answer / উত্তৰ: (A) Royal Manas National Park / ৰয়েল মানাহ ৰাষ্ট্ৰীয় উদ্যান**\
+Explanation: Together they form one of the largest transboundary conservation areas in the eastern Himalaya. [X1]\
+ব্যাখ্যা: দুয়োখনে মিলি পূব হিমালয়ৰ অন্যতম বৃহৎ আন্তঃসীমান্ত সংৰক্ষণ অঞ্চল গঠন কৰিছে।\
+*B1-C12-0015 · National parks · Moderate · ADRE-III, APC, APSI*
+
+**16.** Manas was among India's first tiger reserves under Project Tiger, launched in:\
+মানাহ কোন বছৰত আৰম্ভ হোৱা প্ৰজেক্ট টাইগাৰৰ অধীনৰ ভাৰতৰ প্ৰথম বাঘ সংৰক্ষিত অঞ্চলসমূহৰ এটা আছিল?\
+(A) 1985 / ১৯৮৫\
+(B) 1952 / ১৯৫২\
+(C) 1973 / ১৯৭৩\
+(D) 2006 / ২০০৬\
+**Answer / উত্তৰ: (C) 1973 / ১৯৭৩**\
+Explanation: Manas was one of the nine original tiger reserves of 1973. [X1]\
+ব্যাখ্যা: ১৯৭৩ চনৰ প্ৰথম নটা বাঘ সংৰক্ষিত অঞ্চলৰ ভিতৰত মানাহ এটা আছিল।\
+*B1-C12-0016 · Tiger reserves · Moderate · ADRE-III, APC, APSI*
+
+**17.** How many tiger reserves are there in Assam?\
+অসমত কেইটা বাঘ সংৰক্ষিত অঞ্চল আছে?\
+(A) Two / দুটা\
+(B) Four / চাৰিটা\
+(C) Three / তিনিটা\
+(D) Six / ছটা\
+**Answer / উত্তৰ: (B) Four / চাৰিটা**\
+Explanation: Assam's tiger reserves are Manas, Kaziranga, Nameri and Orang. [X1]\
+ব্যাখ্যা: অসমৰ বাঘ সংৰক্ষিত অঞ্চলকেইটা হ'ল মানাহ, কাজিৰঙা, নামেৰি আৰু ওৰাং।\
+*B1-C12-0017 · Tiger reserves · Moderate · ADRE-III, APC, APSI*
+
+**18.** Nameri National Park lies on the bank of the:\
+নামেৰি ৰাষ্ট্ৰীয় উদ্যান কোন নদীৰ পাৰত অৱস্থিত?\
+(A) Manas / মানাহ\
+(B) Dhansiri / ধনশিৰি\
+(C) Jia Bharali / জীয়াভৰলী\
+(D) Subansiri / সোৱণশিৰি\
+**Answer / উত্তৰ: (C) Jia Bharali / জীয়াভৰলী**\
+Explanation: Nameri, in Sonitpur district, lies along the Jia Bharali at the foot of the Arunachal hills. [X1]\
+ব্যাখ্যা: শোণিতপুৰ জিলাৰ নামেৰি অৰুণাচলৰ পাদদেশত জীয়াভৰলীৰ কাষত অৱস্থিত।\
+*B1-C12-0018 · National parks · Moderate · ADRE-III, APC, APSI*
+
+**19.** Pobitora Wildlife Sanctuary, known for one of the highest densities of one-horned rhinos, is in:\
+এশিঙীয়া গঁড়ৰ অন্যতম সৰ্বাধিক ঘনত্বৰ বাবে জনাজাত পবিতৰা বন্যপ্ৰাণী অভয়াৰণ্য কোনখন জিলাত?\
+(A) Morigaon / মৰিগাঁও\
+(B) Golaghat / গোলাঘাট\
+(C) Darrang / দৰং\
+(D) Tinsukia / তিনিচুকীয়া\
+**Answer / উত্তৰ: (A) Morigaon / মৰিগাঁও**\
+Explanation: Pobitora, near Guwahati in Morigaon district, has a very high rhino density in a small area. [X1]\
+ব্যাখ্যা: গুৱাহাটীৰ ওচৰৰ মৰিগাঁও জিলাৰ পবিতৰাত সৰু কালিত বহুত বেছি গঁড় আছে।\
+*B1-C12-0019 · Sanctuaries · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**20.** The state bird of Assam is the:\
+অসমৰ ৰাজ্যিক চৰাই কোনটো?\
+(A) Great hornbill / ৰাজধনেশ\
+(B) Bengal florican / ডাহৰ\
+(C) Greater adjutant / হাড়গিলা\
+(D) White-winged wood duck (deo hanh) / বগা-ডেউকাৰ বনহাঁহ (দেওহাঁহ)\
+**Answer / উত্তৰ: (D) White-winged wood duck (deo hanh) / বগা-ডেউকাৰ বনহাঁহ (দেওহাঁহ)**\
+Explanation: The endangered white-winged wood duck lives in forest pools of eastern Assam. [X1]\
+ব্যাখ্যা: বিপন্ন দেওহাঁহ পূব অসমৰ বনৰ জলাশয়ত বাস কৰে।\
+*B1-C12-0020 · State symbols · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**21.** The golden langur, found in western Assam and Bhutan, is named after the naturalist who brought it to scientific notice:\
+পশ্চিম অসম আৰু ভূটানত পোৱা সোণালী বান্দৰক কোনজন প্ৰকৃতিবিদৰ নামেৰে নামকৰণ কৰা হৈছে, যিয়ে ইয়াক বৈজ্ঞানিক জগতৰ আগলৈ আনিছিল?\
+(A) Jim Corbett / জিম কৰ্বেট\
+(B) Salim Ali / চালিম আলী\
+(C) E.P. Gee / ই.পি. গী\
+(D) Verrier Elwin / ভেৰিয়াৰ এলউইন\
+**Answer / উত্তৰ: (C) E.P. Gee / ই.পি. গী**\
+Explanation: Its scientific name *Trachypithecus geei* honours E.P. Gee, who described it in the 1950s. [X1]\
+ব্যাখ্যা: ইয়াৰ বৈজ্ঞানিক নাম *ট্ৰেকিপিথেকাছ গীয়াই*য়ে ১৯৫০ৰ দশকত ইয়াৰ বৰ্ণনা দিয়া ই.পি. গীক সন্মান জনায়।\
+*B1-C12-0021 · Wildlife · Hard · ADRE-III, APSI*
+
+**22.** The only ape found in India, which lives in the forests of Assam, is the:\
+ভাৰতত পোৱা একমাত্ৰ এপ (বানৰ নোহোৱা বান্দৰ), যি অসমৰ বনত বাস কৰে, কোনটো?\
+(A) Hoolock gibbon / হলৌ বান্দৰ\
+(B) Golden langur / সোণালী বান্দৰ\
+(C) Slow loris / লাজুকী বান্দৰ\
+(D) Rhesus macaque / ৰিছাছ বান্দৰ\
+**Answer / উত্তৰ: (A) Hoolock gibbon / হলৌ বান্দৰ**\
+Explanation: Gibbons are apes (no tail); langurs, loris and macaques are not. [X1]\
+ব্যাখ্যা: হলৌ বান্দৰ এপ (নেজ নাথাকে); বাকীবোৰ এপ নহয়।\
+*B1-C12-0022 · Wildlife · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**23.** Dehing Patkai, Assam's largest stretch of lowland rainforest, is often called the:\
+অসমৰ আটাইতকৈ ডাঙৰ নিম্নভূমিৰ বৰ্ষাৰণ্য দিহিং পাটকাইক প্ৰায়ে কি বোলা হয়?\
+(A) Switzerland of the East / পূবৰ ছুইজাৰলেণ্ড\
+(B) Valley of Flowers / ফুলৰ উপত্যকা\
+(C) Amazon of the East / পূবৰ আমাজন\
+(D) Land of the Rising Sun / উদিত সূৰ্যৰ দেশ\
+**Answer / উত্তৰ: (C) Amazon of the East / পূবৰ আমাজন**\
+Explanation: Its evergreen hollong–mekai forests in Dibrugarh and Tinsukia earned it this name. [X1]\
+ব্যাখ্যা: ডিব্ৰুগড় আৰু তিনিচুকীয়াৰ চিৰসেউজ হোলং-মেকাই বনৰ বাবে ইয়াক এই নাম দিয়া হৈছে।\
+*B1-C12-0023 · National parks · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**24.** Raimona National Park, notified in 2021, is in which district?\
+২০২১ চনত জাননী দিয়া ৰায়মনা ৰাষ্ট্ৰীয় উদ্যান কোনখন জিলাত?\
+(A) Kokrajhar / কোকৰাঝাৰ\
+(B) Tinsukia / তিনিচুকীয়া\
+(C) Baksa / বাক্সা\
+(D) Goalpara / গোৱালপাৰা\
+**Answer / উত্তৰ: (A) Kokrajhar / কোকৰাঝাৰ**\
+Explanation: Raimona lies in Kokrajhar district along the Bhutan border and is home to the golden langur. [X1]\
+ব্যাখ্যা: ৰায়মনা ভূটান সীমান্তৰ কাষৰ কোকৰাঝাৰ জিলাত; ইয়াত সোণালী বান্দৰ পোৱা যায়।\
+*B1-C12-0024 · National parks · Moderate · ADRE-III, APC, APSI*
+
+**25.** Which of these is NOT counted among Kaziranga's "Big Five"?\
+তলৰ কোনটো কাজিৰঙাৰ "বিগ ফাইভ"ৰ ভিতৰত নপৰে?\
+(A) One-horned rhinoceros / এশিঙীয়া গঁড়\
+(B) Wild water buffalo / বনৰীয়া ম'হ\
+(C) Eastern swamp deer / পূবৰ দলহৰিণা\
+(D) Clouded leopard / ডাৱৰীয়া নাহৰফুটুকী\
+**Answer / উত্তৰ: (D) Clouded leopard / ডাৱৰীয়া নাহৰফুটুকী**\
+Explanation: The Big Five are rhino, tiger, Asian elephant, wild water buffalo and eastern swamp deer. [X1]\
+ব্যাখ্যা: বিগ ফাইভ হ'ল গঁড়, বাঘ, এছিয়ান হাতী, বনৰীয়া ম'হ আৰু পূবৰ দলহৰিণা।\
+*B1-C12-0025 · Wildlife · Moderate · ADRE-III, APC, APSI*
+
+**26.** On World Rhino Day, 22 September 2021, Assam publicly burnt about how many stored rhino horns to fight the myth of their value?\
+২০২১ চনৰ ২২ ছেপ্তেম্বৰত বিশ্ব গঁড় দিৱসত অসমে গঁড়ৰ খড়্গৰ মূল্যৰ ভুল ধাৰণাৰ বিৰুদ্ধে প্ৰায় কিমান সঞ্চিত খড়্গ ৰাজহুৱাভাৱে জ্বলাইছিল?\
+(A) 247 / ২৪৭\
+(B) 2,479 / ২,৪৭৯\
+(C) 12,479 / ১২,৪৭৯\
+(D) 479 / ৪৭৯\
+**Answer / উত্তৰ: (B) 2,479 / ২,৪৭৯**\
+Explanation: The horns were burnt at Bokakhat near Kaziranga; 94 were kept for display and study. [X1]\
+ব্যাখ্যা: কাজিৰঙাৰ ওচৰৰ বোকাখাতত খড়্গবোৰ জ্বলোৱা হয়; প্ৰদৰ্শন আৰু অধ্যয়নৰ বাবে ৯৪টা ৰাখি থোৱা হয়।\
+*B1-C12-0026 · Conservation · Hard · ADRE-III, APSI*
+
+**27.** Kaziranga was declared a National Park in:\
+কাজিৰঙাক কেতিয়া ৰাষ্ট্ৰীয় উদ্যান ঘোষণা কৰা হয়?\
+(A) 1905 / ১৯০৫\
+(B) 1950 / ১৯৫০\
+(C) 1974 / ১৯৭৪\
+(D) 1985 / ১৯৮৫\
+**Answer / উত্তৰ: (C) 1974 / ১৯৭৪**\
+Explanation: It was a reserve forest from 1908, a wildlife sanctuary from 1950 and a national park from 1974. [X1]\
+ব্যাখ্যা: ১৯০৮ চনৰ পৰা ই সংৰক্ষিত বনাঞ্চল, ১৯৫০ৰ পৰা বন্যপ্ৰাণী অভয়াৰণ্য আৰু ১৯৭৪ৰ পৰা ৰাষ্ট্ৰীয় উদ্যান।\
+*B1-C12-0027 · National parks · Moderate · ADRE-III, APC, APSI*
+
 ## 12.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -169,5 +337,6 @@ Explanation: Conservation Assured\
 | A2 | PTI report on Nameri CA\|TS approval (8 Oct 2026) | Checked online, 19 Nov 2026 |
 | A3 | Kaziranga rhino estimation 2022 (Assam Forest Department) | Standard reference figure; page check before print |
 
-All 12 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | UNESCO World Heritage List (Kaziranga 1985, Manas 1985); National Tiger Conservation Authority (tiger reserves of Assam); Assam Forest Department (national parks, rhino-horn destruction, 22 September 2021) | Checked December 2026 |
+All 27 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

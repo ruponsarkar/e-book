@@ -21,8 +21,8 @@
 
 ## 10.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a step-by-step solution follow each question. All 19 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু ধাপে ধাপে সমাধান দিয়া হৈছে। আটাইকেইটা (১৯টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a step-by-step solution follow each question. All 34 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু ধাপে ধাপে সমাধান দিয়া হৈছে। আটাইকেইটা (৩৪টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** 15 August 2026 is a Saturday. What day of the week is 15 August 2027?\
 ১৫ আগষ্ট ২০২৬ শনিবাৰ। ১৫ আগষ্ট ২০২৭ কি বাৰ?\
@@ -232,6 +232,174 @@ Solution: In 12 hours they coincide 11 times (once between 11 and 1), so in 24 h
 Solution: In 12 hours the hands are at right angles 22 times, so in a day **44** times.\
 সমাধান: ১২ ঘণ্টাত ২২ বাৰ সমকোণ হয়, সেয়ে এদিনত **৪৪** বাৰ।\
 *B10-C10-0019 · Clock facts · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**20.** 10 June 2026 is a Wednesday. What day of the week is 10 June 2027?\
+১০ জুন ২০২৬ বুধবাৰ। ১০ জুন ২০২৭ কি বাৰ?\
+(A) Thursday / বৃহস্পতিবাৰ\
+(B) Friday / শুকুৰবাৰ\
+(C) Wednesday / বুধবাৰ\
+(D) Saturday / শনিবাৰ\
+**Answer / উত্তৰ: (A) Thursday / বৃহস্পতিবাৰ**\
+Solution: 365 days = 52 weeks + 1 odd day, so the day moves one forward.\
+সমাধান: ৩৬৫ দিন = ৫২ সপ্তাহ + ১ অতিৰিক্ত দিন, গতিকে বাৰটো এদিন আগবাঢ়ে।\
+*B10-C10-0020 · Calendar · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**21.** 1 January 2028 is a Saturday. What day of the week is 1 January 2029?\
+১ জানুৱাৰী ২০২৮ শনিবাৰ। ১ জানুৱাৰী ২০২৯ কি বাৰ?\
+(A) Tuesday / মঙলবাৰ\
+(B) Monday / সোমবাৰ\
+(C) Sunday / দেওবাৰ\
+(D) Wednesday / বুধবাৰ\
+**Answer / উত্তৰ: (B) Monday / সোমবাৰ**\
+Solution: 2028 is a leap year (366 days = 2 odd days), so the day moves two forward.\
+সমাধান: ২০২৮ অধিবৰ্ষ (৩৬৬ দিন = ২ অতিৰিক্ত দিন), গতিকে বাৰটো দুদিন আগবাঢ়ে।\
+*B10-C10-0021 · Calendar · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**22.** 14 November 2026 is a Saturday. What day of the week is 25 December 2026?\
+১৪ নৱেম্বৰ ২০২৬ শনিবাৰ। ২৫ ডিচেম্বৰ ২০২৬ কি বাৰ?\
+(A) Saturday / শনিবাৰ\
+(B) Thursday / বৃহস্পতিবাৰ\
+(C) Sunday / দেওবাৰ\
+(D) Friday / শুকুৰবাৰ\
+**Answer / উত্তৰ: (D) Friday / শুকুৰবাৰ**\
+Solution: From 14 November to 25 December is 41 days = 5 weeks + 6 days, so move six days forward.\
+সমাধান: ১৪ নৱেম্বৰৰ পৰা ২৫ ডিচেম্বৰলৈ ৪১ দিন = ৫ সপ্তাহ + ৬ দিন, গতিকে ছদিন আগবাঢ়ক।\
+*B10-C10-0022 · Calendar · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**23.** How many odd days are there in 100 years?\
+১০০ বছৰত কেইটা অতিৰিক্ত দিন (odd days) থাকে?\
+(A) 1 / ১\
+(B) 2 / ২\
+(C) 5 / ৫\
+(D) 6 / ৬\
+**Answer / উত্তৰ: (C) 5 / ৫**\
+Solution: 100 years have 24 leap years and 76 ordinary years: 24 × 2 + 76 = 124 odd days = 17 weeks + 5.\
+সমাধান: ১০০ বছৰত ২৪টা অধিবৰ্ষ আৰু ৭৬টা সাধাৰণ বছৰ: ২৪ × ২ + ৭৬ = ১২৪ অতিৰিক্ত দিন = ১৭ সপ্তাহ + ৫।\
+*B10-C10-0023 · Odd days · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**24.** Was 1900 a leap year?\
+১৯০০ চন অধিবৰ্ষ আছিল নেকি?\
+(A) No, because a century year must be divisible by 400 / নহয়, কিয়নো শতিকাৰ বছৰ ৪০০ৰে বিভাজ্য হ'ব লাগে\
+(B) Yes, because it is divisible by 4 / হয়, কিয়নো ই ৪ৰে বিভাজ্য\
+(C) Yes, because it is divisible by 100 / হয়, কিয়নো ই ১০০ৰে বিভাজ্য\
+(D) No, because it is not divisible by 4 / নহয়, কিয়নো ই ৪ৰে বিভাজ্য নহয়\
+**Answer / উত্তৰ: (A) No, because a century year must be divisible by 400 / নহয়, কিয়নো শতিকাৰ বছৰ ৪০০ৰে বিভাজ্য হ'ব লাগে**\
+Solution: Century years are leap years only if divisible by 400; 1900 is not.\
+সমাধান: শতিকাৰ বছৰ ৪০০ৰে বিভাজ্য হ'লেহে অধিবৰ্ষ; ১৯০০ নহয়।\
+*B10-C10-0024 · Leap years · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** How many odd days are there in a leap year?\
+এটা অধিবৰ্ষত কেইটা অতিৰিক্ত দিন থাকে?\
+(A) 1 / ১\
+(B) 0 / ০\
+(C) 3 / ৩\
+(D) 2 / ২\
+**Answer / উত্তৰ: (D) 2 / ২**\
+Solution: 366 = 52 × 7 + 2.\
+সমাধান: ৩৬৬ = ৫২ × ৭ + ২।\
+*B10-C10-0025 · Odd days · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**26.** What is the angle between the hour and minute hands of a clock at 5:30?\
+৫:৩০ বজাত ঘড়ীৰ ঘণ্টা আৰু মিনিটৰ কাঁটাৰ মাজৰ কোণ কিমান?\
+(A) 5° / ৫°\
+(B) 15° / ১৫°\
+(C) 30° / ৩০°\
+(D) 45° / ৪৫°\
+**Answer / উত্তৰ: (B) 15° / ১৫°**\
+Solution: Angle = |30H − 5.5M| = |30 × 5 − 5.5 × 30| = 15°.\
+সমাধান: কোণ = |৩০H − ৫.৫M| = |৩০ × ৫ − ৫.৫ × ৩০| = ১৫°।\
+*B10-C10-0026 · Clock angles · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**27.** What is the angle between the hour and minute hands of a clock at 6:20?\
+৬:২০ বজাত ঘড়ীৰ ঘণ্টা আৰু মিনিটৰ কাঁটাৰ মাজৰ কোণ কিমান?\
+(A) 60° / ৬০°\
+(B) 85° / ৮৫°\
+(C) 70° / ৭০°\
+(D) 100° / ১০০°\
+**Answer / উত্তৰ: (C) 70° / ৭০°**\
+Solution: Angle = |30H − 5.5M| = |30 × 6 − 5.5 × 20| = 70°.\
+সমাধান: কোণ = |৩০H − ৫.৫M| = |৩০ × ৬ − ৫.৫ × ২০| = ৭০°।\
+*B10-C10-0027 · Clock angles · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** What is the angle between the hour and minute hands of a clock at 8:00?\
+৮:০০ বজাত ঘড়ীৰ ঘণ্টা আৰু মিনিটৰ কাঁটাৰ মাজৰ কোণ কিমান?\
+(A) 120° / ১২০°\
+(B) 110° / ১১০°\
+(C) 135° / ১৩৫°\
+(D) 150° / ১৫০°\
+**Answer / উত্তৰ: (A) 120° / ১২০°**\
+Solution: Angle = |30H − 5.5M| = |30 × 8 − 5.5 × 0| = 240°, so the smaller angle is 360° − that = 120°.\
+সমাধান: কোণ = |৩০H − ৫.৫M| = |৩০ × ৮ − ৫.৫ × ০| = ২৪০°, গতিকে সৰু কোণটো ৩৬০° − সেয়া = ১২০°।\
+*B10-C10-0028 · Clock angles · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**29.** What is the angle between the hour and minute hands of a clock at 10:15?\
+১০:১৫ বজাত ঘড়ীৰ ঘণ্টা আৰু মিনিটৰ কাঁটাৰ মাজৰ কোণ কিমান?\
+(A) 132.5° / ১৩২.৫°\
+(B) 142.5° / ১৪২.৫°\
+(C) 157.5° / ১৫৭.৫°\
+(D) 172.5° / ১৭২.৫°\
+**Answer / উত্তৰ: (B) 142.5° / ১৪২.৫°**\
+Solution: Angle = |30H − 5.5M| = |30 × 10 − 5.5 × 15| = 217.5°, so the smaller angle is 360° − that = 142.5°.\
+সমাধান: কোণ = |৩০H − ৫.৫M| = |৩০ × ১০ − ৫.৫ × ১৫| = ২১৭.৫°, গতিকে সৰু কোণটো ৩৬০° − সেয়া = ১৪২.৫°।\
+*B10-C10-0029 · Clock angles · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**30.** What is the angle between the hour and minute hands of a clock at 1:40?\
+১:৪০ বজাত ঘড়ীৰ ঘণ্টা আৰু মিনিটৰ কাঁটাৰ মাজৰ কোণ কিমান?\
+(A) 170° / ১৭০°\
+(B) 160° / ১৬০°\
+(C) 185° / ১৮৫°\
+(D) 190° / ১৯০°\
+**Answer / উত্তৰ: (A) 170° / ১৭০°**\
+Solution: Angle = |30H − 5.5M| = |30 × 1 − 5.5 × 40| = 190°, so the smaller angle is 360° − that = 170°.\
+সমাধান: কোণ = |৩০H − ৫.৫M| = |৩০ × ১ − ৫.৫ × ৪০| = ১৯০°, গতিকে সৰু কোণটো ৩৬০° − সেয়া = ১৭০°।\
+*B10-C10-0030 · Clock angles · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**31.** At what time between 7 and 8 o'clock do the hands of a clock coincide?\
+৭ আৰু ৮ বজাৰ মাজত কেতিয়া ঘড়ীৰ কাঁটা দুডাল একেলগ হয়?\
+(A) 35 minutes past 7 / ৩৫ minutes past ৭\
+(B) 38 minutes past 7 / ৩৮ minutes past ৭\
+(C) 38 2/11 minutes past 7 / ৩৮ ২/১১ minutes past ৭\
+(D) 40 minutes past 7 / ৪০ minutes past ৭\
+**Answer / উত্তৰ: (C) 38 2/11 minutes past 7 / ৩৮ ২/১১ minutes past ৭**\
+Solution: The minute hand must gain 210° at 5.5° a minute: 210/5.5 = 38 2/11 minutes.\
+সমাধান: মিনিটৰ কাঁটাই মিনিটে ৫.৫° হাৰত ২১০° আগবাঢ়িব লাগিব: ২১০/৫.৫ = ৩৮ ২/১১ মিনিট।\
+*B10-C10-0031 · Coinciding hands · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**32.** How many times do the hands of a clock point in exactly opposite directions in a day (24 hours)?\
+এদিনত (২৪ ঘণ্টা) ঘড়ীৰ কাঁটা দুডাল কিমানবাৰ ঠিক বিপৰীত দিশত থাকে?\
+(A) 24 / ২৪\
+(B) 22 / ২২\
+(C) 44 / ৪৪\
+(D) 48 / ৪৮\
+**Answer / উত্তৰ: (B) 22 / ২২**\
+Solution: They are opposite 11 times in every 12 hours, so 22 times a day.\
+সমাধান: প্ৰতি ১২ ঘণ্টাত ১১ বাৰ বিপৰীত হয়, গতিকে দিনত ২২ বাৰ।\
+*B10-C10-0032 · Clock hands · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**33.** A clock gains 5 minutes every hour. It is set right at 8 a.m. What time will it show at 2 p.m. (correct time)?\
+এটা ঘড়ী প্ৰতি ঘণ্টাত ৫ মিনিট আগবাঢ়ে। ৰাতিপুৱা ৮ বজাত ইয়াক শুদ্ধ কৰা হ'ল। শুদ্ধ সময় দুপৰীয়া ২ বজাত ই কিমান বজা দেখুৱাব?\
+(A) 2:25 p.m. / ২:২৫ p.m.\
+(B) 2:35 p.m. / ২:৩৫ p.m.\
+(C) 2:30 p.m. / ২:৩০ p.m.\
+(D) 1:30 p.m. / ১:৩০ p.m.\
+**Answer / উত্তৰ: (C) 2:30 p.m. / ২:৩০ p.m.**\
+Solution: 6 hours × 5 minutes = 30 minutes fast: 2:30 p.m.\
+সমাধান: ৬ ঘণ্টা × ৫ মিনিট = ৩০ মিনিট আগত: দুপৰীয়া ২:৩০।\
+*B10-C10-0033 · Faulty clocks · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**34.** Today is Monday. What day of the week will it be after 61 days?\
+আজি সোমবাৰ। ৬১ দিনৰ পিছত কি বাৰ হ'ব?\
+(A) Friday / শুকুৰবাৰ\
+(B) Sunday / দেওবাৰ\
+(C) Tuesday / মঙলবাৰ\
+(D) Saturday / শনিবাৰ\
+**Answer / উত্তৰ: (D) Saturday / শনিবাৰ**\
+Solution: 61 = 8 × 7 + 5, so move five days forward from Monday: Saturday.\
+সমাধান: ৬১ = ৮ × ৭ + ৫, গতিকে সোমবাৰৰ পৰা পাঁচদিন আগবাঢ়ক: শনিবাৰ।\
+*B10-C10-0034 · Calendar · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
 
 ## 10.3 References and verification status / উৎস আৰু সত্যাপন
 

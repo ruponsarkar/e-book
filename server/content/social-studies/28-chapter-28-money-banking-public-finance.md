@@ -24,8 +24,8 @@
 
 ## 28.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 21 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২১টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 36 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৩৬টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Money and the RBI / ধন আৰু ৰিজাৰ্ভ বেংক
 
@@ -282,6 +282,174 @@ Explanation: A tax is indirect when the person who pays it to the government can
 ব্যাখ্যা: কৰ চৰকাৰক দিয়া ব্যক্তিয়ে বোজাটো আনৰ ওপৰত দিব পাৰিলে সেই কৰক পৰোক্ষ কৰ বোলে।\
 *B8-C28-0021 · GST · Easy · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### E. More practice / অধিক অনুশীলন
+
+**22.** The rate at which the RBI borrows money from commercial banks is the:\
+ৰিজাৰ্ভ বেংকে বাণিজ্যিক বেংকৰ পৰা ধাৰ লোৱা হাৰক কি বোলা হয়?\
+(A) Bank rate / বেংক হাৰ\
+(B) Cash reserve ratio / নগদ সংৰক্ষণ অনুপাত\
+(C) Base rate / মূল হাৰ\
+(D) Reverse repo rate / ৰিভাৰ্চ ৰেপ' হাৰ\
+**Answer / উত্তৰ: (D) Reverse repo rate / ৰিভাৰ্চ ৰেপ' হাৰ**\
+Explanation: It is used to absorb extra money from the banking system. [X1]\
+ব্যাখ্যা: বেংকিং ব্যৱস্থাৰ অতিৰিক্ত ধন শোষণ কৰিবলৈ ইয়াক ব্যৱহাৰ কৰা হয়।\
+*B8-C28-0022 · Monetary policy · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**23.** The Statutory Liquidity Ratio (SLR) is the share of deposits banks must keep as:\
+বিধিবদ্ধ তৰল অনুপাত (এছ.এল.আৰ.) হ'ল বেংকে জমাৰ কিমান অংশ কি ৰূপত ৰাখিব লাগে?\
+(A) Liquid assets such as government securities, cash and gold / চৰকাৰী প্ৰতিভূতি, নগদ আৰু সোণৰ দৰে তৰল সম্পদ\
+(B) Loans to farmers / কৃষকক ঋণ\
+(C) Foreign currency only / কেৱল বিদেশী মুদ্ৰা\
+(D) Shares of companies / কোম্পানীৰ শ্বেয়াৰ\
+**Answer / উত্তৰ: (A) Liquid assets such as government securities, cash and gold / চৰকাৰী প্ৰতিভূতি, নগদ আৰু সোণৰ দৰে তৰল সম্পদ**\
+Explanation: Unlike CRR, SLR assets are kept by the banks themselves. [X1]\
+ব্যাখ্যা: চি.আৰ.আৰ.ৰ বিপৰীতে এছ.এল.আৰ.ৰ সম্পদ বেংকে নিজেই ৰাখে।\
+*B8-C28-0023 · Monetary policy · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**24.** The Reserve Bank of India has its central office in:\
+ভাৰতীয় ৰিজাৰ্ভ বেংকৰ কেন্দ্ৰীয় কাৰ্যালয় ক'ত?\
+(A) New Delhi / নতুন দিল্লী\
+(B) Kolkata / কলকাতা\
+(C) Mumbai / মুম্বাই\
+(D) Chennai / চেন্নাই\
+**Answer / উত্তৰ: (C) Mumbai / মুম্বাই**\
+Explanation: It was first based in Calcutta and moved to Bombay in 1937. [X1]\
+ব্যাখ্যা: প্ৰথমে ই কলিকতাত আছিল আৰু ১৯৩৭ চনত বম্বেলৈ স্থানান্তৰিত হয়।\
+*B8-C28-0024 · RBI · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** The RBI was nationalised in:\
+ভাৰতীয় ৰিজাৰ্ভ বেংক কেতিয়া ৰাষ্ট্ৰীয়কৰণ কৰা হৈছিল?\
+(A) 1949 / ১৯৪৯\
+(B) 1935 / ১৯৩৫\
+(C) 1955 / ১৯৫৫\
+(D) 1969 / ১৯৬৯\
+**Answer / উত্তৰ: (A) 1949 / ১৯৪৯**\
+Explanation: It had been a shareholders' bank before that. [X1]\
+ব্যাখ্যা: তাৰ আগতে ই এটা অংশীদাৰৰ বেংক আছিল।\
+*B8-C28-0025 · RBI · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**26.** On 8 November 2016, the government withdrew the legal tender status of notes of:\
+২০১৬ চনৰ ৮ নৱেম্বৰত চৰকাৰে কোনবোৰ নোটৰ আইনী মুদ্ৰাৰ মৰ্যাদা উঠাই লৈছিল?\
+(A) ₹100 and ₹500 / ₹১০০ আৰু ₹৫০০\
+(B) ₹1,000 and ₹2,000 / ₹১,০০০ আৰু ₹২,০০০\
+(C) ₹50 and ₹100 / ₹৫০ আৰু ₹১০০\
+(D) ₹500 and ₹1,000 / ₹৫০০ আৰু ₹১,০০০\
+**Answer / উত্তৰ: (D) ₹500 and ₹1,000 / ₹৫০০ আৰু ₹১,০০০**\
+Explanation: New ₹500 and ₹2,000 notes were then issued. [X1]\
+ব্যাখ্যা: তাৰ পিছত নতুন ₹৫০০ আৰু ₹২,০০০ৰ নোট প্ৰচলন কৰা হয়।\
+*B8-C28-0026 · Currency · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**27.** Regional Rural Banks were set up in:\
+আঞ্চলিক গ্ৰাম্য বেংক কেতিয়া স্থাপন কৰা হৈছিল?\
+(A) 1949 / ১৯৪৯\
+(B) 1975 / ১৯৭৫\
+(C) 1982 / ১৯৮২\
+(D) 1991 / ১৯৯১\
+**Answer / উত্তৰ: (B) 1975 / ১৯৭৫**\
+Explanation: They provide credit to small farmers, labourers and artisans in rural areas. [X1]\
+ব্যাখ্যা: এইবোৰে গ্ৰাম্য অঞ্চলৰ সৰু কৃষক, শ্ৰমিক আৰু শিল্পীক ঋণ দিয়ে।\
+*B8-C28-0027 · Banking · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**28.** The insurance sector in India is regulated by:\
+ভাৰতৰ বীমা খণ্ড কোনে নিয়ন্ত্ৰণ কৰে?\
+(A) SEBI / চেবি\
+(B) NABARD / নাবাৰ্ড\
+(C) IRDAI / আই.আৰ.ডি.এ.আই.\
+(D) PFRDA / পি.এফ.আৰ.ডি.এ.\
+**Answer / উত্তৰ: (C) IRDAI / আই.আৰ.ডি.এ.আই.**\
+Explanation: IRDAI stands for the Insurance Regulatory and Development Authority of India. [X1]\
+ব্যাখ্যা: আই.আৰ.ডি.এ.আই.ৰ সম্পূৰ্ণ ৰূপ ইন্সিওৰেন্স ৰেগুলেটৰী এণ্ড ডেভেলপমেণ্ট অথৰিটি অৱ ইণ্ডিয়া।\
+*B8-C28-0028 · Regulators · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** The National Pension System (NPS) is regulated by:\
+ৰাষ্ট্ৰীয় পেঞ্চন ব্যৱস্থা (এন.পি.এছ.) কোনে নিয়ন্ত্ৰণ কৰে?\
+(A) IRDAI / আই.আৰ.ডি.এ.আই.\
+(B) RBI / আৰ.বি.আই.\
+(C) SEBI / চেবি\
+(D) PFRDA / পি.এফ.আৰ.ডি.এ.\
+**Answer / উত্তৰ: (D) PFRDA / পি.এফ.আৰ.ডি.এ.**\
+Explanation: PFRDA is the Pension Fund Regulatory and Development Authority. [X1]\
+ব্যাখ্যা: পি.এফ.আৰ.ডি.এ. হ'ল পেঞ্চন ফাণ্ড ৰেগুলেটৰী এণ্ড ডেভেলপমেণ্ট অথৰিটি।\
+*B8-C28-0029 · Regulators · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**30.** Primary deficit is:\
+প্ৰাথমিক ঘাটি কি?\
+(A) Revenue deficit plus capital expenditure / ৰাজহ ঘাটিৰ লগত মূলধনী ব্যয়\
+(B) Fiscal deficit minus interest payments / ৰাজকোষীয় ঘাটিৰ পৰা সুদৰ পৰিশোধ বাদ দি\
+(C) Total income minus total savings / মুঠ আয়ৰ পৰা মুঠ সঞ্চয় বাদ দি\
+(D) Exports minus imports / ৰপ্তানিৰ পৰা আমদানি বাদ দি\
+**Answer / উত্তৰ: (B) Fiscal deficit minus interest payments / ৰাজকোষীয় ঘাটিৰ পৰা সুদৰ পৰিশোধ বাদ দি**\
+Explanation: It shows borrowing needed for current needs, excluding past debt costs. [X1]\
+ব্যাখ্যা: ই পূৰ্বৰ ঋণৰ খৰচ বাদ দি বৰ্তমানৰ প্ৰয়োজনৰ বাবে লগা ধাৰ দেখুৱায়।\
+*B8-C28-0030 · Public finance · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**31.** Revenue deficit occurs when:\
+ৰাজহ ঘাটি কেতিয়া হয়?\
+(A) Capital receipts exceed capital spending / মূলধনী প্ৰাপ্তি মূলধনী ব্যয়তকৈ বেছি হ'লে\
+(B) Imports exceed exports / আমদানি ৰপ্তানিতকৈ বেছি হ'লে\
+(C) Revenue expenditure exceeds revenue receipts / ৰাজহ ব্যয় ৰাজহ প্ৰাপ্তিতকৈ বেছি হ'লে\
+(D) Prices fall / দাম কমিলে\
+**Answer / উত্তৰ: (C) Revenue expenditure exceeds revenue receipts / ৰাজহ ব্যয় ৰাজহ প্ৰাপ্তিতকৈ বেছি হ'লে**\
+Explanation: It means the government borrows to meet day-to-day expenses. [X1]\
+ব্যাখ্যা: ইয়াৰ অৰ্থ চৰকাৰে দৈনন্দিন খৰচ বহন কৰিবলৈ ধাৰ লয়।\
+*B8-C28-0031 · Public finance · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**32.** Since 2017, the Union Budget has normally been presented on:\
+২০১৭ চনৰ পৰা কেন্দ্ৰীয় বাজেট সাধাৰণতে কেতিয়া দাখিল কৰা হয়?\
+(A) 1 February / ১ ফেব্ৰুৱাৰী\
+(B) 28 February / ২৮ ফেব্ৰুৱাৰী\
+(C) 1 April / ১ এপ্ৰিল\
+(D) 15 March / ১৫ মাৰ্চ\
+**Answer / উত্তৰ: (A) 1 February / ১ ফেব্ৰুৱাৰী**\
+Explanation: Earlier it was presented on the last working day of February. [X1]\
+ব্যাখ্যা: আগতে ইয়াক ফেব্ৰুৱাৰীৰ শেষ কৰ্মদিৱসত দাখিল কৰা হৈছিল।\
+*B8-C28-0032 · Public finance · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**33.** The State Bank of India traces its origin to the Bank of Calcutta, founded in:\
+ভাৰতীয় ষ্টেট বেংকৰ উৎপত্তি ক'ত প্ৰতিষ্ঠিত বেংক অৱ কেলকাটাৰ পৰা?\
+(A) 1906 / ১৯০৬\
+(B) 1857 / ১৮৫৭\
+(C) 1935 / ১৯৩৫\
+(D) 1806 / ১৮০৬\
+**Answer / উত্তৰ: (D) 1806 / ১৮০৬**\
+Explanation: It was later renamed the Bank of Bengal. [X1]\
+ব্যাখ্যা: পিছত ইয়াৰ নাম বেংক অৱ বেংগল ৰখা হয়।\
+*B8-C28-0033 · Banking · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**34.** The RBI launched pilots of the digital rupee (e₹), a central bank digital currency, in:\
+ৰিজাৰ্ভ বেংকে কেন্দ্ৰীয় বেংক ডিজিটেল মুদ্ৰা ডিজিটেল ৰুপী (e₹)ৰ পৰীক্ষামূলক প্ৰয়োগ কেতিয়া আৰম্ভ কৰিছিল?\
+(A) 2016 / ২০১৬\
+(B) 2022 / ২০২২\
+(C) 2019 / ২০১৯\
+(D) 2025 / ২০২৫\
+**Answer / উত্তৰ: (B) 2022 / ২০২২**\
+Explanation: Wholesale and retail pilots began in November and December 2022. [X1]\
+ব্যাখ্যা: ২০২২ চনৰ নৱেম্বৰ আৰু ডিচেম্বৰত পাইকাৰী আৰু খুচুৰা পৰীক্ষা আৰম্ভ হয়।\
+*B8-C28-0034 · Currency · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**35.** Under DICGC, bank deposits are insured up to:\
+ডি.আই.চি.জি.চি.ৰ অধীনত বেংকৰ জমা কিমানলৈ বীমাকৃত?\
+(A) ₹1 lakh per depositor / প্ৰতিজন জমাকাৰীৰ ₹১ লাখ\
+(B) ₹10 lakh per account / প্ৰতিটো একাউণ্টৰ ₹১০ লাখ\
+(C) The full amount / সম্পূৰ্ণ পৰিমাণ\
+(D) ₹5 lakh per depositor per bank / প্ৰতিটো বেংকত প্ৰতিজন জমাকাৰীৰ ₹৫ লাখ\
+**Answer / উত্তৰ: (D) ₹5 lakh per depositor per bank / প্ৰতিটো বেংকত প্ৰতিজন জমাকাৰীৰ ₹৫ লাখ**\
+Explanation: The limit was raised from ₹1 lakh to ₹5 lakh in 2020. [X1]\
+ব্যাখ্যা: ২০২০ চনত সীমা ₹১ লাখৰ পৰা ₹৫ লাখলৈ বৃদ্ধি কৰা হয়।\
+*B8-C28-0035 · Banking · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**36.** In the second round of bank nationalisation in 1980, how many banks were nationalised?\
+১৯৮০ চনৰ দ্বিতীয় পৰ্যায়ৰ বেংক ৰাষ্ট্ৰীয়কৰণত কেইখন বেংক ৰাষ্ট্ৰীয়কৰণ কৰা হৈছিল?\
+(A) Six / ছয়খন\
+(B) Fourteen / চৈধ্যখন\
+(C) Two / দুখন\
+(D) Twenty / বিশখন\
+**Answer / উত্তৰ: (A) Six / ছয়খন**\
+Explanation: It covered banks with deposits above ₹200 crore. [X1]\
+ব্যাখ্যা: ₹২০০ কোটিতকৈ অধিক জমা থকা বেংকবোৰ ইয়াত অন্তৰ্ভুক্ত আছিল।\
+*B8-C28-0036 · Banking · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
 ## 28.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -291,5 +459,6 @@ Explanation: A tax is indirect when the person who pays it to the government can
 | F1 | NCERT, *Introductory Macroeconomics* (Class XII), chapter "Government Budget and the Economy"; GST Council | Standard textbook facts; page check before print |
 | F2 | GST Council (56th meeting) — two-slab structure from 22 Sept 2025; Income-tax Act, 2025 in force from 1 April 2026 | Checked online, 19 Nov 2026 |
 
-All 21 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | Reserve Bank of India; Ministry of Finance (Budget documents); IRDAI; PFRDA; DICGC; State Bank of India history | Checked December 2026 |
+All 36 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

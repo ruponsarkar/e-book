@@ -43,8 +43,8 @@
 
 ## 11.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 63 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৬৩টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 78 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৭৮টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Early nationalism / আদিম জাতীয়তাবাদ
 
@@ -783,6 +783,174 @@ Explanation: Acharya J.B. Kripalani was Congress President from November 1946 to
 ব্যাখ্যা: আচাৰ্য জে. বি. কৃপালনী ১৯৪৬ৰ নৱেম্বৰৰ পৰা ১৯৪৭লৈ কংগ্ৰেছ সভাপতি আছিল; মৌলানা আজাদ ১৯৪০ৰ পৰা ১৯৪৬লৈ সভাপতি আছিল।\
 *B8-C11-0063 · Independence · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### G. More practice / অধিক অনুশীলন
+
+**64.** The Indian Association (1876), an early political body, was founded by:\
+প্ৰাৰম্ভিক ৰাজনৈতিক সংগঠন ইণ্ডিয়ান এছ'চিয়েচন (১৮৭৬) কোনে প্ৰতিষ্ঠা কৰিছিল?\
+(A) Surendranath Banerjee and Anandamohan Bose / সুৰেন্দ্ৰনাথ বেনাৰ্জী আৰু আনন্দমোহন বসু\
+(B) Dadabhai Naoroji / দাদাভাই নৌৰজী\
+(C) A.O. Hume / এ.অ'. হিউম\
+(D) Bal Gangadhar Tilak / বাল গংগাধৰ তিলক\
+**Answer / উত্তৰ: (A) Surendranath Banerjee and Anandamohan Bose / সুৰেন্দ্ৰনাথ বেনাৰ্জী আৰু আনন্দমোহন বসু**\
+Explanation: It was based in Calcutta and campaigned on civil service reforms. [X1]\
+ব্যাখ্যা: ইয়াৰ কেন্দ্ৰ কলিকতাত আছিল আৰু ই অসামৰিক সেৱাৰ সংস্কাৰৰ বাবে আন্দোলন কৰিছিল।\
+*B8-C11-0064 · Early nationalism · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**65.** In 1918 Gandhi led a satyagraha for peasants who could not pay revenue after crop failure at:\
+১৯১৮ চনত শস্য নষ্ট হোৱাৰ পিছত ৰাজহ দিব নোৱাৰা কৃষকৰ বাবে গান্ধীয়ে ক'ত সত্যাগ্ৰহ কৰিছিল?\
+(A) Bardoli, Gujarat / বাৰদোলী, গুজৰাট\
+(B) Champaran, Bihar / চম্পাৰণ, বিহাৰ\
+(C) Nagpur / নাগপুৰ\
+(D) Kheda, Gujarat / খেড়া, গুজৰাট\
+**Answer / উত্তৰ: (D) Kheda, Gujarat / খেড়া, গুজৰাট**\
+Explanation: Vallabhbhai Patel joined Gandhi in the Kheda campaign. [X1]\
+ব্যাখ্যা: খেড়া আন্দোলনত বল্লভভাই পেটেল গান্ধীৰ লগত যোগ দিছিল।\
+*B8-C11-0065 · Gandhian era · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**66.** Who is generally credited with first calling Gandhi "Mahatma"?\
+গান্ধীক প্ৰথমে "মহাত্মা" বুলি কোৱাৰ কৃতিত্ব সাধাৰণতে কাক দিয়া হয়?\
+(A) Jawaharlal Nehru / জৱাহৰলাল নেহৰু\
+(B) Subhas Chandra Bose / সুভাষচন্দ্ৰ বসু\
+(C) Rabindranath Tagore / ৰবীন্দ্ৰনাথ ঠাকুৰ\
+(D) Sarojini Naidu / সৰোজিনী নাইডু\
+**Answer / উত্তৰ: (C) Rabindranath Tagore / ৰবীন্দ্ৰনাথ ঠাকুৰ**\
+Explanation: Subhas Chandra Bose later called him "Father of the Nation" in a 1944 broadcast. [X1]\
+ব্যাখ্যা: পিছত ১৯৪৪ চনৰ এক প্ৰচাৰত সুভাষচন্দ্ৰ বসুৱে তেওঁক "জাতিৰ পিতা" বুলি কৈছিল।\
+*B8-C11-0066 · Gandhi · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**67.** The Nehru Report of 1928, a draft constitution for India, was prepared by a committee headed by:\
+ভাৰতৰ খচৰা সংবিধান নেহৰু প্ৰতিবেদন (১৯২৮) কাৰ নেতৃত্বত গঠিত সমিতিয়ে প্ৰস্তুত কৰিছিল?\
+(A) Jawaharlal Nehru / জৱাহৰলাল নেহৰু\
+(B) Motilal Nehru / মতিলাল নেহৰু\
+(C) B.R. Ambedkar / বি.আৰ. আম্বেদকৰ\
+(D) Tej Bahadur Sapru / তেজ বাহাদুৰ সাপ্ৰু\
+**Answer / উত্তৰ: (B) Motilal Nehru / মতিলাল নেহৰু**\
+Explanation: It demanded dominion status for India. [X1]\
+ব্যাখ্যা: ই ভাৰতৰ বাবে ডমিনিয়ন মৰ্যাদা দাবী কৰিছিল।\
+*B8-C11-0067 · Constitutional demands · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**68.** The Gandhi–Irwin Pact was signed in:\
+গান্ধী-আৰউইন চুক্তি কেতিয়া স্বাক্ষৰিত হৈছিল?\
+(A) January 1930 / জানুৱাৰী ১৯৩০\
+(B) August 1942 / আগষ্ট ১৯৪২\
+(C) December 1929 / ডিচেম্বৰ ১৯২৯\
+(D) March 1931 / মাৰ্চ ১৯৩১\
+**Answer / উত্তৰ: (D) March 1931 / মাৰ্চ ১৯৩১**\
+Explanation: Gandhi suspended civil disobedience and agreed to attend a Round Table Conference. [X1]\
+ব্যাখ্যা: গান্ধীয়ে আইন অমান্য আন্দোলন স্থগিত ৰাখি গোলমেজ বৈঠকত যোগ দিবলৈ সন্মত হয়।\
+*B8-C11-0068 · Civil Disobedience · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**69.** The Communal Award of 1932, which gave separate electorates to depressed classes, was announced by British PM:\
+অনগ্ৰসৰ শ্ৰেণীক পৃথক নিৰ্বাচকমণ্ডলী দিয়া ১৯৩২ চনৰ সাম্প্ৰদায়িক বঁটোৱাৰা কোনজন ব্ৰিটিছ প্ৰধানমন্ত্ৰীয়ে ঘোষণা কৰিছিল?\
+(A) Winston Churchill / উইনষ্টন চাৰ্চিল\
+(B) Clement Attlee / ক্লিমেণ্ট এটলী\
+(C) Ramsay MacDonald / ৰেমজে মেকডোনাল্ড\
+(D) Stanley Baldwin / ষ্টেনলী বাল্ডউইন\
+**Answer / উত্তৰ: (C) Ramsay MacDonald / ৰেমজে মেকডোনাল্ড**\
+Explanation: Gandhi's fast against it led to a negotiated agreement later that year. [X1]\
+ব্যাখ্যা: ইয়াৰ বিৰুদ্ধে গান্ধীৰ অনশনৰ ফলত সেই বছৰতে এক আলোচিত চুক্তি হয়।\
+*B8-C11-0069 · Constitutional demands · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**70.** The "August Offer" of 1940 was made by Viceroy:\
+১৯৪০ চনৰ "আগষ্ট প্ৰস্তাৱ" কোনজন ভাইচৰয়ে দিছিল?\
+(A) Lord Wavell / লৰ্ড ৱেভেল\
+(B) Lord Irwin / লৰ্ড আৰউইন\
+(C) Lord Mountbatten / লৰ্ড মাউণ্টবেটেন\
+(D) Lord Linlithgow / লৰ্ড লিনলিথগো\
+**Answer / উত্তৰ: (D) Lord Linlithgow / লৰ্ড লিনলিথগো**\
+Explanation: The Congress rejected it as inadequate. [X1]\
+ব্যাখ্যা: কংগ্ৰেছে ইয়াক অপৰ্যাপ্ত বুলি নাকচ কৰে।\
+*B8-C11-0070 · World War II · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**71.** The first person chosen by Gandhi to offer Individual Satyagraha in 1940 was:\
+১৯৪০ চনত ব্যক্তিগত সত্যাগ্ৰহ কৰিবলৈ গান্ধীয়ে প্ৰথমে কাক বাছি লৈছিল?\
+(A) Jawaharlal Nehru / জৱাহৰলাল নেহৰু\
+(B) Rajendra Prasad / ৰাজেন্দ্ৰ প্ৰসাদ\
+(C) Vinoba Bhave / বিনোবা ভাৱে\
+(D) C. Rajagopalachari / চি. ৰাজাগোপালাচাৰী\
+**Answer / উত্তৰ: (C) Vinoba Bhave / বিনোবা ভাৱে**\
+Explanation: Nehru was the second. [X1]\
+ব্যাখ্যা: নেহৰু দ্বিতীয়জন আছিল।\
+*B8-C11-0071 · World War II · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**72.** The Shimla Conference of 1945 was called by Viceroy:\
+১৯৪৫ চনৰ চিমলা সন্মিলন কোনজন ভাইচৰয়ে আহ্বান কৰিছিল?\
+(A) Lord Wavell / লৰ্ড ৱেভেল\
+(B) Lord Linlithgow / লৰ্ড লিনলিথগো\
+(C) Lord Mountbatten / লৰ্ড মাউণ্টবেটেন\
+(D) Lord Chelmsford / লৰ্ড চেমছফৰ্ড\
+**Answer / উত্তৰ: (A) Lord Wavell / লৰ্ড ৱেভেল**\
+Explanation: It failed over the Muslim League's claim to nominate all Muslim members. [X1]\
+ব্যাখ্যা: সকলো মুছলমান সদস্য মনোনীত কৰাৰ মুছলিম লীগৰ দাবীক লৈ ই বিফল হয়।\
+*B8-C11-0072 · Transfer of power · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**73.** The Indian Independence Act received royal assent on:\
+ভাৰতীয় স্বাধীনতা আইনে কেতিয়া ৰাজকীয় সন্মতি লাভ কৰিছিল?\
+(A) 15 August 1947 / ১৫ আগষ্ট ১৯৪৭\
+(B) 18 July 1947 / ১৮ জুলাই ১৯৪৭\
+(C) 3 June 1947 / ৩ জুন ১৯৪৭\
+(D) 26 January 1950 / ২৬ জানুৱাৰী ১৯৫০\
+**Answer / উত্তৰ: (B) 18 July 1947 / ১৮ জুলাই ১৯৪৭**\
+Explanation: It created two dominions, India and Pakistan, from 15 August 1947. [X1]\
+ব্যাখ্যা: ই ১৯৪৭ চনৰ ১৫ আগষ্টৰ পৰা ভাৰত আৰু পাকিস্তান দুটা ডমিনিয়ন সৃষ্টি কৰে।\
+*B8-C11-0073 · Transfer of power · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**74.** The Hindustan Republican Association was renamed the Hindustan Socialist Republican Association in 1928 under the leadership of:\
+১৯২৮ চনত কাৰ নেতৃত্বত হিন্দুস্তান ৰিপাব্লিকান এছ'চিয়েচনৰ নাম সলনি কৰি হিন্দুস্তান ছ'চিয়েলিষ্ট ৰিপাব্লিকান এছ'চিয়েচন ৰখা হয়?\
+(A) Chandrashekhar Azad / চন্দ্ৰশেখৰ আজাদ\
+(B) Surya Sen / সূৰ্য সেন\
+(C) Lala Har Dayal / লালা হৰ দয়াল\
+(D) Rash Behari Bose / ৰাসবিহাৰী বসু\
+**Answer / উত্তৰ: (A) Chandrashekhar Azad / চন্দ্ৰশেখৰ আজাদ**\
+Explanation: Azad died in a shoot-out in Allahabad in 1931. [X1]\
+ব্যাখ্যা: ১৯৩১ চনত এলাহাবাদত গুলীয়াগুলিত আজাদৰ মৃত্যু হয়।\
+*B8-C11-0074 · Revolutionaries · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**75.** The Kakori train robbery of 1925 is associated with:\
+১৯২৫ চনৰ কাকোৰী ৰেল ডকাইতি কাৰ সৈতে জড়িত?\
+(A) Surya Sen and Kalpana Dutt / সূৰ্য সেন আৰু কল্পনা দত্ত\
+(B) Khudiram Bose and Prafulla Chaki / ক্ষুদিৰাম বসু আৰু প্ৰফুল্ল চাকী\
+(C) Ram Prasad Bismil and Ashfaqulla Khan / ৰামপ্ৰসাদ বিছমিল আৰু আছফাকুল্লা খান\
+(D) Udham Singh / উধম সিং\
+**Answer / উত্তৰ: (C) Ram Prasad Bismil and Ashfaqulla Khan / ৰামপ্ৰসাদ বিছমিল আৰু আছফাকুল্লা খান**\
+Explanation: Both were hanged in 1927. [X1]\
+ব্যাখ্যা: দুয়োকে ১৯২৭ চনত ফাঁচী দিয়া হয়।\
+*B8-C11-0075 · Revolutionaries · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**76.** The Rani of Jhansi Regiment, the women's unit of the INA, was commanded by:\
+আই.এন.এ.ৰ মহিলা বাহিনী ঝাঁচীৰ ৰাণী ৰেজিমেণ্টৰ নেতৃত্ব কোনে দিছিল?\
+(A) Lakshmi Swaminathan (Sahgal) / লক্ষ্মী স্বামীনাথন (সেহগল)\
+(B) Aruna Asaf Ali / অৰুণা আছফ আলী\
+(C) Usha Mehta / উষা মেহতা\
+(D) Matangini Hazra / মাতংগিনী হাজৰা\
+**Answer / উত্তৰ: (A) Lakshmi Swaminathan (Sahgal) / লক্ষ্মী স্বামীনাথন (সেহগল)**\
+Explanation: Usha Mehta ran an underground radio during Quit India. [X1]\
+ব্যাখ্যা: ভাৰত এৰা আন্দোলনৰ সময়ত উষা মেহতাই এটা গোপন ৰেডিঅ' চলাইছিল।\
+*B8-C11-0076 · INA · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**77.** The *Komagata Maru* incident of 1914 involved a ship carrying Indian migrants who were refused entry to:\
+১৯১৪ চনৰ *কোমাগাটা মাৰু* ঘটনাত ভাৰতীয় প্ৰব্ৰজনকাৰী থকা এখন জাহাজক ক'ত প্ৰৱেশ কৰিবলৈ দিয়া হোৱা নাছিল?\
+(A) South Africa / দক্ষিণ আফ্ৰিকা\
+(B) Canada (Vancouver) / কানাডা (ভেংকুভাৰ)\
+(C) Australia / অষ্ট্ৰেলিয়া\
+(D) Fiji / ফিজি\
+**Answer / উত্তৰ: (B) Canada (Vancouver) / কানাডা (ভেংকুভাৰ)**\
+Explanation: On return, passengers were fired on at Budge Budge near Calcutta. [X1]\
+ব্যাখ্যা: উভতি অহাৰ পিছত কলিকতাৰ ওচৰৰ বজবজত যাত্ৰীসকলৰ ওপৰত গুলীচালনা কৰা হয়।\
+*B8-C11-0077 · Revolutionaries · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**78.** Bhogeswari Phukanani, a martyr of the Quit India Movement in Assam, was from:\
+অসমৰ ভাৰত এৰা আন্দোলনৰ শ্বহীদ ভোগেশ্বৰী ফুকননী ক'ৰ আছিল?\
+(A) Dibrugarh district / ডিব্ৰুগড় জিলা\
+(B) Goalpara district / গোৱালপাৰা জিলা\
+(C) Nagaon district (Barhampur) / নগাঁও জিলা (বৰহমপুৰ)\
+(D) Cachar district / কাছাৰ জিলা\
+**Answer / উত্তৰ: (C) Nagaon district (Barhampur) / নগাঁও জিলা (বৰহমপুৰ)**\
+Explanation: She was fatally injured by police in 1942 while in her sixties. [X1]\
+ব্যাখ্যা: ১৯৪২ চনত ষাঠি বছৰ বয়সত পুলিচৰ আঘাতত তেওঁ প্ৰাণ হেৰুৱায়।\
+*B8-C11-0078 · Assam · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
 ## 11.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -794,5 +962,6 @@ Explanation: Acharya J.B. Kripalani was Congress President from November 1946 to
 | N5 | Assam GK (Book 1), Chapter 6; Arun Bhuyan (ed.), *Political History of Assam*, Vols. II–III | **Book check pending** |
 | N6 | Assam GK (Book 1), Chapter 5 (Eastern Bengal and Assam, 1905–1912) | Cross-checked |
 
-All 63 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | NCERT *India and the Contemporary World* and *Themes in Indian History* Part III (Class 12), Theme 13; Bipan Chandra et al., *India's Struggle for Independence*; Government of Assam (Assam freedom fighters) | Checked December 2026 |
+All 78 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

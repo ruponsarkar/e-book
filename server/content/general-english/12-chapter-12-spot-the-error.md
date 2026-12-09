@@ -28,8 +28,8 @@
 
 ## 12.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and the rule it tests follow each question. All 20 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সংশ্লিষ্ট নিয়ম দিয়া হৈছে। আটাইকেইটা (২০টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন। প্ৰশ্ন আৰু বিকল্প পৰীক্ষাৰ দৰে ইংৰাজীত ৰখা হৈছে।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and the rule it tests follow each question. All 35 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সংশ্লিষ্ট নিয়ম দিয়া হৈছে। আটাইকেইটা (৩৫টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন। প্ৰশ্ন আৰু বিকল্প পৰীক্ষাৰ দৰে ইংৰাজীত ৰখা হৈছে।
 
 ### A. Verb and agreement errors / ক্ৰিয়া আৰু সংগতিৰ ভুল
 
@@ -257,6 +257,174 @@ Explanation: Rule: 'Furniture' is uncountable and takes a singular verb: 'is'.\
 ব্যাখ্যা: নিয়ম: 'Furniture' অগণনীয়; একবচন ক্ৰিয়া 'is' বহে।\
 *B11-C12-0020 · Uncountable nouns · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### D. More practice / অধিক অনুশীলন
+
+**21.** The sentence is divided into parts. Choose the part that has an error. If there is no error, choose 'No error':\
+বাক্যটো কেইটামান অংশত ভগোৱা হৈছে। যিটো অংশত ভুল আছে সেইটো বাছি উলিওৱা। ভুল নাথাকিলে 'No error' বাছি লোৱা:\
+(A) He is one of those boys\
+(B) who always\
+(C) comes late.\
+(D) No error\
+**Answer / উত্তৰ: (C) comes late.**\
+Explanation: Rule: In 'one of those + plural noun + who', the verb agrees with the plural noun: 'who always come late'.\
+ব্যাখ্যা: নিয়ম: 'one of those + বহুবচন বিশেষ্য + who' গঠনত ক্ৰিয়াই বহুবচন বিশেষ্যৰ লগত মিল খায়: 'who always come late'।\
+*B11-C12-0021 · Subject–verb agreement · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**22.** The sentence is divided into parts. Choose the part that has an error. If there is no error, choose 'No error':\
+বাক্যটো কেইটামান অংশত ভগোৱা হৈছে। যিটো অংশত ভুল আছে সেইটো বাছি উলিওৱা। ভুল নাথাকিলে 'No error' বাছি লোৱা:\
+(A) She told\
+(B) to me\
+(C) the whole story.\
+(D) No error\
+**Answer / উত্তৰ: (B) to me**\
+Explanation: Rule: 'Tell' takes a direct object without 'to': 'She told me the whole story'.\
+ব্যাখ্যা: নিয়ম: 'Tell'-এ 'to' নোহোৱাকৈ পোনপটীয়া কৰ্ম লয়: 'She told me the whole story'।\
+*B11-C12-0022 · Verbs · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**23.** The sentence is divided into parts. Choose the part that has an error. If there is no error, choose 'No error':\
+বাক্যটো কেইটামান অংশত ভগোৱা হৈছে। যিটো অংশত ভুল আছে সেইটো বাছি উলিওৱা। ভুল নাথাকিলে 'No error' বাছি লোৱা:\
+(A) I am\
+(B) looking forward to\
+(C) meet you.\
+(D) No error\
+**Answer / উত্তৰ: (C) meet you.**\
+Explanation: Rule: In 'look forward to', 'to' is a preposition, so it is followed by an -ing form: 'meeting you'.\
+ব্যাখ্যা: নিয়ম: 'look forward to'-ত 'to' সম্বন্ধসূচক অব্যয়, গতিকে পিছত -ing ৰূপ বহে: 'meeting you'।\
+*B11-C12-0023 · Gerunds · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**24.** The sentence is divided into parts. Choose the part that has an error. If there is no error, choose 'No error':\
+বাক্যটো কেইটামান অংশত ভগোৱা হৈছে। যিটো অংশত ভুল আছে সেইটো বাছি উলিওৱা। ভুল নাথাকিলে 'No error' বাছি লোৱা:\
+(A) He has lived\
+(B) in Dibrugarh\
+(C) since his childhood.\
+(D) No error\
+**Answer / উত্তৰ: (D) No error**\
+Explanation: Rule: The present perfect with 'since' is correct here. The sentence has no error.\
+ব্যাখ্যা: নিয়ম: ইয়াত 'since'ৰ সৈতে পুৰা বৰ্তমান শুদ্ধ। বাক্যটোত ভুল নাই।\
+*B11-C12-0024 · Tense · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**25.** The sentence is divided into parts. Choose the part that has an error. If there is no error, choose 'No error':\
+বাক্যটো কেইটামান অংশত ভগোৱা হৈছে। যিটো অংশত ভুল আছে সেইটো বাছি উলিওৱা। ভুল নাথাকিলে 'No error' বাছি লোৱা:\
+(A) He\
+(B) resembles to\
+(C) his father.\
+(D) No error\
+**Answer / উত্তৰ: (B) resembles to**\
+Explanation: Rule: 'Resemble' takes a direct object without a preposition: 'resembles his father'.\
+ব্যাখ্যা: নিয়ম: 'Resemble'-এ সম্বন্ধসূচক অব্যয় নোহোৱাকৈ কৰ্ম লয়: 'resembles his father'।\
+*B11-C12-0025 · Prepositions · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**26.** The sentence is divided into parts. Choose the part that has an error. If there is no error, choose 'No error':\
+বাক্যটো কেইটামান অংশত ভগোৱা হৈছে। যিটো অংশত ভুল আছে সেইটো বাছি উলিওৱা। ভুল নাথাকিলে 'No error' বাছি লোৱা:\
+(A) I did not\
+(B) see him\
+(C) since last Monday.\
+(D) No error\
+**Answer / উত্তৰ: (A) I did not**\
+Explanation: Rule: With 'since', the present perfect is needed: 'I have not seen him since last Monday'.\
+ব্যাখ্যা: নিয়ম: 'since'ৰ সৈতে পুৰা বৰ্তমান লাগে: 'I have not seen him since last Monday'।\
+*B11-C12-0026 · Tense · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**27.** The sentence is divided into parts. Choose the part that has an error. If there is no error, choose 'No error':\
+বাক্যটো কেইটামান অংশত ভগোৱা হৈছে। যিটো অংশত ভুল আছে সেইটো বাছি উলিওৱা। ভুল নাথাকিলে 'No error' বাছি লোৱা:\
+(A) He gave me\
+(B) an useful\
+(C) piece of advice.\
+(D) No error\
+**Answer / উত্তৰ: (B) an useful**\
+Explanation: Rule: 'Useful' begins with a 'yoo' (consonant) sound, so it takes 'a': 'a useful'.\
+ব্যাখ্যা: নিয়ম: 'Useful' 'ইউ' (ব্যঞ্জন) ধ্বনিৰে আৰম্ভ হয়, গতিকে 'a' বহে: 'a useful'।\
+*B11-C12-0027 · Articles · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** The sentence is divided into parts. Choose the part that has an error. If there is no error, choose 'No error':\
+বাক্যটো কেইটামান অংশত ভগোৱা হৈছে। যিটো অংশত ভুল আছে সেইটো বাছি উলিওৱা। ভুল নাথাকিলে 'No error' বাছি লোৱা:\
+(A) She dances\
+(B) gracefully,\
+(C) isn't it?\
+(D) No error\
+**Answer / উত্তৰ: (C) isn't it?**\
+Explanation: Rule: The tag must match the subject and auxiliary: 'She dances … , doesn't she?'\
+ব্যাখ্যা: নিয়ম: টেগটো কৰ্তা আৰু সহায়ক ক্ৰিয়াৰ সৈতে মিলিব লাগে: 'She dances … , doesn't she?'\
+*B11-C12-0028 · Question tags · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** The sentence is divided into parts. Choose the part that has an error. If there is no error, choose 'No error':\
+বাক্যটো কেইটামান অংশত ভগোৱা হৈছে। যিটো অংশত ভুল আছে সেইটো বাছি উলিওৱা। ভুল নাথাকিলে 'No error' বাছি লোৱা:\
+(A) The teacher\
+(B) made us\
+(C) to stand outside.\
+(D) No error\
+**Answer / উত্তৰ: (C) to stand outside.**\
+Explanation: Rule: After 'make' in the active voice, the bare infinitive is used without 'to': 'made us stand outside'.\
+ব্যাখ্যা: নিয়ম: কৰ্তৃবাচ্যত 'make'ৰ পিছত 'to' নোহোৱা infinitive বহে: 'made us stand outside'।\
+*B11-C12-0029 · Infinitives · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**30.** The sentence is divided into parts. Choose the part that has an error. If there is no error, choose 'No error':\
+বাক্যটো কেইটামান অংশত ভগোৱা হৈছে। যিটো অংশত ভুল আছে সেইটো বাছি উলিওৱা। ভুল নাথাকিলে 'No error' বাছি লোৱা:\
+(A) Unless you\
+(B) do not work hard,\
+(C) you will fail.\
+(D) No error\
+**Answer / উত্তৰ: (B) do not work hard,**\
+Explanation: Rule: 'Unless' already means 'if not', so 'not' must not be added: 'Unless you work hard'.\
+ব্যাখ্যা: নিয়ম: 'Unless' মানেই 'if not', গতিকে 'not' যোগ কৰিব নালাগে: 'Unless you work hard'।\
+*B11-C12-0030 · Conjunctions · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**31.** The sentence is divided into parts. Choose the part that has an error. If there is no error, choose 'No error':\
+বাক্যটো কেইটামান অংশত ভগোৱা হৈছে। যিটো অংশত ভুল আছে সেইটো বাছি উলিওৱা। ভুল নাথাকিলে 'No error' বাছি লোৱা:\
+(A) He\
+(B) is knowing\
+(C) the answer.\
+(D) No error\
+**Answer / উত্তৰ: (B) is knowing**\
+Explanation: Rule: Stative verbs such as 'know' are not normally used in continuous forms: 'He knows the answer'.\
+ব্যাখ্যা: নিয়ম: 'know'ৰ দৰে অৱস্থাবাচক ক্ৰিয়া সাধাৰণতে চলিত ৰূপত নবহে: 'He knows the answer'।\
+*B11-C12-0031 · Tense · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**32.** The sentence is divided into parts. Choose the part that has an error. If there is no error, choose 'No error':\
+বাক্যটো কেইটামান অংশত ভগোৱা হৈছে। যিটো অংশত ভুল আছে সেইটো বাছি উলিওৱা। ভুল নাথাকিলে 'No error' বাছি লোৱা:\
+(A) Being a rainy day,\
+(B) we stayed\
+(C) at home.\
+(D) No error\
+**Answer / উত্তৰ: (A) Being a rainy day,**\
+Explanation: Rule: The participle has no proper subject (a dangling participle); say 'It being a rainy day, …'.\
+ব্যাখ্যা: নিয়ম: পাৰ্টিচিপলটোৰ উপযুক্ত কৰ্তা নাই; শুদ্ধ ৰূপ 'It being a rainy day, …'।\
+*B11-C12-0032 · Participles · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**33.** The sentence is divided into parts. Choose the part that has an error. If there is no error, choose 'No error':\
+বাক্যটো কেইটামান অংশত ভগোৱা হৈছে। যিটো অংশত ভুল আছে সেইটো বাছি উলিওৱা। ভুল নাথাকিলে 'No error' বাছি লোৱা:\
+(A) I\
+(B) will return\
+(C) your book until Monday.\
+(D) No error\
+**Answer / উত্তৰ: (C) your book until Monday.**\
+Explanation: Rule: 'By' marks a deadline; 'until' marks a continuing period: 'return your book by Monday'.\
+ব্যাখ্যা: নিয়ম: শেষ সময়সীমা বুজাবলৈ 'by' বহে; চলি থকা সময় বুজাবলৈ 'until': 'return your book by Monday'।\
+*B11-C12-0033 · Prepositions · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**34.** The sentence is divided into parts. Choose the part that has an error. If there is no error, choose 'No error':\
+বাক্যটো কেইটামান অংশত ভগোৱা হৈছে। যিটো অংশত ভুল আছে সেইটো বাছি উলিওৱা। ভুল নাথাকিলে 'No error' বাছি লোৱা:\
+(A) The doctor\
+(B) advised him\
+(C) to avoid from sweets.\
+(D) No error\
+**Answer / উত্তৰ: (C) to avoid from sweets.**\
+Explanation: Rule: 'Avoid' takes a direct object without 'from': 'to avoid sweets'.\
+ব্যাখ্যা: নিয়ম: 'Avoid'-এ 'from' নোহোৱাকৈ পোনপটীয়া কৰ্ম লয়: 'to avoid sweets'।\
+*B11-C12-0034 · Verbs · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**35.** The sentence is divided into parts. Choose the part that has an error. If there is no error, choose 'No error':\
+বাক্যটো কেইটামান অংশত ভগোৱা হৈছে। যিটো অংশত ভুল আছে সেইটো বাছি উলিওৱা। ভুল নাথাকিলে 'No error' বাছি লোৱা:\
+(A) Please\
+(B) tell me\
+(C) where do you live.\
+(D) No error\
+**Answer / উত্তৰ: (C) where do you live.**\
+Explanation: Rule: An indirect question uses statement word order: 'where you live'.\
+ব্যাখ্যা: নিয়ম: পৰোক্ষ প্ৰশ্নত বিবৃতিৰ শব্দক্ৰম বহে: 'where you live'।\
+*B11-C12-0035 · Word order · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
 ## 12.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -265,5 +433,5 @@ Explanation: Rule: 'Furniture' is uncountable and takes a singular verb: 'is'.\
 | E2 | NCERT/SEBA English grammar textbooks (Classes VI–X) | **Book check pending** |
 | E3 | Cambridge / Oxford learner's dictionaries (meanings, spellings, usage) | **Check pending** |
 
-All 20 questions are **\[Practice\]** questions written for this book; none is a previous-year question. They stay at status Fact-checked (not Verified) until the checks above are done.\
-আটাইকেইটা (২০টা) প্ৰশ্ন এই কিতাপৰ বাবে লিখা **\[অনুশীলনী\]** প্ৰশ্ন; কোনোটোৱেই পূৰ্বৰ বছৰৰ প্ৰশ্ন নহয়। ওপৰৰ পৰীক্ষাসমূহ নোহোৱালৈকে এইবোৰ "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।
+All 35 questions are **\[Practice\]** questions written for this book; none is a previous-year question. They stay at status Fact-checked (not Verified) until the checks above are done.\
+আটাইকেইটা (৩৫টা) প্ৰশ্ন এই কিতাপৰ বাবে লিখা **\[অনুশীলনী\]** প্ৰশ্ন; কোনোটোৱেই পূৰ্বৰ বছৰৰ প্ৰশ্ন নহয়। ওপৰৰ পৰীক্ষাসমূহ নোহোৱালৈকে এইবোৰ "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

@@ -17,8 +17,8 @@
 
 ## 5.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 26 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (২৬টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 41 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (৪১টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** What is 15% of 480?\
 ৪৮০ৰ ১৫% কিমান?\
@@ -305,6 +305,174 @@ Solution: Pass marks = 210 + 35 = 245 = 35% of maximum, so maximum = 245 × 100/
 Solution: Pass marks = 165 + 33 = 198 = 33% of maximum, so maximum = 198 × 100/33 = 600.\
 সমাধান: উত্তীৰ্ণ নম্বৰ = ১৬৫ + ৩৩ = ১৯৮ = পূৰ্ণমানৰ ৩৩%, সেয়ে পূৰ্ণমান = ১৯৮ × ১০০/৩৩ = ৬০০।\
 *B12-C05-0026 · Examinations · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**27.** What is 18% of 650?\
+৬৫০ৰ ১৮% কিমান?\
+(A) 107 / ১০৭\
+(B) 127 / ১২৭\
+(C) 117 / ১১৭\
+(D) 108 / ১০৮\
+**Answer / উত্তৰ: (C) 117 / ১১৭**\
+Solution: 18 × 650 / 100 = 117.\
+সমাধান: ১৮ × ৬৫০ / ১০০ = ১১৭।\
+*B12-C05-0027 · Basics · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**28.** What percentage of 360 is 54?\
+৫৪, ৩৬০ৰ কিমান শতাংশ?\
+(A) 15% / ১৫%\
+(B) 12% / ১২%\
+(C) 18% / ১৮%\
+(D) 20% / ২০%\
+**Answer / উত্তৰ: (A) 15% / ১৫%**\
+Solution: 54 / 360 × 100 = 15%.\
+সমাধান: ৫৪ / ৩৬০ × ১০০ = ১৫%।\
+*B12-C05-0028 · Basics · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**29.** Express 7/20 as a percentage.\
+৭/২০ক শতাংশত প্ৰকাশ কৰা।\
+(A) 28% / ২৮%\
+(B) 35% / ৩৫%\
+(C) 70% / ৭০%\
+(D) 3.5% / ৩.৫%\
+**Answer / উত্তৰ: (B) 35% / ৩৫%**\
+Solution: 7/20 × 100 = 35%.\
+সমাধান: ৭/২০ × ১০০ = ৩৫%।\
+*B12-C05-0029 · Basics · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**30.** A's income is 40% less than B's. By what percentage is B's income more than A's?\
+A-ৰ আয় B-তকৈ ৪০% কম। B-ৰ আয় A-তকৈ কিমান শতাংশ বেছি?\
+(A) 40% / ৪০%\
+(B) 66 2/3% / ৬৬ ২/৩%\
+(C) 60% / ৬০%\
+(D) 33 1/3% / ৩৩ ১/৩%\
+**Answer / উত্তৰ: (B) 66 2/3% / ৬৬ ২/৩%**\
+Solution: If B = 100, A = 60. B is 40 more than A: 40/60 × 100 = 66 2/3%.\
+সমাধান: B = ১০০ হ'লে A = ৬০। B, A-তকৈ ৪০ বেছি: ৪০/৬০ × ১০০ = ৬৬ ২/৩%।\
+*B12-C05-0030 · Percentage comparison · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**31.** The price of petrol rises by 20%. By what percentage must a family reduce its consumption to keep its spending the same?\
+পেট্ৰ'লৰ দাম ২০% বাঢ়িল। খৰচ একে ৰাখিবলৈ এটা পৰিয়ালে ব্যৱহাৰ কিমান শতাংশ কমাব লাগিব?\
+(A) 16 2/3% / ১৬ ২/৩%\
+(B) 20% / ২০%\
+(C) 15% / ১৫%\
+(D) 25% / ২৫%\
+**Answer / উত্তৰ: (A) 16 2/3% / ১৬ ২/৩%**\
+Solution: Reduction = 20/(100 + 20) × 100 = 16 2/3%.\
+সমাধান: হ্ৰাস = ২০/(১০০ + ২০) × ১০০ = ১৬ ২/৩%।\
+*B12-C05-0031 · Consumption and expenditure · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**32.** The population of a town is 80,000. It falls by 5% every year. What will it be after 2 years?\
+এখন নগৰৰ জনসংখ্যা ৮০,০০০। প্ৰতি বছৰে ই ৫% কমে। ২ বছৰৰ পিছত জনসংখ্যা কিমান হ'ব?\
+(A) 72,000 / ৭২,০০০\
+(B) 72,400 / ৭২,৪০০\
+(C) 76,000 / ৭৬,০০০\
+(D) 72,200 / ৭২,২০০\
+**Answer / উত্তৰ: (D) 72,200 / ৭২,২০০**\
+Solution: 80,000 × 0.95 × 0.95 = 72,200.\
+সমাধান: ৮০,০০০ × ০.৯৫ × ০.৯৫ = ৭২,২০০।\
+*B12-C05-0032 · Population · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**33.** A student needs 36% to pass. He gets 198 marks and fails by 18 marks. What are the maximum marks?\
+উত্তীৰ্ণ হ'বলৈ এজন ছাত্ৰক ৩৬% নম্বৰ লাগে। তেওঁ ১৯৮ নম্বৰ পায় আৰু ১৮ নম্বৰৰ বাবে অনুত্তীৰ্ণ হয়। পূৰ্ণমান কিমান?\
+(A) 550 / ৫৫০\
+(B) 600 / ৬০০\
+(C) 640 / ৬৪০\
+(D) 500 / ৫০০\
+**Answer / উত্তৰ: (B) 600 / ৬০০**\
+Solution: Pass mark = 198 + 18 = 216 = 36% of the total, so total = 216 × 100 / 36 = 600.\
+সমাধান: উত্তীৰ্ণ নম্বৰ = ১৯৮ + ১৮ = ২১৬ = মুঠৰ ৩৬%, গতিকে মুঠ = ২১৬ × ১০০ / ৩৬ = ৬০০।\
+*B12-C05-0033 · Pass marks · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**34.** In an examination, 65% passed in English, 55% passed in Mathematics and 20% failed in both. What percentage passed in both?\
+এখন পৰীক্ষাত ৬৫%-এ ইংৰাজীত, ৫৫%-এ গণিতত উত্তীৰ্ণ হ'ল আৰু ২০% দুয়োটাতে অনুত্তীৰ্ণ হ'ল। দুয়োটাতে কিমান শতাংশ উত্তীৰ্ণ হ'ল?\
+(A) 20% / ২০%\
+(B) 35% / ৩৫%\
+(C) 45% / ৪৫%\
+(D) 40% / ৪০%\
+**Answer / উত্তৰ: (D) 40% / ৪০%**\
+Solution: Failed in English 35%, in Maths 45%, in both 20%. Failed in at least one = 35 + 45 − 20 = 60%, so passed in both = 40%.\
+সমাধান: ইংৰাজীত অনুত্তীৰ্ণ ৩৫%, গণিতত ৪৫%, দুয়োটাত ২০%। অন্ততঃ এটাত অনুত্তীৰ্ণ = ৩৫ + ৪৫ − ২০ = ৬০%, গতিকে দুয়োটাতে উত্তীৰ্ণ = ৪০%।\
+*B12-C05-0034 · Sets and percentages · Hard · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**35.** After a 15% decrease, a number becomes 340. What was the original number?\
+১৫% হ্ৰাস পোৱাৰ পিছত এটা সংখ্যা ৩৪০ হয়। মূল সংখ্যাটো কি আছিল?\
+(A) 391 / ৩৯১\
+(B) 425 / ৪২৫\
+(C) 360 / ৩৬০\
+(D) 400 / ৪০০\
+**Answer / উত্তৰ: (D) 400 / ৪০০**\
+Solution: 85% of the number = 340, so the number = 340 × 100 / 85 = 400.\
+সমাধান: সংখ্যাটোৰ ৮৫% = ৩৪০, গতিকে সংখ্যাটো = ৩৪০ × ১০০ / ৮৫ = ৪০০।\
+*B12-C05-0035 · Reverse percentage · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**36.** If the radius of a circle is increased by 10%, by what percentage does its area increase?\
+এটা বৃত্তৰ ব্যাসাৰ্ধ ১০% বঢ়ালে ইয়াৰ কালি কিমান শতাংশ বাঢ়িব?\
+(A) 21% / ২১%\
+(B) 10% / ১০%\
+(C) 20% / ২০%\
+(D) 11% / ১১%\
+**Answer / উত্তৰ: (A) 21% / ২১%**\
+Solution: Area ∝ r²: 1.1² = 1.21, an increase of 21%.\
+সমাধান: কালি ∝ r²: ১.১² = ১.২১, অৰ্থাৎ ২১% বৃদ্ধি।\
+*B12-C05-0036 · Successive change · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**37.** A man spends 75% of his income. His income rises by 20% and his expenditure by 10%. By what percentage do his savings increase?\
+এজন মানুহে আয়ৰ ৭৫% খৰচ কৰে। তেওঁৰ আয় ২০% আৰু খৰচ ১০% বাঢ়িল। তেওঁৰ সঞ্চয় কিমান শতাংশ বাঢ়িল?\
+(A) 30% / ৩০%\
+(B) 10% / ১০%\
+(C) 50% / ৫০%\
+(D) 25% / ২৫%\
+**Answer / উত্তৰ: (C) 50% / ৫০%**\
+Solution: Income 100, spending 75, saving 25. New income 120, spending 82.5, saving 37.5: up 12.5/25 = 50%.\
+সমাধান: আয় ১০০, খৰচ ৭৫, সঞ্চয় ২৫। নতুন আয় ১২০, খৰচ ৮২.৫, সঞ্চয় ৩৭.৫: বৃদ্ধি ১২.৫/২৫ = ৫০%।\
+*B12-C05-0037 · Income and savings · Hard · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**38.** What is 25% of 40% of 900?\
+৯০০ৰ ৪০%ৰ ২৫% কিমান?\
+(A) 90 / ৯০\
+(B) 100 / ১০০\
+(C) 80 / ৮০\
+(D) 120 / ১২০\
+**Answer / উত্তৰ: (A) 90 / ৯০**\
+Solution: 40% of 900 = 360; 25% of 360 = 90.\
+সমাধান: ৯০০ৰ ৪০% = ৩৬০; ৩৬০ৰ ২৫% = ৯০।\
+*B12-C05-0038 · Basics · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**39.** One number is 20% more than another, and their difference is 15. What is the larger number?\
+এটা সংখ্যা আনটোতকৈ ২০% বেছি আৰু ইহঁতৰ পাৰ্থক্য ১৫। ডাঙৰ সংখ্যাটো কি?\
+(A) 75 / ৭৫\
+(B) 105 / ১০৫\
+(C) 80 / ৮০\
+(D) 90 / ৯০\
+**Answer / উত্তৰ: (D) 90 / ৯০**\
+Solution: If the smaller is x, the larger is 1.2x, so 0.2x = 15, x = 75 and the larger is 90.\
+সমাধান: সৰুটো x হ'লে ডাঙৰটো ১.২x, গতিকে ০.২x = ১৫, x = ৭৫ আৰু ডাঙৰটো ৯০।\
+*B12-C05-0039 · Percentage comparison · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**40.** Fresh grapes contain 90% water and dry grapes 20% water. How many kg of dry grapes can be got from 40 kg of fresh grapes?\
+কেঁচা আঙুৰত ৯০% আৰু শুকান আঙুৰত ২০% পানী থাকে। ৪০ কি.গ্ৰা. কেঁচা আঙুৰৰ পৰা কিমান কি.গ্ৰা. শুকান আঙুৰ পোৱা যাব?\
+(A) 4 / ৪\
+(B) 5 / ৫\
+(C) 8 / ৮\
+(D) 10 / ১০\
+**Answer / উত্তৰ: (B) 5 / ৫**\
+Solution: Solid part = 10% of 40 = 4 kg, which is 80% of the dry grapes: 4 × 100 / 80 = 5 kg.\
+সমাধান: কঠিন অংশ = ৪০ৰ ১০% = ৪ কি.গ্ৰা., যিটো শুকান আঙুৰৰ ৮০%: ৪ × ১০০ / ৮০ = ৫ কি.গ্ৰা.।\
+*B12-C05-0040 · Applications · Hard · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**41.** What is 0.5% of 3000?\
+৩০০০ৰ ০.৫% কিমান?\
+(A) 150 / ১৫০\
+(B) 1.5 / ১.৫\
+(C) 15 / ১৫\
+(D) 0.15 / ০.১৫\
+**Answer / উত্তৰ: (C) 15 / ১৫**\
+Solution: 0.5 × 3000 / 100 = 15.\
+সমাধান: ০.৫ × ৩০০০ / ১০০ = ১৫।\
+*B12-C05-0041 · Basics · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
 
 ## 5.3 References and verification status / উৎস আৰু সত্যাপন
 

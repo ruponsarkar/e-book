@@ -23,8 +23,8 @@
 
 ## 14.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 15 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১৫টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 30 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৩০টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Ecology and pollution / পৰিস্থিতিবিজ্ঞান আৰু প্ৰদূষণ
 
@@ -197,11 +197,180 @@ Explanation: It is in Morigaon district. Hoolock gibbons are protected at Hoollo
 ব্যাখ্যা: ই মৰিগাঁও জিলাত। যোৰহাটৰ হোলোঙাপাৰত উলুকক সুৰক্ষা দিয়া হয়।\
 *B9-C14-0015 · Assam · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### D. More practice / অধিক অনুশীলন
+
+**16.** The Earth Summit of 1992 was held at:\
+১৯৯২ চনৰ পৃথিৱী সন্মিলন ক'ত অনুষ্ঠিত হৈছিল?\
+(A) Stockholm / ষ্টকহোম\
+(B) Kyoto / কিয়োটো\
+(C) Rio de Janeiro / ৰিঅ' ডি জেনেইৰো\
+(D) Johannesburg / জোহানেছবাৰ্গ\
+**Answer / উত্তৰ: (C) Rio de Janeiro / ৰিঅ' ডি জেনেইৰো**\
+Explanation: It produced the UN climate convention (UNFCCC) and Agenda 21; Stockholm hosted the 1972 conference. [X1]\
+ব্যাখ্যা: ইয়াৰ পৰা ৰাষ্ট্ৰসংঘৰ জলবায়ু সন্ধি (ইউ.এন.এফ.চি.চি.চি.) আৰু এজেণ্ডা ২১ জন্ম হয়; ষ্টকহোমত ১৯৭২ চনৰ সন্মিলন হৈছিল।\
+*B9-C14-0016 · Global agreements · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**17.** The Kyoto Protocol (1997) is concerned with:\
+কিয়োটো প্ৰট'কল (১৯৯৭) কিহৰ সৈতে জড়িত?\
+(A) Protecting migratory birds / প্ৰব্ৰজনকাৰী চৰাই সুৰক্ষা\
+(B) Banning nuclear tests / পাৰমাণৱিক পৰীক্ষা নিষিদ্ধ\
+(C) Cutting greenhouse gas emissions / গ্ৰীণহাউছ গেছ নিৰ্গমন হ্ৰাস\
+(D) Trade in endangered species / বিপন্ন প্ৰজাতিৰ বাণিজ্য\
+**Answer / উত্তৰ: (C) Cutting greenhouse gas emissions / গ্ৰীণহাউছ গেছ নিৰ্গমন হ্ৰাস**\
+Explanation: It set binding targets for developed countries. [X1]\
+ব্যাখ্যা: ই উন্নত দেশসমূহৰ বাবে বাধ্যতামূলক লক্ষ্য নিৰ্ধাৰণ কৰিছিল।\
+*B9-C14-0017 · Global agreements · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**18.** CITES is an international agreement on:\
+চাইটিছ (CITES) কিহৰ ওপৰত আন্তঃৰাষ্ট্ৰীয় চুক্তি?\
+(A) Ozone protection / অ'জন সুৰক্ষা\
+(B) Trade in endangered wild animals and plants / বিপন্ন বন্য প্ৰাণী আৰু উদ্ভিদৰ বাণিজ্য\
+(C) Ocean fishing quotas / সাগৰত মাছ ধৰাৰ কোটা\
+(D) Desertification / মৰুকৰণ\
+**Answer / উত্তৰ: (B) Trade in endangered wild animals and plants / বিপন্ন বন্য প্ৰাণী আৰু উদ্ভিদৰ বাণিজ্য**\
+Explanation: It came into force in 1975 to ensure trade does not threaten species' survival. [X1]\
+ব্যাখ্যা: বাণিজ্যই প্ৰজাতিৰ অস্তিত্বৰ ভাবুকি নহ'বলৈ ই ১৯৭৫ চনত কাৰ্যকৰী হয়।\
+*B9-C14-0018 · Global agreements · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**19.** India's Wildlife (Protection) Act was passed in:\
+ভাৰতৰ বন্যপ্ৰাণী (সুৰক্ষা) আইন কেতিয়া গৃহীত হৈছিল?\
+(A) 1972 / ১৯৭২\
+(B) 1980 / ১৯৮০\
+(C) 1986 / ১৯৮৬\
+(D) 2002 / ২০০২\
+**Answer / উত্তৰ: (A) 1972 / ১৯৭২**\
+Explanation: It provides schedules of protected animals; the Forest (Conservation) Act came in 1980. [X1]\
+ব্যাখ্যা: ইয়াত সুৰক্ষিত প্ৰাণীৰ অনুসূচী আছে; বন (সংৰক্ষণ) আইন ১৯৮০ চনত আহে।\
+*B9-C14-0019 · Laws · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**20.** The Environment (Protection) Act, an umbrella law, was passed in:\
+এখন সামগ্ৰিক আইন পৰিৱেশ (সুৰক্ষা) আইন কেতিয়া গৃহীত হৈছিল?\
+(A) 1986 / ১৯৮৬\
+(B) 1972 / ১৯৭২\
+(C) 1992 / ১৯৯২\
+(D) 2010 / ২০১০\
+**Answer / উত্তৰ: (A) 1986 / ১৯৮৬**\
+Explanation: It was enacted after the Bhopal disaster of 1984. [X1]\
+ব্যাখ্যা: ১৯৮৪ চনৰ ভোপাল দুৰ্ঘটনাৰ পিছত ইয়াক প্ৰণয়ন কৰা হয়।\
+*B9-C14-0020 · Laws · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**21.** How many of the world's biodiversity hotspots lie wholly or partly in India?\
+বিশ্বৰ কেইটা জৈৱবৈচিত্ৰ্যৰ হটস্পট সম্পূৰ্ণ বা আংশিকভাৱে ভাৰতত আছে?\
+(A) Two / দুটা\
+(B) Six / ছটা\
+(C) Eight / আঠটা\
+(D) Four / চাৰিটা\
+**Answer / উত্তৰ: (D) Four / চাৰিটা**\
+Explanation: They are the Himalaya, Indo-Burma, Western Ghats–Sri Lanka and Sundaland (Nicobar Islands). [X1]\
+ব্যাখ্যা: সেইকেইটা হ'ল হিমালয়, ইণ্ডো-বাৰ্মা, পশ্চিমঘাট-শ্ৰীলংকা আৰু ছুণ্ডালেণ্ড (নিকোবৰ দ্বীপপুঞ্জ)।\
+*B9-C14-0021 · Biodiversity · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**22.** The IUCN Red List is a list of:\
+আই.ইউ.চি.এন. ৰেড লিষ্ট কিহৰ তালিকা?\
+(A) The conservation status of species / প্ৰজাতিৰ সংৰক্ষণ স্থিতি\
+(B) Polluted cities / প্ৰদূষিত নগৰ\
+(C) Endangered languages / বিপন্ন ভাষা\
+(D) Dangerous chemicals / বিপজ্জনক ৰাসায়নিক\
+**Answer / উত্তৰ: (A) The conservation status of species / প্ৰজাতিৰ সংৰক্ষণ স্থিতি**\
+Explanation: Categories include Critically Endangered, Endangered and Vulnerable. [X1]\
+ব্যাখ্যা: ইয়াৰ শ্ৰেণীবোৰৰ ভিতৰত অতি বিপন্ন, বিপন্ন আৰু অসুৰক্ষিত আছে।\
+*B9-C14-0022 · Biodiversity · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**23.** In an ecosystem, bacteria and fungi that break down dead matter are called:\
+পৰিস্থিতিতন্ত্ৰত মৃত পদাৰ্থ ভাঙি পেলোৱা বেক্টেৰিয়া আৰু ভেঁকুৰক কি বোলা হয়?\
+(A) Producers / উৎপাদক\
+(B) Decomposers / বিয়োজক\
+(C) Primary consumers / প্ৰাথমিক খাদক\
+(D) Predators / চিকাৰী\
+**Answer / উত্তৰ: (B) Decomposers / বিয়োজক**\
+Explanation: They return nutrients to the soil. [X1]\
+ব্যাখ্যা: এইবোৰে পুষ্টি মাটিলৈ ঘূৰাই দিয়ে।\
+*B9-C14-0023 · Ecology · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**24.** Project Elephant was launched by the Government of India in:\
+ভাৰত চৰকাৰে প্ৰজেক্ট এলিফেণ্ট কেতিয়া আৰম্ভ কৰিছিল?\
+(A) 1973 / ১৯৭৩\
+(B) 1985 / ১৯৮৫\
+(C) 1992 / ১৯৯২\
+(D) 2005 / ২০০৫\
+**Answer / উত্তৰ: (C) 1992 / ১৯৯২**\
+Explanation: It protects elephants, their habitats and corridors. [X1]\
+ব্যাখ্যা: ই হাতী, ইয়াৰ বাসস্থান আৰু কৰিড'ৰ সুৰক্ষা দিয়ে।\
+*B9-C14-0024 · Conservation · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** Silent Valley National Park, saved from a dam project, is in:\
+এটা বান্ধ প্ৰকল্পৰ পৰা ৰক্ষা পোৱা চাইলেণ্ট ভেলী ৰাষ্ট্ৰীয় উদ্যান ক'ত?\
+(A) Karnataka / কৰ্ণাটক\
+(B) Uttarakhand / উত্তৰাখণ্ড\
+(C) Sikkim / ছিকিম\
+(D) Kerala / কেৰেলা\
+**Answer / উত্তৰ: (D) Kerala / কেৰেলা**\
+Explanation: A public campaign stopped the hydroelectric project; the park was declared in 1984. [X1]\
+ব্যাখ্যা: ৰাজহুৱা অভিযানে জলবিদ্যুৎ প্ৰকল্প বন্ধ কৰে; ১৯৮৪ চনত উদ্যানখন ঘোষণা কৰা হয়।\
+*B9-C14-0025 · Conservation · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**26.** The Narmada Bachao Andolan is associated with:\
+নৰ্মদা বচাও আন্দোলন কাৰ সৈতে জড়িত?\
+(A) Medha Patkar / মেধা পাটকৰ\
+(B) Sunderlal Bahuguna / সুন্দৰলাল বহুগুণা\
+(C) Vandana Shiva / বন্দনা শিৱা\
+(D) Salim Ali / চেলিম আলী\
+**Answer / উত্তৰ: (A) Medha Patkar / মেধা পাটকৰ**\
+Explanation: It opposed large dams on the Narmada river. [X1]\
+ব্যাখ্যা: ই নৰ্মদা নদীৰ ডাঙৰ বান্ধৰ বিৰোধিতা কৰিছিল।\
+*B9-C14-0026 · Movements · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**27.** The Appiko movement to save forests took place in:\
+বন ৰক্ষাৰ বাবে এপ্পিকো আন্দোলন ক'ত হৈছিল?\
+(A) Rajasthan / ৰাজস্থান\
+(B) Assam / অসম\
+(C) Karnataka / কৰ্ণাটক\
+(D) Bihar / বিহাৰ\
+**Answer / উত্তৰ: (C) Karnataka / কৰ্ণাটক**\
+Explanation: It began in 1983 in Uttara Kannada district, where villagers hugged trees to stop felling. [X1]\
+ব্যাখ্যা: ১৯৮৩ চনত উত্তৰ কন্নড় জিলাত ই আৰম্ভ হয়, য'ত গাঁওবাসীয়ে গছ কটা বন্ধ কৰিবলৈ গছ সাৱটি ধৰিছিল।\
+*B9-C14-0027 · Movements · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** Dehing Patkai, a rainforest called the "Amazon of the East", is a national park in which state?\
+"পূবৰ আমাজন" বুলি কোৱা বৰ্ষাৰণ্য দিহিং পাটকাই কোন ৰাজ্যৰ ৰাষ্ট্ৰীয় উদ্যান?\
+(A) Arunachal Pradesh / অৰুণাচল প্ৰদেশ\
+(B) Meghalaya / মেঘালয়\
+(C) Tripura / ত্ৰিপুৰা\
+(D) Assam / অসম\
+**Answer / উত্তৰ: (D) Assam / অসম**\
+Explanation: It lies in Dibrugarh and Tinsukia districts and was notified as a national park in 2021. [X1]\
+ব্যাখ্যা: ই ডিব্ৰুগড় আৰু তিনিচুকীয়া জিলাত অৱস্থিত আৰু ২০২১ চনত ৰাষ্ট্ৰীয় উদ্যান হিচাপে জাননী দিয়া হয়।\
+*B9-C14-0028 · Assam · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**29.** The main chemicals responsible for thinning the ozone layer are:\
+অ'জন স্তৰ পাতল কৰাৰ বাবে প্ৰধানকৈ দায়ী ৰাসায়নিক কোনবোৰ?\
+(A) Carbon monoxide / কাৰ্বন মন'ক্সাইড\
+(B) Ammonia / এম'নিয়া\
+(C) Water vapour / জলীয় বাষ্প\
+(D) Chlorofluorocarbons (CFCs) / ক্ল'ৰ'ফ্ল'ৰ'কাৰ্বন (চি.এফ.চি.)\
+**Answer / উত্তৰ: (D) Chlorofluorocarbons (CFCs) / ক্ল'ৰ'ফ্ল'ৰ'কাৰ্বন (চি.এফ.চি.)**\
+Explanation: CFCs were once used in refrigerators and aerosol sprays. [X1]\
+ব্যাখ্যা: চি.এফ.চি. এসময়ত ৰেফ্ৰিজাৰেটৰ আৰু এৰ'চল স্প্ৰেত ব্যৱহাৰ হৈছিল।\
+*B9-C14-0029 · Pollution · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**30.** Eutrophication of a lake is caused mainly by:\
+এটা হ্ৰদৰ ইউট্ৰ'ফিকেচন মূলতঃ কিহৰ বাবে হয়?\
+(A) Too many fish / অত্যধিক মাছ\
+(B) Excess nutrients such as fertiliser run-off / সাৰৰ দৰে অত্যধিক পুষ্টি পানীৰ লগত সোমোৱা\
+(C) Low rainfall / কম বৰষুণ\
+(D) Cold weather / ঠাণ্ডা বতৰ\
+**Answer / উত্তৰ: (B) Excess nutrients such as fertiliser run-off / সাৰৰ দৰে অত্যধিক পুষ্টি পানীৰ লগত সোমোৱা**\
+Explanation: Algal blooms then use up oxygen in the water, killing fish. [X1]\
+ব্যাখ্যা: তাৰ পিছত শেলুৱৈৰ বৃদ্ধিয়ে পানীৰ অক্সিজেন শেষ কৰে আৰু মাছ মৰে।\
+*B9-C14-0030 · Pollution · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
 ## 14.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
 | --- | --- | --- |
 | G1 | NCERT Science (Our Environment; Natural Resources) and Geography; Ministry of Environment, Forest and Climate Change; UNFCCC; Ramsar Convention list; Assam Forest Department | Standard reference facts; page check before print |
 
-All 15 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | NCERT Biology (Ecology) and Geography; MoEFCC; UNFCCC; IUCN; Government of Assam Forest Department | Checked December 2026 |
+All 30 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

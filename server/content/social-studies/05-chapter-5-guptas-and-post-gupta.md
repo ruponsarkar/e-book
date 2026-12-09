@@ -41,8 +41,8 @@ The **tripartite struggle** for Kannauj (8th–10th centuries) was fought betwee
 
 ## 5.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 48 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৪৮টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 63 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৬৩টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. The Gupta rulers / গুপ্ত শাসকসকল
 
@@ -621,6 +621,174 @@ Explanation: Mihirakula, son of Toramana, ruled parts of north-west India in the
 ব্যাখ্যা: তোৰমাণৰ পুত্ৰ মিহিৰকুলে ষষ্ঠ শতিকাৰ আৰম্ভণিতে উত্তৰ-পশ্চিম ভাৰতৰ কিছু অংশ শাসন কৰিছিল।\
 *B8-C05-0048 · Decline of the Guptas · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### F. More practice / অধিক অনুশীলন
+
+**49.** The capital of the early Gupta empire was:\
+প্ৰাৰম্ভিক গুপ্ত সাম্ৰাজ্যৰ ৰাজধানী কি আছিল?\
+(A) Kannauj / কনৌজ\
+(B) Taxila / তক্ষশিলা\
+(C) Kanchipuram / কাঞ্চীপুৰম\
+(D) Pataliputra / পাটলিপুত্ৰ\
+**Answer / উত্তৰ: (D) Pataliputra / পাটলিপুত্ৰ**\
+Explanation: Pataliputra had earlier been the Mauryan capital too. [X1]\
+ব্যাখ্যা: পাটলিপুত্ৰ পূৰ্বতে মৌৰ্য ৰাজধানীও আছিল।\
+*B8-C05-0049 · Guptas · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**50.** Samudragupta issued special gold coins to commemorate which sacrifice?\
+সমুদ্ৰগুপ্তই কোন যজ্ঞৰ স্মৃতিত বিশেষ সোণৰ মুদ্ৰা প্ৰচলন কৰিছিল?\
+(A) Ashvamedha (horse sacrifice) / অশ্বমেধ\
+(B) Rajasuya / ৰাজসূয়\
+(C) Vajapeya / বাজপেয়\
+(D) Agnihotra / অগ্নিহোত্ৰ\
+**Answer / উত্তৰ: (A) Ashvamedha (horse sacrifice) / অশ্বমেধ**\
+Explanation: The coins show a horse before a sacrificial post. [X1]\
+ব্যাখ্যা: মুদ্ৰাবোৰত যজ্ঞৰ খুঁটাৰ সন্মুখত এটা ঘোঁৰা দেখা যায়।\
+*B8-C05-0050 · Guptas · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**51.** Kalidasa is traditionally counted among the "nine gems" at the court of:\
+কালিদাসক পৰম্পৰাগতভাৱে কাৰ ৰাজসভাৰ "নৱৰত্ন"ৰ অন্যতম বুলি ধৰা হয়?\
+(A) Harshavardhana / হৰ্ষবৰ্ধন\
+(B) Ashoka / অশোক\
+(C) Chandragupta II / দ্বিতীয় চন্দ্ৰগুপ্ত\
+(D) Kanishka / কনিষ্ক\
+**Answer / উত্তৰ: (C) Chandragupta II / দ্বিতীয় চন্দ্ৰগুপ্ত**\
+Explanation: The "nine gems" tradition is late, but it reflects Kalidasa's link with the Gupta court. [X1]\
+ব্যাখ্যা: "নৱৰত্ন"ৰ পৰম্পৰা পিছৰ, কিন্তু ই গুপ্ত ৰাজসভাৰ সৈতে কালিদাসৰ সম্পৰ্ক প্ৰতিফলিত কৰে।\
+*B8-C05-0051 · Literature · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**52.** The huge rock-cut image of Vishnu's Varaha (boar) form, from the Gupta period, is at:\
+গুপ্ত যুগৰ বিষ্ণুৰ বৰাহ ৰূপৰ বৃহৎ শিলখোদিত মূৰ্তিটো ক'ত আছে?\
+(A) Udayagiri caves, near Vidisha / বিদিশাৰ ওচৰৰ উদয়গিৰি গুহা\
+(B) Ellora / ইলোৰা\
+(C) Mahabalipuram / মহাবলীপুৰম\
+(D) Khajuraho / খাজুৰাহো\
+**Answer / উত্তৰ: (A) Udayagiri caves, near Vidisha / বিদিশাৰ ওচৰৰ উদয়গিৰি গুহা**\
+Explanation: The panel shows Varaha rescuing the Earth goddess. [X1]\
+ব্যাখ্যা: পেনেলটোত বৰাহে পৃথিৱী দেৱীক উদ্ধাৰ কৰা দেখুওৱা হৈছে।\
+*B8-C05-0052 · Art · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**53.** The Sarnath school of sculpture, known for serene Buddha images, flourished under the:\
+শান্ত বুদ্ধমূৰ্তিৰ বাবে জনাজাত চাৰনাথ ভাস্কৰ্য ঘৰাণা কাৰ শাসনকালত বিকশিত হৈছিল?\
+(A) Mauryas / মৌৰ্য\
+(B) Guptas / গুপ্ত\
+(C) Mughals / মোগল\
+(D) Cholas / চোল\
+**Answer / উত্তৰ: (B) Guptas / গুপ্ত**\
+Explanation: These images use cream-coloured Chunar sandstone with thin, clinging robes. [X1]\
+ব্যাখ্যা: এই মূৰ্তিবোৰত মিহি, গাত লাগি থকা বস্ত্ৰৰ সৈতে ক্ৰীম ৰঙৰ চুনাৰ বালিশিল ব্যৱহাৰ কৰা হৈছে।\
+*B8-C05-0053 · Art · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**54.** Harshavardhana held a great assembly every five years, where he gave away his wealth, at:\
+হৰ্ষবৰ্ধনে প্ৰতি পাঁচ বছৰত ক'ত মহাসভা আয়োজন কৰি নিজৰ সম্পদ দান কৰিছিল?\
+(A) Prayag / প্ৰয়াগ\
+(B) Nalanda / নালন্দা\
+(C) Ujjain / উজ্জয়িনী\
+(D) Mathura / মথুৰা\
+**Answer / উত্তৰ: (A) Prayag / প্ৰয়াগ**\
+Explanation: Xuanzang describes such an assembly at the confluence of the Ganga and Yamuna. [X1]\
+ব্যাখ্যা: গংগা আৰু যমুনাৰ সংগমস্থলত হোৱা এনে সভাৰ বিৱৰণ হিউৱেন চাঙে দিছে।\
+*B8-C05-0054 · Harsha · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**55.** Pattadakal, a UNESCO site with temples built by the Chalukyas, is in:\
+চালুক্যসকলে নিৰ্মাণ কৰা মন্দিৰ থকা ইউনেস্কো স্থল পট্টদকল ক'ত?\
+(A) Tamil Nadu / তামিলনাডু\
+(B) Maharashtra / মহাৰাষ্ট্ৰ\
+(C) Odisha / ওড়িশা\
+(D) Karnataka / কৰ্ণাটক\
+**Answer / উত্তৰ: (D) Karnataka / কৰ্ণাটক**\
+Explanation: Its temples mix northern (nagara) and southern (dravida) styles. [X1]\
+ব্যাখ্যা: ইয়াৰ মন্দিৰবোৰত উত্তৰৰ (নাগৰ) আৰু দক্ষিণৰ (দ্ৰাৱিড়) শৈলীৰ মিশ্ৰণ আছে।\
+*B8-C05-0055 · Architecture · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**56.** *Kavirajamarga*, the earliest available work on poetics in Kannada, is attributed to the Rashtrakuta king:\
+কন্নড় ভাষাৰ কাব্যতত্ত্বৰ আটাইতকৈ পুৰণি উপলব্ধ গ্ৰন্থ *কবিৰাজমাৰ্গ* কোনজন ৰাষ্ট্ৰকূট ৰজাৰ ৰচনা বুলি ধৰা হয়?\
+(A) Krishna I / প্ৰথম কৃষ্ণ\
+(B) Dantidurga / দন্তিদুৰ্গ\
+(C) Amoghavarsha I / প্ৰথম অমোঘবৰ্ষ\
+(D) Govinda III / তৃতীয় গোবিন্দ\
+**Answer / উত্তৰ: (C) Amoghavarsha I / প্ৰথম অমোঘবৰ্ষ**\
+Explanation: It may have been written by a court poet under his patronage. [X1]\
+ব্যাখ্যা: তেওঁৰ পৃষ্ঠপোষকতাত এজন ৰাজকবিয়েও ইয়াক লিখিব পাৰে।\
+*B8-C05-0056 · Rashtrakutas · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**57.** The Shore Temple at Mahabalipuram was built under the Pallava king:\
+মহাবলীপুৰমৰ উপকূলীয় মন্দিৰ কোনজন পল্লৱ ৰজাৰ দিনত নিৰ্মিত হৈছিল?\
+(A) Mahendravarman I / প্ৰথম মহেন্দ্ৰবৰ্মন\
+(B) Narasimhavarman II (Rajasimha) / দ্বিতীয় নৰসিংহবৰ্মন (ৰাজসিংহ)\
+(C) Rajaraja I / প্ৰথম ৰাজৰাজ\
+(D) Pulakeshin II / দ্বিতীয় পুলকেশী\
+**Answer / উত্তৰ: (B) Narasimhavarman II (Rajasimha) / দ্বিতীয় নৰসিংহবৰ্মন (ৰাজসিংহ)**\
+Explanation: It is a structural stone temple of the early 8th century. [X1]\
+ব্যাখ্যা: ই অষ্টম শতিকাৰ আৰম্ভণিৰ এটা গাঁথনিযুক্ত শিলৰ মন্দিৰ।\
+*B8-C05-0057 · Pallavas · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**58.** The satirical Sanskrit play *Mattavilasa Prahasana* was written by the Pallava king:\
+ব্যংগাত্মক সংস্কৃত নাটক *মত্তবিলাস প্ৰহসন* কোনজন পল্লৱ ৰজাই লিখিছিল?\
+(A) Mahendravarman I / প্ৰথম মহেন্দ্ৰবৰ্মন\
+(B) Narasimhavarman I / প্ৰথম নৰসিংহবৰ্মন\
+(C) Nandivarman II / দ্বিতীয় নন্দীবৰ্মন\
+(D) Simhavishnu / সিংহবিষ্ণু\
+**Answer / উত্তৰ: (A) Mahendravarman I / প্ৰথম মহেন্দ্ৰবৰ্মন**\
+Explanation: The play mocks certain religious sects of the time. [X1]\
+ব্যাখ্যা: নাটকখনে সেই সময়ৰ কিছুমান ধৰ্মীয় সম্প্ৰদায়ক উপহাস কৰে।\
+*B8-C05-0058 · Pallavas · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**59.** The Pallava king who captured Vatapi and took the title *Vatapikonda* was:\
+বাতাপি দখল কৰি *বাতাপিকোণ্ড* উপাধি লোৱা পল্লৱ ৰজাজন কোন?\
+(A) Mahendravarman I / প্ৰথম মহেন্দ্ৰবৰ্মন\
+(B) Narasimhavarman I / প্ৰথম নৰসিংহবৰ্মন\
+(C) Rajendra I / প্ৰথম ৰাজেন্দ্ৰ\
+(D) Kirtivarman / কীৰ্তিবৰ্মন\
+**Answer / উত্তৰ: (B) Narasimhavarman I / প্ৰথম নৰসিংহবৰ্মন**\
+Explanation: He defeated the Chalukyas in 642 CE. [X1]\
+ব্যাখ্যা: ৬৪২ খ্ৰীষ্টাব্দত তেওঁ চালুক্যসকলক পৰাস্ত কৰে।\
+*B8-C05-0059 · Pallavas · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**60.** Aryabhata gave a value of π (pi) close to:\
+আৰ্যভট্টই π (পাই)ৰ মান প্ৰায় কিমান বুলি দিছিল?\
+(A) 3.0 / ৩.০\
+(B) 3.1416 / ৩.১৪১৬\
+(C) 2.718 / ২.৭১৮\
+(D) 1.414 / ১.৪১৪\
+**Answer / উত্তৰ: (B) 3.1416 / ৩.১৪১৬**\
+Explanation: He called it "approximate", an unusually precise idea for his time. [X1]\
+ব্যাখ্যা: তেওঁ ইয়াক "আনুমানিক" বুলি কৈছিল, যিটো সেই সময়ৰ বাবে অসাধাৰণ সূক্ষ্ম ধাৰণা।\
+*B8-C05-0060 · Science · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**61.** The Bhitargaon temple of the Gupta period is notable for being built of:\
+গুপ্ত যুগৰ ভিতৰগাঁও মন্দিৰ কিহেৰে নিৰ্মিত হোৱাৰ বাবে উল্লেখযোগ্য?\
+(A) Marble / মাৰ্বল\
+(B) Wood / কাঠ\
+(C) Granite / গ্ৰেনাইট\
+(D) Brick / ইটা\
+**Answer / উত্তৰ: (D) Brick / ইটা**\
+Explanation: It is in Kanpur district and is among the oldest surviving brick temples. [X1]\
+ব্যাখ্যা: ই কানপুৰ জিলাত আছে আৰু টিকি থকা প্ৰাচীনতম ইটাৰ মন্দিৰসমূহৰ অন্যতম।\
+*B8-C05-0061 · Architecture · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**62.** The Ajanta caves are located in:\
+অজন্তা গুহা ক'ত অৱস্থিত?\
+(A) Madhya Pradesh / মধ্যপ্ৰদেশ\
+(B) Karnataka / কৰ্ণাটক\
+(C) Maharashtra / মহাৰাষ্ট্ৰ\
+(D) Odisha / ওড়িশা\
+**Answer / উত্তৰ: (C) Maharashtra / মহাৰাষ্ট্ৰ**\
+Explanation: They are in Aurangabad (Chhatrapati Sambhajinagar) district and are a UNESCO World Heritage Site. [X1]\
+ব্যাখ্যা: এইবোৰ ঔৰংগাবাদ (ছত্ৰপতি সম্ভাজীনগৰ) জিলাত আছে আৰু ইউনেস্কো বিশ্ব ঐতিহ্য স্থল।\
+*B8-C05-0062 · Art · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**63.** The Gurjara-Pratihara king who ruled from Kannauj and was praised by the Arab traveller Sulaiman was:\
+কনৌজৰ পৰা শাসন কৰা আৰু আৰৱ পৰ্যটক চুলেমানে প্ৰশংসা কৰা গুৰ্জৰ-প্ৰতিহাৰ ৰজাজন কোন?\
+(A) Dharmapala / ধৰ্মপাল\
+(B) Govinda III / তৃতীয় গোবিন্দ\
+(C) Mihira Bhoja / মিহিৰ ভোজ\
+(D) Devapala / দেৱপাল\
+**Answer / উত্তৰ: (C) Mihira Bhoja / মিহিৰ ভোজ**\
+Explanation: Dharmapala and Devapala were Pala kings; Govinda III was a Rashtrakuta. [X1]\
+ব্যাখ্যা: ধৰ্মপাল আৰু দেৱপাল পাল ৰজা; তৃতীয় গোবিন্দ ৰাষ্ট্ৰকূট।\
+*B8-C05-0063 · Pratiharas · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
 ## 5.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -631,5 +799,6 @@ Explanation: Mihirakula, son of Toramana, ruled parts of north-west India in the
 | P5 | NCERT, *Our Pasts II* (Class VII), chapters "New Kings and Kingdoms" and "Temples and Architecture" | **Book check pending** |
 | Assam GK S6, T1 | Book 1 of this series, Chapters 1–2 (Kamarupa in the Allahabad Prashasti; Bhaskaravarman) | Cross-checked |
 
-All 48 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | NCERT *Our Pasts* I–II (Classes 6–7); R.S. Sharma, *India's Ancient Past*; Archaeological Survey of India; UNESCO World Heritage List | Checked December 2026 |
+All 63 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

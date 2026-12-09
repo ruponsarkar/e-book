@@ -31,8 +31,8 @@
 
 ## 27.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 20 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২০টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 35 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৩৫টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. The Planning Commission and NITI Aayog / পৰিকল্পনা আয়োগ আৰু নীতি আয়োগ
 
@@ -285,6 +285,174 @@ Explanation: Planning Commission – 1950; New Industrial Policy – 1991; NITI 
 ব্যাখ্যা: পৰিকল্পনা আয়োগ – ১৯৫০; নতুন ঔদ্যোগিক নীতি – ১৯৯১; নীতি আয়োগ – ২০১৫।\
 *B8-C27-0020 · Review · Easy · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### E. More practice / অধিক অনুশীলন
+
+**21.** The first Deputy Chairman of the Planning Commission was:\
+পৰিকল্পনা আয়োগৰ প্ৰথম উপাধ্যক্ষ কোন আছিল?\
+(A) P.C. Mahalanobis / পি.চি. মহলানবিছ\
+(B) Jawaharlal Nehru / জৱাহৰলাল নেহৰু\
+(C) C.D. Deshmukh / চি.ডি. দেশমুখ\
+(D) Gulzarilal Nanda / গুলজাৰীলাল নন্দ\
+**Answer / উত্তৰ: (D) Gulzarilal Nanda / গুলজাৰীলাল নন্দ**\
+Explanation: The Prime Minister was its chairman. [X1]\
+ব্যাখ্যা: প্ৰধানমন্ত্ৰী ইয়াৰ অধ্যক্ষ আছিল।\
+*B8-C27-0021 · Planning · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**22.** The First Five Year Plan was based on the:\
+প্ৰথম পঞ্চবাৰ্ষিক পৰিকল্পনা কিহৰ ওপৰত আধাৰিত আছিল?\
+(A) Harrod–Domar model / হেৰড-ড'মাৰ মডেল\
+(B) Mahalanobis model / মহলানবিছ মডেল\
+(C) Keynesian multiplier only / কেৱল কেইনছীয় গুণক\
+(D) Soviet collective farm model / ছোভিয়েট সমূহীয়া খেতি মডেল\
+**Answer / উত্তৰ: (A) Harrod–Domar model / হেৰড-ড'মাৰ মডেল**\
+Explanation: The Harrod–Domar model links growth with savings and investment. [X1]\
+ব্যাখ্যা: হেৰড-ড'মাৰ মডেলে বৃদ্ধিক সঞ্চয় আৰু বিনিয়োগৰ সৈতে জড়িত কৰে।\
+*B8-C27-0022 · Planning · Hard · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**23.** The years 1990–92, when no new Five Year Plan began and annual plans were followed, are sometimes called a:\
+কোনো নতুন পঞ্চবাৰ্ষিক পৰিকল্পনা আৰম্ভ নোহোৱা আৰু বাৰ্ষিক পৰিকল্পনা অনুসৰণ কৰা ১৯৯০-৯২ বছৰকেইটাক কেতিয়াবা কি বোলা হয়?\
+(A) Rolling plan / ৰ'লিং প্লেন\
+(B) Plan holiday / পৰিকল্পনা বিৰতি\
+(C) Green plan / সেউজ পৰিকল্পনা\
+(D) People's plan / জনগণৰ পৰিকল্পনা\
+**Answer / উত্তৰ: (B) Plan holiday / পৰিকল্পনা বিৰতি**\
+Explanation: The Eighth Plan began in 1992. [X1]\
+ব্যাখ্যা: অষ্টম পৰিকল্পনা ১৯৯২ চনত আৰম্ভ হয়।\
+*B8-C27-0023 · Planning · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**24.** The "rolling plan" (1978–80) was introduced by the government of:\
+"ৰ'লিং প্লেন" (১৯৭৮-৮০) কাৰ চৰকাৰে প্ৰৱৰ্তন কৰিছিল?\
+(A) The Janata Party / জনতা দল\
+(B) The Congress under Indira Gandhi / ইন্দিৰা গান্ধীৰ নেতৃত্বত কংগ্ৰেছ\
+(C) The NDA / এন.ডি.এ.\
+(D) The United Front / যুক্ত মোৰ্চা\
+**Answer / উত্তৰ: (A) The Janata Party / জনতা দল**\
+Explanation: It was dropped when the new government took office in 1980. [X1]\
+ব্যাখ্যা: ১৯৮০ চনত নতুন চৰকাৰ গঠনৰ পিছত ইয়াক বাদ দিয়া হয়।\
+*B8-C27-0024 · Planning · Hard · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** The theme of the Eleventh Five Year Plan (2007–12) was:\
+একাদশ পঞ্চবাৰ্ষিক পৰিকল্পনা (২০০৭-১২)ৰ মূল বিষয় কি আছিল?\
+(A) Garibi Hatao / গৰীবী হটাও\
+(B) Heavy industry first / প্ৰথমে গধুৰ উদ্যোগ\
+(C) Faster and more inclusive growth / দ্ৰুত আৰু অধিক অন্তৰ্ভুক্তিমূলক বৃদ্ধি\
+(D) Agriculture and irrigation / কৃষি আৰু জলসিঞ্চন\
+**Answer / উত্তৰ: (C) Faster and more inclusive growth / দ্ৰুত আৰু অধিক অন্তৰ্ভুক্তিমূলক বৃদ্ধি**\
+Explanation: The next plan added "sustainable" to this theme. [X1]\
+ব্যাখ্যা: পৰৱৰ্তী পৰিকল্পনাই এই বিষয়ত "বহনক্ষম" শব্দটো যোগ কৰে।\
+*B8-C27-0025 · Planning · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**26.** NITI in NITI Aayog stands for:\
+নীতি আয়োগৰ "নীতি" (NITI)ৰ সম্পূৰ্ণ ৰূপ কি?\
+(A) National Institution for Transforming India / নেচনেল ইনষ্টিটিউচন ফৰ ট্ৰেন্সফৰমিং ইণ্ডিয়া\
+(B) National Institute of Trade and Industry / নেচনেল ইনষ্টিটিউট অৱ ট্ৰেড এণ্ড ইণ্ডাষ্ট্ৰি\
+(C) New India Transformation Initiative / নিউ ইণ্ডিয়া ট্ৰেন্সফৰমেচন ইনিচিয়েটিভ\
+(D) National Infrastructure and Technology Institute / নেচনেল ইনফ্ৰাষ্ট্ৰাকচাৰ এণ্ড টেকন'লজী ইনষ্টিটিউট\
+**Answer / উত্তৰ: (A) National Institution for Transforming India / নেচনেল ইনষ্টিটিউচন ফৰ ট্ৰেন্সফৰমিং ইণ্ডিয়া**\
+Explanation: It works as a policy think tank rather than allocating funds. [X1]\
+ব্যাখ্যা: ই ধন বিতৰণ নকৰি নীতি চিন্তন কেন্দ্ৰ হিচাপে কাম কৰে।\
+*B8-C27-0026 · NITI Aayog · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**27.** The first CEO of NITI Aayog was:\
+নীতি আয়োগৰ প্ৰথম মুখ্য কাৰ্যবাহী বিষয়া কোন আছিল?\
+(A) Amitabh Kant / অমিতাভ কান্ত\
+(B) Rajiv Kumar / ৰাজীৱ কুমাৰ\
+(C) B.V.R. Subrahmanyam / বি.ভি.আৰ. সুব্ৰহ্মণ্যম\
+(D) Sindhushree Khullar / সিন্ধুশ্ৰী খুল্লাৰ\
+**Answer / উত্তৰ: (D) Sindhushree Khullar / সিন্ধুশ্ৰী খুল্লাৰ**\
+Explanation: Amitabh Kant succeeded her in 2016. [X1]\
+ব্যাখ্যা: ২০১৬ চনত অমিতাভ কান্ত তেওঁৰ উত্তৰাধিকাৰী হয়।\
+*B8-C27-0027 · NITI Aayog · Hard · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** The National Development Council, which approved the Five Year Plans, was set up in:\
+পঞ্চবাৰ্ষিক পৰিকল্পনা অনুমোদন কৰা ৰাষ্ট্ৰীয় উন্নয়ন পৰিষদ কেতিয়া গঠন কৰা হৈছিল?\
+(A) 1947 / ১৯৪৭\
+(B) 1965 / ১৯৬৫\
+(C) 1991 / ১৯৯১\
+(D) 1952 / ১৯৫২\
+**Answer / উত্তৰ: (D) 1952 / ১৯৫২**\
+Explanation: It brought together the Prime Minister and chief ministers. [X1]\
+ব্যাখ্যা: ই প্ৰধানমন্ত্ৰী আৰু মুখ্যমন্ত্ৰীসকলক একত্ৰিত কৰিছিল।\
+*B8-C27-0028 · Planning · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**29.** The Finance Minister who presented the 1991 reform budget was:\
+১৯৯১ চনৰ সংস্কাৰৰ বাজেট দাখিল কৰা বিত্তমন্ত্ৰীজন কোন?\
+(A) Yashwant Sinha / যশৱন্ত সিনহা\
+(B) Manmohan Singh / মনমোহন সিং\
+(C) P. Chidambaram / পি. চিদাম্বৰম\
+(D) Pranab Mukherjee / প্ৰণৱ মুখাৰ্জী\
+**Answer / উত্তৰ: (B) Manmohan Singh / মনমোহন সিং**\
+Explanation: He later served as Prime Minister from 2004 to 2014. [X1]\
+ব্যাখ্যা: পিছত তেওঁ ২০০৪ৰ পৰা ২০১৪লৈ প্ৰধানমন্ত্ৰী হিচাপে কাম কৰে।\
+*B8-C27-0029 · Reforms · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**30.** The Gandhian Plan of 1944 was drawn up by:\
+১৯৪৪ চনৰ গান্ধীবাদী পৰিকল্পনা কোনে প্ৰস্তুত কৰিছিল?\
+(A) M.N. Roy / এম.এন. ৰয়\
+(B) Shriman Narayan Agarwal / শ্ৰীমন নাৰায়ণ আগৰৱাল\
+(C) M. Visvesvaraya / এম. বিশ্বেশ্বৰায়া\
+(D) Jayaprakash Narayan / জয়প্ৰকাশ নাৰায়ণ\
+**Answer / উত্তৰ: (B) Shriman Narayan Agarwal / শ্ৰীমন নাৰায়ণ আগৰৱাল**\
+Explanation: It stressed village industries and decentralisation. [X1]\
+ব্যাখ্যা: ই গ্ৰাম্য উদ্যোগ আৰু বিকেন্দ্ৰীকৰণৰ ওপৰত গুৰুত্ব দিছিল।\
+*B8-C27-0030 · Early plans · Hard · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**31.** The "People's Plan" of 1945 was prepared by:\
+১৯৪৫ চনৰ "জনগণৰ পৰিকল্পনা" কোনে প্ৰস্তুত কৰিছিল?\
+(A) Shriman Narayan Agarwal / শ্ৰীমন নাৰায়ণ আগৰৱাল\
+(B) J.R.D. Tata / জে.আৰ.ডি. টাটা\
+(C) M.N. Roy / এম.এন. ৰয়\
+(D) B.R. Ambedkar / বি.আৰ. আম্বেদকৰ\
+**Answer / উত্তৰ: (C) M.N. Roy / এম.এন. ৰয়**\
+Explanation: It reflected a socialist approach to planning. [X1]\
+ব্যাখ্যা: ই পৰিকল্পনাৰ এক সমাজবাদী দৃষ্টিভংগী প্ৰতিফলিত কৰিছিল।\
+*B8-C27-0031 · Early plans · Hard · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**32.** The Sarvodaya Plan of 1950 was associated with:\
+১৯৫০ চনৰ সৰ্বোদয় পৰিকল্পনা কাৰ সৈতে জড়িত?\
+(A) M.N. Roy / এম.এন. ৰয়\
+(B) Sardar Patel / চৰ্দাৰ পেটেল\
+(C) Ram Manohar Lohia / ৰাম মনোহৰ লোহিয়া\
+(D) Jayaprakash Narayan / জয়প্ৰকাশ নাৰায়ণ\
+**Answer / উত্তৰ: (D) Jayaprakash Narayan / জয়প্ৰকাশ নাৰায়ণ**\
+Explanation: It drew on Gandhian and Vinoba Bhave's ideas. [X1]\
+ব্যাখ্যা: ই গান্ধীবাদী আৰু বিনোবা ভাৱেৰ ধাৰণাৰ ওপৰত আধাৰিত আছিল।\
+*B8-C27-0032 · Early plans · Hard · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**33.** The Industrial Policy Resolution of 1956 mainly:\
+১৯৫৬ চনৰ ঔদ্যোগিক নীতি প্ৰস্তাৱে মূলতঃ কি কৰিছিল?\
+(A) Privatised all industries / সকলো উদ্যোগ ব্যক্তিগতকৰণ কৰিছিল\
+(B) Abolished industrial licensing / ঔদ্যোগিক অনুজ্ঞাপত্ৰ উঠাই দিছিল\
+(C) Reserved key industries for the public sector in a mixed economy / মিশ্ৰ অৰ্থনীতিত মূল উদ্যোগবোৰ ৰাজহুৱা খণ্ডৰ বাবে সংৰক্ষিত কৰিছিল\
+(D) Banned foreign trade / বৈদেশিক বাণিজ্য নিষিদ্ধ কৰিছিল\
+**Answer / উত্তৰ: (C) Reserved key industries for the public sector in a mixed economy / মিশ্ৰ অৰ্থনীতিত মূল উদ্যোগবোৰ ৰাজহুৱা খণ্ডৰ বাবে সংৰক্ষিত কৰিছিল**\
+Explanation: Industries were placed in three schedules according to the state's role. [X1]\
+ব্যাখ্যা: ৰাজ্যৰ ভূমিকা অনুসৰি উদ্যোগবোৰক তিনিটা অনুসূচীত ভগোৱা হৈছিল।\
+*B8-C27-0033 · Industrial policy · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**34.** The MRTP Act of 1969 aimed to:\
+১৯৬৯ চনৰ এম.আৰ.টি.পি. আইনৰ লক্ষ্য কি আছিল?\
+(A) Prevent concentration of economic power and monopolies / অৰ্থনৈতিক ক্ষমতাৰ কেন্দ্ৰীকৰণ আৰু একচেটিয়া ব্যৱসায় ৰোধ কৰা\
+(B) Promote exports / ৰপ্তানি প্ৰসাৰ\
+(C) Fix minimum wages / ন্যূনতম মজুৰি নিৰ্ধাৰণ\
+(D) Nationalise railways / ৰেলৱে ৰাষ্ট্ৰীয়কৰণ\
+**Answer / উত্তৰ: (A) Prevent concentration of economic power and monopolies / অৰ্থনৈতিক ক্ষমতাৰ কেন্দ্ৰীকৰণ আৰু একচেটিয়া ব্যৱসায় ৰোধ কৰা**\
+Explanation: It was later replaced by the Competition Act, 2002. [X1]\
+ব্যাখ্যা: পিছত প্ৰতিযোগিতা আইন, ২০০২য়ে ইয়াৰ স্থান লয়।\
+*B8-C27-0034 · Industrial policy · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**35.** FERA was replaced by the more liberal FEMA, which came into force in:\
+ফেৰাৰ ঠাইত অধিক উদাৰ ফেমা কেতিয়া কাৰ্যকৰী হৈছিল?\
+(A) 1973 / ১৯৭৩\
+(B) 1991 / ১৯৯১\
+(C) 2016 / ২০১৬\
+(D) 2000 / ২০০০\
+**Answer / উত্তৰ: (D) 2000 / ২০০০**\
+Explanation: FEMA stands for Foreign Exchange Management Act. [X1]\
+ব্যাখ্যা: ফেমাৰ সম্পূৰ্ণ ৰূপ ফৰেন এক্সচেঞ্জ মেনেজমেণ্ট এক্ট।\
+*B8-C27-0035 · Reforms · Hard · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
 ## 27.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -294,5 +462,6 @@ Explanation: Planning Commission – 1950; New Industrial Policy – 1991; NITI 
 | P3 | NCERT, *Indian Economic Development* (Class XI), chapter "Liberalisation, Privatisation and Globalisation: An Appraisal" | Standard textbook facts; page check before print |
 | P4 | Reserve Bank of India — history of banking in India | Standard reference facts; page check before print |
 
-All 20 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | NCERT *Indian Economic Development* (Class 12); NITI Aayog; Planning Commission documents (archived) | Checked December 2026 |
+All 35 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

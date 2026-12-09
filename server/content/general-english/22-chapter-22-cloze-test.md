@@ -19,8 +19,8 @@ Each question below repeats the sentence with its blank, so it can also be pract
 
 ## 22.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and the rule it tests follow each question. All 15 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সংশ্লিষ্ট নিয়ম দিয়া হৈছে। আটাইকেইটা (১৫টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন। প্ৰশ্ন আৰু বিকল্প পৰীক্ষাৰ দৰে ইংৰাজীত ৰখা হৈছে।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and the rule it tests follow each question. All 30 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সংশ্লিষ্ট নিয়ম দিয়া হৈছে। আটাইকেইটা (৩০টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন। প্ৰশ্ন আৰু বিকল্প পৰীক্ষাৰ দৰে ইংৰাজীত ৰখা হৈছে।
 
 ### Passage 1 — Tea in Assam / অনুচ্ছেদ ১ — অসমৰ চাহ
 
@@ -199,6 +199,174 @@ Explanation: 'Encourage someone to do' something.\
 ব্যাখ্যা: 'encourage someone to do'।\
 *B11-C22-0015 · Cloze — verb patterns · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
 
+<!-- supplement-2026-12 -->
+### Passages 4–6 (sentences 16–30) / অনুচ্ছেদ ৪–৬ (বাক্য ১৬–৩০)
+
+**16.** Choose the word that best fits the blank in the passage: **(16) Cleanliness is ___ important for good health.**\
+অনুচ্ছেদটোৰ খালী ঠাইত আটাইতকৈ উপযুক্ত শব্দটো বাছি উলিওৱা:\
+(A) much\
+(B) most\
+(C) more\
+(D) very\
+**Answer / উত্তৰ: (D) very**\
+Explanation: 'Very' strengthens an adjective in the positive degree; 'much' goes with comparatives.\
+ব্যাখ্যা: মূল অৱস্থাৰ বিশেষণক জোৰ দিবলৈ 'very' বহে; 'much' তুলনাবাচকৰ সৈতে বহে।\
+*B11-C22-0016 · Cloze — adverbs · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**17.** Choose the word that best fits the blank in the passage: **(17) Dirty surroundings ___ flies and mosquitoes.**\
+অনুচ্ছেদটোৰ খালী ঠাইত আটাইতকৈ উপযুক্ত শব্দটো বাছি উলিওৱা:\
+(A) attract\
+(B) avoid\
+(C) repel\
+(D) admit\
+**Answer / উত্তৰ: (A) attract**\
+Explanation: Dirt draws insects, so 'attract' fits.\
+ব্যাখ্যা: লেতেৰাই কীট-পতংগ আকৰ্ষণ কৰে, গতিকে 'attract' উপযুক্ত।\
+*B11-C22-0017 · Cloze — vocabulary · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**18.** Choose the word that best fits the blank in the passage: **(18) These insects spread diseases ___ malaria and cholera.**\
+অনুচ্ছেদটোৰ খালী ঠাইত আটাইতকৈ উপযুক্ত শব্দটো বাছি উলিওৱা:\
+(A) such as\
+(B) as such\
+(C) so as\
+(D) like as\
+**Answer / উত্তৰ: (A) such as**\
+Explanation: 'Such as' introduces examples.\
+ব্যাখ্যা: উদাহৰণ দিবলৈ 'such as' বহে।\
+*B11-C22-0018 · Cloze — connectors · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**19.** Choose the word that best fits the blank in the passage: **(19) We should not throw waste ___ the road.**\
+অনুচ্ছেদটোৰ খালী ঠাইত আটাইতকৈ উপযুক্ত শব্দটো বাছি উলিওৱা:\
+(A) at\
+(B) by\
+(C) on\
+(D) from\
+**Answer / উত্তৰ: (C) on**\
+Explanation: We throw something 'on' a surface such as a road.\
+ব্যাখ্যা: ৰাস্তাৰ দৰে পৃষ্ঠত কিবা পেলালে 'on' বহে।\
+*B11-C22-0019 · Cloze — prepositions · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**20.** Choose the word that best fits the blank in the passage: **(20) Everyone must ___ the habit of keeping the home and the street clean.**\
+অনুচ্ছেদটোৰ খালী ঠাইত আটাইতকৈ উপযুক্ত শব্দটো বাছি উলিওৱা:\
+(A) devote\
+(B) derive\
+(C) develop\
+(D) deliver\
+**Answer / উত্তৰ: (C) develop**\
+Explanation: We 'develop' a habit.\
+ব্যাখ্যা: অভ্যাস 'develop' কৰা হয়।\
+*B11-C22-0020 · Cloze — vocabulary · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**21.** Choose the word that best fits the blank in the passage: **(21) The village school was started ___ 1965 by a group of farmers.**\
+অনুচ্ছেদটোৰ খালী ঠাইত আটাইতকৈ উপযুক্ত শব্দটো বাছি উলিওৱা:\
+(A) on\
+(B) in\
+(C) at\
+(D) since\
+**Answer / উত্তৰ: (B) in**\
+Explanation: 'In' is used with years.\
+ব্যাখ্যা: বছৰৰ সৈতে 'in' বহে।\
+*B11-C22-0021 · Cloze — prepositions · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**22.** Choose the word that best fits the blank in the passage: **(22) At first it had only one room and ___ few benches.**\
+অনুচ্ছেদটোৰ খালী ঠাইত আটাইতকৈ উপযুক্ত শব্দটো বাছি উলিওৱা:\
+(A) an\
+(B) a\
+(C) the\
+(D) much\
+**Answer / উত্তৰ: (B) a**\
+Explanation: 'A few' means some (a small number).\
+ব্যাখ্যা: 'A few' মানে কিছুমান (অলপ সংখ্যক)।\
+*B11-C22-0022 · Cloze — articles · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**23.** Choose the word that best fits the blank in the passage: **(23) Today, ___ than five hundred students study there.**\
+অনুচ্ছেদটোৰ খালী ঠাইত আটাইতকৈ উপযুক্ত শব্দটো বাছি উলিওৱা:\
+(A) most\
+(B) more\
+(C) much\
+(D) many\
+**Answer / উত্তৰ: (B) more**\
+Explanation: 'Than' needs a comparative: 'more than'.\
+ব্যাখ্যা: 'Than'ৰ আগত তুলনাবাচক লাগে: 'more than'।\
+*B11-C22-0023 · Cloze — comparison · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**24.** Choose the word that best fits the blank in the passage: **(24) Many of its former students have ___ doctors, teachers and engineers.**\
+অনুচ্ছেদটোৰ খালী ঠাইত আটাইতকৈ উপযুক্ত শব্দটো বাছি উলিওৱা:\
+(A) became\
+(B) becoming\
+(C) become\
+(D) becomes\
+**Answer / উত্তৰ: (C) become**\
+Explanation: 'Have' + past participle: 'have become'.\
+ব্যাখ্যা: 'Have' + past participle: 'have become'।\
+*B11-C22-0024 · Cloze — verbs · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** Choose the word that best fits the blank in the passage: **(25) The villagers are justly ___ of their school.**\
+অনুচ্ছেদটোৰ খালী ঠাইত আটাইতকৈ উপযুক্ত শব্দটো বাছি উলিওৱা:\
+(A) pride\
+(B) prided\
+(C) proudly\
+(D) proud\
+**Answer / উত্তৰ: (D) proud**\
+Explanation: 'Be proud of' needs the adjective 'proud'.\
+ব্যাখ্যা: 'Be proud of'ত বিশেষণ 'proud' লাগে।\
+*B11-C22-0025 · Cloze — vocabulary · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**26.** Choose the word that best fits the blank in the passage: **(26) Trees give us oxygen, food and ___.**\
+অনুচ্ছেদটোৰ খালী ঠাইত আটাইতকৈ উপযুক্ত শব্দটো বাছি উলিওৱা:\
+(A) noise\
+(B) smoke\
+(C) dust\
+(D) shade\
+**Answer / উত্তৰ: (D) shade**\
+Explanation: Trees give 'shade'; the other options are not gifts of trees.\
+ব্যাখ্যা: গছে 'shade' (ছাঁ) দিয়ে; আন বিকল্পবোৰ গছৰ দান নহয়।\
+*B11-C22-0026 · Cloze — vocabulary · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**27.** Choose the word that best fits the blank in the passage: **(27) Their roots hold the soil and ___ erosion.**\
+অনুচ্ছেদটোৰ খালী ঠাইত আটাইতকৈ উপযুক্ত শব্দটো বাছি উলিওৱা:\
+(A) prevent\
+(B) promote\
+(C) produce\
+(D) permit\
+**Answer / উত্তৰ: (A) prevent**\
+Explanation: Roots holding soil stop erosion, so 'prevent' fits.\
+ব্যাখ্যা: শিপাই মাটি ধৰি ৰাখি খহনীয়া ৰোধ কৰে, গতিকে 'prevent' উপযুক্ত।\
+*B11-C22-0027 · Cloze — vocabulary · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** Choose the word that best fits the blank in the passage: **(28) Yet forests are being cut down ___ an alarming rate.**\
+অনুচ্ছেদটোৰ খালী ঠাইত আটাইতকৈ উপযুক্ত শব্দটো বাছি উলিওৱা:\
+(A) at\
+(B) in\
+(C) on\
+(D) with\
+**Answer / উত্তৰ: (A) at**\
+Explanation: The fixed expression is 'at a … rate'.\
+ব্যাখ্যা: নিৰ্দিষ্ট প্ৰয়োগ 'at a … rate'।\
+*B11-C22-0028 · Cloze — prepositions · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** Choose the word that best fits the blank in the passage: **(29) ___ we act now, many animals will lose their homes.**\
+অনুচ্ছেদটোৰ খালী ঠাইত আটাইতকৈ উপযুক্ত শব্দটো বাছি উলিওৱা:\
+(A) Because\
+(B) Unless\
+(C) Although\
+(D) Since\
+**Answer / উত্তৰ: (B) Unless**\
+Explanation: 'Unless' means 'if not': if we do not act now, animals will suffer.\
+ব্যাখ্যা: 'Unless' মানে 'if not': এতিয়াই কাম নকৰিলে প্ৰাণীবোৰ ক্ষতিগ্ৰস্ত হ'ব।\
+*B11-C22-0029 · Cloze — connectors · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**30.** Choose the word that best fits the blank in the passage: **(30) Each of us can help ___ planting a tree on our birthday.**\
+অনুচ্ছেদটোৰ খালী ঠাইত আটাইতকৈ উপযুক্ত শব্দটো বাছি উলিওৱা:\
+(A) with\
+(B) by\
+(C) for\
+(D) from\
+**Answer / উত্তৰ: (B) by**\
+Explanation: 'By + -ing' shows the means of doing something.\
+ব্যাখ্যা: 'By + -ing'-এ কাম কৰাৰ উপায় বুজায়।\
+*B11-C22-0030 · Cloze — prepositions · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
 ## 22.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -207,5 +375,5 @@ Explanation: 'Encourage someone to do' something.\
 | E2 | NCERT/SEBA English grammar textbooks (Classes VI–X) | **Book check pending** |
 | E3 | Cambridge / Oxford learner's dictionaries (meanings, spellings, usage) | **Check pending** |
 
-All 15 questions are **\[Practice\]** questions written for this book; none is a previous-year question. They stay at status Fact-checked (not Verified) until the checks above are done.\
-আটাইকেইটা (১৫টা) প্ৰশ্ন এই কিতাপৰ বাবে লিখা **\[অনুশীলনী\]** প্ৰশ্ন; কোনোটোৱেই পূৰ্বৰ বছৰৰ প্ৰশ্ন নহয়। ওপৰৰ পৰীক্ষাসমূহ নোহোৱালৈকে এইবোৰ "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।
+All 30 questions are **\[Practice\]** questions written for this book; none is a previous-year question. They stay at status Fact-checked (not Verified) until the checks above are done.\
+আটাইকেইটা (৩০টা) প্ৰশ্ন এই কিতাপৰ বাবে লিখা **\[অনুশীলনী\]** প্ৰশ্ন; কোনোটোৱেই পূৰ্বৰ বছৰৰ প্ৰশ্ন নহয়। ওপৰৰ পৰীক্ষাসমূহ নোহোৱালৈকে এইবোৰ "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

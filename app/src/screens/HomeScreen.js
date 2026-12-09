@@ -1,4 +1,4 @@
-// Home: the student's exam, live tests, mock tests for their exam, and shortcuts.
+// Tests tab: the student's exam, live tests, mock tests for their exam, and shortcuts.
 import React, { useCallback, useLayoutEffect, useState } from 'react';
 import { ActivityIndicator, Pressable, RefreshControl, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useFocusEffect } from '@react-navigation/native';
@@ -123,8 +123,10 @@ export default function HomeScreen({ navigation }) {
 
       {premium.promo && premium.via === 'promo' ? (
         <Card style={[styles.promo]} accent={C.gold}>
-          <Text style={styles.promoTitle}>🎉 {premium.promo.label || 'Premium is free for everyone'}</Text>
-          <Text style={styles.promoText}>Every Premium feature is unlocked until {day(premium.promo.until)}. Enjoy!</Text>
+          <Text style={styles.promoTitle}>🎉 Premium is free for everyone</Text>
+          <Text style={styles.promoText}>
+            Every Premium feature is unlocked{premium.promo.until ? ` until ${day(premium.promo.until)}` : ' for now'}. Enjoy!
+          </Text>
         </Card>
       ) : !premium.active ? (
         <UpgradeBanner

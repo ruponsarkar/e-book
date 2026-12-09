@@ -21,6 +21,7 @@ import QueryScreen from './src/screens/QueryScreen';
 import ChatScreen from './src/screens/ChatScreen';
 import HomeScreen from './src/screens/HomeScreen';
 import PaperScreen from './src/screens/PaperScreen';
+import PersonScreen from './src/screens/PersonScreen';
 import LeaderboardScreen from './src/screens/LeaderboardScreen';
 import HistoryScreen from './src/screens/HistoryScreen';
 import PremiumScreen from './src/screens/PremiumScreen';
@@ -42,8 +43,8 @@ const PAPER_HEADER = {
 };
 
 const TAB_ICONS = {
-  Today: ['home', 'home-outline'],
   Library: ['library', 'library-outline'],
+  Today: ['document-text', 'document-text-outline'],
   Chat: ['chatbubbles', 'chatbubbles-outline'],
   Teams: ['people', 'people-outline'],
   Profile: ['person-circle', 'person-circle-outline'],
@@ -55,11 +56,14 @@ const linking = {
   config: { screens: { Premium: 'premium' } },
 };
 
-// Bottom menu: Home · Books · Chat · Teams · Profile (Help is reached from Profile).
+// Bottom menu: Books · Tests · Chat · Teams · Profile (Help is reached from Profile).
+// The app opens on Books. The tests screen keeps its route name "Today" so notification links
+// and other screens that open it by name still work.
 function HomeTabs() {
   const chat = useChat();
   return (
     <Tab.Navigator
+      initialRouteName="Library"
       screenOptions={({ route }) => ({
         ...PAPER_HEADER,
         headerTitleStyle: { fontFamily: SERIF },
@@ -71,8 +75,8 @@ function HomeTabs() {
         tabBarIcon: ({ focused, color, size }) => <Ionicons name={TAB_ICONS[route.name][focused ? 0 : 1]} size={size} color={color} />,
       })}
     >
-      <Tab.Screen name="Today" component={HomeScreen} options={{ title: 'ExamBook', tabBarLabel: 'Home' }} />
       <Tab.Screen name="Library" component={LibraryScreen} options={{ title: 'My Books', tabBarLabel: 'Books' }} />
+      <Tab.Screen name="Today" component={HomeScreen} options={{ title: 'Mock & live tests', tabBarLabel: 'Tests' }} />
       <Tab.Screen
         name="Chat"
         component={ChatScreen}
@@ -121,10 +125,18 @@ function Root() {
           />
           <Stack.Screen name="Query" component={QueryScreen} options={{ title: 'Conversation', ...PAPER_HEADER }} />
           <Stack.Screen name="Help" component={HelpScreen} options={{ title: 'Help & feedback', ...PAPER_HEADER }} />
-          <Stack.Screen name="Paper" component={PaperScreen} options={{ title: '', ...PAPER_HEADER }} />
+          <Stack.Screen
+            name="Paper"
+            component={PaperScreen}
+            // One screen per paper (and per result being viewed): opening a paper that is already
+            // open goes back to it instead of stacking a second copy (e.g. after a double tap).
+            getId={({ params }) => `${params?.id}|${params?.attempt || ''}`}
+            options={{ title: '', ...PAPER_HEADER }}
+          />
           <Stack.Screen name="Leaderboard" component={LeaderboardScreen} options={{ title: 'Leaderboard', ...PAPER_HEADER }} />
           <Stack.Screen name="History" component={HistoryScreen} options={{ title: 'My results', ...PAPER_HEADER }} />
           <Stack.Screen name="Premium" component={PremiumScreen} options={{ title: 'Premium', ...PAPER_HEADER }} />
+          <Stack.Screen name="Person" component={PersonScreen} options={{ title: 'Profile', ...PAPER_HEADER }} />
           <Stack.Screen name="Team" component={TeamScreen} options={{ title: 'Team', ...PAPER_HEADER }} />
           <Stack.Screen name="TeamChat" component={ChatScreen} options={{ title: 'Team chat', ...PAPER_HEADER }} />
           <Stack.Screen name="Challenge" component={ChallengeScreen} options={{ title: 'Challenge', ...PAPER_HEADER }} />

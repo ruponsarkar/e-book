@@ -1,185 +1,185 @@
 # Test Paper 7 / আৰ্হি প্ৰশ্নকাকত ৭
 
-**Coverage:** Arithmetic II (Chapters 4–16) · **Time:** 30 minutes · **Total marks:** 25\
-**পাঠ্যক্ৰম:** পাটীগণিত ২ (অধ্যায় ৪–১৬) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
+**Coverage:** Arithmetic I (Chapters 4–12) · **Time:** 30 minutes · **Total marks:** 25\
+**পাঠ্যক্ৰম:** পাটীগণিত ১ (অধ্যায় ৪–১২) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
 
 **Instructions:** Each question carries 1 mark. Choose the one correct option. For ADRE-style practice, deduct 0.25 mark for each wrong answer. The answer key is at the end.\
 **নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ মূল্য ১ নম্বৰ। এটা শুদ্ধ বিকল্প বাছি উলিওৱা। ADRE ধৰণৰ অনুশীলনৰ বাবে প্ৰতিটো ভুল উত্তৰৰ বাবে ০.২৫ নম্বৰ কাটি লওক। উত্তৰমালা শেষত দিয়া আছে।
 
-**1.** Find the fourth proportional to 5, 15 and 12.\
-৫, ১৫ আৰু ১২ৰ চতুৰ্থ সমানুপাতী নিৰ্ণয় কৰা।\
+**1.** Simplify: 2⁵ × 2³ ÷ 2⁴\
+সৰল কৰা: ২⁵ × ২³ ÷ ২⁴\
+(A) 8 / ৮\
+(B) 32 / ৩২\
+(C) 16 / ১৬\
+(D) 4096 / ৪০৯৬
+
+**2.** What is the value of 27^(2/3)?\
+২৭^(২/৩)ৰ মান কিমান?\
+(A) 18 / ১৮\
+(B) 6 / ৬\
+(C) 3 / ৩\
+(D) 9 / ৯
+
+**3.** Find the value of 5⁰ + 2⁻¹ + 4^(1/2).\
+৫⁰ + ২⁻¹ + ৪^(১/২)ৰ মান নিৰ্ণয় কৰা।\
+(A) 3.5 / ৩.৫\
+(B) 3 / ৩\
+(C) 4.5 / ৪.৫\
+(D) 2.5 / ২.৫
+
+**4.** If 5^(x − 2) = 625, find x.\
+৫^(x − ২) = ৬২৫ হ'লে x উলিওৱা।\
 (A) 4 / ৪\
-(B) 38 / ৩৮\
-(C) 36 / ৩৬\
-(D) 6.25 / ৬.২৫
+(B) 6 / ৬\
+(C) 5 / ৫\
+(D) 8 / ৮
 
-**2.** A shop offers "Buy 3, get 1 free". What is the effective discount percentage?\
-এখন দোকানে "৩টা কিনিলে ১টা বিনামূলীয়া" বুলি দিয়ে। প্ৰকৃত ৰেহাইৰ শতাংশ কিমান?\
-(A) 25% / ২৫%\
-(B) 20% / ২০%\
-(C) 30% / ৩০%\
-(D) 33⅓% / ৩৩⅓%
+**5.** Simplify: 2^10 ÷ 2^7 × 2^2\
+সৰল কৰা: ২^১০ ÷ ২^৭ × ২^২\
+(A) 16 / ১৬\
+(B) 32 / ৩২\
+(C) 64 / ৬৪\
+(D) 8 / ৮
 
-**3.** Ravi is 6 years older than Mohan. If the ratio of their ages is 5 : 3, what is Ravi's age?\
-ৰবি মোহনতকৈ ৬ বছৰ ডাঙৰ। তেওঁলোকৰ বয়সৰ অনুপাত ৫ : ৩ হ'লে ৰবিৰ বয়স কিমান?\
-(A) 15 years / ১৫ বছৰ\
-(B) 10 years / ১০ বছৰ\
-(C) 18 years / ১৮ বছৰ\
-(D) 9 years / ৯ বছৰ
+**6.** Find the average of 45, 52, 48, 61, 39, 55.\
+৪৫, ৫২, ৪৮, ৬১, ৩৯, ৫৫ৰ গড় নিৰ্ণয় কৰা।\
+(A) 51 / ৫১\
+(B) 50 / ৫০\
+(C) 52 / ৫২\
+(D) 49 / ৪৯
 
-**4.** A and B together can do a job in 12 days; A alone can do it in 20 days. How long will B alone take?\
-A আৰু Bয়ে একেলগে এটা কাম ১২ দিনত কৰিব পাৰে; Aয়ে অকলে ২০ দিনত কৰিব পাৰে। Bয়ে অকলে কিমান দিন ল'ব?\
-(A) 8 days / ৮ দিন\
-(B) 32 days / ৩২ দিন\
-(C) 30 days / ৩০ দিন\
-(D) 24 days / ২৪ দিন
-
-**5.** A can finish a task in 6 days and B in 12 days. How many days will they take together?\
-Aয়ে এটা কাম ৬ দিনত আৰু Bয়ে ১২ দিনত শেষ কৰিব পাৰে। দুয়োজনে একেলগে কিমান দিন ল'ব?\
-(A) 9 days / ৯ দিন\
-(B) 4 days / ৪ দিন\
-(C) 6 days / ৬ দিন\
-(D) 3 days / ৩ দিন
-
-**6.** Express 108 km/h in m/s.\
-১০৮ কি.মি./ঘণ্টাক মি./ছে.ত প্ৰকাশ কৰা।\
-(A) 388.8 m/s / ৩৮৮.৮ মি./ছে.\
-(B) 35 m/s / ৩৫ মি./ছে.\
-(C) 60 m/s / ৬০ মি./ছে.\
-(D) 30 m/s / ৩০ মি./ছে.
-
-**7.** How long will a car take to cover 240 km at 48 km/h?\
-৪৮ কি.মি./ঘণ্টা বেগত এখন গাড়ীয়ে ২৪০ কি.মি. যাবলৈ কিমান সময় ল'ব?\
-(A) 6 hours / ৬ ঘণ্টা\
-(B) 5 hours / ৫ ঘণ্টা\
-(C) 4 hours / ৪ ঘণ্টা\
-(D) 10 hours / ১০ ঘণ্টা
-
-**8.** How long does a 240 m long train running at 72 km/h take to pass a telegraph post?\
-৭২ কি.মি./ঘণ্টাত চলা ২৪০ মিটাৰ দীঘল ৰেলে এটা টেলিগ্ৰাফ খুঁটা পাৰ হ'বলৈ কিমান সময় লয়?\
-(A) 16 seconds / ১৬ ছেকেণ্ড\
-(B) 3⅓ seconds / ৩⅓ ছেকেণ্ড\
-(C) 12 seconds / ১২ ছেকেণ্ড\
-(D) 24 seconds / ২৪ ছেকেণ্ড
-
-**9.** What is √0.0169?\
+**7.** What is √0.0169?\
 √০.০১৬৯ৰ মান কিমান?\
 (A) 1.3 / ১.৩\
 (B) 0.013 / ০.০১৩\
 (C) 0.13 / ০.১৩\
 (D) 0.169 / ০.১৬৯
 
-**10.** Simplify: √50 + √18\
-সৰল কৰা: √৫০ + √১৮\
-(A) √68 / √৬৮\
-(B) 2√17 / ২√১৭\
-(C) 6√2 / ৬√২\
-(D) 8√2 / ৮√২
+**8.** If 2^(x + 1) = 64, find x.\
+যদি ২^(x + ১) = ৬৪, তেন্তে x নিৰ্ণয় কৰা।\
+(A) 6 / ৬\
+(B) 5 / ৫\
+(C) 4 / ৪\
+(D) 3 / ৩
 
-**11.** A number is increased by 20% and then decreased by 20%. The net change is:\
-এটা সংখ্যা ২০% বৃদ্ধি কৰি তাৰ পিছত ২০% হ্ৰাস কৰা হ'ল। মুঠ পৰিৱৰ্তন হ'ল:\
-(A) 4% decrease / ৪% হ্ৰাস\
-(B) No change / কোনো পৰিৱৰ্তন নাই\
-(C) 8% decrease / ৮% হ্ৰাস\
-(D) 4% increase / ৪% বৃদ্ধি
+**9.** What is 1³ + 2³ + 3³ + … + 10³?\
+১³ + ২³ + ৩³ + … + ১০³ৰ মান কিমান?\
+(A) 385 / ৩৮৫\
+(B) 3025 / ৩০২৫\
+(C) 1000 / ১০০০\
+(D) 3000 / ৩০০০
 
-**12.** In an election between two candidates, 20% of 7,500 votes were invalid. The winner got 55% of the valid votes. By how many votes did he win?\
-দুজন প্ৰাৰ্থীৰ নিৰ্বাচনত ৭,৫০০টা ভোটৰ ২০% অবৈধ হ'ল। বিজয়ীয়ে বৈধ ভোটৰ ৫৫% পালে। তেওঁ কিমান ভোটত জয়ী হ'ল?\
-(A) 600 / ৬০০\
-(B) 750 / ৭৫০\
-(C) 1500 / ১৫০০\
-(D) 3300 / ৩৩০০
+**10.** A student needs 36% to pass. He gets 198 marks and fails by 18 marks. What are the maximum marks?\
+উত্তীৰ্ণ হ'বলৈ এজন ছাত্ৰক ৩৬% নম্বৰ লাগে। তেওঁ ১৯৮ নম্বৰ পায় আৰু ১৮ নম্বৰৰ বাবে অনুত্তীৰ্ণ হয়। পূৰ্ণমান কিমান?\
+(A) 550 / ৫৫০\
+(B) 600 / ৬০০\
+(C) 640 / ৬৪০\
+(D) 500 / ৫০০
 
-**13.** ₹5,200 is divided among A, B and C in the ratio 1/2 : 1/3 : 1/4. What is C's share?\
-₹৫,২০০ A, B আৰু Cৰ মাজত ১/২ : ১/৩ : ১/৪ অনুপাতত ভগোৱা হ'ল। Cৰ ভাগ কিমান?\
-(A) ₹ 1,300 / ₹ ১,৩০০\
-(B) ₹ 1,200 / ₹ ১,২০০\
-(C) ₹ 2,400 / ₹ ২,৪০০\
-(D) ₹ 1,600 / ₹ ১,৬০০
+**11.** A batsman's average after 10 innings is 32. How many runs must he score in the 11th innings to raise his average by 4?\
+১০টা ইনিংছৰ পিছত এজন বেটছমেনৰ গড় ৩২। গড় ৪ বঢ়াবলৈ ১১তম ইনিংছত তেওঁ কিমান ৰাণ কৰিব লাগিব?\
+(A) 36 / ৩৬\
+(B) 76 / ৭৬\
+(C) 72 / ৭২\
+(D) 44 / ৪৪
 
-**14.** The average age of 30 students is 14 years. When the teacher's age is included, the average becomes 14.5 years. What is the teacher's age?\
-৩০ জন ছাত্ৰৰ গড় বয়স ১৪ বছৰ। শিক্ষকৰ বয়স যোগ কৰিলে গড় ১৪.৫ বছৰ হয়। শিক্ষকৰ বয়স কিমান?\
-(A) 44 years / ৪৪ বছৰ\
-(B) 45 years / ৪৫ বছৰ\
-(C) 29 years / ২৯ বছৰ\
-(D) 29.5 years / ২৯.৫ বছৰ
-
-**15.** The average weight of 8 people increases by 2.5 kg when a person weighing 56 kg is replaced by a new person. What is the new person's weight?\
+**12.** The average weight of 8 people increases by 2.5 kg when a person weighing 56 kg is replaced by a new person. What is the new person's weight?\
 ৫৬ কি.গ্ৰা. ওজনৰ এজনৰ সলনি নতুন এজন অহাত ৮ জনৰ গড় ওজন ২.৫ কি.গ্ৰা. বাঢ়িল। নতুনজনৰ ওজন কিমান?\
 (A) 58.5 kg / ৫৮.৫ কি.গ্ৰা.\
 (B) 76 kg / ৭৬ কি.গ্ৰা.\
 (C) 66 kg / ৬৬ কি.গ্ৰা.\
 (D) 80 kg / ৮০ কি.গ্ৰা.
 
-**16.** An item marked ₹5,000 is sold after successive discounts of 10% and 20%. What is the selling price?\
-₹৫,০০০ চিহ্নিত মূল্যৰ এটা বস্তু ১০% আৰু ২০% ক্ৰমিক ৰেহাইৰ পিছত বিক্ৰী কৰা হ'ল। বিক্ৰয়মূল্য কিমান?\
-(A) ₹ 3,600 / ₹ ৩,৬০০\
-(B) ₹ 3,500 / ₹ ৩,৫০০\
-(C) ₹ 3,700 / ₹ ৩,৭০০\
-(D) ₹ 3,960 / ₹ ৩,৯৬০
+**13.** The average age of 24 students is 15 years. When the teacher's age is included, the average becomes 16 years. What is the teacher's age?\
+২৪ জন ছাত্ৰ-ছাত্ৰীৰ গড় বয়স ১৫ বছৰ। শিক্ষকৰ বয়স যোগ কৰিলে গড় ১৬ বছৰ হয়। শিক্ষকৰ বয়স কিমান?\
+(A) 38 years / ৩৮ years\
+(B) 40 years / ৪০ years\
+(C) 41 years / ৪১ years\
+(D) 31 years / ৩১ years
 
-**17.** A sum amounts to ₹6,500 in 3 years and ₹7,500 in 5 years at simple interest. What is the principal?\
-সৰল সুতত এটা ধন ৩ বছৰত ₹৬,৫০০ আৰু ৫ বছৰত ₹৭,৫০০ হয়। মূলধন কিমান?\
-(A) ₹ 5,500 / ₹ ৫,৫০০\
-(B) ₹ 5,000 / ₹ ৫,০০০\
-(C) ₹ 4,500 / ₹ ৪,৫০০\
-(D) ₹ 6,000 / ₹ ৬,০০০
+**14.** The average weight of 10 boys increases by 1.5 kg when one boy weighing 48 kg is replaced by a new boy. What is the new boy's weight?\
+৪৮ কি.গ্ৰা. ওজনৰ এজন ল'ৰাৰ ঠাইত নতুন এজন আহিলে ১০ জন ল'ৰাৰ গড় ওজন ১.৫ কি.গ্ৰা. বাঢ়ে। নতুন ল'ৰাজনৰ ওজন কিমান?\
+(A) 61.5 kg / ৬১.৫ kg\
+(B) 58 kg / ৫৮ kg\
+(C) 64.5 kg / ৬৪.৫ kg\
+(D) 63 kg / ৬৩ kg
 
-**18.** At what rate of simple interest will a sum become 3 times itself in 8 years?\
-কিমান সৰল সুতৰ হাৰত এটা ধন ৮ বছৰত ৩ গুণ হ'ব?\
-(A) 37.5% / ৩৭.৫%\
-(B) 25% / ২৫%\
-(C) 12.5% / ১২.৫%\
-(D) 30% / ৩০%
+**15.** A batsman's average after 15 innings is 40. How many runs must he score in the 16th innings to raise his average by 2?\
+১৫ টা ইনিংছৰ পিছত এজন বেটছমেনৰ গড় ৪০। গড় ২ বঢ়াবলৈ ১৬শ ইনিংছত কিমান ৰাণ কৰিব লাগিব?\
+(A) 42 / ৪২\
+(B) 72 / ৭২\
+(C) 56 / ৫৬\
+(D) 70 / ৭০
 
-**19.** Find the compound interest on ₹4,000 for 1 year at 10% per annum, compounded half-yearly.\
-বছৰি ১০% হাৰত, ছমাহেকীয়াকৈ চক্ৰবৃদ্ধি হ'লে, ₹৪,০০০ৰ ১ বছৰৰ চক্ৰবৃদ্ধি সুত নিৰ্ণয় কৰা।\
-(A) ₹ 410 / ₹ ৪১০\
-(B) ₹ 400 / ₹ ৪০০\
-(C) ₹ 420 / ₹ ৪২০\
-(D) ₹ 205 / ₹ ২০৫
+**16.** A car goes from P to Q at 50 km/h and returns at 75 km/h. What is its average speed for the round trip?\
+এখন গাড়ী P-ৰ পৰা Q-লৈ ৫০ কি.মি./ঘণ্টাত যায় আৰু ৭৫ কি.মি./ঘণ্টাত ঘূৰি আহে। সম্পূৰ্ণ যাত্ৰাৰ গড় বেগ কিমান?\
+(A) 60 km/h / ৬০ km/h\
+(B) 62.5 km/h / ৬২.৫ km/h\
+(C) 65 km/h / ৬৫ km/h\
+(D) 55 km/h / ৫৫ km/h
 
-**20.** Find the compound interest on ₹20,000 at 5% per annum for 2 years, compounded annually.\
+**17.** Find the compound interest on ₹20,000 at 5% per annum for 2 years, compounded annually.\
 বছৰি ৫% হাৰত বছৰেকীয়াকৈ চক্ৰবৃদ্ধি হ'লে ₹২০,০০০ৰ ২ বছৰৰ চক্ৰবৃদ্ধি সুত নিৰ্ণয় কৰা।\
 (A) ₹ 2,050 / ₹ ২,০৫০\
 (B) ₹ 22,050 / ₹ ২২,০৫০\
 (C) ₹ 2,000 / ₹ ২,০০০\
 (D) ₹ 2,150 / ₹ ২,১৫০
 
-**21.** In what ratio must sugar at ₹20/kg be mixed with sugar at ₹32/kg so that the mixture costs ₹24/kg?\
-কি অনুপাতত ₹২০/কি.গ্ৰা.ৰ চেনি ₹৩২/কি.গ্ৰা.ৰ চেনিৰ সৈতে মিহলালে মিশ্ৰণৰ দাম ₹২৪/কি.গ্ৰা. হ'ব?\
-(A) 1 : 2 / ১ : ২\
-(B) 3 : 1 / ৩ : ১\
-(C) 1 : 1 / ১ : ১\
-(D) 2 : 1 / ২ : ১
+**18.** Find the difference between compound and simple interest on ₹12,000 for 2 years at 10% per annum.\
+বছৰি ১০% হাৰত ₹১২,০০০ৰ ২ বছৰৰ চক্ৰবৃদ্ধি আৰু সৰল সুতৰ পাৰ্থক্য নিৰ্ণয় কৰা।\
+(A) ₹ 240 / ₹ ২৪০\
+(B) ₹ 1,200 / ₹ ১,২০০\
+(C) ₹ 140 / ₹ ১৪০\
+(D) ₹ 120 / ₹ ১২০
 
-**22.** In what ratio must sugar at ₹12/kg be mixed with sugar at ₹18/kg so that the mixture costs ₹16/kg?\
-কি অনুপাতত ₹১২/কি.গ্ৰা.ৰ চেনি ₹১৮/কি.গ্ৰা.ৰ চেনিৰ সৈতে মিহলালে মিশ্ৰণৰ দাম ₹১৬/কি.গ্ৰা. হ'ব?\
-(A) 2 : 1 / ২ : ১\
-(B) 1 : 2 / ১ : ২\
-(C) 2 : 2 / ২ : ২\
-(D) 1 : 1 / ১ : ১
+**19.** Find the difference between compound and simple interest on ₹40,000 for 2 years at 5% per annum.\
+বছৰি ৫% হাৰত ₹৪০,০০০ৰ ২ বছৰৰ চক্ৰবৃদ্ধি আৰু সৰল সুতৰ পাৰ্থক্য নিৰ্ণয় কৰা।\
+(A) ₹ 100 / ₹ ১০০\
+(B) ₹ 120 / ₹ ১২০\
+(C) ₹ 200 / ₹ ২০০\
+(D) ₹ 2,000 / ₹ ২,০০০
 
-**23.** A is 3 years older than B, and the product of their ages is 108. What is A's age?\
-A, Bতকৈ ৩ বছৰ ডাঙৰ, আৰু তেওঁলোকৰ বয়সৰ পূৰণফল ১০৮। Aৰ বয়স কিমান?\
-(A) 9 years / ৯ বছৰ\
-(B) 15 years / ১৫ বছৰ\
-(C) 12 years / ১২ বছৰ\
-(D) 18 years / ১৮ বছৰ
+**20.** At what rate of compound interest will ₹2,500 become ₹3,025 in 2 years?\
+কিমান চক্ৰবৃদ্ধি সুতৰ হাৰত ₹২,৫০০, ২ বছৰত ₹৩,০২৫ হ'ব?\
+(A) 11% / ১১%\
+(B) 9% / ৯%\
+(C) 12% / ১২%\
+(D) 10% / ১০%
 
-**24.** Pipes A and B can fill a tank in 12 and 15 minutes, and pipe C can empty it in 20 minutes. If all three are opened together, how long will the tank take to fill?\
-A আৰু B নলে টেংক এটা ১২ আৰু ১৫ মিনিটত পূৰ কৰিব পাৰে, আৰু C নলে ২০ মিনিটত খালী কৰিব পাৰে। তিনিওটা একেলগে খুলিলে টেংকটো কিমান সময়ত পূৰ হ'ব?\
-(A) 7.5 minutes / ৭.৫ মিনিট\
-(B) 12 minutes / ১২ মিনিট\
-(C) 10 minutes / ১০ মিনিট\
-(D) 6⅔ minutes / ৬⅔ মিনিট
+**21.** A sum becomes ₹13,310 in 3 years at 10% compound interest. What is the sum?\
+১০% চক্ৰবৃদ্ধি সুতত এটা ধন ৩ বছৰত ₹১৩,৩১০ হয়। মূলধন কিমান?\
+(A) ₹10,000 / ₹১০,০০০\
+(B) ₹11,000 / ₹১১,০০০\
+(C) ₹9,000 / ₹৯,০০০\
+(D) ₹10,310 / ₹১০,৩১০
 
-**25.** A pipe fills a tank in 8 hours and another empties it in 12 hours. If both are open, how long will the empty tank take to fill?\
-এটা নলে টেংক এটা ৮ ঘণ্টাত পূৰ কৰে আৰু আন এটাই ১২ ঘণ্টাত খালী কৰে। দুয়োটা খোলা থাকিলে খালী টেংকটো কিমান সময়ত পূৰ হ'ব?\
-(A) 4.8 hours / ৪.৮ ঘণ্টা\
-(B) 4 hours / ৪ ঘণ্টা\
-(C) 26 hours / ২৬ ঘণ্টা\
-(D) 24 hours / ২৪ ঘণ্টা
+**22.** What is the effective annual rate of interest for 10% per annum compounded half-yearly?\
+বছৰি ১০% ছমাহীয়া চক্ৰবৃদ্ধিৰ কাৰ্যকৰী বাৰ্ষিক হাৰ কিমান?\
+(A) 10% / ১০%\
+(B) 10.5% / ১০.৫%\
+(C) 10.25% / ১০.২৫%\
+(D) 20% / ২০%
+
+**23.** What is the smallest number by which 1350 must be multiplied to make it a perfect cube?\
+১৩৫০ক পূৰ্ণ ঘন কৰিবলৈ আটাইতকৈ সৰু কোন সংখ্যাৰে পূৰণ কৰিব লাগিব?\
+(A) 20 / ২০\
+(B) 10 / ১০\
+(C) 4 / ৪\
+(D) 50 / ৫০
+
+**24.** The average of 7 numbers is 20. The average of the first four is 18 and of the last four is 23. What is the fourth number?\
+৭টা সংখ্যাৰ গড় ২০। প্ৰথম চাৰিটাৰ গড় ১৮ আৰু শেষৰ চাৰিটাৰ গড় ২৩। চতুৰ্থ সংখ্যাটো কি?\
+(A) 20 / ২০\
+(B) 22 / ২২\
+(C) 24 / ২৪\
+(D) 26 / ২৬
+
+**25.** Find the compound interest on ₹1,25,000 at 4% per annum for 3 years, compounded annually.\
+বছৰি ৪% হাৰত (বাৰ্ষিক চক্ৰবৃদ্ধি) ₹১,২৫,০০০ৰ ৩ বছৰৰ চক্ৰবৃদ্ধি সুত উলিওৱা।\
+(A) ₹15,000 / ₹১৫,০০০\
+(B) ₹15,608 / ₹১৫,৬০৮\
+(C) ₹15,600 / ₹১৫,৬০০\
+(D) ₹16,000 / ₹১৬,০০০
 
 ---
 
@@ -187,19 +187,19 @@ A আৰু B নলে টেংক এটা ১২ আৰু ১৫ মিন
 
 | Q | Answer / উত্তৰ | Question ID | Q | Answer / উত্তৰ | Question ID |
 | --- | --- | --- | --- | --- | --- |
-| 1 | C | B12-C06-0019 | 14 | D | B12-C07-0004 |
-| 2 | A | B12-C08-0013 | 15 | B | B12-C07-0010 |
-| 3 | A | B12-C12-0005 | 16 | A | B12-C08-0017 |
-| 4 | C | B12-C13-0003 | 17 | B | B12-C09-0006 |
-| 5 | B | B12-C13-0014 | 18 | B | B12-C09-0018 |
-| 6 | D | B12-C15-0012 | 19 | A | B12-C10-0005 |
-| 7 | B | B12-C15-0014 | 20 | A | B12-C10-0013 |
-| 8 | C | B12-C16-0011 | 21 | D | B12-C11-0012 |
-| 9 | C | B12-C04-0007 | 22 | B | B12-C11-0014 |
-| 10 | D | B12-C04-0016 | 23 | C | B12-C12-0007 |
-| 11 | A | B12-C05-0005 | 24 | C | B12-C14-0003 |
-| 12 | A | B12-C05-0013 | 25 | D | B12-C14-0012 |
-| 13 | B | B12-C06-0014 |  |  |  |
+| 1 | C | B12-C04-0011 | 14 | D | B12-C07-0027 |
+| 2 | D | B12-C04-0012 | 15 | B | B12-C07-0029 |
+| 3 | A | B12-C04-0025 | 16 | A | B12-C07-0030 |
+| 4 | B | B12-C04-0042 | 17 | A | B12-C10-0013 |
+| 5 | B | B12-C04-0048 | 18 | D | B12-C10-0016 |
+| 6 | B | B12-C07-0014 | 19 | A | B12-C10-0017 |
+| 7 | C | B12-C04-0007 | 20 | D | B12-C10-0029 |
+| 8 | B | B12-C04-0014 | 21 | A | B12-C10-0031 |
+| 9 | B | B12-C04-0022 | 22 | C | B12-C10-0032 |
+| 10 | B | B12-C05-0033 | 23 | A | B12-C04-0038 |
+| 11 | B | B12-C07-0006 | 24 | C | B12-C07-0011 |
+| 12 | B | B12-C07-0010 | 25 | B | B12-C10-0030 |
+| 13 | B | B12-C07-0024 |  |  |  |
 
 Every question in this paper is from the chapter question banks; its explanation is under the same ID there.\
 এই প্ৰশ্নকাকতৰ প্ৰতিটো প্ৰশ্ন অধ্যায়ৰ প্ৰশ্নৰ ভঁৰালৰ পৰা লোৱা হৈছে; ইয়াৰ ব্যাখ্যা তাত একে ID ৰ তলত পোৱা যাব।

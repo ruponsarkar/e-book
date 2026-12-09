@@ -32,8 +32,8 @@
 
 ## 10.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 29 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২৯টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 44 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৪৪টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Causes and outbreak / কাৰণ আৰু আৰম্ভণি
 
@@ -386,6 +386,174 @@ Explanation: Bakht Khan led the rebel army at Delhi; Khan Bahadur Khan led the r
 ব্যাখ্যা: বখ্ত খানে দিল্লীত বিদ্ৰোহী সেনাক নেতৃত্ব দিছিল; খান বাহাদুৰ খানে বেৰেলীতে বিদ্ৰোহৰ নেতৃত্ব দিছিল।\
 *B8-C10-0029 · Leaders · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### E. More practice / অধিক অনুশীলন
+
+**30.** Rani Lakshmibai's adopted son, whom the British refused to recognise, was:\
+ৰাণী লক্ষ্মীবাইৰ পোষ্যপুত্ৰ, যাক ইংৰাজে স্বীকৃতি দিবলৈ অস্বীকাৰ কৰিছিল, কোন আছিল?\
+(A) Birjis Qadr / বিৰজিছ কাদিৰ\
+(B) Damodar Rao / দামোদৰ ৰাও\
+(C) Nana Sahib / নানা চাহেব\
+(D) Dalip Singh / দলীপ সিং\
+**Answer / উত্তৰ: (B) Damodar Rao / দামোদৰ ৰাও**\
+Explanation: This refusal was a major grievance at Jhansi. [X1]\
+ব্যাখ্যা: এই অস্বীকৃতি ঝাঁচীত এক প্ৰধান ক্ষোভৰ কাৰণ আছিল।\
+*B8-C10-0030 · Leaders · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**31.** Rani Lakshmibai's childhood name was:\
+ৰাণী লক্ষ্মীবাইৰ শৈশৱৰ নাম কি আছিল?\
+(A) Mahamaya / মহামায়া\
+(B) Kumaradevi / কুমাৰদেৱী\
+(C) Ahilya / অহল্যা\
+(D) Manikarnika (Manu) / মণিকৰ্ণিকা (মনু)\
+**Answer / উত্তৰ: (D) Manikarnika (Manu) / মণিকৰ্ণিকা (মনু)**\
+Explanation: She was born in Varanasi. [X1]\
+ব্যাখ্যা: তেওঁ বাৰাণসীত জন্মগ্ৰহণ কৰিছিল।\
+*B8-C10-0031 · Leaders · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**32.** Begum Hazrat Mahal proclaimed which person as Nawab of Awadh?\
+বেগম হজৰত মহলে কাক অযোধ্যাৰ নবাব ঘোষণা কৰিছিল?\
+(A) Wajid Ali Shah / ৱাজিদ আলী শ্বাহ\
+(B) Ahmadullah Shah / আহমদুল্লাহ শ্বাহ\
+(C) Her young son, Birjis Qadr / তেওঁৰ সৰু পুত্ৰ বিৰজিছ কাদিৰ\
+(D) Bakht Khan / বখত খান\
+**Answer / উত্তৰ: (C) Her young son, Birjis Qadr / তেওঁৰ সৰু পুত্ৰ বিৰজিছ কাদিৰ**\
+Explanation: Wajid Ali Shah had been deposed and sent to Calcutta in 1856. [X1]\
+ব্যাখ্যা: ১৮৫৬ চনত ৱাজিদ আলী শ্বাহক পদচ্যুত কৰি কলিকতালৈ পঠোৱা হৈছিল।\
+*B8-C10-0032 · Lucknow · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**33.** The British Chief Commissioner killed during the siege of the Lucknow Residency was:\
+লক্ষ্ণৌ ৰেচিডেন্সিৰ অৱৰোধৰ সময়ত নিহত হোৱা ব্ৰিটিছ মুখ্য আয়ুক্তজন কোন?\
+(A) John Nicholson / জন নিকলছন\
+(B) Colin Campbell / কলিন কেম্পবেল\
+(C) Sir Henry Lawrence / চাৰ হেনৰী লৰেন্স\
+(D) Hugh Wheeler / হিউ হুইলাৰ\
+**Answer / উত্তৰ: (C) Sir Henry Lawrence / চাৰ হেনৰী লৰেন্স**\
+Explanation: He was mortally wounded by a shell in July 1857. [X1]\
+ব্যাখ্যা: ১৮৫৭ চনৰ জুলাইত এটা গোলাৰ আঘাতত তেওঁ প্ৰাণঘাতীভাৱে আহত হয়।\
+*B8-C10-0033 · Lucknow · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**34.** The British commander who relieved and finally recaptured Lucknow was:\
+লক্ষ্ণৌ উদ্ধাৰ কৰি শেষত পুনৰ দখল কৰা ব্ৰিটিছ সেনাপতিজন কোন?\
+(A) Sir Colin Campbell / চাৰ কলিন কেম্পবেল\
+(B) Hugh Rose / হিউ ৰ'জ\
+(C) William Hodson / উইলিয়াম হডছন\
+(D) Lord Dalhousie / লৰ্ড ডালহৌচী\
+**Answer / উত্তৰ: (A) Sir Colin Campbell / চাৰ কলিন কেম্পবেল**\
+Explanation: Lucknow was recaptured in March 1858. [X1]\
+ব্যাখ্যা: ১৮৫৮ চনৰ মাৰ্চত লক্ষ্ণৌ পুনৰ দখল কৰা হয়।\
+*B8-C10-0034 · Suppression · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**35.** The British officer who led the assault on Delhi in September 1857 and died of his wounds was:\
+১৮৫৭ চনৰ ছেপ্তেম্বৰত দিল্লী আক্ৰমণৰ নেতৃত্ব দি আঘাতত মৃত্যু হোৱা ব্ৰিটিছ বিষয়াজন কোন?\
+(A) Henry Lawrence / হেনৰী লৰেন্স\
+(B) John Nicholson / জন নিকলছন\
+(C) James Outram / জেমছ আউটৰাম\
+(D) Colin Campbell / কলিন কেম্পবেল\
+**Answer / উত্তৰ: (B) John Nicholson / জন নিকলছন**\
+Explanation: He was shot during the street fighting after the Kashmir Gate was stormed. [X1]\
+ব্যাখ্যা: কাশ্মীৰী গেট আক্ৰমণৰ পিছত পথৰ যুঁজৰ সময়ত তেওঁ গুলীবিদ্ধ হয়।\
+*B8-C10-0035 · Suppression · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**36.** The Mughal princes were shot after the fall of Delhi by the British officer:\
+দিল্লীৰ পতনৰ পিছত কোনজন ব্ৰিটিছ বিষয়াই মোগল ৰাজকুমাৰসকলক গুলীয়াই হত্যা কৰিছিল?\
+(A) Hugh Rose / হিউ ৰ'জ\
+(B) John Nicholson / জন নিকলছন\
+(C) James Outram / জেমছ আউটৰাম\
+(D) William Hodson / উইলিয়াম হডছন\
+**Answer / উত্তৰ: (D) William Hodson / উইলিয়াম হডছন**\
+Explanation: The killings at the Khuni Darwaza caused lasting bitterness. [X1]\
+ব্যাখ্যা: খুনী দৰৱাজাত হোৱা এই হত্যাকাণ্ডই দীৰ্ঘস্থায়ী তিক্ততা সৃষ্টি কৰে।\
+*B8-C10-0036 · Suppression · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**37.** The revolt at Bareilly was led by:\
+বেৰেলীত বিদ্ৰোহৰ নেতৃত্ব কোনে দিছিল?\
+(A) Khan Bahadur Khan / খান বাহাদুৰ খান\
+(B) Kunwar Singh / কুঁৱৰ সিং\
+(C) Tantia Tope / টাণ্টিয়া টোপী\
+(D) Begum Hazrat Mahal / বেগম হজৰত মহল\
+**Answer / উত্তৰ: (A) Khan Bahadur Khan / খান বাহাদুৰ খান**\
+Explanation: He set up his own government in Rohilkhand. [X1]\
+ব্যাখ্যা: তেওঁ ৰোহিলখণ্ডত নিজৰ চৰকাৰ গঠন কৰিছিল।\
+*B8-C10-0037 · Leaders · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**38.** Mangal Pandey belonged to which regiment?\
+মংগল পাণ্ডে কোন ৰেজিমেণ্টৰ সৈনিক আছিল?\
+(A) 3rd Bengal Light Cavalry / ৩য় বেংগল লাইট কেভেলৰী\
+(B) 19th Madras Infantry / ১৯তম মাদ্ৰাজ ইনফেন্ট্ৰি\
+(C) 34th Bengal Native Infantry / ৩৪তম বেংগল নেটিভ ইনফেন্ট্ৰি\
+(D) 1st Gurkha Rifles / ১ম গোৰ্খা ৰাইফলছ\
+**Answer / উত্তৰ: (C) 34th Bengal Native Infantry / ৩৪তম বেংগল নেটিভ ইনফেন্ট্ৰি**\
+Explanation: The 3rd Bengal Light Cavalry was the regiment that rose at Meerut. [X1]\
+ব্যাখ্যা: ৩য় বেংগল লাইট কেভেলৰী মীৰাটত বিদ্ৰোহ কৰা ৰেজিমেণ্ট আছিল।\
+*B8-C10-0038 · Course of the revolt · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**39.** Tantia Tope's real name was:\
+টাণ্টিয়া টোপীৰ প্ৰকৃত নাম কি আছিল?\
+(A) Dhondu Pant / ধোণ্ডু পন্ত\
+(B) Gangadhar Rao / গংগাধৰ ৰাও\
+(C) Ramchandra Pandurang / ৰামচন্দ্ৰ পাণ্ডুৰংগ\
+(D) Raghunath Rao / ৰঘুনাথ ৰাও\
+**Answer / উত্তৰ: (C) Ramchandra Pandurang / ৰামচন্দ্ৰ পাণ্ডুৰংগ**\
+Explanation: He was captured and hanged in April 1859. [X1]\
+ব্যাখ্যা: ১৮৫৯ চনৰ এপ্ৰিলত তেওঁক বন্দী কৰি ফাঁচী দিয়া হয়।\
+*B8-C10-0039 · Leaders · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**40.** Rao Tula Ram led the revolt of 1857 in the region of:\
+ৰাও টুলা ৰামে ১৮৫৭ চনৰ বিদ্ৰোহত কোন অঞ্চলত নেতৃত্ব দিছিল?\
+(A) Rewari, Haryana / ৰেৱাৰী, হাৰিয়ানা\
+(B) Kota, Rajasthan / কোটা, ৰাজস্থান\
+(C) Arrah, Bihar / আৰা, বিহাৰ\
+(D) Sambalpur, Odisha / সম্বলপুৰ, ওড়িশা\
+**Answer / উত্তৰ: (A) Rewari, Haryana / ৰেৱাৰী, হাৰিয়ানা**\
+Explanation: He fought the British at Narnaul in November 1857. [X1]\
+ব্যাখ্যা: ১৮৫৭ চনৰ নৱেম্বৰত তেওঁ নাৰনৌলত ইংৰাজৰ বিৰুদ্ধে যুঁজিছিল।\
+*B8-C10-0040 · Leaders · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**41.** British officials commonly called the uprising of 1857 the:\
+ব্ৰিটিছ বিষয়াসকলে সাধাৰণতে ১৮৫৭ চনৰ বিদ্ৰোহক কি বুলিছিল?\
+(A) Sepoy Mutiny / চিপাহী বিদ্ৰোহ (মিউটিনি)\
+(B) First War of Independence / প্ৰথম স্বাধীনতা যুদ্ধ\
+(C) Great Rebellion of the Peasants / কৃষকৰ মহাবিদ্ৰোহ\
+(D) Swadeshi Movement / স্বদেশী আন্দোলন\
+**Answer / উত্তৰ: (A) Sepoy Mutiny / চিপাহী বিদ্ৰোহ (মিউটিনি)**\
+Explanation: Indian nationalists later called it the First War of Independence. [X1]\
+ব্যাখ্যা: পিছত ভাৰতীয় জাতীয়তাবাদীসকলে ইয়াক প্ৰথম স্বাধীনতা যুদ্ধ বুলি কয়।\
+*B8-C10-0041 · Interpretations · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**42.** *Eighteen Fifty-Seven* (1957), the official centenary history of the revolt, was written by:\
+বিদ্ৰোহৰ শতবাৰ্ষিকীৰ চৰকাৰী ইতিহাস *এইটিন ফিফটি-ছেভেন* (১৯৫৭) কোনে লিখিছিল?\
+(A) R.C. Majumdar / আৰ.চি. মজুমদাৰ\
+(B) V.D. Savarkar / ভি.ডি. সাভাৰকাৰ\
+(C) Bipan Chandra / বিপন চন্দ্ৰ\
+(D) S.N. Sen / এছ.এন. সেন\
+**Answer / উত্তৰ: (D) S.N. Sen / এছ.এন. সেন**\
+Explanation: R.C. Majumdar wrote a separate study arguing it was not a national war. [X1]\
+ব্যাখ্যা: আৰ.চি. মজুমদাৰে বেলেগকৈ এখন গ্ৰন্থ লিখি যুক্তি দিছিল যে ই ৰাষ্ট্ৰীয় যুদ্ধ নাছিল।\
+*B8-C10-0042 · Interpretations · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**43.** The Peel Commission (1859), set up after the revolt, dealt with:\
+বিদ্ৰোহৰ পিছত গঠিত পীল আয়োগ (১৮৫৯)ৰ বিষয় কি আছিল?\
+(A) Land revenue / ভূমি ৰাজহ\
+(B) Education / শিক্ষা\
+(C) Famine relief / দুৰ্ভিক্ষ সাহায্য\
+(D) Reorganisation of the army / সেনাবাহিনীৰ পুনৰ্গঠন\
+**Answer / উত্তৰ: (D) Reorganisation of the army / সেনাবাহিনীৰ পুনৰ্গঠন**\
+Explanation: It led to a higher share of European troops and mixing of regiments. [X1]\
+ব্যাখ্যা: ইয়াৰ ফলত ইউৰোপীয় সৈন্যৰ অনুপাত বাঢ়ে আৰু ৰেজিমেণ্টবোৰ মিহলি কৰা হয়।\
+*B8-C10-0043 · Aftermath · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**44.** The Indian Councils Act of 1861, passed after the revolt, allowed:\
+বিদ্ৰোহৰ পিছত গৃহীত ভাৰতীয় পৰিষদ আইন, ১৮৬১য়ে কি অনুমতি দিছিল?\
+(A) Direct elections by all adults / সকলো প্ৰাপ্তবয়স্কৰ প্ৰত্যক্ষ নিৰ্বাচন\
+(B) Some Indians to be nominated to legislative councils / কিছুসংখ্যক ভাৰতীয়ক বিধান পৰিষদলৈ মনোনীত কৰা\
+(C) Full self-government / সম্পূৰ্ণ স্বায়ত্তশাসন\
+(D) Separate electorates for Muslims / মুছলমানৰ বাবে পৃথক নিৰ্বাচকমণ্ডলী\
+**Answer / উত্তৰ: (B) Some Indians to be nominated to legislative councils / কিছুসংখ্যক ভাৰতীয়ক বিধান পৰিষদলৈ মনোনীত কৰা**\
+Explanation: It also gave legal backing to the portfolio system. [X1]\
+ব্যাখ্যা: ই প'ৰ্টফলিঅ' ব্যৱস্থাক আইনী স্বীকৃতিও দিছিল।\
+*B8-C10-0044 · Aftermath · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
 ## 10.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -395,5 +563,6 @@ Explanation: Bakht Khan led the rebel army at Delhi; Khan Bahadur Khan led the r
 | R3 | M. Laxmikanth, *Indian Polity*, chapter "Historical Background" (Act of 1858) | **Book check pending** |
 | R4 | Assam GK (Book 1), Chapter 6; H.K. Barpujari (ed.), *Comprehensive History of Assam*, Vol. IV | **Book check pending** |
 
-All 29 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | NCERT *Our Pasts* III (Class 8) and *Themes in Indian History* Part III (Class 12), Theme 11; Bipan Chandra, *History of Modern India*; S.N. Sen, *Eighteen Fifty-Seven* | Checked December 2026 |
+All 44 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

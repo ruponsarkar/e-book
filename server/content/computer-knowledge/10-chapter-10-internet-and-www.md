@@ -17,8 +17,8 @@
 
 ## 10.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 14 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১৪টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 29 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২৯টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** Tim Berners-Lee proposed the World Wide Web in 1989 while working at:\
 টিম বাৰ্নাৰ্ছ-লীয়ে ১৯৮৯ত ক'ত কাম কৰি থাকোঁতে ৱৰ্ল্ড ৱাইড ৱেবৰ প্ৰস্তাৱ দিছিল?\
@@ -174,6 +174,174 @@ Explanation: FTP = File Transfer Protocol. [C2]\
 ব্যাখ্যা: FTP = File Transfer Protocol।\
 *B7-C10-0014 · Protocols · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
 
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**15.** The main or first page of a website is called its:\
+এটা ৱেবছাইটৰ মূল বা প্ৰথম পৃষ্ঠাক কি বোলা হয়?\
+(A) Home page / হোম পেজ\
+(B) Landing zone / লেণ্ডিং জ'ন\
+(C) Server page / চাৰ্ভাৰ পেজ\
+(D) Cookie / কুকি\
+**Answer / উত্তৰ: (A) Home page / হোম পেজ**\
+Explanation: A website is a collection of related web pages. [X1]\
+ব্যাখ্যা: ৱেবছাইট হ'ল সম্পৰ্কিত ৱেব পৃষ্ঠাৰ সংকলন।\
+*B7-C10-0015 · Web basics · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**16.** An IPv6 address is made of:\
+এটা IPv6 ঠিকনা কিমান বিটেৰে গঠিত?\
+(A) 128 bits / ১২৮ বিট\
+(B) 32 bits / ৩২ বিট\
+(C) 64 bits / ৬৪ বিট\
+(D) 256 bits / ২৫৬ বিট\
+**Answer / উত্তৰ: (A) 128 bits / ১২৮ বিট**\
+Explanation: It was introduced because IPv4 addresses were running out. [X1]\
+ব্যাখ্যা: IPv4 ঠিকনা শেষ হ'বলৈ ধৰাৰ বাবে ইয়াক প্ৰৱৰ্তন কৰা হয়।\
+*B7-C10-0016 · Addressing · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**17.** The domain extension ".com" was originally meant for:\
+".com" ড'মেইন এক্সটেনচন মূলতঃ কিহৰ বাবে আছিল?\
+(A) Communication companies only / কেৱল যোগাযোগ কোম্পানী\
+(B) Computers / কম্পিউটাৰ\
+(C) Colleges / মহাবিদ্যালয়\
+(D) Commercial organisations / বাণিজ্যিক প্ৰতিষ্ঠান\
+**Answer / উত্তৰ: (D) Commercial organisations / বাণিজ্যিক প্ৰতিষ্ঠান**\
+Explanation: Today anyone can register a .com name. [X1]\
+ব্যাখ্যা: আজিকালি যিকোনোৱে .com নাম পঞ্জীয়ন কৰিব পাৰে।\
+*B7-C10-0017 · Domains · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**18.** The domain extension ".org" is commonly used by:\
+".org" ড'মেইন এক্সটেনচন সাধাৰণতে কোনে ব্যৱহাৰ কৰে?\
+(A) Banks only / কেৱল বেংক\
+(B) The military / সেনাবাহিনী\
+(C) Non-profit organisations / অলাভজনক সংগঠন\
+(D) Schools only / কেৱল বিদ্যালয়\
+**Answer / উত্তৰ: (C) Non-profit organisations / অলাভজনক সংগঠন**\
+Explanation: ".edu" is used by educational institutions, mainly in the USA. [X1]\
+ব্যাখ্যা: ".edu" শিক্ষানুষ্ঠানে, মূলতঃ আমেৰিকাত, ব্যৱহাৰ কৰে।\
+*B7-C10-0018 · Domains · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**19.** The global body that coordinates domain names and IP addresses is:\
+ড'মেইন নাম আৰু আই.পি. ঠিকনা সমন্বয় কৰা বিশ্বব্যাপী সংস্থাটো কি?\
+(A) UNESCO / ইউনেস্কো\
+(B) ISRO / ইছৰো\
+(C) ICANN / আইকান (ICANN)\
+(D) NPCI / এন.পি.চি.আই.\
+**Answer / উত্তৰ: (C) ICANN / আইকান (ICANN)**\
+Explanation: ICANN is a non-profit organisation based in the USA. [X1]\
+ব্যাখ্যা: আইকান আমেৰিকাত থকা এটা অলাভজনক সংস্থা।\
+*B7-C10-0019 · Governance · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**20.** Sending a file from your computer to a website or server is called:\
+আপোনাৰ কম্পিউটাৰৰ পৰা ৱেবছাইট বা চাৰ্ভাৰলৈ ফাইল পঠোৱাক কি বোলা হয়?\
+(A) Downloading / ডাউনল'ড\
+(B) Browsing / ব্ৰাউজিং\
+(C) Streaming / ষ্ট্ৰিমিং\
+(D) Uploading / আপল'ড\
+**Answer / উত্তৰ: (D) Uploading / আপল'ড**\
+Explanation: Attaching a photo to an online form is an example. [X1]\
+ব্যাখ্যা: অনলাইন প্ৰপত্ৰত ফটো সংলগ্ন কৰা ইয়াৰ উদাহৰণ।\
+*B7-C10-0020 · Web basics · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**21.** Saving a web page's address in the browser for quick access later is called:\
+পিছত সহজে খুলিবলৈ ব্ৰাউজাৰত ৱেব পৃষ্ঠাৰ ঠিকনা ছেভ কৰাক কি বোলা হয়?\
+(A) Caching / কেশ্বিং\
+(B) Bookmarking / বুকমাৰ্কিং\
+(C) Encrypting / এনক্ৰিপটিং\
+(D) Compressing / সংকোচন\
+**Answer / উত্তৰ: (B) Bookmarking / বুকমাৰ্কিং**\
+Explanation: In some browsers bookmarks are called Favourites. [X1]\
+ব্যাখ্যা: কিছুমান ব্ৰাউজাৰত বুকমাৰ্কক ফেভাৰিটছ বোলা হয়।\
+*B7-C10-0021 · Browsers · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**22.** A browser mode that does not save your history or cookies after you close it is:\
+বন্ধ কৰাৰ পিছত ইতিহাস বা কুকি ছেভ নকৰা ব্ৰাউজাৰ মোডটো কি?\
+(A) Safe mode / ছেফ মোড\
+(B) Offline mode / অফলাইন মোড\
+(C) Incognito (private) mode / ইনক'গনিটো (ব্যক্তিগত) মোড\
+(D) Full-screen mode / সম্পূৰ্ণ-স্ক্ৰীন মোড\
+**Answer / উত্তৰ: (C) Incognito (private) mode / ইনক'গনিটো (ব্যক্তিগত) মোড**\
+Explanation: It does not hide your activity from your internet provider. [X1]\
+ব্যাখ্যা: ই আপোনাৰ কাৰ্যকলাপ ইণ্টাৰনেট সেৱা প্ৰদানকাৰীৰ পৰা লুকুৱাই নাৰাখে।\
+*B7-C10-0022 · Browsers · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**23.** A website where a person regularly posts articles or diary-like entries is a:\
+এজন ব্যক্তিয়ে নিয়মীয়াকৈ প্ৰবন্ধ বা ডায়েৰীৰ দৰে লেখা পোষ্ট কৰা ৱেবছাইটক কি বোলা হয়?\
+(A) Portal / পৰ্টেল\
+(B) Search engine / চাৰ্চ ইঞ্জিন\
+(C) Firewall / ফায়াৰৱাল\
+(D) Blog / ব্লগ\
+**Answer / উত্তৰ: (D) Blog / ব্লগ**\
+Explanation: "Blog" comes from "weblog". [X1]\
+ব্যাখ্যা: "ব্লগ" শব্দটো "ৱেবলগ"ৰ পৰা আহিছে।\
+*B7-C10-0023 · Web services · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**24.** A website that many users can edit together, such as Wikipedia, is called a:\
+উইকিপিডিয়াৰ দৰে বহু ব্যৱহাৰকাৰীয়ে একেলগে সম্পাদনা কৰিব পৰা ৱেবছাইটক কি বোলা হয়?\
+(A) Wiki / উইকি\
+(B) Blog / ব্লগ\
+(C) Spam site / স্পাম ছাইট\
+(D) Proxy / প্ৰক্সি\
+**Answer / উত্তৰ: (A) Wiki / উইকি**\
+Explanation: "Wiki" is a Hawaiian word meaning "quick". [X1]\
+ব্যাখ্যা: "উইকি" হাৱাইয়ান শব্দ, অৰ্থ "দ্ৰুত"।\
+*B7-C10-0024 · Web services · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**25.** A computer that stores websites and sends pages to browsers on request is a:\
+ৱেবছাইট সঞ্চয় কৰি অনুৰোধ অনুসৰি ব্ৰাউজাৰলৈ পৃষ্ঠা পঠোৱা কম্পিউটাৰক কি বোলা হয়?\
+(A) Web browser / ৱেব ব্ৰাউজাৰ\
+(B) Web server / ৱেব চাৰ্ভাৰ\
+(C) Modem / মডেম\
+(D) Search engine only / কেৱল চাৰ্চ ইঞ্জিন\
+**Answer / উত্তৰ: (B) Web server / ৱেব চাৰ্ভাৰ**\
+Explanation: Apache and Nginx are common web server programs. [X1]\
+ব্যাখ্যা: এপাচী আৰু এনজিনএক্স প্ৰচলিত ৱেব চাৰ্ভাৰ প্ৰ'গ্ৰাম।\
+*B7-C10-0025 · Web basics · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**26.** Public internet service in India was launched on 15 August 1995 by:\
+১৯৯৫ চনৰ ১৫ আগষ্টত ভাৰতত ৰাজহুৱা ইণ্টাৰনেট সেৱা কোনে আৰম্ভ কৰিছিল?\
+(A) BSNL / বি.এছ.এন.এল.\
+(B) VSNL / ভি.এছ.এন.এল.\
+(C) Reliance Jio / ৰিলায়েন্স জিঅ'\
+(D) ISRO / ইছৰো\
+**Answer / উত্তৰ: (B) VSNL / ভি.এছ.এন.এল.**\
+Explanation: VSNL stands for Videsh Sanchar Nigam Limited. [X1]\
+ব্যাখ্যা: ভি.এছ.এন.এল.ৰ সম্পূৰ্ণ ৰূপ বিদেশ সঞ্চাৰ নিগম লিমিটেড।\
+*B7-C10-0026 · India · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**27.** Buying and selling goods and services over the internet is called:\
+ইণ্টাৰনেটৰ জৰিয়তে সামগ্ৰী আৰু সেৱা ক্ৰয়-বিক্ৰয়ক কি বোলা হয়?\
+(A) E-governance / ই-গৱৰ্নেন্স\
+(B) E-learning / ই-লাৰ্নিং\
+(C) E-waste / ই-আৱৰ্জনা\
+(D) E-commerce / ই-কমাৰ্চ\
+**Answer / উত্তৰ: (D) E-commerce / ই-কমাৰ্চ**\
+Explanation: Online shopping sites are examples. [X1]\
+ব্যাখ্যা: অনলাইন বজাৰৰ ছাইটবোৰ ইয়াৰ উদাহৰণ।\
+*B7-C10-0027 · Web services · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**28.** The first widely popular graphical web browser (1993) was:\
+প্ৰথম বহুলভাৱে জনপ্ৰিয় গ্ৰাফিকেল ৱেব ব্ৰাউজাৰ (১৯৯৩) কি আছিল?\
+(A) Mosaic / মোজাইক\
+(B) Chrome / ক্ৰ'ম\
+(C) Edge / এজ\
+(D) Safari / চাফাৰী\
+**Answer / উত্তৰ: (A) Mosaic / মোজাইক**\
+Explanation: Chrome was released only in 2008. [X1]\
+ব্যাখ্যা: ক্ৰ'ম কেৱল ২০০৮ চনতহে মুকলি কৰা হৈছিল।\
+*B7-C10-0028 · History · Hard · ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**29.** Google, Bing and DuckDuckGo are examples of:\
+গুগল, বিং আৰু ডাকডাকগো কিহৰ উদাহৰণ?\
+(A) Operating systems / অপাৰেটিং চিষ্টেম\
+(B) Email protocols / ইমেইল প্ৰ'ট'কল\
+(C) Search engines / চাৰ্চ ইঞ্জিন\
+(D) Antivirus programs / এণ্টিভাইৰাছ প্ৰ'গ্ৰাম\
+**Answer / উত্তৰ: (C) Search engines / চাৰ্চ ইঞ্জিন**\
+Explanation: They find web pages that match the words you type. [X1]\
+ব্যাখ্যা: আপুনি টাইপ কৰা শব্দৰ সৈতে মিল থকা ৱেব পৃষ্ঠা এইবোৰে বিচাৰি দিয়ে।\
+*B7-C10-0029 · Web services · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
 ## 10.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -182,5 +350,6 @@ Explanation: FTP = File Transfer Protocol. [C2]\
 | C2 | Vendor documentation (Microsoft Support for Office and Windows) and standards bodies (IETF, W3C) | **Page check pending** |
 | C3 | Government sources: MeitY, CERT-In, NPCI, UIDAI, Digital India and Sewa Setu portals | Checked online 19 November 2026 where marked |
 
-All 14 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | ICANN; NIELIT CCC study material; BSNL/VSNL history (Department of Telecommunications) | Checked December 2026 |
+All 29 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

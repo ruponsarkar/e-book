@@ -27,8 +27,8 @@
 
 ## 22.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 27 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২৭টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 42 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৪২টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Fundamental Rights / মৌলিক অধিকাৰ
 
@@ -367,6 +367,174 @@ Explanation: 42nd (1976) → 44th (1978) → 86th (2002) → 103rd (2019). [F1, 
 ব্যাখ্যা: ৪২তম (১৯৭৬) → ৪৪তম (১৯৭৮) → ৮৬তম (২০০২) → ১০৩তম (২০১৯)।\
 *B8-C22-0027 · Amendments · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### E. More practice / অধিক অনুশীলন
+
+**28.** "Equality before law and equal protection of the laws" is guaranteed by Article:\
+"আইনৰ চকুত সমতা আৰু আইনৰ সমান সুৰক্ষা" কোন অনুচ্ছেদে নিশ্চিত কৰে?\
+(A) 19 / ১৯\
+(B) 21 / ২১\
+(C) 32 / ৩২\
+(D) 14 / ১৪\
+**Answer / উত্তৰ: (D) 14 / ১৪**\
+Explanation: Articles 14–18 together form the Right to Equality. [X1]\
+ব্যাখ্যা: অনুচ্ছেদ ১৪-১৮ একেলগে সমতাৰ অধিকাৰ গঠন কৰে।\
+*B8-C22-0028 · Fundamental Rights · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** The right to life and personal liberty is guaranteed by Article:\
+জীৱন আৰু ব্যক্তিগত স্বাধীনতাৰ অধিকাৰ কোন অনুচ্ছেদে নিশ্চিত কৰে?\
+(A) 14 / ১৪\
+(B) 17 / ১৭\
+(C) 25 / ২৫\
+(D) 21 / ২১\
+**Answer / উত্তৰ: (D) 21 / ২১**\
+Explanation: Courts have read many rights into it, such as the right to a clean environment. [X1]\
+ব্যাখ্যা: ন্যায়ালয়সমূহে ইয়াৰ মাজত বহু অধিকাৰ পঢ়িছে, যেনে পৰিষ্কাৰ পৰিৱেশৰ অধিকাৰ।\
+*B8-C22-0029 · Fundamental Rights · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**30.** Freedom of speech and expression is guaranteed by Article:\
+বাক্ আৰু মত প্ৰকাশৰ স্বাধীনতা কোন অনুচ্ছেদে নিশ্চিত কৰে?\
+(A) 14 / ১৪\
+(B) 21A / ২১ক\
+(C) 19(1)(a) / ১৯(১)(ক)\
+(D) 29 / ২৯\
+**Answer / উত্তৰ: (C) 19(1)(a) / ১৯(১)(ক)**\
+Explanation: Reasonable restrictions can be placed on it under Article 19(2). [X1]\
+ব্যাখ্যা: অনুচ্ছেদ ১৯(২)ৰ অধীনত ইয়াৰ ওপৰত যুক্তিসংগত বাধা আৰোপ কৰিব পাৰি।\
+*B8-C22-0030 · Fundamental Rights · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**31.** Article 15 prohibits discrimination on grounds of:\
+অনুচ্ছেদ ১৫ এ কিহৰ ভিত্তিত বৈষম্য নিষিদ্ধ কৰে?\
+(A) Income only / কেৱল আয়\
+(B) Religion, race, caste, sex or place of birth / ধৰ্ম, বৰ্ণ, জাতি, লিংগ বা জন্মস্থান\
+(C) Education only / কেৱল শিক্ষা\
+(D) Political opinion only / কেৱল ৰাজনৈতিক মত\
+**Answer / উত্তৰ: (B) Religion, race, caste, sex or place of birth / ধৰ্ম, বৰ্ণ, জাতি, লিংগ বা জন্মস্থান**\
+Explanation: The state may still make special provisions for women, children and backward classes. [X1]\
+ব্যাখ্যা: ৰাজ্যই তথাপিও মহিলা, শিশু আৰু পিছপৰা শ্ৰেণীৰ বাবে বিশেষ ব্যৱস্থা কৰিব পাৰে।\
+*B8-C22-0031 · Fundamental Rights · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**32.** Equality of opportunity in public employment is guaranteed by Article:\
+ৰাজহুৱা নিযুক্তিত সুযোগৰ সমতা কোন অনুচ্ছেদে নিশ্চিত কৰে?\
+(A) 16 / ১৬\
+(B) 15 / ১৫\
+(C) 18 / ১৮\
+(D) 23 / ২৩\
+**Answer / উত্তৰ: (A) 16 / ১৬**\
+Explanation: It allows reservations for backward classes not adequately represented. [X1]\
+ব্যাখ্যা: পৰ্যাপ্ত প্ৰতিনিধিত্ব নথকা পিছপৰা শ্ৰেণীৰ বাবে ই সংৰক্ষণৰ অনুমতি দিয়ে।\
+*B8-C22-0032 · Fundamental Rights · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**33.** Traffic in human beings and forced labour (*begar*) are prohibited by Article:\
+মানুহৰ বেপাৰ আৰু বলপূৰ্বক শ্ৰম (*বেগাৰ*) কোন অনুচ্ছেদে নিষিদ্ধ কৰে?\
+(A) 17 / ১৭\
+(B) 23 / ২৩\
+(C) 21 / ২১\
+(D) 32 / ৩২\
+**Answer / উত্তৰ: (B) 23 / ২৩**\
+Explanation: It is part of the Right against Exploitation (Articles 23–24). [X1]\
+ব্যাখ্যা: ই শোষণৰ বিৰুদ্ধে অধিকাৰ (অনুচ্ছেদ ২৩-২৪)ৰ অংশ।\
+*B8-C22-0033 · Fundamental Rights · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**34.** Freedom of conscience and the right to profess, practise and propagate religion is in Article:\
+বিবেকৰ স্বাধীনতা আৰু ধৰ্ম গ্ৰহণ, পালন আৰু প্ৰচাৰৰ অধিকাৰ কোন অনুচ্ছেদত আছে?\
+(A) 19 / ১৯\
+(B) 29 / ২৯\
+(C) 25 / ২৫\
+(D) 44 / ৪৪\
+**Answer / উত্তৰ: (C) 25 / ২৫**\
+Explanation: Articles 25–28 cover freedom of religion. [X1]\
+ব্যাখ্যা: অনুচ্ছেদ ২৫-২৮ এ ধৰ্মৰ স্বাধীনতা সামৰে।\
+*B8-C22-0034 · Fundamental Rights · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**35.** The right of minorities to establish and run their own educational institutions is in Article:\
+সংখ্যালঘুৰ নিজৰ শিক্ষানুষ্ঠান স্থাপন আৰু পৰিচালনাৰ অধিকাৰ কোন অনুচ্ছেদত আছে?\
+(A) 21A / ২১ক\
+(B) 45 / ৪৫\
+(C) 30 / ৩০\
+(D) 51A / ৫১ক\
+**Answer / উত্তৰ: (C) 30 / ৩০**\
+Explanation: Article 29 protects the language, script and culture of minorities. [X1]\
+ব্যাখ্যা: অনুচ্ছেদ ২৯ এ সংখ্যালঘুৰ ভাষা, লিপি আৰু সংস্কৃতি সুৰক্ষিত কৰে।\
+*B8-C22-0035 · Fundamental Rights · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**36.** Article 20 protects a person from being:\
+অনুচ্ছেদ ২০ এ এজন ব্যক্তিক কিহৰ পৰা সুৰক্ষা দিয়ে?\
+(A) Punished twice for the same offence / একে অপৰাধৰ বাবে দুবাৰ শাস্তি পোৱাৰ পৰা\
+(B) Taxed by the state / ৰাজ্যৰ কৰৰ পৰা\
+(C) Transferred in a job / চাকৰিত বদলিৰ পৰা\
+(D) Asked to vote / ভোট দিবলৈ কোৱাৰ পৰা\
+**Answer / উত্তৰ: (A) Punished twice for the same offence / একে অপৰাধৰ বাবে দুবাৰ শাস্তি পোৱাৰ পৰা**\
+Explanation: It also bars retrospective criminal laws and forced self-incrimination. [X1]\
+ব্যাখ্যা: ই পূৰ্বৱৰ্তী ফৌজদাৰী আইন আৰু বলপূৰ্বক নিজৰ বিৰুদ্ধে সাক্ষ্য দিয়াকো নিষেধ কৰে।\
+*B8-C22-0036 · Fundamental Rights · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**37.** The Directive Principles of State Policy are in which Part of the Constitution?\
+ৰাজ্যৰ নীতি নিৰ্দেশাত্মক নীতিসমূহ সংবিধানৰ কোন ভাগত আছে?\
+(A) Part III / তৃতীয় ভাগ\
+(B) Part V / পঞ্চম ভাগ\
+(C) Part IV / চতুৰ্থ ভাগ\
+(D) Part IVA / চতুৰ্থ (ক) ভাগ\
+**Answer / উত্তৰ: (C) Part IV / চতুৰ্থ ভাগ**\
+Explanation: They cover Articles 36 to 51. [X1]\
+ব্যাখ্যা: এইবোৰে অনুচ্ছেদ ৩৬ৰ পৰা ৫১লৈ সামৰে।\
+*B8-C22-0037 · Directive Principles · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**38.** Equal justice and free legal aid are provided for in Article:\
+সমান ন্যায় আৰু বিনামূলীয়া আইনী সাহায্য কোন অনুচ্ছেদত আছে?\
+(A) 32 / ৩২\
+(B) 50 / ৫০\
+(C) 21 / ২১\
+(D) 39A / ৩৯ক\
+**Answer / উত্তৰ: (D) 39A / ৩৯ক**\
+Explanation: It aims to ensure that no one is denied justice for lack of money. [X1]\
+ব্যাখ্যা: ধনৰ অভাৱত কোনেও ন্যায়ৰ পৰা বঞ্চিত নহ'বলৈ ই লক্ষ্য ৰাখে।\
+*B8-C22-0038 · Directive Principles · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**39.** The Directive Principle asking the state to bring about prohibition of intoxicating drinks harmful to health is in Article:\
+স্বাস্থ্যৰ বাবে ক্ষতিকাৰক নিচাযুক্ত পানীয় নিষিদ্ধ কৰিবলৈ ৰাজ্যক কোৱা নিৰ্দেশাত্মক নীতিটো কোন অনুচ্ছেদত আছে?\
+(A) 40 / ৪০\
+(B) 47 / ৪৭\
+(C) 44 / ৪৪\
+(D) 48 / ৪৮\
+**Answer / উত্তৰ: (B) 47 / ৪৭**\
+Explanation: It also asks the state to raise nutrition levels and public health. [X1]\
+ব্যাখ্যা: ই পুষ্টিৰ মান আৰু জনস্বাস্থ্য উন্নত কৰিবলৈও ৰাজ্যক কয়।\
+*B8-C22-0039 · Directive Principles · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**40.** The Fundamental Duties are listed in:\
+মৌলিক কৰ্তব্যসমূহ ক'ত তালিকাভুক্ত কৰা হৈছে?\
+(A) Article 51A, Part IVA / অনুচ্ছেদ ৫১ক, চতুৰ্থ (ক) ভাগ\
+(B) Article 32, Part III / অনুচ্ছেদ ৩২, তৃতীয় ভাগ\
+(C) Article 368, Part XX / অনুচ্ছেদ ৩৬৮, বিংশ ভাগ\
+(D) Article 243, Part IX / অনুচ্ছেদ ২৪৩, নৱম ভাগ\
+**Answer / উত্তৰ: (A) Article 51A, Part IVA / অনুচ্ছেদ ৫১ক, চতুৰ্থ (ক) ভাগ**\
+Explanation: Like the Directive Principles, they are not directly enforceable by courts. [X1]\
+ব্যাখ্যা: নিৰ্দেশাত্মক নীতিৰ দৰে এইবোৰো ন্যায়ালয়ৰ জৰিয়তে পোনপটীয়াকৈ বলবৎ কৰিব নোৱাৰি।\
+*B8-C22-0040 · Fundamental Duties · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**41.** The duty of parents to provide opportunities for education to their child aged 6–14 was added by the:\
+৬-১৪ বছৰৰ সন্তানক শিক্ষাৰ সুযোগ দিয়াৰ অভিভাৱকৰ কৰ্তব্য কিহৰ দ্বাৰা যোগ কৰা হৈছিল?\
+(A) 42nd Amendment (1976) / ৪২তম সংশোধনী (১৯৭৬)\
+(B) 86th Amendment (2002) / ৮৬তম সংশোধনী (২০০২)\
+(C) 73rd Amendment (1992) / ৭৩তম সংশোধনী (১৯৯২)\
+(D) 103rd Amendment (2019) / ১০৩তম সংশোধনী (২০১৯)\
+**Answer / উত্তৰ: (B) 86th Amendment (2002) / ৮৬তম সংশোধনী (২০০২)**\
+Explanation: The original ten duties came in 1976. [X1]\
+ব্যাখ্যা: মূল দহটা কৰ্তব্য ১৯৭৬ চনত আহিছিল।\
+*B8-C22-0041 · Fundamental Duties · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**42.** The Right to Information in India is mainly provided by:\
+ভাৰতত তথ্যৰ অধিকাৰ মূলতঃ কিহৰ দ্বাৰা দিয়া হৈছে?\
+(A) The Right to Information Act, 2005 / তথ্যৰ অধিকাৰ আইন, ২০০৫\
+(B) Article 17 / অনুচ্ছেদ ১৭\
+(C) The Official Secrets Act / চৰকাৰী গোপনীয়তা আইন\
+(D) The Seventh Schedule / সপ্তম অনুসূচী\
+**Answer / উত্তৰ: (A) The Right to Information Act, 2005 / তথ্যৰ অধিকাৰ আইন, ২০০৫**\
+Explanation: Courts link it to freedom of expression, but the working right comes from this Act. [X1]\
+ব্যাখ্যা: ন্যায়ালয়ে ইয়াক মত প্ৰকাশৰ স্বাধীনতাৰ সৈতে জড়িত কৰে, কিন্তু কাৰ্যকৰী অধিকাৰ এই আইনৰ পৰা আহে।\
+*B8-C22-0042 · Rights · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
 ## 22.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -374,5 +542,6 @@ Explanation: 42nd (1976) → 44th (1978) → 86th (2002) → 103rd (2019). [F1, 
 | F1 | Text of the Constitution of India (Legislative Department); NCERT, *Indian Constitution at Work* (Class XI); M. Laxmikanth, *Indian Polity* | Standard textbook facts; page check before print |
 | F2 | Supreme Court: *K.S. Puttaswamy v. Union of India* (2017); *Janhit Abhiyan v. Union of India* (EWS, 2022). Uttarakhand Uniform Civil Code Act, 2024 | Widely reported judgments and law; links to be added before print |
 
-All 27 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | Constitution of India (Legislative Department, Ministry of Law and Justice); NCERT *Indian Constitution at Work* (Class 11); Right to Information Act, 2005 | Checked December 2026 |
+All 42 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

@@ -36,8 +36,8 @@ The **Treaty of Yandabo (24 February 1826)** ended the First Anglo-Burmese War a
 
 ## 15.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 41 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৪১টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 56 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৫৬টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Early British rule and resistance / প্ৰাৰম্ভিক ব্ৰিটিছ শাসন আৰু প্ৰতিৰোধ
 
@@ -525,6 +525,174 @@ Explanation: Bessa Gam, a Singpho chief, helped Robert Bruce in 1823. [C2]\
 ব্যাখ্যা: চিংফৌ মুখিয়াল বেছা গামে ১৮২৩ত ৰবাৰ্ট ব্ৰুচক সহায় কৰিছিল।\
 *B8-C15-0041 · Tea · Hard · ADRE-III-P3, ADRE-III-P4, APSI*
 
+<!-- supplement-2026-12 -->
+### G. More practice / অধিক অনুশীলন
+
+**42.** Gunabhiram Barua is remembered as a social reformer who:\
+সমাজ সংস্কাৰক গুণাভিৰাম বৰুৱাক কিহৰ বাবে স্মৰণ কৰা হয়?\
+(A) Supported widow remarriage and wrote the drama *Ram-Navami* / বিধৱা বিবাহ সমৰ্থন কৰা আৰু *ৰাম-নৱমী* নাটক লিখাৰ বাবে\
+(B) Founded the Asam Sahitya Sabha / অসম সাহিত্য সভা প্ৰতিষ্ঠাৰ বাবে\
+(C) Led the 1857 revolt / ১৮৫৭ চনৰ বিদ্ৰোহৰ নেতৃত্বৰ বাবে\
+(D) Built the first oil refinery / প্ৰথম তেল শোধনাগাৰ নিৰ্মাণৰ বাবে\
+**Answer / উত্তৰ: (A) Supported widow remarriage and wrote the drama *Ram-Navami* / বিধৱা বিবাহ সমৰ্থন কৰা আৰু *ৰাম-নৱমী* নাটক লিখাৰ বাবে**\
+Explanation: He also edited the magazine *Assam Bandhu*. [X1]\
+ব্যাখ্যা: তেওঁ *আসাম বন্ধু* আলোচনীও সম্পাদনা কৰিছিল।\
+*B8-C15-0042 · Renaissance · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**43.** *Hemkosh*, an important Assamese dictionary, was compiled by:\
+গুৰুত্বপূৰ্ণ অসমীয়া অভিধান *হেমকোষ* কোনে সংকলন কৰিছিল?\
+(A) Lakshminath Bezbaroa / লক্ষ্মীনাথ বেজবৰুৱা\
+(B) Padmanath Gohain Barua / পদ্মনাথ গোহাঞিবৰুৱা\
+(C) Hemchandra Barua / হেমচন্দ্ৰ বৰুৱা\
+(D) Gunabhiram Barua / গুণাভিৰাম বৰুৱা\
+**Answer / উত্তৰ: (C) Hemchandra Barua / হেমচন্দ্ৰ বৰুৱা**\
+Explanation: It was published after his death, in 1900. [X1]\
+ব্যাখ্যা: তেওঁৰ মৃত্যুৰ পিছত ১৯০০ চনত ই প্ৰকাশিত হয়।\
+*B8-C15-0043 · Renaissance · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**44.** The literary magazine *Jonaki*, which began the romantic age of Assamese literature, first appeared in 1889 from:\
+অসমীয়া সাহিত্যৰ ৰোমাণ্টিক যুগৰ সূচনা কৰা *জোনাকী* আলোচনী ১৮৮৯ চনত ক'ৰ পৰা প্ৰথম প্ৰকাশ পাইছিল?\
+(A) Guwahati / গুৱাহাটী\
+(B) Sivasagar / শিৱসাগৰ\
+(C) Calcutta / কলিকতা\
+(D) Dhaka / ঢাকা\
+**Answer / উত্তৰ: (C) Calcutta / কলিকতা**\
+Explanation: It was brought out by Assamese students in Calcutta. [X1]\
+ব্যাখ্যা: কলিকতাত থকা অসমীয়া ছাত্ৰসকলে ইয়াক প্ৰকাশ কৰিছিল।\
+*B8-C15-0044 · Renaissance · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**45.** Lakshminath Bezbaroa wrote humorous essays under the pen name:\
+লক্ষ্মীনাথ বেজবৰুৱাই কি ছদ্মনামত ৰসাত্মক ৰচনা লিখিছিল?\
+(A) Banikanta / বাণীকান্ত\
+(B) Rasaraj / ৰসৰাজ\
+(C) Dhaniram / ধনীৰাম\
+(D) Kripabar Barbarua / কৃপাবৰ বৰবৰুৱা\
+**Answer / উত্তৰ: (D) Kripabar Barbarua / কৃপাবৰ বৰবৰুৱা**\
+Explanation: He is also called "Rasaraj" (king of humour) as a title, not a pen name. [X1]\
+ব্যাখ্যা: তেওঁক উপাধি হিচাপে "ৰসৰাজ"ও বোলা হয়, যিটো ছদ্মনাম নহয়।\
+*B8-C15-0045 · Renaissance · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**46.** Haliram Dhekial Phukan wrote an early history of Assam, *Assam Buranji* (1829), in:\
+হলিৰাম ঢেকিয়াল ফুকনে প্ৰাৰম্ভিক অসমৰ ইতিহাস *আসাম বুৰঞ্জী* (১৮২৯) কোন ভাষাত লিখিছিল?\
+(A) English / ইংৰাজী\
+(B) Persian / পাৰ্চী\
+(C) Sanskrit / সংস্কৃত\
+(D) Bengali / বাংলা\
+**Answer / উত্তৰ: (D) Bengali / বাংলা**\
+Explanation: He was the father of Anandaram Dhekial Phukan. [X1]\
+ব্যাখ্যা: তেওঁ আনন্দৰাম ঢেকিয়াল ফুকনৰ পিতৃ।\
+*B8-C15-0046 · Renaissance · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**47.** Peasant revolts in 1893–94 against higher land revenue took place at Rangia, Lachima and:\
+১৮৯৩-৯৪ চনত উচ্চ ভূমি ৰাজহৰ বিৰুদ্ধে ৰঙিয়া, লছিমা আৰু ক'ত কৃষক বিদ্ৰোহ হৈছিল?\
+(A) Phulaguri / ফুলগুৰি\
+(B) Patharughat / পথৰুঘাট\
+(C) Chabua / চাবুৱা\
+(D) Digboi / ডিগবৈ\
+**Answer / উত্তৰ: (B) Patharughat / পথৰুঘাট**\
+Explanation: Phulaguri's revolt was earlier, in 1861. [X1]\
+ব্যাখ্যা: ফুলগুৰিৰ বিদ্ৰোহ আগতে, ১৮৬১ চনত হৈছিল।\
+*B8-C15-0047 · Peasant revolts · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**48.** The Assam Provincial Congress Committee was formed in:\
+অসম প্ৰাদেশিক কংগ্ৰেছ সমিতি কেতিয়া গঠন হৈছিল?\
+(A) 1921 / ১৯২১\
+(B) 1885 / ১৮৮৫\
+(C) 1905 / ১৯০৫\
+(D) 1942 / ১৯৪২\
+**Answer / উত্তৰ: (A) 1921 / ১৯২১**\
+Explanation: The Assam Association merged into the Congress during Non-Cooperation. [X1]\
+ব্যাখ্যা: অসহযোগ আন্দোলনৰ সময়ত অসম এছ'চিয়েচন কংগ্ৰেছত বিলীন হয়।\
+*B8-C15-0048 · Freedom struggle · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**49.** A leading Congress leader of Assam in the Non-Cooperation era, a lawyer who gave up his practice, was:\
+অসহযোগ আন্দোলনৰ সময়ত অসমৰ এজন অগ্ৰণী কংগ্ৰেছ নেতা, যি ওকালতি এৰিছিল, কোন আছিল?\
+(A) Nabin Chandra Bordoloi / নবীনচন্দ্ৰ বৰদলৈ\
+(B) Muhammad Saadulla / মহম্মদ চাদুল্লা\
+(C) Jagannath Barooah / জগন্নাথ বৰুৱা\
+(D) Manik Chandra Barua / মাণিকচন্দ্ৰ বৰুৱা\
+**Answer / উত্তৰ: (A) Nabin Chandra Bordoloi / নবীনচন্দ্ৰ বৰদলৈ**\
+Explanation: Bordoloi became a founding leader of the Assam Congress. [X1]\
+ব্যাখ্যা: বৰদলৈ অসম কংগ্ৰেছৰ প্ৰতিষ্ঠাপক নেতাসকলৰ এজন হয়।\
+*B8-C15-0049 · Freedom struggle · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**50.** Ambikagiri Raichoudhury, a patriotic poet and activist, was popularly called:\
+দেশপ্ৰেমিক কবি আৰু কৰ্মী অম্বিকাগিৰি ৰায়চৌধুৰীক জনপ্ৰিয়ভাৱে কি বোলা হৈছিল?\
+(A) Deshbhakta / দেশভক্ত\
+(B) Assam Kesari / অসম কেশৰী\
+(C) Karmaveer / কৰ্মবীৰ\
+(D) Lokapriya / লোকপ্ৰিয়\
+**Answer / উত্তৰ: (B) Assam Kesari / অসম কেশৰী**\
+Explanation: "Lokapriya" is the title given to Gopinath Bordoloi. [X1]\
+ব্যাখ্যা: "লোকপ্ৰিয়" গোপীনাথ বৰদলৈক দিয়া উপাধি।\
+*B8-C15-0050 · Freedom struggle · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**51.** The Chargola Exodus of 1921 was a protest by:\
+১৯২১ চনৰ চাৰগোলা প্ৰব্ৰজন কাৰ প্ৰতিবাদ আছিল?\
+(A) Students of Cotton College / কটন কলেজৰ ছাত্ৰ\
+(B) Oil workers at Digboi / ডিগবৈৰ তেল শ্ৰমিক\
+(C) Tea garden labourers who left the plantations / বাগিচা এৰি গুচি যোৱা চাহ শ্ৰমিক\
+(D) Railway workers / ৰেলৱে শ্ৰমিক\
+**Answer / উত্তৰ: (C) Tea garden labourers who left the plantations / বাগিচা এৰি গুচি যোৱা চাহ শ্ৰমিক**\
+Explanation: It took place in the Chargola valley of the Barak region. [X1]\
+ব্যাখ্যা: বৰাক অঞ্চলৰ চাৰগোলা উপত্যকাত এই ঘটনা ঘটিছিল।\
+*B8-C15-0051 · Freedom struggle · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**52.** During the Quit India Movement, the volunteer squads formed in Assam to resist the British were called:\
+ভাৰত এৰা আন্দোলনৰ সময়ত ইংৰাজক প্ৰতিৰোধ কৰিবলৈ অসমত গঠিত স্বেচ্ছাসেৱক দলক কি বোলা হৈছিল?\
+(A) Azad Hind Fauj / আজাদ হিন্দ ফৌজ\
+(B) Khudai Khidmatgar / খুদাই খিদমতগাৰ\
+(C) Mrityu Bahini / মৃত্যু বাহিনী\
+(D) Shanti Sena / শান্তি সেনা\
+**Answer / উত্তৰ: (C) Mrityu Bahini / মৃত্যু বাহিনী**\
+Explanation: Many young men and women joined these "death squads". [X1]\
+ব্যাখ্যা: বহু যুৱক-যুৱতী এই "মৃত্যু বাহিনী"ত যোগ দিছিল।\
+*B8-C15-0052 · Quit India · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**53.** The Muslim League leader who headed the government of Assam for several terms between 1937 and 1946 was:\
+১৯৩৭ৰ পৰা ১৯৪৬ৰ ভিতৰত কেইবাবাৰো অসমৰ চৰকাৰৰ নেতৃত্ব দিয়া মুছলিম লীগৰ নেতাজন কোন?\
+(A) Fakhruddin Ali Ahmed / ফখৰুদ্দিন আলী আহমেদ\
+(B) Sir Muhammad Saadulla / চাৰ মহম্মদ চাদুল্লা\
+(C) Syed Abdul Malik / ছৈয়দ আব্দুল মালিক\
+(D) Maulana Tayyebulla / মৌলানা তৈয়বুল্লা\
+**Answer / উত্তৰ: (B) Sir Muhammad Saadulla / চাৰ মহম্মদ চাদুল্লা**\
+Explanation: He was later a member of the Constituent Assembly. [X1]\
+ব্যাখ্যা: তেওঁ পিছত সংবিধান সভাৰ সদস্য আছিল।\
+*B8-C15-0053 · Provincial politics · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**54.** Cotton College, Guwahati, one of the oldest colleges of the North-East, was founded in:\
+উত্তৰ-পূৰ্বাঞ্চলৰ আটাইতকৈ পুৰণি মহাবিদ্যালয়সমূহৰ অন্যতম গুৱাহাটীৰ কটন কলেজ কেতিয়া প্ৰতিষ্ঠিত হৈছিল?\
+(A) 1901 / ১৯০১\
+(B) 1857 / ১৮৫৭\
+(C) 1948 / ১৯৪৮\
+(D) 1874 / ১৮৭৪\
+**Answer / উত্তৰ: (A) 1901 / ১৯০১**\
+Explanation: It is named after Sir Henry Cotton, then Chief Commissioner; it became Cotton University in 2017. [X1]\
+ব্যাখ্যা: তেতিয়াৰ মুখ্য আয়ুক্ত চাৰ হেনৰী কটনৰ নামেৰে নামকৰণ কৰা হৈছিল; ২০১৭ চনত ই কটন বিশ্ববিদ্যালয় হয়।\
+*B8-C15-0054 · Education · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI, SSC*
+
+**55.** The Inner Line system for the hill areas of the North-East was introduced by the:\
+উত্তৰ-পূৰ্বাঞ্চলৰ পাহাৰীয়া এলেকাৰ বাবে ইনাৰ লাইন ব্যৱস্থা কিহৰ দ্বাৰা প্ৰৱৰ্তন কৰা হৈছিল?\
+(A) Government of India Act, 1935 / ভাৰত চৰকাৰ আইন, ১৯৩৫\
+(B) Regulating Act, 1773 / ৰেগুলেটিং এক্ট, ১৭৭৩\
+(C) Indian Councils Act, 1909 / ভাৰতীয় পৰিষদ আইন, ১৯০৯\
+(D) Bengal Eastern Frontier Regulation, 1873 / বেংগল ইষ্টাৰ্ণ ফ্ৰণ্টিয়াৰ ৰেগুলেচন, ১৮৭৩\
+**Answer / উত্তৰ: (D) Bengal Eastern Frontier Regulation, 1873 / বেংগল ইষ্টাৰ্ণ ফ্ৰণ্টিয়াৰ ৰেগুলেচন, ১৮৭৩**\
+Explanation: It restricted outsiders' entry into these areas without a pass. [X1]\
+ব্যাখ্যা: অনুমতি-পত্ৰ অবিহনে এই অঞ্চলত বাহিৰৰ লোকৰ প্ৰৱেশ ই নিষিদ্ধ কৰিছিল।\
+*B8-C15-0055 · Colonial administration · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**56.** *Bhanumati* (1891), often called the first Assamese novel, was written by:\
+প্ৰায়ে প্ৰথম অসমীয়া উপন্যাস বুলি কোৱা *ভানুমতী* (১৮৯১) কোনে লিখিছিল?\
+(A) Rajanikanta Bordoloi / ৰজনীকান্ত বৰদলৈ\
+(B) Padmanath Gohain Barua / পদ্মনাথ গোহাঞিবৰুৱা\
+(C) Hemchandra Barua / হেমচন্দ্ৰ বৰুৱা\
+(D) Lakshminath Bezbaroa / লক্ষ্মীনাথ বেজবৰুৱা\
+**Answer / উত্তৰ: (B) Padmanath Gohain Barua / পদ্মনাথ গোহাঞিবৰুৱা**\
+Explanation: Rajanikanta Bordoloi later became known as the father of the Assamese historical novel. [X1]\
+ব্যাখ্যা: পিছত ৰজনীকান্ত বৰদলৈ অসমীয়া ঐতিহাসিক উপন্যাসৰ জনক হিচাপে জনাজাত হয়।\
+*B8-C15-0056 · Renaissance · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
 ## 15.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -538,5 +706,6 @@ Explanation: Bessa Gam, a Singpho chief, helped Robert Bruce in 1823. [C2]\
 | C7 | Asam Sahitya Sabha — first session at Sivasagar on 26 December 1917, president Padmanath Gohainbaruah; Asom Chatra Sanmilan founded 25 December 1916 at Latasil, Guwahati, president Lakshminath Bezbaroa (Assam Tribune) | Checked online, 18 Nov 2026 |
 | C8 | Ministry of Culture, *Dictionary of Martyrs: India's Freedom Struggle (1857–1947)*; Kushal Konwar hanged 15 June 1943 at Jorhat (Sentinel; Govt of Assam publication) | Kushal Konwar checked online; the other martyrs are standard textbook facts |
 
-All 41 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | S.L. Baruah, *A Comprehensive History of Assam*; H.K. Barpujari (ed.), *The Comprehensive History of Assam*; SCERT Assam Social Science; Cotton University | Checked December 2026 |
+All 56 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

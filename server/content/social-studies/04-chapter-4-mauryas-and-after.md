@@ -42,8 +42,8 @@ The three Tamil kingdoms were the **Cholas, Cheras and Pandyas**. Sangam texts i
 
 ## 4.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 50 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৫০টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 65 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৬৫টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Chandragupta and Bindusara / চন্দ্ৰগুপ্ত আৰু বিন্দুসাৰ
 
@@ -645,6 +645,174 @@ Explanation: Vishakhadatta wrote Mudrarakshasa (Gupta period), showing Chanakya'
 ব্যাখ্যা: বিশাখদত্তই (গুপ্ত যুগ) *মুদ্ৰাৰাক্ষস* লিখিছিল; ইয়াত নন্দৰ মন্ত্ৰী ৰাক্ষসৰ বিৰুদ্ধে চাণক্যৰ কৌশল দেখুওৱা হৈছে।\
 *B8-C04-0050 · Sources · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### F. More practice / অধিক অনুশীলন
+
+**51.** Chandragupta Maurya defeated and made a treaty with which Greek general?\
+চন্দ্ৰগুপ্ত মৌৰ্যই কোনজন গ্ৰীক সেনাপতিক পৰাস্ত কৰি সন্ধি কৰিছিল?\
+(A) Alexander / আলেকজেণ্ডাৰ\
+(B) Menander / মিনাণ্ডাৰ\
+(C) Antiochus / এণ্টিঅকাছ\
+(D) Seleucus Nicator / চেলুকাছ নিকেটৰ\
+**Answer / উত্তৰ: (D) Seleucus Nicator / চেলুকাছ নিকেটৰ**\
+Explanation: Seleucus gave up territories in the north-west in about 305–303 BCE. [X1]\
+ব্যাখ্যা: প্ৰায় ৩০৫-৩০৩ খ্ৰীষ্টপূৰ্বত চেলুকাছে উত্তৰ-পশ্চিমৰ অঞ্চল এৰি দিয়ে।\
+*B8-C04-0051 · Mauryas · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**52.** How many Major Rock Edicts of Ashoka are generally counted?\
+অশোকৰ প্ৰধান শিলালিপি সাধাৰণতে কেইখন বুলি গণনা কৰা হয়?\
+(A) 7 / ৭\
+(B) 14 / ১৪\
+(C) 10 / ১০\
+(D) 21 / ২১\
+**Answer / উত্তৰ: (B) 14 / ১৪**\
+Explanation: There are also seven Pillar Edicts. [X1]\
+ব্যাখ্যা: ইয়াৰ উপৰিও সাতখন স্তম্ভলিপি আছে।\
+*B8-C04-0052 · Ashoka · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**53.** Ashoka's pillar inscription at Rummindei in Nepal records that he:\
+নেপালৰ ৰুম্মিনদেইত থকা অশোক স্তম্ভত কি লিপিবদ্ধ আছে?\
+(A) Won the Kalinga war there / তাত কলিংগ যুদ্ধ জিকিছিল\
+(B) Held a Buddhist council there / তাত বৌদ্ধ সভা অনুষ্ঠিত কৰিছিল\
+(C) Built his capital there / তাত ৰাজধানী নিৰ্মাণ কৰিছিল\
+(D) Reduced the tax of the village because the Buddha was born there / বুদ্ধ জন্ম হোৱাৰ বাবে গাঁওখনৰ কৰ হ্ৰাস কৰিছিল\
+**Answer / উত্তৰ: (D) Reduced the tax of the village because the Buddha was born there / বুদ্ধ জন্ম হোৱাৰ বাবে গাঁওখনৰ কৰ হ্ৰাস কৰিছিল**\
+Explanation: He visited the place in the 20th year of his reign. [X1]\
+ব্যাখ্যা: ৰাজত্বৰ বিংশ বছৰত তেওঁ ঠাইখন ভ্ৰমণ কৰিছিল।\
+*B8-C04-0053 · Ashoka · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**54.** Most polished Mauryan pillars were cut from sandstone quarried at:\
+বেছিভাগ মসৃণ মৌৰ্য স্তম্ভ ক'ৰ বালিশিলৰ পৰা কটা হৈছিল?\
+(A) Chunar, near Varanasi / বাৰাণসীৰ ওচৰৰ চুনাৰ\
+(B) Mathura / মথুৰা\
+(C) Kutch / কচ্ছ\
+(D) Jaipur / জয়পুৰ\
+**Answer / উত্তৰ: (A) Chunar, near Varanasi / বাৰাণসীৰ ওচৰৰ চুনাৰ**\
+Explanation: Their mirror-like polish is a hallmark of Mauryan art. [X1]\
+ব্যাখ্যা: দাপোনৰ দৰে চিকুণতা মৌৰ্য কলাৰ বৈশিষ্ট্য।\
+*B8-C04-0054 · Art · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**55.** Sculptures of the Mathura school were mostly made of:\
+মথুৰা ঘৰাণাৰ ভাস্কৰ্যবোৰ বেছিভাগ কিহেৰে নিৰ্মিত আছিল?\
+(A) Grey schist / ধূসৰ শিষ্ট\
+(B) White marble / বগা মাৰ্বল\
+(C) Spotted red sandstone / বিন্দুযুক্ত ৰঙা বালিশিল\
+(D) Bronze / ব্ৰঞ্জ\
+**Answer / উত্তৰ: (C) Spotted red sandstone / বিন্দুযুক্ত ৰঙা বালিশিল**\
+Explanation: Grey schist is typical of the Gandhara school. [X1]\
+ব্যাখ্যা: ধূসৰ শিষ্ট গান্ধাৰ ঘৰাণাৰ বৈশিষ্ট্য।\
+*B8-C04-0055 · Art · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**56.** Ashvaghosha, author of the *Buddhacharita*, was a court poet of:\
+*বুদ্ধচৰিত*ৰ লেখক অশ্বঘোষ কাৰ ৰাজসভাৰ কবি আছিল?\
+(A) Ashoka / অশোক\
+(B) Harsha / হৰ্ষ\
+(C) Kanishka / কনিষ্ক\
+(D) Chandragupta II / দ্বিতীয় চন্দ্ৰগুপ্ত\
+**Answer / উত্তৰ: (C) Kanishka / কনিষ্ক**\
+Explanation: The *Buddhacharita* is a Sanskrit poem on the Buddha's life. [X1]\
+ব্যাখ্যা: *বুদ্ধচৰিত* বুদ্ধৰ জীৱনৰ ওপৰত লিখা সংস্কৃত কাব্য।\
+*B8-C04-0056 · Kushanas · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**57.** The physician Charaka, author of the *Charaka Samhita*, is traditionally linked with the court of:\
+*চৰক সংহিতা*ৰ লেখক চিকিৎসক চৰক পৰম্পৰাগতভাৱে কাৰ ৰাজসভাৰ সৈতে জড়িত?\
+(A) Bindusara / বিন্দুসাৰ\
+(B) Kanishka / কনিষ্ক\
+(C) Kharavela / খাৰৱেল\
+(D) Rudradaman / ৰুদ্ৰদামন\
+**Answer / উত্তৰ: (B) Kanishka / কনিষ্ক**\
+Explanation: The *Charaka Samhita* is a foundational text of Ayurveda. [X1]\
+ব্যাখ্যা: *চৰক সংহিতা* আয়ুৰ্বেদৰ এখন মৌলিক গ্ৰন্থ।\
+*B8-C04-0057 · Kushanas · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**58.** The capital of the Satavahanas was:\
+সাতবাহনসকলৰ ৰাজধানী কি আছিল?\
+(A) Ujjayini / উজ্জয়িনী\
+(B) Pratishthana (Paithan) / প্ৰতিষ্ঠান (পৈঠান)\
+(C) Purushapura / পুৰুষপুৰ\
+(D) Madurai / মাদুৰাই\
+**Answer / উত্তৰ: (B) Pratishthana (Paithan) / প্ৰতিষ্ঠান (পৈঠান)**\
+Explanation: Paithan is on the Godavari in Maharashtra. [X1]\
+ব্যাখ্যা: পৈঠান মহাৰাষ্ট্ৰৰ গোদাবৰী নদীৰ পাৰত।\
+*B8-C04-0058 · Satavahanas · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**59.** The Chola king Karikala is remembered for building an embankment on the river:\
+চোল ৰজা কৰিকালক কোন নদীত বান্ধ নিৰ্মাণৰ বাবে মনত ৰখা হয়?\
+(A) Krishna / কৃষ্ণা\
+(B) Godavari / গোদাবৰী\
+(C) Kaveri / কাবেৰী\
+(D) Narmada / নৰ্মদা\
+**Answer / উত্তৰ: (C) Kaveri / কাবেৰী**\
+Explanation: The Kallanai (Grand Anicut) is traditionally credited to him. [X1]\
+ব্যাখ্যা: কাল্লানাই (গ্ৰেণ্ড এনিকাট) পৰম্পৰাগতভাৱে তেওঁৰ কৃতিত্ব বুলি ধৰা হয়।\
+*B8-C04-0059 · Sangam age · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**60.** Muziris, an important port for trade with the Romans, was on the coast of:\
+ৰোমানসকলৰ সৈতে বাণিজ্যৰ গুৰুত্বপূৰ্ণ বন্দৰ মুজিৰিছ কোন উপকূলত আছিল?\
+(A) Bengal / বংগ\
+(B) Odisha / ওড়িশা\
+(C) Gujarat / গুজৰাট\
+(D) Kerala (Malabar) / কেৰেলা (মালাবাৰ)\
+**Answer / উত্তৰ: (D) Kerala (Malabar) / কেৰেলা (মালাবাৰ)**\
+Explanation: Pepper was a major export from this region to Rome. [X1]\
+ব্যাখ্যা: এই অঞ্চলৰ পৰা ৰোমলৈ জলকীয়া (গোলমৰিচ) এক প্ৰধান ৰপ্তানি আছিল।\
+*B8-C04-0060 · Trade · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**61.** Arikamedu, where Roman pottery and coins have been found, is near:\
+ৰোমান মৃৎপাত্ৰ আৰু মুদ্ৰা পোৱা আৰিকামেডু ক'ৰ ওচৰত?\
+(A) Puducherry / পুডুচেৰী\
+(B) Mumbai / মুম্বাই\
+(C) Kolkata / কলকাতা\
+(D) Visakhapatnam / বিশাখাপট্টনম\
+**Answer / উত্তৰ: (A) Puducherry / পুডুচেৰী**\
+Explanation: It was an Indo-Roman trading station on the east coast. [X1]\
+ব্যাখ্যা: ই পূব উপকূলৰ এটা ভাৰতীয়-ৰোমান বাণিজ্য কেন্দ্ৰ আছিল।\
+*B8-C04-0061 · Trade · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**62.** The first rulers in the subcontinent to issue gold coins on a large scale were the:\
+উপমহাদেশত বৃহৎ পৰিসৰত সোণৰ মুদ্ৰা প্ৰচলন কৰা প্ৰথম শাসক কোন আছিল?\
+(A) Kushanas / কুষাণ\
+(B) Mauryas / মৌৰ্য\
+(C) Satavahanas / সাতবাহন\
+(D) Cholas / চোল\
+**Answer / উত্তৰ: (A) Kushanas / কুষাণ**\
+Explanation: Their coins were similar in weight to Roman gold coins. [X1]\
+ব্যাখ্যা: তেওঁলোকৰ মুদ্ৰাৰ ওজন ৰোমান সোণৰ মুদ্ৰাৰ সৈতে প্ৰায় একে আছিল।\
+*B8-C04-0062 · Economy · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**63.** Kautilya, the author of the *Arthashastra*, is also known as:\
+*অৰ্থশাস্ত্ৰ*ৰ লেখক কৌটিল্যক আন কি নামেৰে জনা যায়?\
+(A) Vishakhadatta / বিশাখদত্ত\
+(B) Vatsyayana / বাৎস্যায়ন\
+(C) Vishnu Sharma / বিষ্ণু শৰ্মা\
+(D) Vishnugupta / বিষ্ণুগুপ্ত\
+**Answer / উত্তৰ: (D) Vishnugupta / বিষ্ণুগুপ্ত**\
+Explanation: Vishakhadatta was a later dramatist who wrote about Chandragupta. [X1]\
+ব্যাখ্যা: বিশাখদত্ত চন্দ্ৰগুপ্তৰ বিষয়ে লিখা পিছৰ কালৰ এজন নাট্যকাৰ।\
+*B8-C04-0063 · Mauryas · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**64.** Before becoming emperor, Ashoka served as a provincial governor at:\
+সম্ৰাট হোৱাৰ আগতে অশোকে ক'ত প্ৰাদেশিক শাসনকৰ্তা হিচাপে কাম কৰিছিল?\
+(A) Ujjayini / উজ্জয়িনী\
+(B) Kalinga / কলিংগ\
+(C) Kushinagar / কুশীনগৰ\
+(D) Kanchipuram / কাঞ্চীপুৰম\
+**Answer / উত্তৰ: (A) Ujjayini / উজ্জয়িনী**\
+Explanation: Tradition says he was sent to Ujjayini and also to put down unrest at Taxila. [X1]\
+ব্যাখ্যা: পৰম্পৰা অনুসৰি তেওঁক উজ্জয়িনীলৈ পঠোৱা হৈছিল আৰু তক্ষশিলাৰ অশান্তি দমন কৰিবলৈও পঠোৱা হৈছিল।\
+*B8-C04-0064 · Ashoka · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**65.** The Heliodorus pillar at Besnagar (Vidisha) was set up by a Greek envoy who was a devotee of:\
+বেছনগৰ (বিদিশা)ৰ হেলিঅ'ড'ৰাছ স্তম্ভ এজন গ্ৰীক দূতে স্থাপন কৰিছিল, যি কাৰ ভক্ত আছিল?\
+(A) The Buddha / বুদ্ধ\
+(B) Mahavira / মহাবীৰ\
+(C) Vasudeva (Vishnu) / বাসুদেৱ (বিষ্ণু)\
+(D) Shiva / শিৱ\
+**Answer / উত্তৰ: (C) Vasudeva (Vishnu) / বাসুদেৱ (বিষ্ণু)**\
+Explanation: It is an early record of a foreigner following a Bhagavata cult. [X1]\
+ব্যাখ্যা: এজন বিদেশীয়ে ভাগৱত ধৰ্ম অনুসৰণ কৰাৰ ই এক প্ৰাচীন নিদৰ্শন।\
+*B8-C04-0065 · Religion · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
 ## 4.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -655,5 +823,6 @@ Explanation: Vishakhadatta wrote Mudrarakshasa (Gupta period), showing Chanakya'
 | K4 | R.S. Sharma, *India's Ancient Past* (OUP) / Upinder Singh, *A History of Ancient and Early Medieval India* | **Book check pending** |
 | K5 | Government of India, State Emblem (from the Sarnath Lion Capital) | Checked with Book 9, Chapter 1 |
 
-All 50 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | NCERT *Our Pasts* I (Class 6) and *Themes in Indian History* Part I (Class 12), Themes 2 and 4; R.S. Sharma, *India's Ancient Past* | Checked December 2026 |
+All 65 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

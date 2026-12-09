@@ -22,8 +22,8 @@
 
 ## 7.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 20 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (২০টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 35 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (৩৫টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** Find the average of 12, 15, 18, 21 and 24.\
 ১২, ১৫, ১৮, ২১ আৰু ২৪ৰ গড় নিৰ্ণয় কৰা।\
@@ -244,6 +244,174 @@ Solution: 2 × 30 × 20/(30 + 20) = 24 km/h.\
 Solution: 2 × 60 × 90/(60 + 90) = 72 km/h.\
 সমাধান: ২ × ৬০ × ৯০/(৬০ + ৯০) = ৭২ কি.মি./ঘণ্টা।\
 *B12-C07-0020 · Average speed · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**21.** Find the average of 17, 23, 29, 35, 41 and 47.\
+১৭, ২৩, ২৯, ৩৫, ৪১ আৰু ৪৭ৰ গড় উলিওৱা।\
+(A) 30 / ৩০\
+(B) 34 / ৩৪\
+(C) 35 / ৩৫\
+(D) 32 / ৩২\
+**Answer / উত্তৰ: (D) 32 / ৩২**\
+Solution: These are in AP, so the average = (17 + 47)/2 = 32.\
+সমাধান: এইবোৰ সমান্তৰ প্ৰগতিত আছে, গতিকে গড় = (১৭ + ৪৭)/২ = ৩২।\
+*B12-C07-0021 · Basics · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**22.** What is the average of the first 20 odd numbers?\
+প্ৰথম ২০টা অযুগ্ম সংখ্যাৰ গড় কিমান?\
+(A) 21 / ২১\
+(B) 19 / ১৯\
+(C) 20 / ২০\
+(D) 40 / ৪০\
+**Answer / উত্তৰ: (C) 20 / ২০**\
+Solution: Sum of the first n odd numbers = n², so the average = n²/n = n = 20.\
+সমাধান: প্ৰথম n-টা অযুগ্ম সংখ্যাৰ যোগফল = n², গতিকে গড় = n²/n = n = ২০।\
+*B12-C07-0022 · Basics · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**23.** What is the average of the first 25 natural numbers?\
+প্ৰথম ২৫টা স্বাভাৱিক সংখ্যাৰ গড় কিমান?\
+(A) 13 / ১৩\
+(B) 12.5 / ১২.৫\
+(C) 12 / ১২\
+(D) 26 / ২৬\
+**Answer / উত্তৰ: (A) 13 / ১৩**\
+Solution: Average = (n + 1)/2 = 26/2 = 13.\
+সমাধান: গড় = (n + ১)/২ = ২৬/২ = ১৩।\
+*B12-C07-0023 · Basics · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**24.** The average age of 24 students is 15 years. When the teacher's age is included, the average becomes 16 years. What is the teacher's age?\
+২৪ জন ছাত্ৰ-ছাত্ৰীৰ গড় বয়স ১৫ বছৰ। শিক্ষকৰ বয়স যোগ কৰিলে গড় ১৬ বছৰ হয়। শিক্ষকৰ বয়স কিমান?\
+(A) 38 years / ৩৮ years\
+(B) 40 years / ৪০ years\
+(C) 41 years / ৪১ years\
+(D) 31 years / ৩১ years\
+**Answer / উত্তৰ: (B) 40 years / ৪০ years**\
+Solution: Teacher = 25 × 16 − 24 × 15 = 400 − 360 = 40 years.\
+সমাধান: শিক্ষক = ২৫ × ১৬ − ২৪ × ১৫ = ৪০০ − ৩৬০ = ৪০ বছৰ।\
+*B12-C07-0024 · Inclusion · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** The average of 50 numbers was found to be 38. Later it was noticed that 82 had been read as 28. What is the correct average?\
+৫০টা সংখ্যাৰ গড় ৩৮ পোৱা গৈছিল। পিছত দেখা গ'ল যে ৮২ক ২৮ বুলি পঢ়া হৈছিল। শুদ্ধ গড় কিমান?\
+(A) 37.92 / ৩৭.৯২\
+(B) 39.8 / ৩৯.৮\
+(C) 39.08 / ৩৯.০৮\
+(D) 38.54 / ৩৮.৫৪\
+**Answer / উত্তৰ: (C) 39.08 / ৩৯.০৮**\
+Solution: The total rises by 82 − 28 = 54, so the average rises by 54/50 = 1.08: 38 + 1.08 = 39.08.\
+সমাধান: মুঠ ৮২ − ২৮ = ৫৪ বাঢ়ে, গতিকে গড় ৫৪/৫০ = ১.০৮ বাঢ়ে: ৩৮ + ১.০৮ = ৩৯.০৮।\
+*B12-C07-0025 · Correction · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**26.** The average of 5 numbers is 18. If one number is removed, the average of the rest is 16. What number was removed?\
+৫টা সংখ্যাৰ গড় ১৮। এটা সংখ্যা আঁতৰালে বাকীবোৰৰ গড় ১৬ হয়। কোন সংখ্যাটো আঁতৰোৱা হৈছিল?\
+(A) 20 / ২০\
+(B) 18 / ১৮\
+(C) 26 / ২৬\
+(D) 24 / ২৪\
+**Answer / উত্তৰ: (C) 26 / ২৬**\
+Solution: Removed number = 5 × 18 − 4 × 16 = 90 − 64 = 26.\
+সমাধান: আঁতৰোৱা সংখ্যা = ৫ × ১৮ − ৪ × ১৬ = ৯০ − ৬৪ = ২৬।\
+*B12-C07-0026 · Exclusion · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**27.** The average weight of 10 boys increases by 1.5 kg when one boy weighing 48 kg is replaced by a new boy. What is the new boy's weight?\
+৪৮ কি.গ্ৰা. ওজনৰ এজন ল'ৰাৰ ঠাইত নতুন এজন আহিলে ১০ জন ল'ৰাৰ গড় ওজন ১.৫ কি.গ্ৰা. বাঢ়ে। নতুন ল'ৰাজনৰ ওজন কিমান?\
+(A) 61.5 kg / ৬১.৫ kg\
+(B) 58 kg / ৫৮ kg\
+(C) 64.5 kg / ৬৪.৫ kg\
+(D) 63 kg / ৬৩ kg\
+**Answer / উত্তৰ: (D) 63 kg / ৬৩ kg**\
+Solution: New weight = 48 + 10 × 1.5 = 63 kg.\
+সমাধান: নতুন ওজন = ৪৮ + ১০ × ১.৫ = ৬৩ কি.গ্ৰা.।\
+*B12-C07-0027 · Replacement · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** The average of four consecutive even numbers is 27. What is the largest of them?\
+চাৰিটা ক্ৰমিক যুগ্ম সংখ্যাৰ গড় ২৭। আটাইতকৈ ডাঙৰটো কি?\
+(A) 28 / ২৮\
+(B) 32 / ৩২\
+(C) 29 / ২৯\
+(D) 30 / ৩০\
+**Answer / উত্তৰ: (D) 30 / ৩০**\
+Solution: The numbers are 24, 26, 28 and 30 (average 27).\
+সমাধান: সংখ্যাকেইটা ২৪, ২৬, ২৮ আৰু ৩০ (গড় ২৭)।\
+*B12-C07-0028 · Consecutive numbers · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** A batsman's average after 15 innings is 40. How many runs must he score in the 16th innings to raise his average by 2?\
+১৫ টা ইনিংছৰ পিছত এজন বেটছমেনৰ গড় ৪০। গড় ২ বঢ়াবলৈ ১৬শ ইনিংছত কিমান ৰাণ কৰিব লাগিব?\
+(A) 42 / ৪২\
+(B) 72 / ৭২\
+(C) 56 / ৫৬\
+(D) 70 / ৭০\
+**Answer / উত্তৰ: (B) 72 / ৭২**\
+Solution: Runs needed = 16 × 42 − 15 × 40 = 672 − 600 = 72.\
+সমাধান: প্ৰয়োজনীয় ৰাণ = ১৬ × ৪২ − ১৫ × ৪০ = ৬৭২ − ৬০০ = ৭২।\
+*B12-C07-0029 · Cricket averages · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**30.** A car goes from P to Q at 50 km/h and returns at 75 km/h. What is its average speed for the round trip?\
+এখন গাড়ী P-ৰ পৰা Q-লৈ ৫০ কি.মি./ঘণ্টাত যায় আৰু ৭৫ কি.মি./ঘণ্টাত ঘূৰি আহে। সম্পূৰ্ণ যাত্ৰাৰ গড় বেগ কিমান?\
+(A) 60 km/h / ৬০ km/h\
+(B) 62.5 km/h / ৬২.৫ km/h\
+(C) 65 km/h / ৬৫ km/h\
+(D) 55 km/h / ৫৫ km/h\
+**Answer / উত্তৰ: (A) 60 km/h / ৬০ km/h**\
+Solution: For equal distances, average speed = 2 × 50 × 75 / (50 + 75) = 60 km/h.\
+সমাধান: সমান দূৰত্বৰ বাবে গড় বেগ = ২ × ৫০ × ৭৫ / (৫০ + ৭৫) = ৬০ কি.মি./ঘণ্টা।\
+*B12-C07-0030 · Average speed · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**31.** The average of three numbers is 28. The first is twice the second, and the second is twice the third. What is the first number?\
+তিনিটা সংখ্যাৰ গড় ২৮। প্ৰথমটো দ্বিতীয়টোৰ দুগুণ, আৰু দ্বিতীয়টো তৃতীয়টোৰ দুগুণ। প্ৰথম সংখ্যাটো কি?\
+(A) 24 / ২৪\
+(B) 36 / ৩৬\
+(C) 48 / ৪৮\
+(D) 42 / ৪২\
+**Answer / উত্তৰ: (C) 48 / ৪৮**\
+Solution: Let the third be x: 4x + 2x + x = 84, so x = 12 and the first = 4x = 48.\
+সমাধান: তৃতীয়টো x ধৰিলে: ৪x + ২x + x = ৮৪, গতিকে x = ১২ আৰু প্ৰথমটো = ৪x = ৪৮।\
+*B12-C07-0031 · Basics · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**32.** Section A has 40 students averaging 55 marks and Section B has 35 students averaging 70. What is the combined average?\
+শাখা A-ত ৪০ জন ছাত্ৰ-ছাত্ৰীৰ গড় নম্বৰ ৫৫ আৰু শাখা B-ত ৩৫ জনৰ গড় ৭০। মুঠ গড় কিমান?\
+(A) 62.5 / ৬২.৫\
+(B) 61 / ৬১\
+(C) 63 / ৬৩\
+(D) 62 / ৬২\
+**Answer / উত্তৰ: (D) 62 / ৬২**\
+Solution: (40 × 55 + 35 × 70)/75 = (2200 + 2450)/75 = 62.\
+সমাধান: (৪০ × ৫৫ + ৩৫ × ৭০)/৭৫ = (২২০০ + ২৪৫০)/৭৫ = ৬২।\
+*B12-C07-0032 · Combined average · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**33.** A family spends an average of ₹8,000 a month for the first 4 months and ₹9,500 a month for the next 8 months. What is its average monthly spending for the year?\
+এটা পৰিয়ালে প্ৰথম ৪ মাহত মাহে গড়ে ₹৮,০০০ আৰু পৰৱৰ্তী ৮ মাহত মাহে গড়ে ₹৯,৫০০ খৰচ কৰে। বছৰটোৰ গড় মাহিলী খৰচ কিমান?\
+(A) ₹9,000 / ₹৯,০০০\
+(B) ₹8,750 / ₹৮,৭৫০\
+(C) ₹9,250 / ₹৯,২৫০\
+(D) ₹8,500 / ₹৮,৫০০\
+**Answer / উত্তৰ: (A) ₹9,000 / ₹৯,০০০**\
+Solution: (4 × 8000 + 8 × 9500)/12 = 108000/12 = ₹9,000.\
+সমাধান: (৪ × ৮০০০ + ৮ × ৯৫০০)/১২ = ১০৮০০০/১২ = ₹৯,০০০।\
+*B12-C07-0033 · Combined average · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**34.** The average of 11 results is 60. The average of the first six is 58 and of the last six is 63. What is the sixth result?\
+১১টা ফলাফলৰ গড় ৬০। প্ৰথম ছটাৰ গড় ৫৮ আৰু শেষৰ ছটাৰ গড় ৬৩। ষষ্ঠ ফলাফলটো কি?\
+(A) 66 / ৬৬\
+(B) 60 / ৬০\
+(C) 61 / ৬১\
+(D) 63 / ৬৩\
+**Answer / উত্তৰ: (A) 66 / ৬৬**\
+Solution: Sixth = 6 × 58 + 6 × 63 − 11 × 60 = 348 + 378 − 660 = 66.\
+সমাধান: ষষ্ঠটো = ৬ × ৫৮ + ৬ × ৬৩ − ১১ × ৬০ = ৩৪৮ + ৩৭৮ − ৬৬০ = ৬৬।\
+*B12-C07-0034 · Overlapping groups · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**35.** What is the average of all multiples of 7 between 1 and 100?\
+১ আৰু ১০০ৰ মাজৰ ৭ৰ সকলো গুণিতকৰ গড় কিমান?\
+(A) 49 / ৪৯\
+(B) 52.5 / ৫২.৫\
+(C) 56 / ৫৬\
+(D) 50.5 / ৫০.৫\
+**Answer / উত্তৰ: (B) 52.5 / ৫২.৫**\
+Solution: The multiples are 7, 14, …, 98 (an AP), so the average = (7 + 98)/2 = 52.5.\
+সমাধান: গুণিতকবোৰ ৭, ১৪, …, ৯৮ (সমান্তৰ প্ৰগতি), গতিকে গড় = (৭ + ৯৮)/২ = ৫২.৫।\
+*B12-C07-0035 · Basics · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
 ## 7.3 References and verification status / উৎস আৰু সত্যাপন
 

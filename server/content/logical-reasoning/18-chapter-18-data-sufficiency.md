@@ -16,8 +16,8 @@ You do **not** have to find the answer, only decide whether the statements give 
 
 ## 18.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a step-by-step solution follow each question. All 12 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু ধাপে ধাপে সমাধান দিয়া হৈছে। আটাইকেইটা (১২টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a step-by-step solution follow each question. All 27 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু ধাপে ধাপে সমাধান দিয়া হৈছে। আটাইকেইটা (২৭টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** Question: What is the value of x?  Statements: I. 3x + 5 = 20  II. x² = 25\
 প্ৰশ্ন: xৰ মান কিমান?  বিবৃতি: I. ৩x + ৫ = ২০  II. x² = ২৫\
@@ -150,6 +150,174 @@ Solution: Together: P is 5 km North and 5 km East of Q, so North-East. Neither a
 Solution: I gives a + b = 7 directly. II alone gives only the difference. Answer: **Statement I alone is sufficient, but statement II alone is not**.\
 সমাধান: Iৰ পৰা সোজাকৈ a + b = ৭। IIয়ে অকলে কেৱল পাৰ্থক্য দিয়ে। উত্তৰ: **কেৱল বিবৃতি I যথেষ্ট, বিবৃতি II অকলে যথেষ্ট নহয়**।\
 *B10-C18-0012 · Data sufficiency · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**13.** Question: What is the value of y?  Statements: I. 2y − 3 = 11  II. y² = 49\
+প্ৰশ্ন: yৰ মান কিমান?  বিবৃতি: I. ২y − ৩ = ১১  II. y² = ৪৯\
+(A) Statement I alone is sufficient, but statement II alone is not / কেৱল বিবৃতি I যথেষ্ট, বিবৃতি II অকলে যথেষ্ট নহয়\
+(B) Statement II alone is sufficient, but statement I alone is not / কেৱল বিবৃতি II যথেষ্ট, বিবৃতি I অকলে যথেষ্ট নহয়\
+(C) Either statement alone is sufficient / যিকোনো এটা বিবৃতিয়েই অকলে যথেষ্ট\
+(D) Both statements together are needed / দুয়োটা বিবৃতি একেলগে লাগিব\
+**Answer / উত্তৰ: (A) Statement I alone is sufficient, but statement II alone is not / কেৱল বিবৃতি I যথেষ্ট, বিবৃতি II অকলে যথেষ্ট নহয়**\
+Solution: I gives y = 7. II gives y = 7 or −7, so it is not enough.\
+সমাধান: I-ৰ পৰা y = ৭। II-ৰ পৰা y = ৭ বা −৭, গতিকে ই যথেষ্ট নহয়।\
+*B10-C18-0013 · Data sufficiency · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**14.** Question: How old is Tom?  Statements: I. Tom is twice as old as Sam.  II. Sam is 9 years old.\
+প্ৰশ্ন: টমৰ বয়স কিমান?  বিবৃতি: I. টমৰ বয়স চেমৰ দুগুণ।  II. চেমৰ বয়স ৯ বছৰ।\
+(A) Statement I alone is sufficient, but statement II alone is not / কেৱল বিবৃতি I যথেষ্ট, বিবৃতি II অকলে যথেষ্ট নহয়\
+(B) Statement II alone is sufficient, but statement I alone is not / কেৱল বিবৃতি II যথেষ্ট, বিবৃতি I অকলে যথেষ্ট নহয়\
+(C) Either statement alone is sufficient / যিকোনো এটা বিবৃতিয়েই অকলে যথেষ্ট\
+(D) Both statements together are needed / দুয়োটা বিবৃতি একেলগে লাগিব\
+**Answer / উত্তৰ: (D) Both statements together are needed / দুয়োটা বিবৃতি একেলগে লাগিব**\
+Solution: Neither alone gives Tom's age; together Tom = 2 × 9 = 18.\
+সমাধান: কোনোটোৱেই অকলে টমৰ বয়স নিদিয়ে; একেলগে টম = ২ × ৯ = ১৮।\
+*B10-C18-0014 · Data sufficiency · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**15.** Question: Is the whole number n even?  Statements: I. n² is even.  II. n + 1 is odd.\
+প্ৰশ্ন: পূৰ্ণসংখ্যা n যুগ্ম নেকি?  বিবৃতি: I. n² যুগ্ম।  II. n + ১ অযুগ্ম।\
+(A) Statement I alone is sufficient, but statement II alone is not / কেৱল বিবৃতি I যথেষ্ট, বিবৃতি II অকলে যথেষ্ট নহয়\
+(B) Statement II alone is sufficient, but statement I alone is not / কেৱল বিবৃতি II যথেষ্ট, বিবৃতি I অকলে যথেষ্ট নহয়\
+(C) Either statement alone is sufficient / যিকোনো এটা বিবৃতিয়েই অকলে যথেষ্ট\
+(D) Both statements together are needed / দুয়োটা বিবৃতি একেলগে লাগিব\
+**Answer / উত্তৰ: (C) Either statement alone is sufficient / যিকোনো এটা বিবৃতিয়েই অকলে যথেষ্ট**\
+Solution: If n² is even, n is even; if n + 1 is odd, n is even. Either alone answers it.\
+সমাধান: n² যুগ্ম হ'লে n যুগ্ম; n + ১ অযুগ্ম হ'লে n যুগ্ম। যিকোনো এটাই অকলে উত্তৰ দিয়ে।\
+*B10-C18-0015 · Data sufficiency · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**16.** Question: What is the area of the square?  Statements: I. Its diagonal is 8 cm.  II. Its perimeter is 24 cm.\
+প্ৰশ্ন: বৰ্গটোৰ কালি কিমান?  বিবৃতি: I. ইয়াৰ কৰ্ণ ৮ ছে.মি.।  II. ইয়াৰ পৰিসীমা ২৪ ছে.মি.।\
+(A) Statement I alone is sufficient, but statement II alone is not / কেৱল বিবৃতি I যথেষ্ট, বিবৃতি II অকলে যথেষ্ট নহয়\
+(B) Statement II alone is sufficient, but statement I alone is not / কেৱল বিবৃতি II যথেষ্ট, বিবৃতি I অকলে যথেষ্ট নহয়\
+(C) Either statement alone is sufficient / যিকোনো এটা বিবৃতিয়েই অকলে যথেষ্ট\
+(D) Both statements together are needed / দুয়োটা বিবৃতি একেলগে লাগিব\
+**Answer / উত্তৰ: (C) Either statement alone is sufficient / যিকোনো এটা বিবৃতিয়েই অকলে যথেষ্ট**\
+Solution: From I, area = 64/2 = 32 cm²; from II, side 6 cm and area 36 cm². Either alone is enough.\
+সমাধান: I-ৰ পৰা কালি = ৬৪/২ = ৩২ ছে.মি.²; II-ৰ পৰা বাহু ৬ ছে.মি. আৰু কালি ৩৬ ছে.মি.²। যিকোনো এটাই যথেষ্ট।\
+*B10-C18-0016 · Data sufficiency · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**17.** Question: In a class of 40, what is Mona's rank from the top?  Statements: I. She is 15th from the bottom.  II. Exactly 25 students are above her.\
+প্ৰশ্ন: ৪০ জনৰ শ্ৰেণীত ওপৰৰ পৰা মোনাৰ স্থান কিমান?  বিবৃতি: I. তাই তলৰ পৰা ১৫তম।  II. তাইৰ ওপৰত ঠিক ২৫ জন আছে।\
+(A) Statement I alone is sufficient, but statement II alone is not / কেৱল বিবৃতি I যথেষ্ট, বিবৃতি II অকলে যথেষ্ট নহয়\
+(B) Statement II alone is sufficient, but statement I alone is not / কেৱল বিবৃতি II যথেষ্ট, বিবৃতি I অকলে যথেষ্ট নহয়\
+(C) Either statement alone is sufficient / যিকোনো এটা বিবৃতিয়েই অকলে যথেষ্ট\
+(D) Both statements together are needed / দুয়োটা বিবৃতি একেলগে লাগিব\
+**Answer / উত্তৰ: (C) Either statement alone is sufficient / যিকোনো এটা বিবৃতিয়েই অকলে যথেষ্ট**\
+Solution: I gives 40 − 15 + 1 = 26th; II gives 25 + 1 = 26th. Either alone is enough.\
+সমাধান: I-ৰ পৰা ৪০ − ১৫ + ১ = ২৬তম; II-ৰ পৰা ২৫ + ১ = ২৬তম। যিকোনো এটাই যথেষ্ট।\
+*B10-C18-0017 · Data sufficiency · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**18.** Question: What day of the week was 10 March?  Statements: I. 5 March was a Sunday.  II. 8 March was a holiday.\
+প্ৰশ্ন: ১০ মাৰ্চ কি বাৰ আছিল?  বিবৃতি: I. ৫ মাৰ্চ দেওবাৰ আছিল।  II. ৮ মাৰ্চ বন্ধৰ দিন আছিল।\
+(A) Statement I alone is sufficient, but statement II alone is not / কেৱল বিবৃতি I যথেষ্ট, বিবৃতি II অকলে যথেষ্ট নহয়\
+(B) Statement II alone is sufficient, but statement I alone is not / কেৱল বিবৃতি II যথেষ্ট, বিবৃতি I অকলে যথেষ্ট নহয়\
+(C) Either statement alone is sufficient / যিকোনো এটা বিবৃতিয়েই অকলে যথেষ্ট\
+(D) Both statements together are needed / দুয়োটা বিবৃতি একেলগে লাগিব\
+**Answer / উত্তৰ: (A) Statement I alone is sufficient, but statement II alone is not / কেৱল বিবৃতি I যথেষ্ট, বিবৃতি II অকলে যথেষ্ট নহয়**\
+Solution: I: five days after Sunday is Friday. II gives no day of the week.\
+সমাধান: I: দেওবাৰৰ পাঁচদিন পিছত শুকুৰবাৰ। II-এ কোনো বাৰ নিদিয়ে।\
+*B10-C18-0018 · Data sufficiency · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**19.** Question: What is the average speed of the car?  Statements: I. It covered 150 km.  II. It took 3 hours for that journey.\
+প্ৰশ্ন: গাড়ীখনৰ গড় বেগ কিমান?  বিবৃতি: I. ই ১৫০ কি.মি. অতিক্ৰম কৰিলে।  II. সেই যাত্ৰাত ইয়াক ৩ ঘণ্টা লাগিল।\
+(A) Statement I alone is sufficient, but statement II alone is not / কেৱল বিবৃতি I যথেষ্ট, বিবৃতি II অকলে যথেষ্ট নহয়\
+(B) Statement II alone is sufficient, but statement I alone is not / কেৱল বিবৃতি II যথেষ্ট, বিবৃতি I অকলে যথেষ্ট নহয়\
+(C) Either statement alone is sufficient / যিকোনো এটা বিবৃতিয়েই অকলে যথেষ্ট\
+(D) Both statements together are needed / দুয়োটা বিবৃতি একেলগে লাগিব\
+**Answer / উত্তৰ: (D) Both statements together are needed / দুয়োটা বিবৃতি একেলগে লাগিব**\
+Solution: Speed needs both distance and time: 150 ÷ 3 = 50 km/h.\
+সমাধান: বেগৰ বাবে দূৰত্ব আৰু সময় দুয়োটা লাগে: ১৫০ ÷ ৩ = ৫০ কি.মি./ঘণ্টা।\
+*B10-C18-0019 · Data sufficiency · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**20.** Question: How is A related to B?  Statements: I. A is the only son of B's father, and B is a girl.  II. B's mother has two children.\
+প্ৰশ্ন: A, B-ৰ কি হয়?  বিবৃতি: I. A, B-ৰ দেউতাকৰ একমাত্ৰ পুত্ৰ, আৰু B এজনী ছোৱালী।  II. B-ৰ মাকৰ দুটা সন্তান।\
+(A) Statement I alone is sufficient, but statement II alone is not / কেৱল বিবৃতি I যথেষ্ট, বিবৃতি II অকলে যথেষ্ট নহয়\
+(B) Statement II alone is sufficient, but statement I alone is not / কেৱল বিবৃতি II যথেষ্ট, বিবৃতি I অকলে যথেষ্ট নহয়\
+(C) Either statement alone is sufficient / যিকোনো এটা বিবৃতিয়েই অকলে যথেষ্ট\
+(D) Both statements together are needed / দুয়োটা বিবৃতি একেলগে লাগিব\
+**Answer / উত্তৰ: (A) Statement I alone is sufficient, but statement II alone is not / কেৱল বিবৃতি I যথেষ্ট, বিবৃতি II অকলে যথেষ্ট নহয়**\
+Solution: I: B is a girl, so A (the only son of her father) is her brother. II does not mention A.\
+সমাধান: I: B ছোৱালী, গতিকে A (তাইৰ দেউতাকৰ একমাত্ৰ পুত্ৰ) তাইৰ ভাতৃ। II-ত Aৰ উল্লেখ নাই।\
+*B10-C18-0020 · Data sufficiency · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**21.** Question: What is the value of x + y?  Statements: I. 2x + 2y = 18  II. x − y = 3\
+প্ৰশ্ন: x + yৰ মান কিমান?  বিবৃতি: I. ২x + ২y = ১৮  II. x − y = ৩\
+(A) Statement I alone is sufficient, but statement II alone is not / কেৱল বিবৃতি I যথেষ্ট, বিবৃতি II অকলে যথেষ্ট নহয়\
+(B) Statement II alone is sufficient, but statement I alone is not / কেৱল বিবৃতি II যথেষ্ট, বিবৃতি I অকলে যথেষ্ট নহয়\
+(C) Either statement alone is sufficient / যিকোনো এটা বিবৃতিয়েই অকলে যথেষ্ট\
+(D) Both statements together are needed / দুয়োটা বিবৃতি একেলগে লাগিব\
+**Answer / উত্তৰ: (A) Statement I alone is sufficient, but statement II alone is not / কেৱল বিবৃতি I যথেষ্ট, বিবৃতি II অকলে যথেষ্ট নহয়**\
+Solution: I gives x + y = 9 directly. II alone does not.\
+সমাধান: I-ৰ পৰা পোনপটীয়াকৈ x + y = ৯। II অকলে নিদিয়ে।\
+*B10-C18-0021 · Data sufficiency · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**22.** Question: In which direction is the school from Ravi's house?  Statements: I. Standing at his door, Ravi sees the school straight ahead of him.  II. Ravi's front door faces East.\
+প্ৰশ্ন: ৰবিৰ ঘৰৰ পৰা বিদ্যালয় কোন দিশত?  বিবৃতি: I. দুৱাৰমুখত থিয় হৈ ৰবিয়ে বিদ্যালয়খন পোনে পোনে সন্মুখত দেখে।  II. ৰবিৰ সন্মুখৰ দুৱাৰখন পূবমুৱা।\
+(A) Statement I alone is sufficient, but statement II alone is not / কেৱল বিবৃতি I যথেষ্ট, বিবৃতি II অকলে যথেষ্ট নহয়\
+(B) Statement II alone is sufficient, but statement I alone is not / কেৱল বিবৃতি II যথেষ্ট, বিবৃতি I অকলে যথেষ্ট নহয়\
+(C) Either statement alone is sufficient / যিকোনো এটা বিবৃতিয়েই অকলে যথেষ্ট\
+(D) Both statements together are needed / দুয়োটা বিবৃতি একেলগে লাগিব\
+**Answer / উত্তৰ: (D) Both statements together are needed / দুয়োটা বিবৃতি একেলগে লাগিব**\
+Solution: I gives no direction and II gives no location of the school; together, the school is East.\
+সমাধান: I-এ দিশ নিদিয়ে আৰু II-এ বিদ্যালয়ৰ অৱস্থান নিদিয়ে; একেলগে বিদ্যালয় পূবত।\
+*B10-C18-0022 · Data sufficiency · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**23.** Question: Is P the tallest of P, Q and R?  Statements: I. P is taller than Q.  II. P is taller than R.\
+প্ৰশ্ন: P, Q আৰু R-ৰ ভিতৰত P আটাইতকৈ ওখ নেকি?  বিবৃতি: I. P, Q-তকৈ ওখ।  II. P, R-তকৈ ওখ।\
+(A) Statement I alone is sufficient, but statement II alone is not / কেৱল বিবৃতি I যথেষ্ট, বিবৃতি II অকলে যথেষ্ট নহয়\
+(B) Statement II alone is sufficient, but statement I alone is not / কেৱল বিবৃতি II যথেষ্ট, বিবৃতি I অকলে যথেষ্ট নহয়\
+(C) Either statement alone is sufficient / যিকোনো এটা বিবৃতিয়েই অকলে যথেষ্ট\
+(D) Both statements together are needed / দুয়োটা বিবৃতি একেলগে লাগিব\
+**Answer / উত্তৰ: (D) Both statements together are needed / দুয়োটা বিবৃতি একেলগে লাগিব**\
+Solution: Each alone compares P with only one person; together P is the tallest.\
+সমাধান: প্ৰতিটোৱে অকলে Pক মাত্ৰ এজনৰ সৈতে তুলনা কৰে; একেলগে P আটাইতকৈ ওখ।\
+*B10-C18-0023 · Data sufficiency · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**24.** Question: What is the two-digit number?  Statements: I. Its digits add up to 9.  II. Its tens digit is twice its units digit.\
+প্ৰশ্ন: দুই অংকৰ সংখ্যাটো কি?  বিবৃতি: I. ইয়াৰ অংক দুটাৰ যোগফল ৯।  II. ইয়াৰ দহকৰ অংকটো এককৰ অংকৰ দুগুণ।\
+(A) Statement I alone is sufficient, but statement II alone is not / কেৱল বিবৃতি I যথেষ্ট, বিবৃতি II অকলে যথেষ্ট নহয়\
+(B) Statement II alone is sufficient, but statement I alone is not / কেৱল বিবৃতি II যথেষ্ট, বিবৃতি I অকলে যথেষ্ট নহয়\
+(C) Either statement alone is sufficient / যিকোনো এটা বিবৃতিয়েই অকলে যথেষ্ট\
+(D) Both statements together are needed / দুয়োটা বিবৃতি একেলগে লাগিব\
+**Answer / উত্তৰ: (D) Both statements together are needed / দুয়োটা বিবৃতি একেলগে লাগিব**\
+Solution: Together: t = 2u and t + u = 9 give u = 3, t = 6, so the number is 63.\
+সমাধান: একেলগে: t = ২u আৰু t + u = ৯ ৰ পৰা u = ৩, t = ৬, গতিকে সংখ্যাটো ৬৩।\
+*B10-C18-0024 · Data sufficiency · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** Question: What is the perimeter of the rectangle?  Statements: I. Its area is 48 cm².  II. Its length is 8 cm and its breadth is 6 cm.\
+প্ৰশ্ন: আয়তটোৰ পৰিসীমা কিমান?  বিবৃতি: I. ইয়াৰ কালি ৪৮ ছে.মি.²।  II. ইয়াৰ দৈৰ্ঘ্য ৮ ছে.মি. আৰু প্ৰস্থ ৬ ছে.মি.।\
+(A) Statement I alone is sufficient, but statement II alone is not / কেৱল বিবৃতি I যথেষ্ট, বিবৃতি II অকলে যথেষ্ট নহয়\
+(B) Statement II alone is sufficient, but statement I alone is not / কেৱল বিবৃতি II যথেষ্ট, বিবৃতি I অকলে যথেষ্ট নহয়\
+(C) Either statement alone is sufficient / যিকোনো এটা বিবৃতিয়েই অকলে যথেষ্ট\
+(D) Both statements together are needed / দুয়োটা বিবৃতি একেলগে লাগিব\
+**Answer / উত্তৰ: (B) Statement II alone is sufficient, but statement I alone is not / কেৱল বিবৃতি II যথেষ্ট, বিবৃতি I অকলে যথেষ্ট নহয়**\
+Solution: II gives 2(8 + 6) = 28 cm. Area alone does not fix the sides.\
+সমাধান: II-ৰ পৰা ২(৮ + ৬) = ২৮ ছে.মি.। কেৱল কালিয়ে বাহু নিৰ্দিষ্ট নকৰে।\
+*B10-C18-0025 · Data sufficiency · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**26.** Question: What is the cost of one pen?  Statements: I. 5 pens and 3 pencils cost ₹70.  II. One pencil costs ₹5.\
+প্ৰশ্ন: এটা কলমৰ দাম কিমান?  বিবৃতি: I. ৫টা কলম আৰু ৩টা পেঞ্চিলৰ দাম ₹৭০।  II. এটা পেঞ্চিলৰ দাম ₹৫।\
+(A) Statement I alone is sufficient, but statement II alone is not / কেৱল বিবৃতি I যথেষ্ট, বিবৃতি II অকলে যথেষ্ট নহয়\
+(B) Statement II alone is sufficient, but statement I alone is not / কেৱল বিবৃতি II যথেষ্ট, বিবৃতি I অকলে যথেষ্ট নহয়\
+(C) Either statement alone is sufficient / যিকোনো এটা বিবৃতিয়েই অকলে যথেষ্ট\
+(D) Both statements together are needed / দুয়োটা বিবৃতি একেলগে লাগিব\
+**Answer / উত্তৰ: (D) Both statements together are needed / দুয়োটা বিবৃতি একেলগে লাগিব**\
+Solution: Together: 5p + 15 = 70, so p = ₹11. Neither alone is enough.\
+সমাধান: একেলগে: ৫p + ১৫ = ৭০, গতিকে p = ₹১১। কোনোটোৱেই অকলে যথেষ্ট নহয়।\
+*B10-C18-0026 · Data sufficiency · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**27.** Question: How many children does Ravi have?  Statements: I. Ravi's only son has two sisters.  II. Ravi has three children.\
+প্ৰশ্ন: ৰবিৰ কেইটা সন্তান?  বিবৃতি: I. ৰবিৰ একমাত্ৰ পুত্ৰৰ দুজনী ভগ্নী।  II. ৰবিৰ তিনিটা সন্তান।\
+(A) Statement I alone is sufficient, but statement II alone is not / কেৱল বিবৃতি I যথেষ্ট, বিবৃতি II অকলে যথেষ্ট নহয়\
+(B) Statement II alone is sufficient, but statement I alone is not / কেৱল বিবৃতি II যথেষ্ট, বিবৃতি I অকলে যথেষ্ট নহয়\
+(C) Either statement alone is sufficient / যিকোনো এটা বিবৃতিয়েই অকলে যথেষ্ট\
+(D) Both statements together are needed / দুয়োটা বিবৃতি একেলগে লাগিব\
+**Answer / উত্তৰ: (C) Either statement alone is sufficient / যিকোনো এটা বিবৃতিয়েই অকলে যথেষ্ট**\
+Solution: I gives 1 son + 2 daughters = 3 children; II says 3 directly. Either alone is enough.\
+সমাধান: I-ৰ পৰা ১ পুত্ৰ + ২ কন্যা = ৩টা সন্তান; II-এ পোনপটীয়াকৈ ৩ কয়। যিকোনো এটাই যথেষ্ট।\
+*B10-C18-0027 · Data sufficiency · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
 ## 18.3 References and verification status / উৎস আৰু সত্যাপন
 

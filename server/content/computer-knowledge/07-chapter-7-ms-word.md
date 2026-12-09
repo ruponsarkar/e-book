@@ -22,8 +22,8 @@
 
 ## 7.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 14 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১৪টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 29 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২৯টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** The default file extension of a document in MS Word 2007 and later is:\
 এমএছ ৱৰ্ড ২০০৭ আৰু পৰৱৰ্তী সংস্কৰণৰ নথিৰ মূল ফাইল এক্সটেনচন কি?\
@@ -179,6 +179,174 @@ Explanation: Portrait is taller than it is wide. [C2]\
 ব্যাখ্যা: পৰ্ট্ৰেইটত উচ্চতা বেছি।\
 *B7-C07-0014 · Page layout · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
 
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**15.** In MS Word, Ctrl + I is used to:\
+এমএছ ৱৰ্ডত Ctrl + I কিহৰ বাবে ব্যৱহাৰ হয়?\
+(A) Insert a picture / ছবি সুমুৱাবলৈ\
+(B) Indent a paragraph / অনুচ্ছেদ ভিতৰলৈ ঠেলিবলৈ\
+(C) Make text italic / লিখনি হেলনীয়া (ইটালিক) কৰিবলৈ\
+(D) Open a file / ফাইল খুলিবলৈ\
+**Answer / উত্তৰ: (C) Make text italic / লিখনি হেলনীয়া (ইটালিক) কৰিবলৈ**\
+Explanation: Pressing it again removes italics. [X1]\
+ব্যাখ্যা: পুনৰ টিপিলে ইটালিক আঁতৰে।\
+*B7-C07-0015 · Shortcuts · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**16.** In MS Word, Ctrl + U is used to:\
+এমএছ ৱৰ্ডত Ctrl + U কিহৰ বাবে ব্যৱহাৰ হয়?\
+(A) Undo / আনডু কৰিবলৈ\
+(B) Update fields / ফিল্ড আপডেট কৰিবলৈ\
+(C) Underline text / লিখনিৰ তলত ৰেখা টানিবলৈ\
+(D) Make text uppercase / লিখনি ডাঙৰ আখৰ কৰিবলৈ\
+**Answer / উত্তৰ: (C) Underline text / লিখনিৰ তলত ৰেখা টানিবলৈ**\
+Explanation: Pressing it again removes the underline. [X1]\
+ব্যাখ্যা: পুনৰ টিপিলে তলৰ ৰেখা আঁতৰে।\
+*B7-C07-0016 · Shortcuts · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**17.** Which shortcut justifies a paragraph (aligns both margins) in MS Word?\
+এমএছ ৱৰ্ডত কোন শ্বৰ্টকাটে অনুচ্ছেদ দুয়োফালে সমান (জাষ্টিফাই) কৰে?\
+(A) Ctrl + L\
+(B) Ctrl + E\
+(C) Ctrl + G\
+(D) Ctrl + J\
+**Answer / উত্তৰ: (D) Ctrl + J**\
+Explanation: Ctrl + L aligns left. [X1]\
+ব্যাখ্যা: Ctrl + Lয়ে বাওঁফালে সজায়।\
+*B7-C07-0017 · Shortcuts · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**18.** Which shortcut right-aligns text in MS Word?\
+এমএছ ৱৰ্ডত কোন শ্বৰ্টকাটে লিখনি সোঁফালে সজায়?\
+(A) Ctrl + R\
+(B) Ctrl + T\
+(C) Ctrl + J\
+(D) Ctrl + Q\
+**Answer / উত্তৰ: (A) Ctrl + R**\
+Explanation: Right alignment is often used for dates in letters. [X1]\
+ব্যাখ্যা: চিঠিত তাৰিখৰ বাবে প্ৰায়ে সোঁফালে সজোৱা ব্যৱহাৰ হয়।\
+*B7-C07-0018 · Shortcuts · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**19.** In MS Word, Ctrl + Y usually:\
+এমএছ ৱৰ্ডত Ctrl + Yয়ে সাধাৰণতে কি কৰে?\
+(A) Deletes a word / এটা শব্দ মচে\
+(B) Saves the file / ফাইল ছেভ কৰে\
+(C) Prints the page / পৃষ্ঠা প্ৰিণ্ট কৰে\
+(D) Redoes or repeats the last action / শেষৰ কাম পুনৰ কৰে বা পুনৰাবৃত্তি কৰে\
+**Answer / উত্তৰ: (D) Redoes or repeats the last action / শেষৰ কাম পুনৰ কৰে বা পুনৰাবৃত্তি কৰে**\
+Explanation: It reverses an Undo. [X1]\
+ব্যাখ্যা: ই আনডু উলটাই দিয়ে।\
+*B7-C07-0019 · Shortcuts · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**20.** Which shortcut opens the Print screen in MS Word?\
+এমএছ ৱৰ্ডত কোন শ্বৰ্টকাটে প্ৰিণ্ট স্ক্ৰীন খোলে?\
+(A) Ctrl + R\
+(B) Ctrl + P\
+(C) Ctrl + T\
+(D) Ctrl + W\
+**Answer / উত্তৰ: (B) Ctrl + P**\
+Explanation: The same shortcut works in most programs. [X1]\
+ব্যাখ্যা: একেটা শ্বৰ্টকাট বেছিভাগ প্ৰ'গ্ৰামত কাম কৰে।\
+*B7-C07-0020 · Shortcuts · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**21.** In MS Word, Shift + F3 is used to:\
+এমএছ ৱৰ্ডত Shift + F3 কিহৰ বাবে ব্যৱহাৰ হয়?\
+(A) Check spelling / বানান পৰীক্ষা কৰিবলৈ\
+(B) Change the case of selected text / বাছনি কৰা লিখনিৰ আখৰৰ ৰূপ (কেছ) সলনি কৰিবলৈ\
+(C) Insert a table / টেবুল সুমুৱাবলৈ\
+(D) Close the document / নথি বন্ধ কৰিবলৈ\
+**Answer / উত্তৰ: (B) Change the case of selected text / বাছনি কৰা লিখনিৰ আখৰৰ ৰূপ (কেছ) সলনি কৰিবলৈ**\
+Explanation: It cycles between UPPERCASE, lowercase and Capitalise Each Word. [X1]\
+ব্যাখ্যা: ই ডাঙৰ আখৰ, সৰু আখৰ আৰু প্ৰতিটো শব্দৰ প্ৰথম আখৰ ডাঙৰৰ মাজত সলনি কৰে।\
+*B7-C07-0021 · Shortcuts · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**22.** Text written slightly above the line, as in x², is called:\
+x²ৰ দৰে শাৰীৰ অলপ ওপৰত লিখা লিখনিক কি বোলা হয়?\
+(A) Subscript / ছাবস্ক্ৰিপ্ট\
+(B) Drop cap / ড্ৰপ কেপ\
+(C) Watermark / ৱাটাৰমাৰ্ক\
+(D) Superscript / ছুপাৰস্ক্ৰিপ্ট\
+**Answer / উত্তৰ: (D) Superscript / ছুপাৰস্ক্ৰিপ্ট**\
+Explanation: Subscript is written below the line, as in H₂O. [X1]\
+ব্যাখ্যা: ছাবস্ক্ৰিপ্ট শাৰীৰ তলত লিখা হয়, যেনে H₂O।\
+*B7-C07-0022 · Formatting · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**23.** A note placed at the bottom of a page to explain a point in the text is a:\
+লিখনিৰ এটা কথা ব্যাখ্যা কৰিবলৈ পৃষ্ঠাৰ তলত দিয়া টোকাক কি বোলা হয়?\
+(A) Header / হেডাৰ\
+(B) Endnote / এণ্ডন'ট\
+(C) Footnote / পাদটীকা\
+(D) Caption / কেপচন\
+**Answer / উত্তৰ: (C) Footnote / পাদটীকা**\
+Explanation: Endnotes are collected at the end of the document. [X1]\
+ব্যাখ্যা: এণ্ডন'টবোৰ নথিৰ শেষত একত্ৰিত কৰা হয়।\
+*B7-C07-0023 · References · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**24.** The Word feature that records every edit so a reviewer can accept or reject it is:\
+পৰ্যালোচকে গ্ৰহণ বা নাকচ কৰিব পৰাকৈ প্ৰতিটো সম্পাদনা লিপিবদ্ধ কৰা ৱৰ্ডৰ সুবিধাটো কি?\
+(A) Mail Merge / মেইল মাৰ্জ\
+(B) Track Changes / ট্ৰেক চেঞ্জেছ\
+(C) Format Painter / ফৰমেট পেইণ্টাৰ\
+(D) AutoCorrect / অট'কৰেক্ট\
+**Answer / উত্তৰ: (B) Track Changes / ট্ৰেক চেঞ্জেছ**\
+Explanation: It is found on the Review tab. [X1]\
+ব্যাখ্যা: ই ৰিভিউ টেবত পোৱা যায়।\
+*B7-C07-0024 · Review · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**25.** An automatic Table of Contents is inserted from which tab in MS Word?\
+এমএছ ৱৰ্ডত স্বয়ংক্ৰিয় সূচীপত্ৰ কোন টেবৰ পৰা সুমুওৱা হয়?\
+(A) References / ৰেফাৰেন্সেছ\
+(B) Home / হোম\
+(C) View / ভিউ\
+(D) Mailings / মেইলিংছ\
+**Answer / উত্তৰ: (A) References / ৰেফাৰেন্সেছ**\
+Explanation: It is built from text formatted with heading styles. [X1]\
+ব্যাখ্যা: হেডিং ষ্টাইলত ফৰমেট কৰা লিখনিৰ পৰা ই গঠন হয়।\
+*B7-C07-0025 · References · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**26.** In MS Word, Ctrl + 2 sets:\
+এমএছ ৱৰ্ডত Ctrl + 2য়ে কি নিৰ্ধাৰণ কৰে?\
+(A) Two columns / দুটা স্তম্ভ\
+(B) Double line spacing / দুগুণ শাৰীৰ ব্যৱধান\
+(C) Font size 2 / ফণ্ট আকাৰ ২\
+(D) Page 2 / পৃষ্ঠা ২\
+**Answer / উত্তৰ: (B) Double line spacing / দুগুণ শাৰীৰ ব্যৱধান**\
+Explanation: Ctrl + 1 sets single spacing. [X1]\
+ব্যাখ্যা: Ctrl + 1য়ে একক ব্যৱধান নিৰ্ধাৰণ কৰে।\
+*B7-C07-0026 · Shortcuts · Hard · ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**27.** The file extension of a Word template (2007 and later) is:\
+ৱৰ্ড টেমপ্লেটৰ (২০০৭ আৰু পিছৰ) ফাইল এক্সটেনচন কি?\
+(A) .dotx\
+(B) .docx\
+(C) .xlsx\
+(D) .pdf\
+**Answer / উত্তৰ: (A) .dotx**\
+Explanation: Templates hold ready-made formatting for new documents. [X1]\
+ব্যাখ্যা: টেমপ্লেটত নতুন নথিৰ বাবে সাজু ফৰমেটিং থাকে।\
+*B7-C07-0027 · Files · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**28.** Decorative styled text such as curved or shadowed headings is added using:\
+বেঁকা বা ছাঁযুক্ত শিৰোনামৰ দৰে সজোৱা লিখনি কিহৰ সহায়ত যোগ কৰা হয়?\
+(A) Track Changes / ট্ৰেক চেঞ্জেছ\
+(B) WordArt (Insert tab) / ৱৰ্ডআৰ্ট (ইনচাৰ্ট টেব)\
+(C) Thesaurus / থিছৰাছ\
+(D) Mail Merge / মেইল মাৰ্জ\
+**Answer / উত্তৰ: (B) WordArt (Insert tab) / ৱৰ্ডআৰ্ট (ইনচাৰ্ট টেব)**\
+Explanation: WordArt is also available in PowerPoint and Excel. [X1]\
+ব্যাখ্যা: পাৱাৰপইণ্ট আৰু এক্সেলতো ৱৰ্ডআৰ্ট উপলব্ধ।\
+*B7-C07-0028 · Insert · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**29.** Which shortcut opens the Find (Navigation) pane in MS Word?\
+এমএছ ৱৰ্ডত কোন শ্বৰ্টকাটে ফাইণ্ড (নেভিগেচন) পেন খোলে?\
+(A) Ctrl + D\
+(B) Ctrl + K\
+(C) Ctrl + F\
+(D) Ctrl + N\
+**Answer / উত্তৰ: (C) Ctrl + F**\
+Explanation: Ctrl + N creates a new document. [X1]\
+ব্যাখ্যা: Ctrl + Nয়ে নতুন নথি সৃষ্টি কৰে।\
+*B7-C07-0029 · Shortcuts · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
 ## 7.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -187,5 +355,6 @@ Explanation: Portrait is taller than it is wide. [C2]\
 | C2 | Vendor documentation (Microsoft Support for Office and Windows) and standards bodies (IETF, W3C) | **Page check pending** |
 | C3 | Government sources: MeitY, CERT-In, NPCI, UIDAI, Digital India and Sewa Setu portals | Checked online 19 November 2026 where marked |
 
-All 14 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | Microsoft Support, *Keyboard shortcuts in Word*; NIELIT CCC study material | Checked December 2026 |
+All 29 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

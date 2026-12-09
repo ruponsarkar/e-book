@@ -22,8 +22,8 @@
 
 ## 11.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 16 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১৬টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 31 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৩১টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Common compounds / সাধাৰণ যৌগ
 
@@ -207,11 +207,180 @@ Explanation: Hard water does not lather easily with soap. [G1]\
 ব্যাখ্যা: খৰ পানীত চাবোনৰ ফেন সহজে নহয়।\
 *B9-C11-0016 · Water · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### D. More practice / অধিক অনুশীলন
+
+**17.** The chemical formula of washing soda is:\
+ধোৱা চোডাৰ ৰাসায়নিক সংকেত কি?\
+(A) Na₂CO₃·10H₂O\
+(B) NaHCO₃\
+(C) NaOH\
+(D) CaCO₃\
+**Answer / উত্তৰ: (A) Na₂CO₃·10H₂O**\
+Explanation: It is hydrated sodium carbonate, used to soften water and wash clothes. [X1]\
+ব্যাখ্যা: ই জলযুক্ত চ'ডিয়াম কাৰ্বনেট, পানী কোমল কৰিবলৈ আৰু কাপোৰ ধুবলৈ ব্যৱহাৰ হয়।\
+*B9-C11-0017 · Compounds · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**18.** The chemical name of common salt is:\
+সাধাৰণ নিমখৰ ৰাসায়নিক নাম কি?\
+(A) Sodium chloride / চ'ডিয়াম ক্ল'ৰাইড\
+(B) Potassium chloride / পটাছিয়াম ক্ল'ৰাইড\
+(C) Sodium carbonate / চ'ডিয়াম কাৰ্বনেট\
+(D) Calcium chloride / কেলচিয়াম ক্ল'ৰাইড\
+**Answer / উত্তৰ: (A) Sodium chloride / চ'ডিয়াম ক্ল'ৰাইড**\
+Explanation: Its formula is NaCl. [X1]\
+ব্যাখ্যা: ইয়াৰ সংকেত NaCl।\
+*B9-C11-0018 · Compounds · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**19.** Rust that forms on iron is chiefly:\
+লোত ধৰা মামৰ মূলতঃ কি?\
+(A) Iron sulphide / আইৰন চালফাইড\
+(B) Iron carbonate / আইৰন কাৰ্বনেট\
+(C) Hydrated iron(III) oxide / জলযুক্ত আইৰন(III) অক্সাইড\
+(D) Pure iron / বিশুদ্ধ লো\
+**Answer / উত্তৰ: (C) Hydrated iron(III) oxide / জলযুক্ত আইৰন(III) অক্সাইড**\
+Explanation: Rusting needs both oxygen and moisture. [X1]\
+ব্যাখ্যা: মামৰ ধৰিবলৈ অক্সিজেন আৰু আৰ্দ্ৰতা দুয়োটাৰে প্ৰয়োজন।\
+*B9-C11-0019 · Corrosion · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**20.** Brass is an alloy of:\
+পিতল কিহৰ সংকৰ ধাতু?\
+(A) Copper and tin / তাম আৰু টিন\
+(B) Copper and zinc / তাম আৰু দস্তা\
+(C) Iron and carbon / লো আৰু কাৰ্বন\
+(D) Lead and tin / সীহ আৰু টিন\
+**Answer / উত্তৰ: (B) Copper and zinc / তাম আৰু দস্তা**\
+Explanation: Copper with tin makes bronze; iron with carbon makes steel. [X1]\
+ব্যাখ্যা: তাম আৰু টিনে কাঁহ, লো আৰু কাৰ্বনে তীখা গঠন কৰে।\
+*B9-C11-0020 · Alloys · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**21.** The most abundant gas in the Earth's atmosphere is:\
+পৃথিৱীৰ বায়ুমণ্ডলত আটাইতকৈ বেছি পৰিমাণে থকা গেছ কোনটো?\
+(A) Oxygen / অক্সিজেন\
+(B) Nitrogen / নাইট্ৰ'জেন\
+(C) Argon / আৰ্গন\
+(D) Carbon dioxide / কাৰ্বন ডাইঅক্সাইড\
+**Answer / উত্তৰ: (B) Nitrogen / নাইট্ৰ'জেন**\
+Explanation: Air is about 78% nitrogen and 21% oxygen. [X1]\
+ব্যাখ্যা: বায়ুৰ প্ৰায় ৭৮% নাইট্ৰ'জেন আৰু ২১% অক্সিজেন।\
+*B9-C11-0021 · Air · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**22.** The lightest element is:\
+আটাইতকৈ পাতল মৌল কোনটো?\
+(A) Helium / হিলিয়াম\
+(B) Lithium / লিথিয়াম\
+(C) Hydrogen / হাইড্ৰ'জেন\
+(D) Oxygen / অক্সিজেন\
+**Answer / উত্তৰ: (C) Hydrogen / হাইড্ৰ'জেন**\
+Explanation: Hydrogen has atomic number 1. [X1]\
+ব্যাখ্যা: হাইড্ৰ'জেনৰ পাৰমাণৱিক সংখ্যা ১।\
+*B9-C11-0022 · Elements · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**23.** The atomic number of an element is the number of:\
+এটা মৌলৰ পাৰমাণৱিক সংখ্যা কিহৰ সংখ্যা?\
+(A) Neutrons in its nucleus / নিউক্লিয়াছত থকা নিউট্ৰন\
+(B) Protons and neutrons together / প্ৰ'টন আৰু নিউট্ৰন একেলগে\
+(C) Electron shells / ইলেক্ট্ৰন কক্ষ\
+(D) Protons in its nucleus / নিউক্লিয়াছত থকা প্ৰ'টন\
+**Answer / উত্তৰ: (D) Protons in its nucleus / নিউক্লিয়াছত থকা প্ৰ'টন**\
+Explanation: Protons plus neutrons give the mass number. [X1]\
+ব্যাখ্যা: প্ৰ'টন আৰু নিউট্ৰনৰ যোগফলে ভৰ সংখ্যা দিয়ে।\
+*B9-C11-0023 · Atom · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**24.** Marble and limestone are mainly:\
+মাৰ্বল আৰু চূণশিল মূলতঃ কি?\
+(A) Calcium carbonate / কেলচিয়াম কাৰ্বনেট\
+(B) Calcium sulphate / কেলচিয়াম চালফেট\
+(C) Silicon dioxide / চিলিকন ডাইঅক্সাইড\
+(D) Sodium chloride / চ'ডিয়াম ক্ল'ৰাইড\
+**Answer / উত্তৰ: (A) Calcium carbonate / কেলচিয়াম কাৰ্বনেট**\
+Explanation: Acid rain damages marble monuments by reacting with this carbonate. [X1]\
+ব্যাখ্যা: এই কাৰ্বনেটৰ সৈতে বিক্ৰিয়া কৰি এচিড বৰষুণে মাৰ্বলৰ স্মাৰক ক্ষতি কৰে।\
+*B9-C11-0024 · Compounds · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** Quicklime is the common name of:\
+চূণৰ (কুইকলাইম) ৰাসায়নিক নাম কি?\
+(A) Calcium hydroxide / কেলচিয়াম হাইড্ৰক্সাইড\
+(B) Calcium oxide / কেলচিয়াম অক্সাইড\
+(C) Calcium carbonate / কেলচিয়াম কাৰ্বনেট\
+(D) Calcium chloride / কেলচিয়াম ক্ল'ৰাইড\
+**Answer / উত্তৰ: (B) Calcium oxide / কেলচিয়াম অক্সাইড**\
+Explanation: Adding water to quicklime gives slaked lime, calcium hydroxide. [X1]\
+ব্যাখ্যা: কুইকলাইমত পানী দিলে কলি চূণ, কেলচিয়াম হাইড্ৰক্সাইড পোৱা যায়।\
+*B9-C11-0025 · Compounds · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**26.** Alum is commonly used at home to:\
+ঘৰত সাধাৰণতে ফিটকিৰি কিহৰ বাবে ব্যৱহাৰ কৰা হয়?\
+(A) Sweeten food / খাদ্য মিঠা কৰিবলৈ\
+(B) Make soap / চাবোন বনাবলৈ\
+(C) Settle suspended impurities in water / পানীত ওপঙি থকা অশুদ্ধি তলত পেলাবলৈ\
+(D) Colour clothes / কাপোৰ ৰং কৰিবলৈ\
+**Answer / উত্তৰ: (C) Settle suspended impurities in water / পানীত ওপঙি থকা অশুদ্ধি তলত পেলাবলৈ**\
+Explanation: This process is called coagulation or loading. [X1]\
+ব্যাখ্যা: এই প্ৰক্ৰিয়াক তঞ্চন বুলি কোৱা হয়।\
+*B9-C11-0026 · Water · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**27.** Urea is used in agriculture as a source of:\
+কৃষিত ইউৰিয়া কিহৰ উৎস হিচাপে ব্যৱহাৰ কৰা হয়?\
+(A) Phosphorus / ফছফৰাছ\
+(B) Potassium / পটাছিয়াম\
+(C) Calcium / কেলচিয়াম\
+(D) Nitrogen / নাইট্ৰ'জেন\
+**Answer / উত্তৰ: (D) Nitrogen / নাইট্ৰ'জেন**\
+Explanation: Urea contains about 46% nitrogen, the highest among common solid fertilisers. [X1]\
+ব্যাখ্যা: ইউৰিয়াত প্ৰায় ৪৬% নাইট্ৰ'জেন থাকে, সাধাৰণ কঠিন সাৰৰ ভিতৰত সৰ্বাধিক।\
+*B9-C11-0027 · Fertilisers · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**28.** Vulcanisation hardens natural rubber by heating it with:\
+প্ৰাকৃতিক ৰবৰক কিহৰ সৈতে গৰম কৰি ভালকানাইজেশ্যনৰ দ্বাৰা টান কৰা হয়?\
+(A) Carbon / কাৰ্বন\
+(B) Chlorine / ক্ল'ৰিন\
+(C) Phosphorus / ফছফৰাছ\
+(D) Sulphur / গন্ধক\
+**Answer / উত্তৰ: (D) Sulphur / গন্ধক**\
+Explanation: Charles Goodyear developed the process in 1839. [X1]\
+ব্যাখ্যা: ১৮৩৯ চনত চাৰ্লছ গুডইয়াৰে এই প্ৰক্ৰিয়া উদ্ভাৱন কৰে।\
+*B9-C11-0028 · Polymers · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** Which of these is a noble (inert) gas?\
+তলৰ কোনটো নিষ্ক্ৰিয় গেছ?\
+(A) Nitrogen / নাইট্ৰ'জেন\
+(B) Chlorine / ক্ল'ৰিন\
+(C) Fluorine / ফ্ল'ৰিন\
+(D) Neon / নিয়ন\
+**Answer / উত্তৰ: (D) Neon / নিয়ন**\
+Explanation: Neon glows orange-red in advertising signs. [X1]\
+ব্যাখ্যা: বিজ্ঞাপনৰ চিহ্নত নিয়নে কমলা-ৰঙা পোহৰ দিয়ে।\
+*B9-C11-0029 · Elements · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**30.** Lemon juice tastes sour because it contains:\
+নেমুৰ ৰস টেঙা লগাৰ কাৰণ ইয়াত থকা:\
+(A) Citric acid / চাইট্ৰিক এচিড\
+(B) Lactic acid / লেক্টিক এচিড\
+(C) Tartaric acid / টাৰ্টাৰিক এচিড\
+(D) Oxalic acid / অক্সালিক এচিড\
+**Answer / উত্তৰ: (A) Citric acid / চাইট্ৰিক এচিড**\
+Explanation: Lactic acid is found in curd and tartaric acid in tamarind. [X1]\
+ব্যাখ্যা: দৈত লেক্টিক এচিড আৰু তেতেলীত টাৰ্টাৰিক এচিড থাকে।\
+*B9-C11-0030 · Acids · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**31.** Ozone is a form of:\
+অ'জন কিহৰ এটা ৰূপ?\
+(A) Oxygen, with three atoms per molecule / অক্সিজেন, প্ৰতিটো অণুত তিনিটা পৰমাণু\
+(B) Nitrogen / নাইট্ৰ'জেন\
+(C) Hydrogen / হাইড্ৰ'জেন\
+(D) Carbon / কাৰ্বন\
+**Answer / উত্তৰ: (A) Oxygen, with three atoms per molecule / অক্সিজেন, প্ৰতিটো অণুত তিনিটা পৰমাণু**\
+Explanation: Its formula is O₃, an allotrope of oxygen. [X1]\
+ব্যাখ্যা: ইয়াৰ সংকেত O₃, অক্সিজেনৰ এটা বহুৰূপ।\
+*B9-C11-0031 · Elements · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
 ## 11.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
 | --- | --- | --- |
 | G1 | NCERT Science, Classes VII–X (Acids, Bases and Salts; Metals and Non-metals; Carbon and its Compounds); SEBA General Science textbooks | Standard reference facts; page check before print |
 
-All 16 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | NCERT Science, Classes 8–10 and Chemistry Class 11–12 | Checked December 2026 |
+All 31 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

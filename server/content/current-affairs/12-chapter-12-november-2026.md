@@ -23,8 +23,8 @@
 
 ## 12.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 11 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১১টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 26 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২৬টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Assam / অসম
 
@@ -153,6 +153,174 @@ Explanation: The memoir also discusses her family. [CA3]\
 ব্যাখ্যা: আত্মজীৱনীখনত তেওঁৰ পৰিয়ালৰ কথাও আছে।\
 *B3-C12-0011 · Books and authors · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### D. More practice / অধিক অনুশীলন
+
+**12.** In November 2026, which state became the first in India to declare a state amphibian?\
+নৱেম্বৰ ২০২৬ত কোন ৰাজ্য ভাৰতত ৰাজ্যিক উভচৰ প্ৰাণী ঘোষণা কৰা প্ৰথম ৰাজ্য হৈছিল?\
+(A) Kerala / কেৰেলা\
+(B) Assam / অসম\
+(C) Meghalaya / মেঘালয়\
+(D) Karnataka / কৰ্ণাটক\
+**Answer / উত্তৰ: (D) Karnataka / কৰ্ণাটক**\
+Explanation: It chose the Malabar Tree Toad on 6 November 2026. [X1]\
+ব্যাখ্যা: ই ৬ নৱেম্বৰ ২০২৬ত মালাবাৰ গছ-ভেঁকুলীক বাছি লৈছিল।\
+*B3-C12-0012 · Environment · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**13.** CNGC13, identified by NIPGR New Delhi in November 2026, is a plant protein that:\
+নৱেম্বৰ ২০২৬ত নতুন দিল্লীৰ এন.আই.পি.জি.আৰ.এ চিনাক্ত কৰা চি.এন.জি.চি.১৩ এবিধ উদ্ভিদ প্ৰ'টিন, যিয়ে:\
+(A) Fixes atmospheric nitrogen / বায়ুমণ্ডলৰ নাইট্ৰ'জেন আবদ্ধ কৰে\
+(B) Makes grains resistant to drought / শস্যক খৰাং প্ৰতিৰোধী কৰে\
+(C) Speeds up fruit ripening / ফল পকাৰ গতি বঢ়ায়\
+(D) Relays alarm signals when insects attack / কীটপতংগই আক্ৰমণ কৰিলে সতৰ্ক সংকেত প্ৰেৰণ কৰে\
+**Answer / উত্তৰ: (D) Relays alarm signals when insects attack / কীটপতংগই আক্ৰমণ কৰিলে সতৰ্ক সংকেত প্ৰেৰণ কৰে**\
+Explanation: NIPGR is the National Institute of Plant Genome Research. [X1]\
+ব্যাখ্যা: এন.আই.পি.জি.আৰ. হ'ল ৰাষ্ট্ৰীয় উদ্ভিদ জিন'ম গৱেষণা প্ৰতিষ্ঠান।\
+*B3-C12-0013 · Science and technology · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**14.** The Global Carbon Budget, released in November 2026, projected atmospheric CO₂ in 2026 at about:\
+নৱেম্বৰ ২০২৬ত প্ৰকাশিত গ্ল'বেল কাৰ্বন বাজেটে ২০২৬ত বায়ুমণ্ডলৰ কাৰ্বন ডাই-অক্সাইড প্ৰায় কিমান হ'ব বুলি অনুমান কৰিছিল?\
+(A) 427.7 ppm / ৪২৭.৭ পি.পি.এম.\
+(B) 350 ppm / ৩৫০ পি.পি.এম.\
+(C) 280 ppm / ২৮০ পি.পি.এম.\
+(D) 527.7 ppm / ৫২৭.৭ পি.পি.এম.\
+**Answer / উত্তৰ: (A) 427.7 ppm / ৪২৭.৭ পি.পি.এম.**\
+Explanation: It also projected fossil fuel emissions falling slightly to 38.2 GtCO₂. [X1]\
+ব্যাখ্যা: ই জীৱাশ্ম ইন্ধনৰ নিৰ্গমন অলপ কমি ৩৮.২ জি.টি.চি.অ'২ হোৱাৰো অনুমান কৰিছিল।\
+*B3-C12-0014 · Environment · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**15.** Retail (CPI) inflation for October 2026, released in November 2026, stood at:\
+নৱেম্বৰ ২০২৬ত প্ৰকাশিত তথ্য অনুসৰি অক্টোবৰ ২০২৬ৰ খুচুৰা (চি.পি.আই.) মুদ্ৰাস্ফীতি কিমান আছিল?\
+(A) 2.09% / ২.০৯%\
+(B) 6.09% / ৬.০৯%\
+(C) 4.00% / ৪.০০%\
+(D) 8.5% / ৮.৫%\
+**Answer / উত্তৰ: (B) 6.09% / ৬.০৯%**\
+Explanation: It crossed the RBI's 6% upper tolerance limit for the first time in two years. [X1]\
+ব্যাখ্যা: দুবছৰৰ ভিতৰত প্ৰথমবাৰৰ বাবে ই আৰ.বি.আই.ৰ ৬% ঊৰ্ধ্ব সহনসীমা অতিক্ৰম কৰিছিল।\
+*B3-C12-0015 · Economy · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**16.** India's foodgrain production for 2025–26, announced in November 2026, was about:\
+নৱেম্বৰ ২০২৬ত ঘোষিত ২০২৫-২৬ৰ ভাৰতৰ খাদ্যশস্য উৎপাদন প্ৰায় কিমান আছিল?\
+(A) 378.53 million tonnes / ৩৭৮.৫৩ নিযুত টন\
+(B) 278.53 million tonnes / ২৭৮.৫৩ নিযুত টন\
+(C) 478.53 million tonnes / ৪৭৮.৫৩ নিযুত টন\
+(D) 178.53 million tonnes / ১৭৮.৫৩ নিযুত টন\
+**Answer / উত্তৰ: (A) 378.53 million tonnes / ৩৭৮.৫৩ নিযুত টন**\
+Explanation: It was 208 lakh tonnes more than in 2024–25. [X1]\
+ব্যাখ্যা: ই ২০২৪-২৫তকৈ ২০৮ লাখ টন বেছি আছিল।\
+*B3-C12-0016 · Agriculture · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**17.** In the ethanol supply year 2025–26, India's average ethanol blending in petrol reached about:\
+২০২৫-২৬ ইথানল যোগান বৰ্ষত পেট্ৰ'লত ভাৰতৰ গড় ইথানল মিশ্ৰণ প্ৰায় কিমানলৈ উঠিছিল?\
+(A) 10% / ১০%\
+(B) 20% (19.99%) / ২০% (১৯.৯৯%)\
+(C) 5% / ৫%\
+(D) 30% / ৩০%\
+**Answer / উত্তৰ: (B) 20% (19.99%) / ২০% (১৯.৯৯%)**\
+Explanation: About 1,134 crore litres of ethanol were blended. [X1]\
+ব্যাখ্যা: প্ৰায় ১,১৩৪ কোটি লিটাৰ ইথানল মিহলোৱা হৈছিল।\
+*B3-C12-0017 · Energy · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**18.** The ICMR-NIN SAMPADA survey, reported in November 2026, found nearly two-thirds of Indian adolescents deficient in:\
+নৱেম্বৰ ২০২৬ত প্ৰকাশিত আই.চি.এম.আৰ.-এন.আই.এন.ৰ সম্পদা জৰীপ অনুসৰি প্ৰায় দুই-তৃতীয়াংশ ভাৰতীয় কিশোৰ-কিশোৰীৰ কিহৰ অভাৱ আছে?\
+(A) Vitamin C / ভিটামিন চি\
+(B) Calcium / কেলচিয়াম\
+(C) Vitamin B12 / ভিটামিন বি১২\
+(D) Iodine / আয়'ডিন\
+**Answer / উত্তৰ: (C) Vitamin B12 / ভিটামিন বি১২**\
+Explanation: NIN, the National Institute of Nutrition, is in Hyderabad. [X1]\
+ব্যাখ্যা: ৰাষ্ট্ৰীয় পুষ্টি প্ৰতিষ্ঠান (এন.আই.এন.) হায়দৰাবাদত অৱস্থিত।\
+*B3-C12-0018 · Health · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**19.** In November 2026, the Union Cabinet approved changes to the Agnipath scheme that:\
+নৱেম্বৰ ২০২৬ত কেন্দ্ৰীয় কেবিনেটে অগ্নিপথ আঁচনিত কি সলনি অনুমোদন কৰিছিল?\
+(A) Offer two more years of service / সেৱাৰ কাল দুবছৰ বঢ়োৱাৰ সুবিধা\
+(B) Abolish the scheme / আঁচনিখন বাতিল কৰা\
+(C) Cut the term to two years / কাৰ্যকাল দুবছৰলৈ হ্ৰাস কৰা\
+(D) Open it only to women / কেৱল মহিলাৰ বাবে মুকলি কৰা\
+**Answer / উত্তৰ: (A) Offer two more years of service / সেৱাৰ কাল দুবছৰ বঢ়োৱাৰ সুবিধা**\
+Explanation: Monthly pay is ₹43,500 in the fifth year and ₹47,500 in the sixth. [X1]\
+ব্যাখ্যা: পঞ্চম বছৰত মাহিলী দৰমহা ₹৪৩,৫০০ আৰু ষষ্ঠ বছৰত ₹৪৭,৫০০।\
+*B3-C12-0019 · Defence · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**20.** In November 2026, the Cabinet extended Stand-Up India, which supports SC/ST and women entrepreneurs, until:\
+নৱেম্বৰ ২০২৬ত কেবিনেটে অনুসূচিত জাতি/জনজাতি আৰু মহিলা উদ্যোগীক সহায় কৰা ষ্টেণ্ড-আপ ইণ্ডিয়া আঁচনিখন কিমানলৈ বৃদ্ধি কৰিছিল?\
+(A) 31 March 2027 / ৩১ মাৰ্চ ২০২৭\
+(B) 31 March 2031 / ৩১ মাৰ্চ ২০৩১\
+(C) 31 March 2028 / ৩১ মাৰ্চ ২০২৮\
+(D) 31 March 2047 / ৩১ মাৰ্চ ২০৪৭\
+**Answer / উত্তৰ: (B) 31 March 2031 / ৩১ মাৰ্চ ২০৩১**\
+Explanation: It aims to reach at least 2.5 lakh more beneficiaries. [X1]\
+ব্যাখ্যা: ইয়াৰ লক্ষ্য অতিৰিক্ত অন্ততঃ ২.৫ লাখ হিতাধিকাৰীলৈ উপকাৰ পহুঁচোৱা।\
+*B3-C12-0020 · Schemes · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**21.** In November 2026, the CCI approved which bank's acquisition of Deutsche Bank's Indian retail, private banking and wealth businesses?\
+নৱেম্বৰ ২০২৬ত চি.চি.আই.য়ে কোন বেংকৰ দ্বাৰা ডয়চে বেংকৰ ভাৰতীয় খুচুৰা, ব্যক্তিগত বেংকিং আৰু সম্পদ ব্যৱসায় অধিগ্ৰহণ অনুমোদন কৰিছিল?\
+(A) Axis Bank / এক্সিছ বেংক\
+(B) ICICI Bank / আই.চি.আই.চি.আই. বেংক\
+(C) Yes Bank / য়েছ বেংক\
+(D) Kotak Mahindra Bank / কোটাক মহিন্দ্ৰা বেংক\
+**Answer / উত্তৰ: (D) Kotak Mahindra Bank / কোটাক মহিন্দ্ৰা বেংক**\
+Explanation: CCI is the Competition Commission of India. [X1]\
+ব্যাখ্যা: চি.চি.আই. হ'ল ভাৰতীয় প্ৰতিযোগিতা আয়োগ।\
+*B3-C12-0021 · Banking and finance · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**22.** The Quad Summit of November 2026 was held in:\
+নৱেম্বৰ ২০২৬ৰ কোৱাড শীৰ্ষ সন্মিলন ক'ত অনুষ্ঠিত হৈছিল?\
+(A) New Delhi / নতুন দিল্লী\
+(B) Tokyo / টোকিঅ'\
+(C) Manila / মানিলা\
+(D) Canberra / কেনবেৰা\
+**Answer / উত্তৰ: (C) Manila / মানিলা**\
+Explanation: Leaders announced the first Quad military exercise, using maritime patrol aircraft. [X1]\
+ব্যাখ্যা: নেতাসকলে সামুদ্ৰিক টহলদাৰী বিমানেৰে প্ৰথম কোৱাড সামৰিক অনুশীলনৰ ঘোষণা কৰিছিল।\
+*B3-C12-0022 · International · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**23.** On 18 November 2026, which spacecraft became the first to reach one light-day from Earth?\
+১৮ নৱেম্বৰ ২০২৬ত কোন মহাকাশযান পৃথিৱীৰ পৰা এক পোহৰ-দিনৰ দূৰত্বত উপনীত হোৱা প্ৰথম যান হৈছিল?\
+(A) Voyager 2 / ভয়েজাৰ ২\
+(B) Voyager 1 / ভয়েজাৰ ১\
+(C) New Horizons / নিউ হৰাইজনছ\
+(D) Pioneer 10 / পাইঅনিয়াৰ ১০\
+**Answer / উত্তৰ: (B) Voyager 1 / ভয়েজাৰ ১**\
+Explanation: One light-day is about 25.9 billion km. [X1]\
+ব্যাখ্যা: এক পোহৰ-দিন প্ৰায় ২,৫৯০ কোটি কিলোমিটাৰ।\
+*B3-C12-0023 · Space · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**24.** In November 2026, India was re-elected to the Council of which UN agency for 2027–2030?\
+নৱেম্বৰ ২০২৬ত ভাৰত ২০২৭-২০৩০ৰ বাবে কোন ৰাষ্ট্ৰসংঘ সংস্থাৰ পৰিষদলৈ পুনৰ নিৰ্বাচিত হৈছিল?\
+(A) World Health Organization / বিশ্ব স্বাস্থ্য সংস্থা\
+(B) International Maritime Organization / আন্তঃৰাষ্ট্ৰীয় সামুদ্ৰিক সংস্থা\
+(C) International Telecommunication Union (ITU) / আন্তঃৰাষ্ট্ৰীয় দূৰসংযোগ সংঘ (আই.টি.ইউ.)\
+(D) UNESCO / ইউনেস্কো\
+**Answer / উত্তৰ: (C) International Telecommunication Union (ITU) / আন্তঃৰাষ্ট্ৰীয় দূৰসংযোগ সংঘ (আই.টি.ইউ.)**\
+Explanation: India has been on this Council since 1952. [X1]\
+ব্যাখ্যা: ভাৰত ১৯৫২ চনৰ পৰা এই পৰিষদৰ সদস্য।\
+*B3-C12-0024 · International · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** Wholesale (WPI) inflation for October 2026, released in November 2026, was about:\
+নৱেম্বৰ ২০২৬ত প্ৰকাশিত অক্টোবৰ ২০২৬ৰ পাইকাৰী (ডব্লিউ.পি.আই.) মুদ্ৰাস্ফীতি প্ৰায় কিমান আছিল?\
+(A) 12.3% / ১২.৩%\
+(B) 1.2% / ১.২%\
+(C) 3.2% / ৩.২%\
+(D) 22.3% / ২২.৩%\
+**Answer / উত্তৰ: (A) 12.3% / ১২.৩%**\
+Explanation: It was the second straight month of double-digit wholesale inflation. [X1]\
+ব্যাখ্যা: ই একেৰাহে দ্বিতীয় মাহৰ বাবে দুই অংকৰ পাইকাৰী মুদ্ৰাস্ফীতি আছিল।\
+*B3-C12-0025 · Economy · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**26.** In November 2026, Union Minister Rajiv Ranjan Singh launched the North District Cooperative Milk Producers' Union under White Revolution 2.0 in:\
+নৱেম্বৰ ২০২৬ত কেন্দ্ৰীয় মন্ত্ৰী ৰাজীৱ ৰঞ্জন সিঙে শ্বেত বিপ্লৱ ২.০ৰ অধীনত উত্তৰ জিলা সমবায় গাখীৰ উৎপাদক সংঘ ক'ত মুকলি কৰিছিল?\
+(A) Assam / অসম\
+(B) Sikkim / ছিক্কিম\
+(C) Gujarat / গুজৰাট\
+(D) Mizoram / মিজোৰাম\
+**Answer / উত্তৰ: (B) Sikkim / ছিক্কিম**\
+Explanation: It was launched digitally on 4 November 2026. [X1]\
+ব্যাখ্যা: ৪ নৱেম্বৰ ২০২৬ত ইয়াক ডিজিটেল মাধ্যমেৰে মুকলি কৰা হৈছিল।\
+*B3-C12-0026 · Agriculture · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
 ## 12.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -161,5 +329,6 @@ Explanation: The memoir also discusses her family. [CA3]\
 | CA2 | Swarajya, NewKerala/IANS and Asianet Newsable on Assam Cabinet decisions and the Assembly session, 3–13 November 2026 | Checked online 21 November 2026 |
 | CA3 | Drishti IAS State PCS current affairs, 7 and 13 November 2026 | Checked online 21 November 2026 |
 
-All 11 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | C4S Courses, *Current Affairs November 2026 revision notes* (compiled from PIB, MoSPI, ICMR, NASA, ITU and official releases) | Checked online 9 December 2026 |
+All 26 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

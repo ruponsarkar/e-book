@@ -27,7 +27,7 @@ export default function Students() {
       if (filter === 'disabled' && !u.disabled) return false;
       if (filter === 'premium' && !u.premium) return false;
       if (filter === 'free' && (u.premium || u.role !== 'student')) return false;
-      return !term || u.email.includes(term) || (u.name || '').toLowerCase().includes(term);
+      return !term || u.email.includes(term) || (u.name || '').toLowerCase().includes(term) || (u.code || '').toLowerCase() === term.replace(/[^0-9a-z]/g, '');
     });
   }, [data, q, filter]);
 
@@ -38,7 +38,7 @@ export default function Students() {
       actions={<button className="btn primary" onClick={() => setAdding(true)}>+ Add student</button>}
     >
       <div className="toolbar">
-        <input className="search" placeholder="Search by name or email" value={q} onChange={(e) => setQ(e.target.value)} />
+        <input className="search" placeholder="Search by name, email or Student ID" value={q} onChange={(e) => setQ(e.target.value)} />
         <div className="seg">
           {['students', 'premium', 'free', 'disabled', 'admins', 'all'].map((f) => (
             <button key={f} className={filter === f ? 'on' : ''} onClick={() => setFilter(f)}>
@@ -70,7 +70,7 @@ export default function Students() {
                 <tr key={u.id} onClick={() => go('students', u.id)}>
                   <td>
                     <div className="strong">{u.name || u.email.split('@')[0]}</div>
-                    <div className="muted small">{u.email}{u.source === 'app' ? ' · signed up in app' : ''}</div>
+                    <div className="muted small">{u.email}{u.code ? ` · ID ${u.code}` : ''}{u.source === 'app' ? ' · signed up in app' : ''}</div>
                   </td>
                   <td className="small">
                     {u.role === 'admin' ? 'All (admin)' : u.books.length === 0 ? <span className="muted">All free books</span> : u.books.map((b) => titles.get(b) || b).join(', ')}

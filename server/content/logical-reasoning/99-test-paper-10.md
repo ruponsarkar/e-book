@@ -1,185 +1,185 @@
 # Test Paper 10 / আৰ্হি প্ৰশ্নকাকত ১০
 
-**Coverage:** Part C — Non-Verbal Reasoning (Chapters 20–24) · **Time:** 30 minutes · **Total marks:** 25\
-**পাঠ্যক্ৰম:** খণ্ড গ — অমৌখিক যুক্তি (অধ্যায় ২০–২৪) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
+**Coverage:** Part A — Verbal Reasoning (Chapters 4–11) · **Time:** 30 minutes · **Total marks:** 25\
+**পাঠ্যক্ৰম:** খণ্ড ক — মৌখিক যুক্তি (অধ্যায় ৪–১১) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
 
 **Instructions:** Each question carries 1 mark. Choose the one correct option. For ADRE-style practice, deduct 0.25 mark for each wrong answer. The answer key is at the end.\
 **নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ মূল্য ১ নম্বৰ। এটা শুদ্ধ বিকল্প বাছি উলিওৱা। ADRE ধৰণৰ অনুশীলনৰ বাবে প্ৰতিটো ভুল উত্তৰৰ বাবে ০.২৫ নম্বৰ কাটি লওক। উত্তৰমালা শেষত দিয়া আছে।
 
-**1.** Which arrow comes next? **↑  ↗  →  ↘  ?**\
-পিছত কোনটো কাঁড় চিহ্ন আহিব? **↑  ↗  →  ↘  ?**\
-(A) ↓\
-(B) ↑\
-(C) ↘\
-(D) ↙
+**1.** If A = 1, B = 2, …, Z = 26 and **CAT** = 24, what is the value of **DOG**?\
+যদি A = ১, B = ২, …, Z = ২৬ আৰু **CAT** = ২৪, তেন্তে **DOG**ৰ মান কিমান?\
+(A) 26 / ২৬\
+(B) 24 / ২৪\
+(C) 27 / ২৭\
+(D) 29 / ২৯
 
-**2.** Which figure comes next? **★   ★★   ★★★★   ?**\
-পিছত কোনটো চিত্ৰ আহিব? **★   ★★   ★★★★   ?**\
-(A) ★★★★★\
-(B) ★★★★★★\
-(C) ★★★★★★★★\
-(D) ★★★★★★★
+**2.** In a certain code, **PLAY** is written as **OKZX**. How is **STOP** written in that code?\
+এটা সংকেত ভাষাত **PLAY**ক **OKZX** বুলি লিখা হয়। সেই সংকেতত **STOP**ক কেনেকৈ লিখা হ'ব?\
+(A) RSNO\
+(B) TUPQ\
+(C) RSOO\
+(D) QSNO
 
-**3.** Complete the analogy: **△ : ▽ :: ◁ : ?**\
-সাদৃশ্যটো সম্পূৰ্ণ কৰা: **△ : ▽ :: ◁ : ?**\
-(A) ◁\
-(B) △\
-(C) ▽\
-(D) ▷
+**3.** Mina walks 3 km South, then turns right and walks 4 km. In which direction is she from her starting point?\
+মীনাই ৩ কি.মি. দক্ষিণলৈ খোজকাঢ়ি সোঁফালে ঘূৰি ৪ কি.মি. যায়। তাই আৰম্ভণিৰ বিন্দুৰ পৰা কোন দিশত?\
+(A) South-West / দক্ষিণ-পশ্চিম\
+(B) South-East / দক্ষিণ-পূব\
+(C) North-West / উত্তৰ-পশ্চিম\
+(D) West / পশ্চিম
 
-**4.** Complete the analogy: **↑ : → :: ↓ : ?**\
-সাদৃশ্যটো সম্পূৰ্ণ কৰা: **↑ : → :: ↓ : ?**\
-(A) ←\
-(B) →\
-(C) ↑\
-(D) ↘
+**4.** Which diagram best shows the relation among: **Food, Vegetables, Potatoes**?\
+তলৰ কেইটাৰ সম্পৰ্ক কোনটো চিত্ৰই আটাইতকৈ ভালকৈ দেখুৱায়: **খাদ্য, শাক-পাচলি, আলু**?\
+(A) Two separate circles, both inside a third / তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত\
+(B) One circle inside another, the third separate / এটা বৃত্তৰ ভিতৰত আনটো, তৃতীয়টো পৃথক\
+(C) Three circles, one inside another / এটাৰ ভিতৰত আনটো, এনেকৈ তিনিটা বৃত্ত\
+(D) Three circles, each overlapping the other two / তিনিটা বৃত্ত, প্ৰতিটোৱে আন দুটাক আংশিকভাৱে ঢাকে
 
-**5.** A clock shows 2:15. What time does its image in a vertical mirror show?\
-এটা ঘড়ীয়ে ২:১৫ দেখুৱাইছে। থিয় দাপোণত ইয়াৰ প্ৰতিবিম্বই কিমান বজা দেখুৱাব?\
-(A) 4:15 / ৪:১৫\
-(B) 9:45 / ৯:৪৫\
-(C) 2:15 / ২:১৫\
-(D) 9:50 / ৯:৫০
+**5.** In a survey, 40 people like tea, 30 like coffee and 10 like both. How many like only tea?\
+এটা সমীক্ষাত ৪০জনে চাহ, ৩০জনে কফি আৰু ১০জনে দুয়োটা ভাল পায়। কিমানজনে কেৱল চাহ ভাল পায়?\
+(A) 30 / ৩০\
+(B) 40 / ৪০\
+(C) 20 / ২০\
+(D) 60 / ৬০
 
-**6.** A square sheet of paper is folded in half 1 time and 1 hole is punched through all the layers (away from the folds). How many holes will there be when the sheet is unfolded?\
-এখন বৰ্গাকাৰ কাগজ ১ বাৰ আধাকৈ ভাঁজ কৰি সকলো স্তৰ ভেদ কৰি ১টা ফুটা কৰা হ'ল (ভাঁজৰ পৰা আঁতৰত)। কাগজখন খুলিলে কিমানটা ফুটা হ'ব?\
-(A) 2 / ২\
-(B) 4 / ৪\
-(C) 7 / ৭\
-(D) 1 / ১
+**6.** Which diagram best shows the relation among: **Asia, India, Assam**?\
+তলৰ কেইটাৰ সম্পৰ্ক কোনটো চিত্ৰই আটাইতকৈ ভালকৈ দেখুৱায়: **এছিয়া, ভাৰত, অসম**?\
+(A) Two separate circles, both inside a third / তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত\
+(B) Three circles, one inside another / এটাৰ ভিতৰত আনটো, এনেকৈ তিনিটা বৃত্ত\
+(C) Three circles, each overlapping the other two / তিনিটা বৃত্ত, প্ৰতিটোৱে আন দুটাক আংশিকভাৱে ঢাকে\
+(D) Three separate circles / তিনিটা পৃথক বৃত্ত
 
-**7.** A sheet of paper is folded in half 3 times. How many layers of paper are there now?\
-এখন কাগজ ৩ বাৰ আধাকৈ ভাঁজ কৰা হ'ল। এতিয়া কাগজৰ কিমানটা স্তৰ আছে?\
-(A) 6 / ৬\
-(B) 7 / ৭\
-(C) 8 / ৮\
-(D) 9 / ৯
-
-**8.** Find the missing number in the figure (rows separated by /): **3 4 7 / 5 2 7 / 6 1 ?**\
-চিত্ৰটোত নোহোৱা সংখ্যাটো উলিওৱা (শাৰীবোৰ / ৰে পৃথক): **৩ ৪ ৭ / ৫ ২ ৭ / ৬ ১ ?**\
-(A) 7 / ৭\
-(B) 5 / ৫\
-(C) 12 / ১২\
-(D) 8 / ৮
-
-**9.** Find the missing number in the figure (rows separated by /): **2 3 6 / 4 5 20 / 6 7 ?**\
-চিত্ৰটোত নোহোৱা সংখ্যাটো উলিওৱা (শাৰীবোৰ / ৰে পৃথক): **২ ৩ ৬ / ৪ ৫ ২০ / ৬ ৭ ?**\
-(A) 43 / ৪৩\
-(B) 42 / ৪২\
-(C) 40 / ৪০\
-(D) 47 / ৪৭
-
-**10.** In a triangle, 2 straight lines are drawn from the top vertex to the base, dividing it into 3 small triangles. How many triangles are there in all?\
-এটা ত্ৰিভুজৰ শীৰ্ষবিন্দুৰ পৰা ভূমিলৈ ২ডাল সৰল ৰেখা টনা হ'ল, যাৰ ফলত ই ৩টা সৰু ত্ৰিভুজত ভাগ হ'ল। মুঠ কিমানটা ত্ৰিভুজ আছে?\
-(A) 3 / ৩\
-(B) 6 / ৬\
-(C) 5 / ৫\
-(D) 7 / ৭
-
-**11.** There are 8 points on a straight line. How many line segments can be formed using these points as end points?\
-এডাল সৰল ৰেখাত ৮টা বিন্দু আছে। এই বিন্দুবোৰক প্ৰান্তবিন্দু হিচাপে লৈ কিমানটা ৰেখাখণ্ড গঠন কৰিব পাৰি?\
-(A) 7 / ৭\
-(B) 36 / ৩৬\
-(C) 64 / ৬৪\
-(D) 28 / ২৮
-
-**12.** A square has both its diagonals drawn. How many triangles are there in the figure?\
-এটা বৰ্গৰ দুয়োডাল কৰ্ণ টনা হৈছে। চিত্ৰটোত কিমানটা ত্ৰিভুজ আছে?\
-(A) 8 / ৮\
-(B) 4 / ৪\
-(C) 6 / ৬\
-(D) 10 / ১০
-
-**13.** Which figure comes next? **▲▼   ▲▲▼▼   ▲▲▲▼▼▼   ?**\
-পিছত কোনটো চিত্ৰ আহিব? **▲▼   ▲▲▼▼   ▲▲▲▼▼▼   ?**\
-(A) ▲▲▲▲▼▼▼\
-(B) ▲▲▲▲▼▼▼▼\
-(C) ▲▲▲▼▼▼▼\
-(D) ▲▼▲▼
-
-**14.** How many letters of the word **DELHI** look exactly the same in a vertical mirror?\
-**DELHI** শব্দটোৰ কেইটা বৰ্ণ থিয় দাপোণত একেই দেখা যায়?\
-(A) 3 / ৩\
-(B) 1 / ১\
-(C) 2 / ২\
-(D) 5 / ৫
-
-**15.** A square sheet of paper is folded in half 2 times and 1 hole is punched through all the layers (away from the folds). How many holes will there be when the sheet is unfolded?\
-এখন বৰ্গাকাৰ কাগজ ২ বাৰ আধাকৈ ভাঁজ কৰি সকলো স্তৰ ভেদ কৰি ১টা ফুটা কৰা হ'ল (ভাঁজৰ পৰা আঁতৰত)। কাগজখন খুলিলে কিমানটা ফুটা হ'ব?\
-(A) 2 / ২\
-(B) 4 / ৪\
-(C) 6 / ৬\
-(D) 3 / ৩
-
-**16.** A square sheet of paper is folded in half 2 times and 2 holes are punched through all the layers (away from the folds). How many holes will there be when the sheet is unfolded?\
-এখন বৰ্গাকাৰ কাগজ ২ বাৰ আধাকৈ ভাঁজ কৰি সকলো স্তৰ ভেদ কৰি ২টা ফুটা কৰা হ'ল (ভাঁজৰ পৰা আঁতৰত)। কাগজখন খুলিলে কিমানটা ফুটা হ'ব?\
-(A) 13 / ১৩\
-(B) 4 / ৪\
-(C) 10 / ১০\
-(D) 8 / ৮
-
-**17.** Find the missing number in the figure (rows separated by /): **1 4 9 / 16 25 36 / 49 64 ?**\
-চিত্ৰটোত নোহোৱা সংখ্যাটো উলিওৱা (শাৰীবোৰ / ৰে পৃথক): **১ ৪ ৯ / ১৬ ২৫ ৩৬ / ৪৯ ৬৪ ?**\
-(A) 82 / ৮২\
-(B) 86 / ৮৬\
-(C) 79 / ৭৯\
-(D) 81 / ৮১
-
-**18.** Which figure completes the pattern (rows separated by /)? **○ ○○ ○○○ / □ □□ □□□ / △ △△ ?**\
-কোনটো চিত্ৰই আৰ্হিটো সম্পূৰ্ণ কৰে (শাৰীবোৰ / ৰে পৃথক)? **○ ○○ ○○○ / □ □□ □□□ / △ △△ ?**\
-(A) △△\
-(B) △△△△\
-(C) □□□\
-(D) △△△
-
-**19.** How many squares are there in a 3 × 3 grid of equal small squares?\
-৩ × ৩ সমান সৰু বৰ্গৰ জালিত মুঠ কিমানটা বৰ্গ আছে?\
-(A) 9 / ৯\
-(B) 14 / ১৪\
-(C) 13 / ১৩\
-(D) 17 / ১৭
-
-**20.** A clock shows 1:20. What time does its reflection in still water (water image) show?\
-এটা ঘড়ীয়ে ১:২০ দেখুৱাইছে। স্থিৰ পানীত ইয়াৰ প্ৰতিবিম্বই (পানীৰ প্ৰতিবিম্ব) কিমান বজা দেখুৱাব?\
-(A) 10:40 / ১০:৪০\
-(B) 5:40 / ৫:৪০\
-(C) 5:10 / ৫:১০\
-(D) 6:10 / ৬:১০
-
-**21.** A clock shows 8:10. What time does its reflection in still water (water image) show?\
-এটা ঘড়ীয়ে ৮:১০ দেখুৱাইছে। স্থিৰ পানীত ইয়াৰ প্ৰতিবিম্বই (পানীৰ প্ৰতিবিম্ব) কিমান বজা দেখুৱাব?\
-(A) 3:50 / ৩:৫০\
-(B) 11:20 / ১১:২০\
-(C) 10:50 / ১০:৫০\
-(D) 10:20 / ১০:২০
-
-**22.** Which word looks exactly the same in its water image?\
-কোনটো শব্দ পানীৰ প্ৰতিবিম্বত হুবহু একেই দেখা যায়?\
-(A) PEN\
-(B) TIME\
-(C) HIDE\
-(D) RAT
-
-**23.** A square sheet is folded in half and then in half again to make a small square. A small triangle is cut off at the corner where both folds meet (the centre of the sheet). What does the sheet look like when unfolded?\
-এখন বৰ্গাকাৰ কাগজ আধাকৈ ভাঁজ কৰি আকৌ আধাকৈ ভাঁজ কৰি সৰু বৰ্গ এটা কৰা হ'ল। দুয়োটা ভাঁজ লগ লগা চুকটোত (কাগজৰ কেন্দ্ৰ) এটা সৰু ত্ৰিভুজ কাটি পেলোৱা হ'ল। খুলিলে কাগজখন কেনেকুৱা দেখা যাব?\
-(A) One diamond-shaped hole at the centre / কেন্দ্ৰত এটা হীৰা-আকৃতিৰ ফুটা\
-(B) Four triangular holes at the corners / চুকত চাৰিটা ত্ৰিভুজাকাৰ ফুটা\
-(C) Two triangular holes on one fold / এটা ভাঁজত দুটা ত্ৰিভুজাকাৰ ফুটা\
-(D) One triangular hole at the centre / কেন্দ্ৰত এটা ত্ৰিভুজাকাৰ ফুটা
-
-**24.** Find the missing number in the figure (rows separated by /): **5 3 34 / 4 2 20 / 6 1 ?**\
-চিত্ৰটোত নোহোৱা সংখ্যাটো উলিওৱা (শাৰীবোৰ / ৰে পৃথক): **৫ ৩ ৩৪ / ৪ ২ ২০ / ৬ ১ ?**\
-(A) 37 / ৩৭\
+**7.** In a survey, 50 people like tea, 35 like coffee and 12 like both. How many like only coffee?\
+এটা সমীক্ষাত ৫০ জনে চাহ, ৩৫ জনে কফি আৰু ১২ জনে দুয়োটা ভাল পায়। কিমানজনে কেৱল কফি ভাল পায়?\
+(A) 35 / ৩৫\
 (B) 38 / ৩৮\
-(C) 35 / ৩৫\
-(D) 42 / ৪২
+(C) 73 / ৭৩\
+(D) 23 / ২৩
 
-**25.** How many rectangles (including squares) are there in a grid of 2 rows and 4 columns of equal squares?\
-২টা শাৰী আৰু ৪টা স্তম্ভৰ সমান বৰ্গৰ জালিত মুঠ কিমানটা আয়ত (বৰ্গসহ) আছে?\
-(A) 8 / ৮\
-(B) 30 / ৩০\
+**8.** In a certain code, **GOLD** is written as **TLOW**. How is **SILVER** written?\
+এটা সংকেতত **GOLD** ক **TLOW** বুলি লিখা হয়। **SILVER** কেনেকৈ লিখা হ'ব?\
+(A) HROEVI\
+(B) IVEORH\
+(C) TJMWFS\
+(D) ISPFWJ
+
+**9.** In a code language 'pit na sa' means 'you are good'; 'na ho pa' means 'they are bad'; 'sa ka' means 'good boy'. What is the code for **'are'**?\
+এটা সাংকেতিক ভাষাত 'pit na sa' মানে 'তুমি হোৱা ভাল' ('you are good'); 'na ho pa' মানে 'সিহঁত হোৱা বেয়া' ('they are bad'); 'sa ka' মানে 'ভাল ল'ৰা' ('good boy')। **'are'** (হোৱা)ৰ সংকেত কি?\
+(A) sa\
+(B) na\
+(C) pit\
+(D) ho
+
+**10.** In a code language, 'ta na pa' means 'sky is blue', 'pa ko ri' means 'blue and white', and 'na lo' means 'is good'. What is the code for 'blue'?\
+এটা সংকেত ভাষাত 'ta na pa' মানে 'sky is blue', 'pa ko ri' মানে 'blue and white', আৰু 'na lo' মানে 'is good'। 'blue'ৰ সংকেত কি?\
+(A) pa\
+(B) ta\
+(C) na\
+(D) ko
+
+**11.** Priya walks 10 km North, then turns right and walks 8 km, then turns right and walks 4 km. In which direction is she from her starting point?\
+প্ৰিয়াই উত্তৰ দিশে ১০ কি.মি. খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে আৰু ৮ কি.মি. খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে আৰু ৪ কি.মি. খোজ কাঢ়ে। তাই আৰম্ভণিৰ স্থানৰ পৰা কোন দিশত আছে?\
+(A) North-West / উত্তৰ-পশ্চিম\
+(B) North-East / উত্তৰ-পূব\
+(C) South-East / দক্ষিণ-পূব\
+(D) South-West / দক্ষিণ-পশ্চিম
+
+**12.** Rahul walks 7 km West, then turns right and walks 3 km, then turns right and walks 3 km. How far is he from his starting point?\
+ৰাহুলে পশ্চিম দিশে ৭ কি.মি. খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে আৰু ৩ কি.মি. খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে আৰু ৩ কি.মি. খোজ কাঢ়ে। তেওঁ আৰম্ভণিৰ স্থানৰ পৰা কিমান দূৰত আছে?\
+(A) 13 km / ১৩ কি.মি.\
+(B) 7 km / ৭ কি.মি.\
+(C) 5 km / ৫ কি.মি.\
+(D) 10 km / ১০ কি.মি.
+
+**13.** Priya walks 7 km West, then turns right and walks 3 km, then turns right and walks 3 km. In which direction is she from her starting point?\
+প্ৰিয়াই পশ্চিম দিশে ৭ কি.মি. খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে আৰু ৩ কি.মি. খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰে আৰু ৩ কি.মি. খোজ কাঢ়ে। তাই আৰম্ভণিৰ স্থানৰ পৰা কোন দিশত আছে?\
+(A) South-East / দক্ষিণ-পূব\
+(B) North-East / উত্তৰ-পূব\
+(C) South-West / দক্ষিণ-পশ্চিম\
+(D) North-West / উত্তৰ-পশ্চিম
+
+**14.** A man is facing North. He turns 90° clockwise, then 135° anticlockwise. Which direction is he facing now?\
+এজন মানুহ উত্তৰ দিশলৈ মুখ কৰি আছে। তেওঁ ৯০° ঘড়ীৰ কাঁটাৰ দিশত, তাৰ পিছত ১৩৫° ঘড়ীৰ কাঁটাৰ বিপৰীত দিশত ঘূৰে। এতিয়া তেওঁ কোন দিশলৈ মুখ কৰি আছে?\
+(A) North-East / উত্তৰ-পূব\
+(B) South-East / দক্ষিণ-পূব\
+(C) North-West / উত্তৰ-পশ্চিম\
+(D) South-West / দক্ষিণ-পশ্চিম
+
+**15.** A man is facing South. He turns 270° clockwise. Which direction is he facing now?\
+এজন মানুহ দক্ষিণ দিশলৈ মুখ কৰি আছে। তেওঁ ২৭০° ঘড়ীৰ কাঁটাৰ দিশত ঘূৰে। এতিয়া তেওঁ কোন দিশলৈ মুখ কৰি আছে?\
+(A) South / দক্ষিণ\
+(B) East / পূব\
+(C) North / উত্তৰ\
+(D) West / পশ্চিম
+
+**16.** If '+' means '×', '×' means '−', '−' means '÷', '÷' means '+', find the value of **18 − 3 + 4 × 6 ÷ 2**.\
+যদি '+' মানে '×', '×' মানে '−', '−' মানে '÷', '÷' মানে '+', তেন্তে **১৮ − ৩ + ৪ × ৬ ÷ ২**ৰ মান উলিওৱা।\
+(A) 20 / ২০\
+(B) 17 / ১৭\
+(C) 27 / ২৭\
+(D) 22 / ২২
+
+**17.** If '×' means '+', '+' means '×', '−' means '÷', '÷' means '−', find the value of **15 × 3 + 4 − 2 ÷ 5**.\
+যদি '×' মানে '+', '+' মানে '×', '−' মানে '÷', '÷' মানে '−', তেন্তে **১৫ × ৩ + ৪ − ২ ÷ ৫**ৰ মান উলিওৱা।\
+(A) 18 / ১৮\
+(B) 13 / ১৩\
 (C) 22 / ২২\
-(D) 36 / ৩৬
+(D) 16 / ১৬
+
+**18.** Statement: **L < M = N ≤ O**. Conclusions: I. L < O  II. M ≥ O\
+বিবৃতি: **L < M = N ≤ O**। সিদ্ধান্ত: I. L < O  II. M ≥ O\
+(A) Only conclusion I follows / কেৱল সিদ্ধান্ত I সত্য\
+(B) Only conclusion II follows / কেৱল সিদ্ধান্ত II সত্য\
+(C) Both I and II follow / I আৰু II দুয়োটা সত্য\
+(D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়
+
+**19.** Statement: **W > X = Y ≥ Z**. Conclusions: I. W ≥ Z  II. Z < X\
+বিবৃতি: **W > X = Y ≥ Z**। সিদ্ধান্ত: I. W ≥ Z  II. Z < X\
+(A) Only conclusion I follows / কেৱল সিদ্ধান্ত I সত্য\
+(B) Only conclusion II follows / কেৱল সিদ্ধান্ত II সত্য\
+(C) Both I and II follow / I আৰু II দুয়োটা সত্য\
+(D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়
+
+**20.** Statement: **B ≤ C = D ≤ E**. Conclusions: I. E ≥ B  II. C < E\
+বিবৃতি: **B ≤ C = D ≤ E**। সিদ্ধান্ত: I. E ≥ B  II. C < E\
+(A) Only conclusion I follows / কেৱল সিদ্ধান্ত I সত্য\
+(B) Only conclusion II follows / কেৱল সিদ্ধান্ত II সত্য\
+(C) Both I and II follow / I আৰু II দুয়োটা সত্য\
+(D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়
+
+**21.** Statement: **M = N > O ≤ P**. Conclusions: I. M > O  II. N > P\
+বিবৃতি: **M = N > O ≤ P**। সিদ্ধান্ত: I. M > O  II. N > P\
+(A) Only conclusion I follows / কেৱল সিদ্ধান্ত I সত্য\
+(B) Only conclusion II follows / কেৱল সিদ্ধান্ত II সত্য\
+(C) Both I and II follow / I আৰু II দুয়োটা সত্য\
+(D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়
+
+**22.** Statement: **Q = R ≥ S < T**. Conclusions: I. R > T  II. Q ≥ S\
+বিবৃতি: **Q = R ≥ S < T**। সিদ্ধান্ত: I. R > T  II. Q ≥ S\
+(A) Only conclusion I follows / কেৱল সিদ্ধান্ত I সত্য\
+(B) Only conclusion II follows / কেৱল সিদ্ধান্ত II সত্য\
+(C) Both I and II follow / I আৰু II দুয়োটা সত্য\
+(D) Neither I nor II follows / I বা II কোনোটোৱেই সত্য নহয়
+
+**23.** In a group of 100 people, 58 speak Assamese, 46 speak Hindi and 20 speak both. How many speak neither language?\
+১০০জনৰ এটা দলত ৫৮জনে অসমীয়া, ৪৬জনে হিন্দী আৰু ২০জনে দুয়োটা ভাষা কয়। কিমানজনে কোনো ভাষাই নকয়?\
+(A) 17 / ১৭\
+(B) 36 / ৩৬\
+(C) 16 / ১৬\
+(D) 21 / ২১
+
+**24.** Which diagram best shows the relation among: **Sparrows, Crows, Birds**?\
+তলৰ কেইটাৰ সম্পৰ্ক কোনটো চিত্ৰই আটাইতকৈ ভালকৈ দেখুৱায়: **ঘৰচিৰিকা, কাউৰী, চৰাই**?\
+(A) Two separate circles, both inside a third / তৃতীয় এটা বৃত্তৰ ভিতৰত দুটা পৃথক বৃত্ত\
+(B) Three circles, one inside another / এটাৰ ভিতৰত আনটো, এনেকৈ তিনিটা বৃত্ত\
+(C) One circle inside another, the third separate / এটা বৃত্তৰ ভিতৰত আনটো, তৃতীয়টো পৃথক\
+(D) Three circles, each overlapping the other two / তিনিটা বৃত্ত, প্ৰতিটোৱে আন দুটাক আংশিকভাৱে ঢাকে
+
+**25.** In a code, **LAMP** is written as **QNBM**. How is **DESK** written in that code?\
+এটা সংকেতত **LAMP** ক **QNBM** বুলি লিখা হয়। সেই সংকেতত **DESK** কেনেকৈ লিখা হ'ব?\
+(A) EFTL\
+(B) KSED\
+(C) JRDC\
+(D) LTFE
 
 ---
 
@@ -187,19 +187,19 @@
 
 | Q | Answer / উত্তৰ | Question ID | Q | Answer / উত্তৰ | Question ID |
 | --- | --- | --- | --- | --- | --- |
-| 1 | A | B10-C20-0001 | 14 | C | B10-C21-0011 |
-| 2 | C | B10-C20-0007 | 15 | B | B10-C22-0002 |
-| 3 | D | B10-C20-0012 | 16 | D | B10-C22-0004 |
-| 4 | A | B10-C20-0013 | 17 | D | B10-C23-0004 |
-| 5 | B | B10-C21-0002 | 18 | D | B10-C23-0008 |
-| 6 | A | B10-C22-0001 | 19 | B | B10-C24-0006 |
-| 7 | C | B10-C22-0007 | 20 | C | B10-C21-0007 |
-| 8 | A | B10-C23-0001 | 21 | D | B10-C21-0008 |
-| 9 | B | B10-C23-0002 | 22 | C | B10-C21-0015 |
-| 10 | B | B10-C24-0002 | 23 | A | B10-C22-0009 |
-| 11 | D | B10-C24-0016 | 24 | A | B10-C23-0005 |
-| 12 | A | B10-C24-0017 | 25 | B | B10-C24-0010 |
-| 13 | B | B10-C20-0010 |  |  |  |
+| 1 | A | B10-C05-0009 | 14 | C | B10-C07-0011 |
+| 2 | A | B10-C05-0020 | 15 | B | B10-C07-0014 |
+| 3 | A | B10-C07-0019 | 16 | A | B10-C09-0001 |
+| 4 | C | B10-C11-0007 | 17 | D | B10-C09-0004 |
+| 5 | A | B10-C11-0013 | 18 | A | B10-C09-0010 |
+| 6 | B | B10-C11-0015 | 19 | A | B10-C09-0011 |
+| 7 | D | B10-C11-0025 | 20 | A | B10-C09-0017 |
+| 8 | A | B10-C05-0005 | 21 | A | B10-C09-0025 |
+| 9 | B | B10-C05-0014 | 22 | B | B10-C09-0032 |
+| 10 | A | B10-C05-0026 | 23 | C | B10-C11-0011 |
+| 11 | B | B10-C07-0006 | 24 | A | B10-C11-0017 |
+| 12 | C | B10-C07-0007 | 25 | D | B10-C05-0008 |
+| 13 | D | B10-C07-0008 |  |  |  |
 
 Every question in this paper is from the chapter question banks; its explanation is under the same ID there.\
 এই প্ৰশ্নকাকতৰ প্ৰতিটো প্ৰশ্ন অধ্যায়ৰ প্ৰশ্নৰ ভঁৰালৰ পৰা লোৱা হৈছে; ইয়াৰ ব্যাখ্যা তাত একে ID ৰ তলত পোৱা যাব।

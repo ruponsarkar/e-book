@@ -24,8 +24,8 @@
 
 ## 20.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 32 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৩২টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 47 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৪৭টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Location and administration / অৱস্থান আৰু প্ৰশাসন
 
@@ -413,6 +413,174 @@ Explanation: Subansiri (Lakhimpur) → Jia Bharali (Sonitpur) → Manas (Baksa�
 ব্যাখ্যা: সোৱণশিৰি (লখিমপুৰ) → জীয়া ভৰলী (শোণিতপুৰ) → মানাহ (বাক্সা–বৰপেটা) → সংকোশ (অসম-পশ্চিমবংগ সীমা)।\
 *B8-C20-0032 · Rivers · Hard · ADRE-III-P3, ADRE-III-P4, APC, APSI*
 
+<!-- supplement-2026-12 -->
+### F. More practice / অধিক অনুশীলন
+
+**33.** The Karbi Plateau of Assam is geologically an extension of the:\
+অসমৰ কাৰ্বি মালভূমি ভূতাত্ত্বিকভাৱে কিহৰ সম্প্ৰসাৰণ?\
+(A) Himalaya / হিমালয়\
+(B) Patkai range / পাটকাই পৰ্বতমালা\
+(C) Deccan Plateau directly / পোনপটীয়াকৈ দাক্ষিণাত্য মালভূমি\
+(D) Meghalaya (Shillong) Plateau / মেঘালয় (শ্বিলং) মালভূমি\
+**Answer / উত্তৰ: (D) Meghalaya (Shillong) Plateau / মেঘালয় (শ্বিলং) মালভূমি**\
+Explanation: It is part of the old peninsular block. [X1]\
+ব্যাখ্যা: ই প্ৰাচীন উপদ্বীপীয় খণ্ডৰ অংশ।\
+*B8-C20-0033 · Relief · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**34.** The Manas river flows into Assam from:\
+মানাহ নদী ক'ৰ পৰা অসমলৈ বৈ আহিছে?\
+(A) Bhutan / ভূটান\
+(B) Tibet directly / পোনপটীয়াকৈ তিব্বত\
+(C) Bangladesh / বাংলাদেশ\
+(D) Nagaland / নাগালেণ্ড\
+**Answer / উত্তৰ: (A) Bhutan / ভূটান**\
+Explanation: It gives its name to Manas National Park. [X1]\
+ব্যাখ্যা: ইয়াৰ নামেৰে মানাহ ৰাষ্ট্ৰীয় উদ্যানৰ নামকৰণ কৰা হৈছে।\
+*B8-C20-0034 · Rivers · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI*
+
+**35.** The Barak river rises in the hills of:\
+বৰাক নদী কোন পাহাৰত উৎপত্তি হৈছে?\
+(A) Mizoram / মিজোৰাম\
+(B) Meghalaya / মেঘালয়\
+(C) Manipur / মণিপুৰ\
+(D) Arunachal Pradesh / অৰুণাচল প্ৰদেশ\
+**Answer / উত্তৰ: (C) Manipur / মণিপুৰ**\
+Explanation: It flows through Cachar before entering Bangladesh. [X1]\
+ব্যাখ্যা: বাংলাদেশত প্ৰৱেশ কৰাৰ আগতে ই কাছাৰৰ মাজেৰে বৈ যায়।\
+*B8-C20-0035 · Rivers · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**36.** Which three districts make up the Barak Valley?\
+কোন তিনিখন জিলাক লৈ বৰাক উপত্যকা গঠিত?\
+(A) Cachar, Hailakandi and Sribhumi / কাছাৰ, হাইলাকান্দি আৰু শ্ৰীভূমি\
+(B) Cachar, Dima Hasao and Karbi Anglong / কাছাৰ, ডিমা হাছাও আৰু কাৰ্বি আংলং\
+(C) Dhubri, Goalpara and Bongaigaon / ধুবুৰী, গোৱালপাৰা আৰু বঙাইগাঁও\
+(D) Nagaon, Hojai and Morigaon / নগাঁও, হোজাই আৰু মৰিগাঁও\
+**Answer / উত্তৰ: (A) Cachar, Hailakandi and Sribhumi / কাছাৰ, হাইলাকান্দি আৰু শ্ৰীভূমি**\
+Explanation: Silchar, in Cachar, is the main town of the valley. [X1]\
+ব্যাখ্যা: কাছাৰৰ শিলচৰ উপত্যকাটোৰ প্ৰধান চহৰ।\
+*B8-C20-0036 · Administration · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**37.** Nameri National Park, on the Jia Bharali river, is in:\
+জিয়া ভৰলী নদীৰ পাৰৰ নামেৰি ৰাষ্ট্ৰীয় উদ্যান ক'ত?\
+(A) Golaghat district / গোলাঘাট জিলা\
+(B) Sonitpur district / শোণিতপুৰ জিলা\
+(C) Tinsukia district / তিনিচুকীয়া জিলা\
+(D) Dhubri district / ধুবুৰী জিলা\
+**Answer / উত্তৰ: (B) Sonitpur district / শোণিতপুৰ জিলা**\
+Explanation: It adjoins the Pakke Tiger Reserve of Arunachal Pradesh. [X1]\
+ব্যাখ্যা: ই অৰুণাচল প্ৰদেশৰ পাক্কে বাঘ সংৰক্ষিত বনাঞ্চলৰ সৈতে লাগি আছে।\
+*B8-C20-0037 · Protected areas · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**38.** Orang National Park, on the north bank of the Brahmaputra, is often called:\
+ব্ৰহ্মপুত্ৰৰ উত্তৰ পাৰত থকা ওৰাং ৰাষ্ট্ৰীয় উদ্যানক প্ৰায়ে কি বোলা হয়?\
+(A) Amazon of the East / পূবৰ আমাজন\
+(B) Land of the Golden Langur / সোণালী বান্দৰৰ দেশ\
+(C) Mini Kaziranga / সৰু কাজিৰঙা\
+(D) Bird paradise of Assam / অসমৰ চৰাইৰ স্বৰ্গ\
+**Answer / উত্তৰ: (C) Mini Kaziranga / সৰু কাজিৰঙা**\
+Explanation: It lies in Darrang and Sonitpur districts. [X1]\
+ব্যাখ্যা: ই দৰং আৰু শোণিতপুৰ জিলাত অৱস্থিত।\
+*B8-C20-0038 · Protected areas · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI*
+
+**39.** Chandubi Lake, believed to have formed in the great earthquake of 1897, is in:\
+১৮৯৭ চনৰ মহা ভূমিকম্পত সৃষ্টি হোৱা বুলি বিশ্বাস কৰা চান্দুবি বিল ক'ত?\
+(A) Sivasagar district / শিৱসাগৰ জিলা\
+(B) Kamrup district / কামৰূপ জিলা\
+(C) Cachar district / কাছাৰ জিলা\
+(D) Barpeta district / বৰপেটা জিলা\
+**Answer / উত্তৰ: (B) Kamrup district / কামৰূপ জিলা**\
+Explanation: It is a popular picnic spot near the Meghalaya border. [X1]\
+ব্যাখ্যা: মেঘালয় সীমাৰ ওচৰৰ ই এটা জনপ্ৰিয় বনভোজ স্থল।\
+*B8-C20-0039 · Wetlands · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**40.** Son Beel, the largest wetland of Assam, is in:\
+অসমৰ আটাইতকৈ ডাঙৰ জলাশয় শোণ বিল ক'ত?\
+(A) Dibrugarh district / ডিব্ৰুগড় জিলা\
+(B) Kamrup Metropolitan district / কামৰূপ মহানগৰ জিলা\
+(C) Morigaon district / মৰিগাঁও জিলা\
+(D) Sribhumi (Karimganj) district / শ্ৰীভূমি (কৰিমগঞ্জ) জিলা\
+**Answer / উত্তৰ: (D) Sribhumi (Karimganj) district / শ্ৰীভূমি (কৰিমগঞ্জ) জিলা**\
+Explanation: It is important for fishing in the Barak Valley. [X1]\
+ব্যাখ্যা: বৰাক উপত্যকাত মাছ ধৰাৰ বাবে ই গুৰুত্বপূৰ্ণ।\
+*B8-C20-0040 · Wetlands · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**41.** Kaziranga was declared a National Park in:\
+কাজিৰঙাক কেতিয়া ৰাষ্ট্ৰীয় উদ্যান হিচাপে ঘোষণা কৰা হৈছিল?\
+(A) 1905 / ১৯০৫\
+(B) 1985 / ১৯৮৫\
+(C) 1974 / ১৯৭৪\
+(D) 1950 / ১৯৫০\
+**Answer / উত্তৰ: (C) 1974 / ১৯৭৪**\
+Explanation: It became a UNESCO World Heritage Site in 1985. [X1]\
+ব্যাখ্যা: ১৯৮৫ চনত ই ইউনেস্কো বিশ্ব ঐতিহ্য স্থল হয়।\
+*B8-C20-0041 · Protected areas · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**42.** Pobitora Wildlife Sanctuary is in:\
+পবিতৰা বন্যপ্ৰাণী অভয়াৰণ্য ক'ত অৱস্থিত?\
+(A) Golaghat district / গোলাঘাট জিলা\
+(B) Barpeta district / বৰপেটা জিলা\
+(C) Udalguri district / ওদালগুৰি জিলা\
+(D) Morigaon district / মৰিগাঁও জিলা\
+**Answer / উত্তৰ: (D) Morigaon district / মৰিগাঁও জিলা**\
+Explanation: It is about 50 km from Guwahati. [X1]\
+ব্যাখ্যা: ই গুৱাহাটীৰ পৰা প্ৰায় ৫০ কি.মি. দূৰত।\
+*B8-C20-0042 · Protected areas · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**43.** The Tocklai Tea Research Institute, one of the oldest tea research centres, is at:\
+আটাইতকৈ পুৰণি চাহ গৱেষণা কেন্দ্ৰসমূহৰ অন্যতম টোকলাই চাহ গৱেষণা প্ৰতিষ্ঠান ক'ত?\
+(A) Dibrugarh / ডিব্ৰুগড়\
+(B) Tezpur / তেজপুৰ\
+(C) Silchar / শিলচৰ\
+(D) Jorhat / যোৰহাট\
+**Answer / উত্তৰ: (D) Jorhat / যোৰহাট**\
+Explanation: It was set up in 1911. [X1]\
+ব্যাখ্যা: ১৯১১ চনত ইয়াক স্থাপন কৰা হৈছিল।\
+*B8-C20-0043 · Economy · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**44.** The largest district of Assam by area is:\
+আয়তনৰ ফালৰ পৰা অসমৰ আটাইতকৈ ডাঙৰ জিলা কোনখন?\
+(A) Dima Hasao / ডিমা হাছাও\
+(B) Sonitpur / শোণিতপুৰ\
+(C) Karbi Anglong / কাৰ্বি আংলং\
+(D) Nagaon / নগাঁও\
+**Answer / উত্তৰ: (C) Karbi Anglong / কাৰ্বি আংলং**\
+Explanation: It is an autonomous hill district under the Sixth Schedule. [X1]\
+ব্যাখ্যা: ই ষষ্ঠ অনুসূচীৰ অধীনৰ এখন স্বায়ত্তশাসিত পাহাৰীয়া জিলা।\
+*B8-C20-0044 · Administration · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**45.** The Kopili Hydro Electric Project is in:\
+কপিলী জলবিদ্যুৎ প্ৰকল্প ক'ত অৱস্থিত?\
+(A) Sonitpur district / শোণিতপুৰ জিলা\
+(B) Dima Hasao district / ডিমা হাছাও জিলা\
+(C) Dhubri district / ধুবুৰী জিলা\
+(D) Jorhat district / যোৰহাট জিলা\
+**Answer / উত্তৰ: (B) Dima Hasao district / ডিমা হাছাও জিলা**\
+Explanation: It is operated by NEEPCO. [X1]\
+ব্যাখ্যা: নীপকোৱে ইয়াক পৰিচালনা কৰে।\
+*B8-C20-0045 · Energy · Hard · ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**46.** Chakrashila Wildlife Sanctuary lies in which districts?\
+চক্ৰশিলা বন্যপ্ৰাণী অভয়াৰণ্য কোন জিলাত অৱস্থিত?\
+(A) Dhubri and Kokrajhar / ধুবুৰী আৰু কোকৰাঝাৰ\
+(B) Golaghat and Nagaon / গোলাঘাট আৰু নগাঁও\
+(C) Tinsukia and Dibrugarh / তিনিচুকীয়া আৰু ডিব্ৰুগড়\
+(D) Cachar and Hailakandi / কাছাৰ আৰু হাইলাকান্দি\
+**Answer / উত্তৰ: (A) Dhubri and Kokrajhar / ধুবুৰী আৰু কোকৰাঝাৰ**\
+Explanation: It is a hilly sanctuary in western Assam, declared in 1994. [X1]\
+ব্যাখ্যা: ই পশ্চিম অসমৰ এখন পাহাৰীয়া অভয়াৰণ্য, ১৯৯৪ চনত ঘোষণা কৰা হৈছিল।\
+*B8-C20-0046 · Protected areas · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI*
+
+**47.** The main rabi oilseed crop grown in Assam is:\
+অসমত খেতি কৰা প্ৰধান ৰবি তৈলবীজ শস্য কোনটো?\
+(A) Groundnut / চীনাবাদাম\
+(B) Soybean / চয়াবিন\
+(C) Rapeseed and mustard / সৰিয়হ\
+(D) Sunflower / সূৰ্যমুখী\
+**Answer / উত্তৰ: (C) Rapeseed and mustard / সৰিয়হ**\
+Explanation: Mustard fields are a common winter sight in Assam. [X1]\
+ব্যাখ্যা: সৰিয়হৰ পথাৰ অসমত শীতকালৰ এক সাধাৰণ দৃশ্য।\
+*B8-C20-0047 · Agriculture · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, APSI*
+
 ## 20.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -424,5 +592,6 @@ Explanation: Subansiri (Lakhimpur) → Jia Bharali (Sonitpur) → Manas (Baksa�
 | G5 | Directorate of Agriculture and Directorate of Sericulture, Assam; GI Registry (muga silk) | Standard reference facts; page check before print |
 | G6 | Census of India 2011 — Assam Primary Census Abstract | Standard reference facts; page check before print |
 
-All 32 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | SCERT Assam Social Science (Classes 9–10); Government of Assam (Environment & Forests, Industries); Indian Oil Corporation and Numaligarh Refinery Ltd; NEEPCO | Checked December 2026 |
+All 47 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

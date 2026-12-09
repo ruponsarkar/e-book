@@ -29,8 +29,8 @@
 
 ## 8.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 18 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১৮টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 33 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৩৩টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Dance / নৃত্য
 
@@ -238,11 +238,180 @@ Explanation: Hajo is sacred to Hindus (Hayagriva Madhava temple), Muslims (Poa M
 ব্যাখ্যা: হাজো হিন্দু (হয়গ্ৰীৱ মাধৱ মন্দিৰ), মুছলমান (পোৱা মক্কা) আৰু বৌদ্ধ সকলোৰে বাবে পবিত্ৰ।\
 *B9-C08-0018 · Assam heritage · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
 
+<!-- supplement-2026-12 -->
+### E. More practice / অধিক অনুশীলন
+
+**19.** Bharatanatyam, a classical dance, originated in:\
+শাস্ত্ৰীয় নৃত্য ভৰতনাট্যমৰ উৎপত্তি ক'ত?\
+(A) Karnataka / কৰ্ণাটক\
+(B) Odisha / ওড়িশা\
+(C) Manipur / মণিপুৰ\
+(D) Tamil Nadu / তামিলনাডু\
+**Answer / উত্তৰ: (D) Tamil Nadu / তামিলনাডু**\
+Explanation: It developed in the temples of Tamil Nadu. [X1]\
+ব্যাখ্যা: তামিলনাডুৰ মন্দিৰসমূহত ই বিকশিত হয়।\
+*B9-C08-0019 · Classical dance · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**20.** Odissi is a classical dance of:\
+অড়িছী কোন ৰাজ্যৰ শাস্ত্ৰীয় নৃত্য?\
+(A) West Bengal / পশ্চিমবংগ\
+(B) Andhra Pradesh / অন্ধ্ৰপ্ৰদেশ\
+(C) Odisha / ওড়িশা\
+(D) Kerala / কেৰেলা\
+**Answer / উত্তৰ: (C) Odisha / ওড়িশা**\
+Explanation: Its basic postures are the *chauka* and the *tribhanga*. [X1]\
+ব্যাখ্যা: ইয়াৰ মূল ভংগী হ'ল *চৌকা* আৰু *ত্ৰিভংগ*।\
+*B9-C08-0020 · Classical dance · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**21.** Mohiniyattam, a graceful solo dance by women, belongs to:\
+মহিলাৰ সুন্দৰ একক নৃত্য মোহিনীআট্টম কোন ৰাজ্যৰ?\
+(A) Tamil Nadu / তামিলনাডু\
+(B) Goa / গোৱা\
+(C) Kerala / কেৰেলা\
+(D) Karnataka / কৰ্ণাটক\
+**Answer / উত্তৰ: (C) Kerala / কেৰেলা**\
+Explanation: The name refers to Mohini, the enchantress form of Vishnu. [X1]\
+ব্যাখ্যা: নামটোৱে বিষ্ণুৰ মোহিনী ৰূপক বুজায়।\
+*B9-C08-0021 · Classical dance · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**22.** The Ras Lila is central to which classical dance?\
+ৰাসলীলা কোন শাস্ত্ৰীয় নৃত্যৰ কেন্দ্ৰীয় অংশ?\
+(A) Kathak / কথক\
+(B) Kuchipudi / কুচিপুড়ি\
+(C) Bharatanatyam / ভৰতনাট্যম\
+(D) Manipuri / মণিপুৰী\
+**Answer / উত্তৰ: (D) Manipuri / মণিপুৰী**\
+Explanation: Manipuri dance is marked by gentle, flowing movements and Vaishnava themes. [X1]\
+ব্যাখ্যা: মণিপুৰী নৃত্য কোমল, প্ৰৱহমান ভংগী আৰু বৈষ্ণৱ বিষয়বস্তুৰ বাবে পৰিচিত।\
+*B9-C08-0022 · Classical dance · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**23.** Ghoomar is a folk dance of:\
+ঘুমৰ কোন ৰাজ্যৰ লোকনৃত্য?\
+(A) Punjab / পঞ্জাব\
+(B) Rajasthan / ৰাজস্থান\
+(C) Maharashtra / মহাৰাষ্ট্ৰ\
+(D) Bihar / বিহাৰ\
+**Answer / উত্তৰ: (B) Rajasthan / ৰাজস্থান**\
+Explanation: It is performed by women in swirling long skirts called *ghagras*. [X1]\
+ব্যাখ্যা: *ঘাঘৰা* নামৰ দীঘল ঘূৰণীয়া চোলা পিন্ধি মহিলাই এই নৃত্য কৰে।\
+*B9-C08-0023 · Folk dance · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**24.** Lavani, a folk form with powerful rhythm, is associated with:\
+শক্তিশালী ছন্দৰ লোকনৃত্য লাৱণী কোন ৰাজ্যৰ সৈতে জড়িত?\
+(A) Gujarat / গুজৰাট\
+(B) Maharashtra / মহাৰাষ্ট্ৰ\
+(C) Haryana / হাৰিয়ানা\
+(D) Tamil Nadu / তামিলনাডু\
+**Answer / উত্তৰ: (B) Maharashtra / মহাৰাষ্ট্ৰ**\
+Explanation: Lavani is performed to the beat of the *dholki*. [X1]\
+ব্যাখ্যা: *ঢোলকী*ৰ তালত লাৱণী পৰিৱেশন কৰা হয়।\
+*B9-C08-0024 · Folk dance · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**25.** Ojapali, a traditional performing art of Assam, combines:\
+অসমৰ পৰম্পৰাগত পৰিৱেশ্য কলা ওজাপালিত কি কি সমন্বিত হয়?\
+(A) Narrative singing, dance and gestures by a lead singer and chorus / মূল গায়ক আৰু সহযোগীৰ বৰ্ণনামূলক গীত, নৃত্য আৰু অংগীভংগী\
+(B) Puppetry only / কেৱল পুতলা নাচ\
+(C) Wrestling and music / মল্লযুঁজ আৰু সংগীত\
+(D) Instrumental music without song / গীতবিহীন বাদ্য সংগীত\
+**Answer / উত্তৰ: (A) Narrative singing, dance and gestures by a lead singer and chorus / মূল গায়ক আৰু সহযোগীৰ বৰ্ণনামূলক গীত, নৃত্য আৰু অংগীভংগী**\
+Explanation: The lead singer is the *oja* and his assistants are the *palis*. [X1]\
+ব্যাখ্যা: মূল গায়কজন *ওজা* আৰু তেওঁৰ সহযোগীসকল *পালি*।\
+*B9-C08-0025 · Assam performing arts · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**26.** Ustad Zakir Hussain was a world-famous player of the:\
+ওস্তাদ জাকিৰ হুছেইন কোন বাদ্যযন্ত্ৰৰ বিশ্ববিখ্যাত বাদক আছিল?\
+(A) Sarod / চৰোদ\
+(B) Tabla / তবলা\
+(C) Santoor / চন্তুৰ\
+(D) Flute / বাঁহী\
+**Answer / উত্তৰ: (B) Tabla / তবলা**\
+Explanation: He won several Grammy awards and died in December 2024. [X1]\
+ব্যাখ্যা: তেওঁ কেইবাটাও গ্ৰেমী বঁটা লাভ কৰিছিল আৰু ২০২৪ চনৰ ডিচেম্বৰত তেওঁৰ মৃত্যু হয়।\
+*B9-C08-0026 · Musicians · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**27.** Pandit Hariprasad Chaurasia is famous for playing the:\
+পণ্ডিত হৰিপ্ৰসাদ চৌৰাছিয়া কোন বাদ্যযন্ত্ৰৰ বাবে বিখ্যাত?\
+(A) Veena / বীণা\
+(B) Violin / বেহেলা\
+(C) Tabla / তবলা\
+(D) Bansuri (flute) / বাঁহী\
+**Answer / উত্তৰ: (D) Bansuri (flute) / বাঁহী**\
+Explanation: He is the best-known Hindustani bansuri player. [X1]\
+ব্যাখ্যা: তেওঁ আটাইতকৈ জনাজাত হিন্দুস্তানী বাঁহীবাদক।\
+*B9-C08-0027 · Musicians · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**28.** Ustad Amjad Ali Khan is a maestro of the:\
+ওস্তাদ আমজাদ আলী খান কোন বাদ্যযন্ত্ৰৰ ওস্তাদ?\
+(A) Sarod / চৰোদ\
+(B) Sitar / ছেতাৰ\
+(C) Shehnai / চানাই\
+(D) Santoor / চন্তুৰ\
+**Answer / উত্তৰ: (A) Sarod / চৰোদ**\
+Explanation: The santoor is linked with Pandit Shivkumar Sharma. [X1]\
+ব্যাখ্যা: চন্তুৰ পণ্ডিত শিৱকুমাৰ শৰ্মাৰ সৈতে জড়িত।\
+*B9-C08-0028 · Musicians · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** The construction of the Qutub Minar in Delhi was begun by:\
+দিল্লীৰ কুতুব মিনাৰৰ নিৰ্মাণ কোনে আৰম্ভ কৰিছিল?\
+(A) Iltutmish / ইলতুৎমিছ\
+(B) Alauddin Khalji / আলাউদ্দিন খিলজী\
+(C) Qutb-ud-din Aibak / কুতুবউদ্দিন আইবক\
+(D) Akbar / আকবৰ\
+**Answer / উত্তৰ: (C) Qutb-ud-din Aibak / কুতুবউদ্দিন আইবক**\
+Explanation: Aibak began it around 1199 and his successor Iltutmish completed it. [X1]\
+ব্যাখ্যা: প্ৰায় ১১৯৯ চনত আইবকে ইয়াক আৰম্ভ কৰে আৰু তেওঁৰ উত্তৰাধিকাৰী ইলতুৎমিছে সম্পূৰ্ণ কৰে।\
+*B9-C08-0029 · Monuments · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**30.** The Great Stupa at Sanchi in Madhya Pradesh was first built under:\
+মধ্যপ্ৰদেশৰ সাঁচীৰ মহাস্তূপ প্ৰথমে কাৰ শাসনকালত নিৰ্মাণ কৰা হৈছিল?\
+(A) Kanishka / কনিষ্ক\
+(B) Harsha / হৰ্ষ\
+(C) Samudragupta / সমুদ্ৰগুপ্ত\
+(D) Ashoka / অশোক\
+**Answer / উত্তৰ: (D) Ashoka / অশোক**\
+Explanation: The original brick stupa dates to the 3rd century BCE; the carved gateways came later. [X1]\
+ব্যাখ্যা: মূল ইটাৰ স্তূপটো খ্ৰীষ্টপূৰ্ব তৃতীয় শতিকাৰ; খোদিত তোৰণবোৰ পিছত নিৰ্মাণ হয়।\
+*B9-C08-0030 · Monuments · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**31.** The Gateway of India in Mumbai was built to commemorate the 1911 visit of:\
+মুম্বাইৰ গেটৱে অৱ ইণ্ডিয়া ১৯১১ চনত কাৰ আগমনৰ স্মৃতিত নিৰ্মাণ কৰা হৈছিল?\
+(A) Queen Victoria / ৰাণী ভিক্টোৰিয়া\
+(B) Lord Curzon / লৰ্ড কাৰ্জন\
+(C) King George V and Queen Mary / ৰজা পঞ্চম জৰ্জ আৰু ৰাণী মেৰী\
+(D) The Prince of Wales in 1921 / ১৯২১ চনত প্ৰিন্স অৱ ৱেলছ\
+**Answer / উত্তৰ: (C) King George V and Queen Mary / ৰজা পঞ্চম জৰ্জ আৰু ৰাণী মেৰী**\
+Explanation: It was completed in 1924 on Mumbai's waterfront. [X1]\
+ব্যাখ্যা: ১৯২৪ চনত মুম্বাইৰ সাগৰৰ পাৰত ইয়াৰ নিৰ্মাণ সম্পূৰ্ণ হয়।\
+*B9-C08-0031 · Monuments · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**32.** Hampi, a UNESCO World Heritage Site, was the capital of the:\
+ইউনেস্কো বিশ্ব ঐতিহ্য স্থল হাম্পি কোন সাম্ৰাজ্যৰ ৰাজধানী আছিল?\
+(A) Chola Empire / চোল সাম্ৰাজ্য\
+(B) Vijayanagara Empire / বিজয়নগৰ সাম্ৰাজ্য\
+(C) Maratha Empire / মাৰাঠা সাম্ৰাজ্য\
+(D) Bahmani Sultanate / বাহমানী চুলতানত\
+**Answer / উত্তৰ: (B) Vijayanagara Empire / বিজয়নগৰ সাম্ৰাজ্য**\
+Explanation: Its ruins lie on the Tungabhadra river in Karnataka. [X1]\
+ব্যাখ্যা: ইয়াৰ ধ্বংসাৱশেষ কৰ্ণাটকৰ তুংগভদ্ৰা নদীৰ পাৰত।\
+*B9-C08-0032 · Monuments · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**33.** Talatal Ghar, a multi-storeyed Ahom palace, is located at:\
+বহুমহলীয়া আহোম ৰাজপ্ৰাসাদ তলাতল ঘৰ ক'ত অৱস্থিত?\
+(A) Sivasagar / শিৱসাগৰ\
+(B) Jorhat / যোৰহাট\
+(C) Guwahati / গুৱাহাটী\
+(D) Charaideo / চৰাইদেউ\
+**Answer / উত্তৰ: (A) Sivasagar / শিৱসাগৰ**\
+Explanation: It was built in Rangpur, the Ahom capital, mainly in the 18th century. [X1]\
+ব্যাখ্যা: আহোম ৰাজধানী ৰংপুৰত মূলতঃ অষ্টাদশ শতিকাত ইয়াক নিৰ্মাণ কৰা হয়।\
+*B9-C08-0033 · Assam monuments · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
 ## 8.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
 | --- | --- | --- |
 | G1 | Sangeet Natak Akademi; Archaeological Survey of India; UNESCO World Heritage List (Moidams, 2024); Directorate of Archaeology, Assam; NCERT *An Introduction to Indian Art* | Standard reference facts; page check before print |
 
-All 18 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | Sangeet Natak Akademi; Archaeological Survey of India (monuments); Assam Directorate of Archaeology | Checked December 2026 |
+All 33 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

@@ -16,12 +16,12 @@ function nameKey(name) {
 async function people(userIds) {
   const { displayName, onlineUserIds } = require('./chat');
   const online = onlineUserIds();
-  const users = await User.find({ _id: { $in: userIds } }).select('name avatar role premiumUntil').lean();
+  const users = await User.find({ _id: { $in: userIds } }).select('name avatar role premiumUntil code').lean();
   const premium = require('./premium');
   return new Map(
     users.map((u) => [
       String(u._id),
-      { id: String(u._id), name: displayName(u), avatar: u.avatar ? `/avatars/${u.avatar}` : null, online: online.has(String(u._id)), premium: premium.ownPremium(u) },
+      { id: String(u._id), name: displayName(u), code: u.code || '', avatar: u.avatar ? `/avatars/${u.avatar}` : null, online: online.has(String(u._id)), premium: premium.ownPremium(u) },
     ])
   );
 }

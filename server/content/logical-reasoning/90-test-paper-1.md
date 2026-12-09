@@ -6,12 +6,12 @@
 **Instructions:** Each question carries 1 mark. Choose the one correct option. For ADRE-style practice, deduct 0.25 mark for each wrong answer. The answer key is at the end.\
 **নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ মূল্য ১ নম্বৰ। এটা শুদ্ধ বিকল্প বাছি উলিওৱা। ADRE ধৰণৰ অনুশীলনৰ বাবে প্ৰতিটো ভুল উত্তৰৰ বাবে ০.২৫ নম্বৰ কাটি লওক। উত্তৰমালা শেষত দিয়া আছে।
 
-**1.** Choose the word that completes the analogy: **Pen : Write :: Knife : ?**\
-সাদৃশ্যটো সম্পূৰ্ণ কৰা শব্দটো বাছি উলিওৱা: **কলম : লিখা :: কটাৰী : ?**\
-(A) Sharp / চোকা\
-(B) Cut / কটা\
-(C) Kitchen / পাকঘৰ\
-(D) Steel / তীখা
+**1.** Choose the word that completes the analogy: **Doctor : Hospital :: Teacher : ?**\
+সাদৃশ্যটো সম্পূৰ্ণ কৰা শব্দটো বাছি উলিওৱা: **চিকিৎসক : চিকিৎসালয় :: শিক্ষক : ?**\
+(A) Book / কিতাপ\
+(B) School / বিদ্যালয়\
+(C) Student / ছাত্ৰ\
+(D) Chalk / চক
 
 **2.** Choose the word that completes the analogy: **Cow : Calf :: Dog : ?**\
 সাদৃশ্যটো সম্পূৰ্ণ কৰা শব্দটো বাছি উলিওৱা: **গাই : দামুৰি :: কুকুৰ : ?**\
@@ -20,110 +20,110 @@
 (C) Cub / সিংহ পোৱালি\
 (D) Kennel / কুকুৰৰ ঘৰ
 
-**3.** Choose the word that completes the analogy: **Bihu : Assam :: Onam : ?**\
+**3.** Choose the word that completes the analogy: **Assam : Dispur :: Meghalaya : ?**\
+সাদৃশ্যটো সম্পূৰ্ণ কৰা শব্দটো বাছি উলিওৱা: **অসম : দিছপুৰ :: মেঘালয় : ?**\
+(A) Guwahati / গুৱাহাটী\
+(B) Shillong / শ্বিলং\
+(C) Tura / তুৰা\
+(D) Aizawl / আইজল
+
+**4.** Choose the word that completes the analogy: **Bihu : Assam :: Onam : ?**\
 সাদৃশ্যটো সম্পূৰ্ণ কৰা শব্দটো বাছি উলিওৱা: **বিহু : অসম :: ওনাম : ?**\
 (A) Tamil Nadu / তামিলনাডু\
 (B) Kerala / কেৰেলা\
 (C) Punjab / পঞ্জাব\
 (D) Odisha / ওড়িশা
 
-**4.** Find the missing number: **18 : 9 :: 32 : ?**\
-নোহোৱা সংখ্যাটো উলিওৱা: **১৮ : ৯ :: ৩২ : ?**\
-(A) 8 / ৮\
-(B) 16 / ১৬\
-(C) 23 / ২৩\
-(D) 14 / ১৪
+**5.** Choose the word that completes the analogy: **Sun : Day :: Moon : ?**\
+সাদৃশ্যটো সম্পূৰ্ণ কৰা শব্দটো বাছি উলিওৱা: **সূৰ্য : দিন :: চন্দ্ৰ : ?**\
+(A) Night / ৰাতি\
+(B) Star / তৰা\
+(C) Sky / আকাশ\
+(D) Month / মাহ
 
-**5.** Find the missing term: **MAN : NBO :: SUN : ?**\
-নোহোৱা পদটো উলিওৱা: **MAN : NBO :: SUN : ?**\
-(A) TUO\
-(B) TVO\
-(C) RTM\
-(D) TVN
+**6.** Choose the word that completes the analogy: **Painter : Brush :: Writer : ?**\
+সাদৃশ্যটো সম্পূৰ্ণ কৰা শব্দটো বাছি উলিওৱা: **চিত্ৰশিল্পী : তুলিকা :: লেখক : ?**\
+(A) Paper / কাগজ\
+(B) Pen / কলম\
+(C) Book / কিতাপ\
+(D) Ink / চিয়াঁহী
 
-**6.** Choose the odd one out:\
-বেলেগটো (খাপ নোখোৱা) বাছি উলিওৱা:\
-(A) Iron / লো\
-(B) Copper / তাম\
-(C) Gold / সোণ\
-(D) Wood / কাঠ
+**7.** Choose the word that completes the analogy: **Water : Thirst :: Food : ?**\
+সাদৃশ্যটো সম্পূৰ্ণ কৰা শব্দটো বাছি উলিওৱা: **পানী : পিয়াহ :: খাদ্য : ?**\
+(A) Taste / সোৱাদ\
+(B) Hunger / ভোক\
+(C) Plate / কাঁহী\
+(D) Cook / ৰান্ধনী
 
-**7.** Choose the odd one out:\
-বেলেগটো (খাপ নোখোৱা) বাছি উলিওৱা:\
-(A) Delhi / দিল্লী\
-(B) Nepal / নেপাল\
-(C) Mumbai / মুম্বাই\
-(D) Chennai / চেন্নাই
+**8.** Choose the word that completes the analogy: **Day : Night :: Summer : ?**\
+সাদৃশ্যটো সম্পূৰ্ণ কৰা শব্দটো বাছি উলিওৱা: **দিন : ৰাতি :: গ্ৰীষ্ম : ?**\
+(A) Spring / বসন্ত\
+(B) Rain / বৰষুণ\
+(C) Winter / শীত\
+(D) Sun / সূৰ্য
 
-**8.** Choose the odd one out:\
-বেলেগটো (খাপ নোখোৱা) বাছি উলিওৱা:\
-(A) Brahmaputra / ব্ৰহ্মপুত্ৰ\
-(B) Kaziranga / কাজিৰঙা\
-(C) Manas / মানাহ\
-(D) Nameri / নামেৰি
+**9.** Choose the word that completes the analogy: **Thermometer : Temperature :: Barometer : ?**\
+সাদৃশ্যটো সম্পূৰ্ণ কৰা শব্দটো বাছি উলিওৱা: **থাৰ্মোমিটাৰ : উষ্ণতা :: বেৰোমিটাৰ : ?**\
+(A) Humidity / আৰ্দ্ৰতা\
+(B) Rainfall / বৰষুণ\
+(C) Atmospheric pressure / বায়ুৰ চাপ\
+(D) Wind speed / বতাহৰ বেগ
 
-**9.** Choose the odd one out:\
-বেলেগটো (খাপ নোখোৱা) বাছি উলিওৱা:\
-(A) Monday / সোমবাৰ\
-(B) Friday / শুক্ৰবাৰ\
-(C) June / জুন\
-(D) Sunday / দেওবাৰ
-
-**10.** Choose the odd number (or pair) out:\
-বেলেগ সংখ্যাটো (বা যোৰটো) বাছি উলিওৱা:\
-(A) 2 / ২\
-(B) 3 / ৩\
-(C) 5 / ৫\
-(D) 9 / ৯
-
-**11.** Choose the odd number (or pair) out:\
-বেলেগ সংখ্যাটো (বা যোৰটো) বাছি উলিওৱা:\
-(A) 11 / ১১\
-(B) 21 / ২১\
-(C) 13 / ১৩\
-(D) 17 / ১৭
-
-**12.** Choose the odd number (or pair) out:\
-বেলেগ সংখ্যাটো (বা যোৰটো) বাছি উলিওৱা:\
-(A) 15 / ১৫\
-(B) 42 / ৪২\
-(C) 25 / ২৫\
-(D) 35 / ৩৫
-
-**13.** What comes next in the series? **1, 8, 27, 64, ?**\
-শৃংখলাটোৰ পিছৰ সংখ্যাটো কি? **১, ৮, ২৭, ৬৪, ?**\
-(A) 125 / ১২৫\
-(B) 126 / ১২৬\
-(C) 124 / ১২৪\
-(D) 127 / ১২৭
-
-**14.** What comes next in the series? **5, 10, 20, 40, ?**\
-শৃংখলাটোৰ পিছৰ সংখ্যাটো কি? **৫, ১০, ২০, ৪০, ?**\
-(A) 81 / ৮১\
-(B) 79 / ৭৯\
-(C) 80 / ৮০\
-(D) 82 / ৮২
-
-**15.** What comes next in the series? **7, 14, 28, 56, ?**\
-শৃংখলাটোৰ পিছৰ সংখ্যাটো কি? **৭, ১৪, ২৮, ৫৬, ?**\
-(A) 113 / ১১৩\
-(B) 111 / ১১১\
-(C) 112 / ১১২\
-(D) 114 / ১১৪
-
-**16.** Find the wrong number in the series: **1, 8, 27, 63, 125**\
-শৃংখলাটোৰ ভুল সংখ্যাটো উলিওৱা: **১, ৮, ২৭, ৬৩, ১২৫**\
-(A) 8 / ৮\
-(B) 27 / ২৭\
-(C) 125 / ১২৫\
-(D) 63 / ৬৩
-
-**17.** Choose the word that completes the analogy: **Lion : Roar :: Elephant : ?**\
+**10.** Choose the word that completes the analogy: **Lion : Roar :: Elephant : ?**\
 সাদৃশ্যটো সম্পূৰ্ণ কৰা শব্দটো বাছি উলিওৱা: **সিংহ : গৰ্জন :: হাতী : ?**\
 (A) Bark / ভুকা\
 (B) Trumpet / বৃংহণ (হাতীৰ ডাক)\
 (C) Howl / হোৱা\
 (D) Neigh / হ্ৰেষা (ঘোঁৰাৰ ডাক)
+
+**11.** Choose the word that completes the analogy: **Fish : Gills :: Human : ?**\
+সাদৃশ্যটো সম্পূৰ্ণ কৰা শব্দটো বাছি উলিওৱা: **মাছ : কানকো :: মানুহ : ?**\
+(A) Lungs / হাওঁফাওঁ\
+(B) Heart / হৃৎপিণ্ড\
+(C) Nose / নাক\
+(D) Skin / ছাল
+
+**12.** Choose the word that completes the analogy: **Lion : Cub :: Goat : ?**\
+সাদৃশ্যটো সম্পূৰ্ণ কৰা শব্দটো বাছি উলিওৱা: **সিংহ : সিংহ পোৱালি :: ছাগলী : ?**\
+(A) Calf / দামুৰি\
+(B) Foal / ঘোঁৰাৰ পোৱালি\
+(C) Kid / ছাগলী পোৱালি\
+(D) Lamb / ভেড়া পোৱালি
+
+**13.** Choose the word that completes the analogy: **Ocean : Water :: Glacier : ?**\
+সাদৃশ্যটো সম্পূৰ্ণ কৰা শব্দটো বাছি উলিওৱা: **মহাসাগৰ : পানী :: হিমবাহ : ?**\
+(A) Mountain / পৰ্বত\
+(B) Snowfall / হিমপাত\
+(C) Ice / বৰফ\
+(D) Cold / ঠাণ্ডা
+
+**14.** Find the missing number: **7 : 50 :: 9 : ?**\
+নোহোৱা সংখ্যাটো উলিওৱা: **৭ : ৫০ :: ৯ : ?**\
+(A) 81 / ৮১\
+(B) 80 / ৮০\
+(C) 72 / ৭২\
+(D) 82 / ৮২
+
+**15.** Find the missing number: **2 : 9 :: 3 : ?**\
+নোহোৱা সংখ্যাটো উলিওৱা: **২ : ৯ :: ৩ : ?**\
+(A) 27 / ২৭\
+(B) 10 / ১০\
+(C) 26 / ২৬\
+(D) 28 / ২৮
+
+**16.** Find the missing number: **6 : 35 :: 8 : ?**\
+নোহোৱা সংখ্যাটো উলিওৱা: **৬ : ৩৫ :: ৮ : ?**\
+(A) 64 / ৬৪\
+(B) 65 / ৬৫\
+(C) 56 / ৫৬\
+(D) 63 / ৬৩
+
+**17.** Find the missing number: **5 : 30 :: 7 : ?**\
+নোহোৱা সংখ্যাটো উলিওৱা: **৫ : ৩০ :: ৭ : ?**\
+(A) 56 / ৫৬\
+(B) 42 / ৪২\
+(C) 49 / ৪৯\
+(D) 63 / ৬৩
 
 **18.** Find the missing term: **BD : FH :: JL : ?**\
 নোহোৱা পদটো উলিওৱা: **BD : FH :: JL : ?**\
@@ -132,54 +132,54 @@
 (C) NO\
 (D) OQ
 
-**19.** Choose the odd letter group out:\
-বেলেগ বৰ্ণগোটটো বাছি উলিওৱা:\
-(A) ACE\
-(B) BDF\
-(C) GIK\
-(D) LMN
+**19.** Find the missing term: **PQR : STU :: DEF : ?**\
+নোহোৱা পদটো উলিওৱা: **PQR : STU :: DEF : ?**\
+(A) FGH\
+(B) HIJ\
+(C) GHJ\
+(D) GHI
 
-**20.** What comes next in the series? **1, 1, 2, 3, 5, 8, ?**\
-শৃংখলাটোৰ পিছৰ সংখ্যাটো কি? **১, ১, ২, ৩, ৫, ৮, ?**\
-(A) 13 / ১৩\
-(B) 14 / ১৪\
-(C) 12 / ১২\
-(D) 15 / ১৫
+**20.** Find the missing term: **ACEG : BDFH :: IKMO : ?**\
+নোহোৱা পদটো উলিওৱা: **ACEG : BDFH :: IKMO : ?**\
+(A) JLNP\
+(B) JKMN\
+(C) KMOQ\
+(D) JLMP
 
-**21.** What comes next in the series? **1, 2, 6, 24, 120, ?**\
-শৃংখলাটোৰ পিছৰ সংখ্যাটো কি? **১, ২, ৬, ২৪, ১২০, ?**\
-(A) 720 / ৭২০\
-(B) 721 / ৭২১\
-(C) 719 / ৭১৯\
-(D) 722 / ৭২২
-
-**22.** Find the wrong number in the series: **3, 7, 15, 31, 64, 127**\
-শৃংখলাটোৰ ভুল সংখ্যাটো উলিওৱা: **৩, ৭, ১৫, ৩১, ৬৪, ১২৭**\
-(A) 7 / ৭\
-(B) 64 / ৬৪\
-(C) 15 / ১৫\
-(D) 127 / ১২৭
-
-**23.** Choose the word that completes the analogy: **Odometer : Distance :: Ammeter : ?**\
+**21.** Choose the word that completes the analogy: **Odometer : Distance :: Ammeter : ?**\
 সাদৃশ্যটো সম্পূৰ্ণ কৰা শব্দটো বাছি উলিওৱা: **অডোমিটাৰ : দূৰত্ব :: এমিটাৰ : ?**\
 (A) Voltage / বিভৱভেদ\
 (B) Current / বিদ্যুৎ প্ৰবাহ\
 (C) Resistance / ৰোধ\
 (D) Power / ক্ষমতা
 
-**24.** Find the missing number: **8 : 28 :: 10 : ?**\
+**22.** Find the missing number: **26 : 5 :: 50 : ?**\
+নোহোৱা সংখ্যাটো উলিওৱা: **২৬ : ৫ :: ৫০ : ?**\
+(A) 6 / ৬\
+(B) 8 / ৮\
+(C) 7 / ৭\
+(D) 10 / ১০
+
+**23.** Find the missing number: **8 : 28 :: 10 : ?**\
 নোহোৱা সংখ্যাটো উলিওৱা: **৮ : ২৮ :: ১০ : ?**\
 (A) 45 / ৪৫\
 (B) 35 / ৩৫\
 (C) 40 / ৪০\
 (D) 90 / ৯০
 
-**25.** What comes next in the series? **240, 120, 40, 10, ?**\
-শৃংখলাটোৰ পিছৰ সংখ্যাটো কি? **২৪০, ১২০, ৪০, ১০, ?**\
-(A) 3 / ৩\
-(B) 2 / ২\
-(C) 1 / ১\
-(D) 4 / ৪
+**24.** Find the missing number: **121 : 12 :: 196 : ?**\
+নোহোৱা সংখ্যাটো উলিওৱা: **১২১ : ১২ :: ১৯৬ : ?**\
+(A) 14 / ১৪\
+(B) 16 / ১৬\
+(C) 13 / ১৩\
+(D) 15 / ১৫
+
+**25.** Find the missing term: **E : 25 :: G : ?**\
+নোহোৱা পদটো উলিওৱা: **E : 25 :: G : ?**\
+(A) 36 / ৩৬\
+(B) 49 / ৪৯\
+(C) 64 / ৬৪\
+(D) 14 / ১৪
 
 ---
 
@@ -187,19 +187,19 @@
 
 | Q | Answer / উত্তৰ | Question ID | Q | Answer / উত্তৰ | Question ID |
 | --- | --- | --- | --- | --- | --- |
-| 1 | B | B10-C01-0002 | 14 | C | B10-C03-0005 |
-| 2 | B | B10-C01-0003 | 15 | C | B10-C03-0010 |
-| 3 | B | B10-C01-0015 | 16 | D | B10-C03-0035 |
-| 4 | B | B10-C01-0030 | 17 | B | B10-C01-0008 |
-| 5 | B | B10-C01-0041 | 18 | B | B10-C01-0040 |
-| 6 | D | B10-C02-0003 | 19 | D | B10-C02-0035 |
-| 7 | B | B10-C02-0004 | 20 | A | B10-C03-0008 |
-| 8 | A | B10-C02-0005 | 21 | A | B10-C03-0016 |
-| 9 | C | B10-C02-0013 | 22 | B | B10-C03-0033 |
-| 10 | D | B10-C02-0021 | 23 | B | B10-C01-0019 |
-| 11 | B | B10-C02-0024 | 24 | A | B10-C01-0032 |
-| 12 | B | B10-C02-0026 | 25 | B | B10-C03-0023 |
-| 13 | A | B10-C03-0004 |  |  |  |
+| 1 | B | B10-C01-0001 | 14 | D | B10-C01-0025 |
+| 2 | B | B10-C01-0003 | 15 | D | B10-C01-0027 |
+| 3 | B | B10-C01-0009 | 16 | D | B10-C01-0028 |
+| 4 | B | B10-C01-0015 | 17 | A | B10-C01-0029 |
+| 5 | A | B10-C01-0022 | 18 | B | B10-C01-0040 |
+| 6 | B | B10-C01-0046 | 19 | D | B10-C01-0042 |
+| 7 | B | B10-C01-0048 | 20 | A | B10-C01-0045 |
+| 8 | C | B10-C01-0051 | 21 | B | B10-C01-0019 |
+| 9 | C | B10-C01-0006 | 22 | C | B10-C01-0031 |
+| 10 | B | B10-C01-0008 | 23 | A | B10-C01-0032 |
+| 11 | A | B10-C01-0014 | 24 | D | B10-C01-0033 |
+| 12 | C | B10-C01-0017 | 25 | B | B10-C01-0044 |
+| 13 | C | B10-C01-0020 |  |  |  |
 
 Every question in this paper is from the chapter question banks; its explanation is under the same ID there.\
 এই প্ৰশ্নকাকতৰ প্ৰতিটো প্ৰশ্ন অধ্যায়ৰ প্ৰশ্নৰ ভঁৰালৰ পৰা লোৱা হৈছে; ইয়াৰ ব্যাখ্যা তাত একে ID ৰ তলত পোৱা যাব।

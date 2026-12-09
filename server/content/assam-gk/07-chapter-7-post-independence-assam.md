@@ -21,8 +21,8 @@
 
 ## 7.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 12 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১২টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 27 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২৭টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Reorganisation of the North-East / উত্তৰ-পূবৰ পুনৰ্গঠন
 
@@ -162,11 +162,181 @@ Explanation: It was created under the Brahmaputra Board Act, 1980, and is headqu
 ব্যাখ্যা: ব্ৰহ্মপুত্ৰ ব'ৰ্ড আইন, ১৯৮০ৰ অধীনত গঠিত; মুখ্য কাৰ্যালয় গুৱাহাটীত।\
 *B1-C07-0012 · Institutions · Moderate · ADRE-III, APC, APSI*
 
+<!-- supplement-2026-12 -->
+### D. C. More practice / অধিক অনুশীলন
+
+**13.** Who became Chief Minister of Assam after the death of Gopinath Bordoloi in 1950?\
+১৯৫০ চনত গোপীনাথ বৰদলৈৰ মৃত্যুৰ পিছত অসমৰ মুখ্যমন্ত্ৰী কোন হয়?\
+(A) Bimala Prasad Chaliha / বিমলাপ্ৰসাদ চলিহা\
+(B) Sarat Chandra Sinha / শৰৎচন্দ্ৰ সিংহ\
+(C) Golap Borbora / গোলাপ বৰবৰা\
+(D) Bishnuram Medhi / বিষ্ণুৰাম মেধি\
+**Answer / উত্তৰ: (D) Bishnuram Medhi / বিষ্ণুৰাম মেধি**\
+Explanation: Bishnuram Medhi served 1950–57 and was followed by Bimala Prasad Chaliha. [X2]\
+ব্যাখ্যা: বিষ্ণুৰাম মেধিয়ে ১৯৫০–৫৭ চনলৈ দায়িত্ব পালন কৰে; তেওঁৰ পিছত বিমলাপ্ৰসাদ চলিহা মুখ্যমন্ত্ৰী হয়।\
+*B1-C07-0013 · Leaders · Moderate · ADRE-III, APC, APSI*
+
+**14.** Meghalaya became a full-fledged state, separate from Assam, on:\
+মেঘালয় কেতিয়া অসমৰ পৰা পৃথক পূৰ্ণাংগ ৰাজ্য হয়?\
+(A) 1 December 1963 / ১ ডিচেম্বৰ ১৯৬৩\
+(B) 21 January 1972 / ২১ জানুৱাৰী ১৯৭২\
+(C) 2 April 1970 / ২ এপ্ৰিল ১৯৭০\
+(D) 20 February 1987 / ২০ ফেব্ৰুৱাৰী ১৯৮৭\
+**Answer / উত্তৰ: (B) 21 January 1972 / ২১ জানুৱাৰী ১৯৭২**\
+Explanation: It was an autonomous state within Assam from April 1970 and became a full state on 21 January 1972. [X2]\
+ব্যাখ্যা: ১৯৭০ চনৰ এপ্ৰিলৰ পৰা ই অসমৰ ভিতৰত স্বায়ত্তশাসিত ৰাজ্য আছিল আৰু ১৯৭২ চনৰ ২১ জানুৱাৰীত পূৰ্ণ ৰাজ্য হয়।\
+*B1-C07-0014 · Reorganisation · Moderate · ADRE-III, APC, APSI*
+
+**15.** The Mizo Hills district of Assam became the Union Territory of Mizoram in:\
+অসমৰ মিজো পাহাৰ জিলা কেতিয়া মিজোৰাম কেন্দ্ৰীয় শাসিত অঞ্চল হয়?\
+(A) 1963 / ১৯৬৩\
+(B) 1987 / ১৯৮৭\
+(C) 1950 / ১৯৫০\
+(D) 1972 / ১৯৭২\
+**Answer / উত্তৰ: (D) 1972 / ১৯৭২**\
+Explanation: Mizoram became a Union Territory in 1972 and a state in 1987 after the Mizo Accord (1986). [X2]\
+ব্যাখ্যা: ১৯৭২ চনত মিজোৰাম কেন্দ্ৰীয় শাসিত অঞ্চল হয় আৰু মিজো চুক্তিৰ (১৯৮৬) পিছত ১৯৮৭ চনত ৰাজ্য হয়।\
+*B1-C07-0015 · Reorganisation · Moderate · ADRE-III, APC, APSI*
+
+**16.** Dispur became the (interim) capital of Assam in:\
+দিছপুৰ কেতিয়া অসমৰ (অস্থায়ী) ৰাজধানী হয়?\
+(A) 1947 / ১৯৪৭\
+(B) 1973 / ১৯৭৩\
+(C) 1963 / ১৯৬৩\
+(D) 1985 / ১৯৮৫\
+**Answer / উত্তৰ: (B) 1973 / ১৯৭৩**\
+Explanation: After Shillong went to Meghalaya, the capital was shifted to Dispur in Guwahati in 1973. [X2]\
+ব্যাখ্যা: শ্বিলং মেঘালয়ৰ ভাগত পৰাৰ পিছত ১৯৭৩ চনত ৰাজধানী গুৱাহাটীৰ দিছপুৰলৈ স্থানান্তৰ কৰা হয়।\
+*B1-C07-0016 · Reorganisation · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**17.** The Assam Accord of 1985 was signed in the presence of Prime Minister:\
+১৯৮৫ চনৰ অসম চুক্তি কোনজন প্ৰধানমন্ত্ৰীৰ উপস্থিতিত স্বাক্ষৰিত হয়?\
+(A) Rajiv Gandhi / ৰাজীৱ গান্ধী\
+(B) Indira Gandhi / ইন্দিৰা গান্ধী\
+(C) Morarji Desai / মোৰাৰজী দেশাই\
+(D) V.P. Singh / ভি.পি. সিং\
+**Answer / উত্তৰ: (A) Rajiv Gandhi / ৰাজীৱ গান্ধী**\
+Explanation: It was signed in New Delhi with Rajiv Gandhi present, ending the six-year Assam Movement. [X2]\
+ব্যাখ্যা: ৰাজীৱ গান্ধীৰ উপস্থিতিত নতুন দিল্লীত ইয়াত স্বাক্ষৰ কৰা হয়; ইয়ে ছবছৰীয়া অসম আন্দোলনৰ অন্ত পেলায়।\
+*B1-C07-0017 · Assam Movement · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**18.** Who is remembered as the first martyr of the Assam Movement (1979)?\
+অসম আন্দোলনৰ প্ৰথম শ্বহীদ হিচাপে কাক স্মৰণ কৰা হয়?\
+(A) Khargeswar Talukdar / খৰ্গেশ্বৰ তালুকদাৰ\
+(B) Kushal Konwar / কুশল কোঁৱৰ\
+(C) Mukunda Kakati / মুকুন্দ কাকতি\
+(D) Kamala Miri / কমলা মিৰি\
+**Answer / উত্তৰ: (A) Khargeswar Talukdar / খৰ্গেশ্বৰ তালুকদাৰ**\
+Explanation: Khargeswar Talukdar was killed at Bhabanipur, Barpeta, in December 1979. [X2]\
+ব্যাখ্যা: ১৯৭৯ চনৰ ডিচেম্বৰত বৰপেটাৰ ভবানীপুৰত খৰ্গেশ্বৰ তালুকদাৰ নিহত হয়।\
+*B1-C07-0018 · Assam Movement · Moderate · ADRE-III, APC, APSI*
+
+**19.** Clause 6 of the Assam Accord promises:\
+অসম চুক্তিৰ ৬ নং দফাত কি প্ৰতিশ্ৰুতি দিয়া হৈছে?\
+(A) A new capital for Assam / অসমৰ বাবে নতুন ৰাজধানী\
+(B) Statehood for the Bodo areas / বড়ো অঞ্চলৰ বাবে ৰাজ্যৰ মৰ্যাদা\
+(C) Safeguards for the culture, identity and heritage of the Assamese people / অসমীয়া জনগণৰ সংস্কৃতি, পৰিচয় আৰু ঐতিহ্যৰ সুৰক্ষা\
+(D) A second refinery / দ্বিতীয় শোধনাগাৰ\
+**Answer / উত্তৰ: (C) Safeguards for the culture, identity and heritage of the Assamese people / অসমীয়া জনগণৰ সংস্কৃতি, পৰিচয় আৰু ঐতিহ্যৰ সুৰক্ষা**\
+Explanation: Clause 6 speaks of constitutional, legislative and administrative safeguards for the Assamese people. [X2]\
+ব্যাখ্যা: ৬ নং দফাত অসমীয়া জনগণৰ বাবে সাংবিধানিক, বিধানিক আৰু প্ৰশাসনিক সুৰক্ষাৰ কথা কোৱা হৈছে।\
+*B1-C07-0019 · Assam Movement · Moderate · ADRE-III, APC, APSI*
+
+**20.** The Supreme Court struck down the Illegal Migrants (Determination by Tribunals) Act, 1983, in:\
+উচ্চতম ন্যায়ালয়ে অবৈধ প্ৰব্ৰজনকাৰী (ন্যায়াধিকৰণৰ দ্বাৰা নিৰ্ধাৰণ) আইন, ১৯৮৩ কেতিয়া বাতিল কৰে?\
+(A) 1985 / ১৯৮৫\
+(B) 2005 / ২০০৫\
+(C) 1997 / ১৯৯৭\
+(D) 2019 / ২০১৯\
+**Answer / উত্তৰ: (B) 2005 / ২০০৫**\
+Explanation: In *Sarbananda Sonowal v. Union of India* (2005), the Court held the IMDT Act unconstitutional. [X1]\
+ব্যাখ্যা: *চৰ্বানন্দ সোণোৱাল বনাম ভাৰত চৰকাৰ* (২০০৫) গোচৰত ন্যায়ালয়ে আই.এম.ডি.টি. আইন অসাংবিধানিক বুলি ৰায় দিয়ে।\
+*B1-C07-0020 · Citizenship issues · Moderate · ADRE-III, APC, APSI*
+
+**21.** The Bodoland Territorial Council (BTC) was created by the Bodo Accord of:\
+বড়োলেণ্ড আঞ্চলিক পৰিষদ (বি.টি.চি.) কোনখন বড়ো চুক্তিৰে গঠন কৰা হৈছিল?\
+(A) 2003 / ২০০৩\
+(B) 1993 / ১৯৯৩\
+(C) 2020 / ২০২০\
+(D) 1985 / ১৯৮৫\
+**Answer / উত্তৰ: (A) 2003 / ২০০৩**\
+Explanation: The 2003 accord with the Bodo Liberation Tigers set up the BTC under the Sixth Schedule. [X1]\
+ব্যাখ্যা: বড়ো লিবাৰেচন টাইগাৰ্ছৰ সৈতে ২০০৩ চনৰ চুক্তিয়ে ষষ্ঠ অনুসূচীৰ অধীনত বি.টি.চি. গঠন কৰে।\
+*B1-C07-0021 · Accords · Moderate · ADRE-III, APC, APSI*
+
+**22.** Which of these districts is NOT part of the Bodoland Territorial Region?\
+তলৰ কোনখন জিলা বড়োলেণ্ড আঞ্চলিক অঞ্চলৰ অংশ নহয়?\
+(A) Kokrajhar / কোকৰাঝাৰ\
+(B) Baksa / বাক্সা\
+(C) Udalguri / ওদালগুৰি\
+(D) Dhubri / ধুবুৰী\
+**Answer / উত্তৰ: (D) Dhubri / ধুবুৰী**\
+Explanation: BTR comprises Kokrajhar, Chirang, Baksa, Udalguri and Tamulpur. [X1]\
+ব্যাখ্যা: বি.টি.আৰ.ত কোকৰাঝাৰ, চিৰাং, বাক্সা, ওদালগুৰি আৰু তামুলপুৰ জিলা আছে।\
+*B1-C07-0022 · Accords · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**23.** The Karbi Anglong peace accord with five Karbi armed groups was signed on:\
+পাঁচটা কাৰ্বি সশস্ত্ৰ গোটৰ সৈতে কাৰ্বি আংলং শান্তি চুক্তি কেতিয়া স্বাক্ষৰিত হয়?\
+(A) 27 January 2020 / ২৭ জানুৱাৰী ২০২০\
+(B) 29 December 2023 / ২৯ ডিচেম্বৰ ২০২৩\
+(C) 4 September 2021 / ৪ ছেপ্তেম্বৰ ২০২১\
+(D) 15 August 1985 / ১৫ আগষ্ট ১৯৮৫\
+**Answer / উত্তৰ: (C) 4 September 2021 / ৪ ছেপ্তেম্বৰ ২০২১**\
+Explanation: The tripartite Karbi Anglong Agreement was signed in New Delhi on 4 September 2021. [X1]\
+ব্যাখ্যা: ত্ৰিপাক্ষিক কাৰ্বি আংলং চুক্তি ২০২১ চনৰ ৪ ছেপ্তেম্বৰত নতুন দিল্লীত স্বাক্ষৰিত হয়।\
+*B1-C07-0023 · Accords · Moderate · ADRE-III, APC, APSI*
+
+**24.** The memorandum of settlement with the pro-talks faction of ULFA was signed on:\
+উলফাৰ আলোচনাপন্থী গোটৰ সৈতে শান্তি চুক্তি কেতিয়া স্বাক্ষৰিত হয়?\
+(A) 29 December 2023 / ২৯ ডিচেম্বৰ ২০২৩\
+(B) 4 September 2021 / ৪ ছেপ্তেম্বৰ ২০২১\
+(C) 27 January 2020 / ২৭ জানুৱাৰী ২০২০\
+(D) 29 March 2022 / ২৯ মাৰ্চ ২০২২\
+**Answer / উত্তৰ: (A) 29 December 2023 / ২৯ ডিচেম্বৰ ২০২৩**\
+Explanation: The tripartite agreement among the Centre, the Assam government and ULFA (pro-talks) was signed in New Delhi on 29 December 2023. [X1]\
+ব্যাখ্যা: কেন্দ্ৰ, অসম চৰকাৰ আৰু উলফা (আলোচনাপন্থী)ৰ মাজত ২০২৩ চনৰ ২৯ ডিচেম্বৰত নতুন দিল্লীত ত্ৰিপাক্ষিক চুক্তি স্বাক্ষৰিত হয়।\
+*B1-C07-0024 · Accords · Moderate · ADRE-III, APC, APSI*
+
+**25.** The first-phase boundary agreement between Assam and Meghalaya, settling 6 of 12 disputed areas, was signed on:\
+অসম আৰু মেঘালয়ৰ মাজত ১২টা বিবাদমান অঞ্চলৰ ৬টা মীমাংসা কৰা প্ৰথম পৰ্যায়ৰ সীমা চুক্তি কেতিয়া স্বাক্ষৰিত হয়?\
+(A) 21 January 1972 / ২১ জানুৱাৰী ১৯৭২\
+(B) 4 September 2021 / ৪ ছেপ্তেম্বৰ ২০২১\
+(C) 15 August 2023 / ১৫ আগষ্ট ২০২৩\
+(D) 29 March 2022 / ২৯ মাৰ্চ ২০২২\
+**Answer / উত্তৰ: (D) 29 March 2022 / ২৯ মাৰ্চ ২০২২**\
+Explanation: The two Chief Ministers signed it in New Delhi in the presence of the Union Home Minister. [X1]\
+ব্যাখ্যা: কেন্দ্ৰীয় স্বৰাষ্ট্ৰ মন্ত্ৰীৰ উপস্থিতিত দুয়োখন ৰাজ্যৰ মুখ্যমন্ত্ৰীয়ে নতুন দিল্লীত ইয়াত স্বাক্ষৰ কৰে।\
+*B1-C07-0025 · Boundaries · Hard · ADRE-III, APSI*
+
+**26.** 19 May, observed as Bhasha Shahid Divas in the Barak Valley, recalls the police firing of 1961 at:\
+বৰাক উপত্যকাত ভাষা শ্বহীদ দিৱস হিচাপে পালন কৰা ১৯ মে'য়ে ১৯৬১ চনত ক'ত হোৱা আৰক্ষীৰ গুলিচালনাৰ কথা মনত পেলায়?\
+(A) Karimganj court / কৰিমগঞ্জ আদালত\
+(B) Gohpur police station / গহপুৰ থানা\
+(C) Silchar railway station / শিলচৰ ৰেল ষ্টেচন\
+(D) Guwahati Secretariat / গুৱাহাটী সচিবালয়\
+**Answer / উত্তৰ: (C) Silchar railway station / শিলচৰ ৰেল ষ্টেচন**\
+Explanation: Eleven people demanding official status for Bengali were killed at Silchar station on 19 May 1961. [X2]\
+ব্যাখ্যা: বাংলা ভাষাৰ চৰকাৰী মৰ্যাদা দাবী কৰা এঘাৰজন লোক ১৯৬১ চনৰ ১৯ মে'ত শিলচৰ ষ্টেচনত নিহত হয়।\
+*B1-C07-0026 · Language · Moderate · ADRE-III, APC, APSI*
+
+**27.** India's longest rail-cum-road bridge, Bogibeel, opened on 25 December 2018, connects Dibrugarh with:\
+২০১৮ চনৰ ২৫ ডিচেম্বৰত মুকলি কৰা ভাৰতৰ আটাইতকৈ দীঘল ৰেল-পথ দলং বগীবিলে ডিব্ৰুগড়ক কাৰ সৈতে সংযোগ কৰে?\
+(A) Dhemaji on the north bank / উত্তৰ পাৰৰ ধেমাজি\
+(B) Tezpur / তেজপুৰ\
+(C) Sadiya / শদিয়া\
+(D) Majuli / মাজুলী\
+**Answer / উত্তৰ: (A) Dhemaji on the north bank / উত্তৰ পাৰৰ ধেমাজি**\
+Explanation: The 4.94 km double-deck bridge links Dibrugarh with Dhemaji district across the Brahmaputra. [X2]\
+ব্যাখ্যা: ৪.৯৪ কি.মি. দীঘল দুমহলীয়া দলংখনে ব্ৰহ্মপুত্ৰৰ ওপৰেৰে ডিব্ৰুগড়ক ধেমাজি জিলাৰ সৈতে সংযোগ কৰে।\
+*B1-C07-0027 · Infrastructure · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
 ## 7.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
 | --- | --- | --- |
 | A1 | Text of the Assam Accord (Ministry of Home Affairs); Government of Assam (Assam Accord department, NRC coordinator's office); Brahmaputra Board; North-Eastern Areas (Reorganisation) Act, 1971; SEBA Social Science | Standard reference facts; page check before print |
 
-All 12 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | Government of Assam and Ministry of Home Affairs releases (Bodo, Karbi and ULFA settlements; Assam–Meghalaya boundary agreement); Supreme Court of India, *Sarbananda Sonowal v. Union of India* (2005) | Checked December 2026 |
+| X2 | Arun Bhuyan & Sibopada De (eds.), *Political History of Assam*, Vol. III; SEBA Social Science; Indian Railways (Saraighat and Bogibeel bridges) | Standard reference facts |
+All 27 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

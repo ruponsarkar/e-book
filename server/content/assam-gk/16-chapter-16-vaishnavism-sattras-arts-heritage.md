@@ -23,8 +23,8 @@
 
 ## 16.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 12 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১২টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 27 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২৭টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Neo-Vaishnavism / নৱ-বৈষ্ণৱ ধৰ্ম
 
@@ -162,11 +162,180 @@ Explanation: Jaapis are used to welcome guests and as farmers' sunshades. [A1]\
 ব্যাখ্যা: আলহীক আদৰিবলৈ আৰু কৃষকৰ ৰ'দ-বৰষুণৰ পৰা বাচিবলৈ জাপি ব্যৱহাৰ কৰা হয়।\
 *B1-C16-0012 · Crafts · Easy · ADRE-III, ADRE-IV, APC, APSI*
 
+<!-- supplement-2026-12 -->
+### C. B. More practice / অধিক অনুশীলন
+
+**13.** Srimanta Sankaradeva was born in:\
+শ্ৰীমন্ত শংকৰদেৱৰ জন্ম কেতিয়া হৈছিল?\
+(A) 1449 / ১৪৪৯\
+(B) 1228 / ১২২৮\
+(C) 1568 / ১৫৬৮\
+(D) 1603 / ১৬০৩\
+**Answer / উত্তৰ: (A) 1449 / ১৪৪৯**\
+Explanation: He was born at Alipukhuri near Bordowa in 1449 and died at Koch Behar in 1568. [X1]\
+ব্যাখ্যা: ১৪৪৯ চনত বৰদোৱাৰ ওচৰৰ আলিপুখুৰীত তেওঁৰ জন্ম হয় আৰু ১৫৬৮ চনত কোচবিহাৰত তেওঁৰ মৃত্যু হয়।\
+*B1-C16-0013 · Sankaradeva · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**14.** Sankaradeva spent his last years and died at:\
+শংকৰদেৱে শেষ জীৱন ক'ত কটাইছিল আৰু ক'ত তেওঁৰ মৃত্যু হয়?\
+(A) Majuli / মাজুলী\
+(B) Koch Behar / কোচবিহাৰ\
+(C) Barpeta / বৰপেটা\
+(D) Puri / পুৰী\
+**Answer / উত্তৰ: (B) Koch Behar / কোচবিহাৰ**\
+Explanation: Under Naranarayan's patronage he lived at Koch Behar (Bheladonga), where he died in 1568. [X1]\
+ব্যাখ্যা: নৰনাৰায়ণৰ পৃষ্ঠপোষকতাত তেওঁ কোচবিহাৰত (ভেলাডোঙা) আছিল আৰু তাতেই ১৫৬৮ চনত তেওঁৰ মৃত্যু হয়।\
+*B1-C16-0014 · Sankaradeva · Moderate · ADRE-III, APC, APSI*
+
+**15.** Sattriya was recognised as one of India's classical dances by the Sangeet Natak Akademi in:\
+ছত্ৰীয়া নৃত্যক সংগীত নাটক অকাদেমিয়ে কেতিয়া ভাৰতৰ শাস্ত্ৰীয় নৃত্যৰ স্বীকৃতি দিয়ে?\
+(A) 1958 / ১৯৫৮\
+(B) 1985 / ১৯৮৫\
+(C) 2012 / ২০১২\
+(D) 2000 / ২০০০\
+**Answer / উত্তৰ: (D) 2000 / ২০০০**\
+Explanation: Sattriya, created by Sankaradeva for his Ankiya Naat, was recognised on 15 November 2000. [X1]\
+ব্যাখ্যা: শংকৰদেৱে অংকীয়া নাটৰ বাবে সৃষ্টি কৰা ছত্ৰীয়া নৃত্যক ২০০০ চনৰ ১৫ নৱেম্বৰত স্বীকৃতি দিয়া হয়।\
+*B1-C16-0015 · Performing arts · Moderate · ADRE-III, APC, APSI*
+
+**16.** The staging of an Ankiya Naat with music and dance is called:\
+গীত-নৃত্যৰে অংকীয়া নাট মঞ্চস্থ কৰাক কি বোলা হয়?\
+(A) Ojapali / ওজাপালি\
+(B) Bhaona / ভাওনা\
+(C) Jatra / যাত্ৰা\
+(D) Husori / হুঁচৰি\
+**Answer / উত্তৰ: (B) Bhaona / ভাওনা**\
+Explanation: A Bhaona is performed in the namghar or an open space, often through the night. [X1]\
+ব্যাখ্যা: ভাওনা নামঘৰত বা মুকলি ঠাইত প্ৰায়ে গোটেই ৰাতি ধৰি পৰিৱেশন কৰা হয়।\
+*B1-C16-0016 · Performing arts · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**17.** In a Bhaona, the narrator who stays on stage throughout, sings, dances and explains the story is the:\
+ভাওনাত গোটেই সময় মঞ্চত থাকি গীত গোৱা, নচা আৰু কাহিনী বুজাই দিয়া জনক কি বোলা হয়?\
+(A) Sutradhar / সূত্ৰধাৰ\
+(B) Gayan / গায়ন\
+(C) Bayan / বায়ন\
+(D) Oja / ওজা\
+**Answer / উত্তৰ: (A) Sutradhar / সূত্ৰধাৰ**\
+Explanation: The Sutradhar links the scenes; the gayan-bayan are the singers and drummers who open the performance. [X1]\
+ব্যাখ্যা: সূত্ৰধাৰে দৃশ্যবোৰ সংযোগ কৰে; গায়ন-বায়ন হৈছে আৰম্ভণিতে গীত গোৱা আৰু খোল বজোৱা দল।\
+*B1-C16-0017 · Performing arts · Moderate · ADRE-III, APC, APSI*
+
+**18.** The drum played in Sattriya music and the gayan-bayan performance is the:\
+ছত্ৰীয়া সংগীত আৰু গায়ন-বায়নত বজোৱা ঢোলবিধ কি?\
+(A) Dhol / ঢোল\
+(B) Mridanga / মৃদংগ\
+(C) Khol / খোল\
+(D) Nagara / নাগাৰা\
+**Answer / উত্তৰ: (C) Khol / খোল**\
+Explanation: The clay-bodied khol, with cymbals (*taal*), accompanies Sattriya music; the dhol belongs to Bihu. [X1]\
+ব্যাখ্যা: মাটিৰ খোল আৰু তালেৰে ছত্ৰীয়া সংগীত সংগত কৰা হয়; ঢোল বিহুৰ বাদ্য।\
+*B1-C16-0018 · Performing arts · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**19.** The head of a sattra is called the:\
+সত্ৰৰ মুৰব্বীজনক কি বোলা হয়?\
+(A) Sattradhikar / সত্ৰাধিকাৰ\
+(B) Medhi / মেধি\
+(C) Bhakat / ভকত\
+(D) Namghoria / নামঘৰীয়া\
+**Answer / উত্তৰ: (A) Sattradhikar / সত্ৰাধিকাৰ**\
+Explanation: The Sattradhikar is the spiritual head; resident monks are called bhakats. [X1]\
+ব্যাখ্যা: সত্ৰাধিকাৰ আধ্যাত্মিক মুৰব্বী; সত্ৰত থকা উদাসীন ভক্তসকলক ভকত বোলা হয়।\
+*B1-C16-0019 · Sattras · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**20.** The inner sanctum of a namghar or sattra, where the holy book is kept on the *thapana*, is called the:\
+পবিত্ৰ গ্ৰন্থখন থাপনাত ৰখা নামঘৰ বা সত্ৰৰ ভিতৰৰ পবিত্ৰ কোঠাটোক কি বোলা হয়?\
+(A) Kirtanghar / কীৰ্তনঘৰ\
+(B) Hati / হাটী\
+(C) Batchora / বাটচ'ৰা\
+(D) Manikut / মণিকূট\
+**Answer / উত্তৰ: (D) Manikut / মণিকূট**\
+Explanation: The Manikut holds the Bhagavata or Kirtan Ghosha; the batchora is the gateway of a sattra. [X1]\
+ব্যাখ্যা: মণিকূটত ভাগৱত বা কীৰ্তন ঘোষা থাকে; বাটচ'ৰা সত্ৰৰ প্ৰৱেশদ্বাৰ।\
+*B1-C16-0020 · Sattras · Moderate · ADRE-III, APC, APSI*
+
+**21.** Auniati Sattra of Majuli was established under the patronage of the Ahom king:\
+মাজুলীৰ আউনীআটী সত্ৰ কোনজন আহোম ৰজাৰ পৃষ্ঠপোষকতাত প্ৰতিষ্ঠা হৈছিল?\
+(A) Rudra Singha / ৰুদ্ৰ সিংহ\
+(B) Rajeswar Singha / ৰাজেশ্বৰ সিংহ\
+(C) Pratap Singha / প্ৰতাপ সিংহ\
+(D) Jayadhwaj Singha / জয়ধ্বজ সিংহ\
+**Answer / উত্তৰ: (D) Jayadhwaj Singha / জয়ধ্বজ সিংহ**\
+Explanation: Founded in 1653 under Jayadhwaj Singha, the first Ahom king to be initiated into Vaishnavism. [X1]\
+ব্যাখ্যা: ১৬৫৩ চনত বৈষ্ণৱ ধৰ্মত দীক্ষা লোৱা প্ৰথম আহোম ৰজা জয়ধ্বজ সিংহৰ দিনত ইয়াক প্ৰতিষ্ঠা কৰা হয়।\
+*B1-C16-0021 · Sattras · Hard · ADRE-III, APSI*
+
+**22.** Majuli's masks and manuscript painting received Geographical Indication (GI) tags in:\
+মাজুলীৰ মুখা আৰু পুথিচিত্ৰই কেতিয়া ভৌগোলিক সূচক (জি.আই.) টেগ লাভ কৰে?\
+(A) 2008 / ২০০৮\
+(B) 2015 / ২০১৫\
+(C) 2024 / ২০২৪\
+(D) 2019 / ২০১৯\
+**Answer / উত্তৰ: (C) 2024 / ২০২৪**\
+Explanation: Both crafts of Majuli's sattras were registered as GI products in 2024. [X1]\
+ব্যাখ্যা: মাজুলীৰ সত্ৰৰ এই দুয়োটা শিল্পক ২০২৪ চনত জি.আই. সামগ্ৰী হিচাপে পঞ্জীয়ন কৰা হয়।\
+*B1-C16-0022 · Crafts · Moderate · ADRE-III, APC, APSI*
+
+**23.** The *xorai*, a symbol of Assamese hospitality, is a:\
+অসমীয়া আতিথ্যৰ প্ৰতীক *শৰাই* কি?\
+(A) Bamboo basket / বাঁহৰ টুকুৰী\
+(B) Bell-metal tray on a stand, often with a lid / ঢাকনিৰে সৈতে ভৰিযুক্ত কাঁহৰ বাটি-সদৃশ পাত্ৰ\
+(C) Clay lamp / মাটিৰ চাকি\
+(D) Woven cloth / বোৱা কাপোৰ\
+**Answer / উত্তৰ: (B) Bell-metal tray on a stand, often with a lid / ঢাকনিৰে সৈতে ভৰিযুক্ত কাঁহৰ বাটি-সদৃশ পাত্ৰ**\
+Explanation: The xorai, made at Sarthebari and elsewhere, is used to offer tamul-paan and to honour guests. [X1]\
+ব্যাখ্যা: শাৰ্থেবাৰী আদি ঠাইত সজা শৰাইত তামোল-পাণ আগবঢ়োৱা আৰু অতিথিক সন্মান জনোৱা হয়।\
+*B1-C16-0023 · Crafts · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**24.** The *Hastividyarnava*, an illustrated 18th-century manuscript of Assam, is about:\
+অসমৰ অষ্টাদশ শতিকাৰ চিত্ৰিত পুথি *হস্তীবিদ্যাৰ্ণৱ*ৰ বিষয়বস্তু কি?\
+(A) Astronomy / জ্যোতিৰ্বিজ্ঞান\
+(B) Ayurvedic medicine / আয়ুৰ্বেদ চিকিৎসা\
+(C) The care and training of elephants / হাতীৰ যত্ন আৰু প্ৰশিক্ষণ\
+(D) The life of Sankaradeva / শংকৰদেৱৰ জীৱনী\
+**Answer / উত্তৰ: (C) The care and training of elephants / হাতীৰ যত্ন আৰু প্ৰশিক্ষণ**\
+Explanation: It was prepared in 1734 under King Siva Singha and Queen Ambika, painted with hengul and haital colours. [X1]\
+ব্যাখ্যা: ১৭৩৪ চনত ৰজা শিৱ সিংহ আৰু ৰাণী অম্বিকাৰ দিনত হেঙুল-হাইতালেৰে এই পুথি চিত্ৰিত কৰা হয়।\
+*B1-C16-0024 · Manuscript painting · Hard · ADRE-III, APSI*
+
+**25.** The traditional colours *hengul* and *haital*, used in Assamese manuscript painting, are:\
+অসমীয়া পুথিচিত্ৰত ব্যৱহৃত পৰম্পৰাগত ৰং *হেঙুল* আৰু *হাইতাল* কি?\
+(A) Blue and green / নীলা আৰু সেউজীয়া\
+(B) Black and white / ক'লা আৰু বগা\
+(C) Red (cinnabar) and yellow (orpiment) / ৰঙা (হিংগুল) আৰু হালধীয়া (হৰিতাল)\
+(D) Gold and silver / সোণালী আৰু ৰূপালী\
+**Answer / উত্তৰ: (C) Red (cinnabar) and yellow (orpiment) / ৰঙা (হিংগুল) আৰু হালধীয়া (হৰিতাল)**\
+Explanation: Hengul is red mercuric sulphide and haital is yellow arsenic sulphide. [X1]\
+ব্যাখ্যা: হেঙুল ৰঙা পাৰদ চালফাইড আৰু হাইতাল হালধীয়া আৰ্চেনিক চালফাইড।\
+*B1-C16-0025 · Manuscript painting · Moderate · ADRE-III, APC, APSI*
+
+**26.** Ojapali, a dance-drama tradition of Assam, is particularly associated with:\
+অসমৰ নৃত্য-নাট্য পৰম্পৰা ওজাপালি বিশেষকৈ ক'ৰ সৈতে জড়িত?\
+(A) Majuli / মাজুলী\
+(B) Barak valley / বৰাক উপত্যকা\
+(C) Karbi Anglong / কাৰ্বি আংলং\
+(D) Darrang district / দৰং জিলা\
+**Answer / উত্তৰ: (D) Darrang district / দৰং জিলা**\
+Explanation: In Ojapali, the lead singer (oja) narrates while the palis sing and play cymbals; Darrang is its main home. [X1]\
+ব্যাখ্যা: ওজাপালিত ওজাই কাহিনী কয় আৰু পালিসকলে গীত গায় আৰু তাল বজায়; দৰং ইয়াৰ মুখ্য থলী।\
+*B1-C16-0026 · Performing arts · Moderate · ADRE-III, APC, APSI*
+
+**27.** Deodhani dance, performed in a trance, is associated with the worship of:\
+ভাৱাৱিষ্ট অৱস্থাত পৰিৱেশন কৰা দেওধানী নৃত্য কোন দেৱীৰ পূজাৰ সৈতে জড়িত?\
+(A) Lakshmi / লক্ষ্মী\
+(B) Saraswati / সৰস্বতী\
+(C) Manasa, the snake goddess / সৰ্পদেৱী মনসা\
+(D) Kamakhya / কামাখ্যা\
+**Answer / উত্তৰ: (C) Manasa, the snake goddess / সৰ্পদেৱী মনসা**\
+Explanation: Deodhani is performed during Manasa (Maroi) puja, especially in Kamrup and Darrang. [X1]\
+ব্যাখ্যা: বিশেষকৈ কামৰূপ আৰু দৰঙত মনসা (মাৰৈ) পূজাৰ সময়ত দেওধানী নৃত্য পৰিৱেশন কৰা হয়।\
+*B1-C16-0027 · Performing arts · Moderate · ADRE-III, APC, APSI*
+
 ## 16.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
 | --- | --- | --- |
 | A1 | Srimanta Sankaradeva Kalakshetra; Directorate of Sericulture, Assam; Geographical Indications Registry (Muga 2007, gamosa 2022, Bihu dhol, jaapi, Sarthebari metal craft and Asharikandi terracotta 2024); British Museum collection notes | Standard reference facts; GI years to be confirmed in the GI journal before print |
 
-All 12 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | Sangeet Natak Akademi (Sattriya as a classical dance, 2000); Geographical Indications Registry (Majuli masks and manuscript painting, 2024); Maheswar Neog, *Sankaradeva and His Times* | Checked December 2026 |
+All 27 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

@@ -26,8 +26,8 @@ Classification questions give four items; three share a property and one does no
 
 ## 2.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a step-by-step solution follow each question. All 40 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু ধাপে ধাপে সমাধান দিয়া হৈছে। আটাইকেইটা (৪০টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a step-by-step solution follow each question. All 55 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু ধাপে ধাপে সমাধান দিয়া হৈছে। আটাইকেইটা (৫৫টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** Choose the odd one out:\
 বেলেগটো (খাপ নোখোৱা) বাছি উলিওৱা:\
@@ -468,6 +468,174 @@ Solution: Odd one: **I** — B, D and F are at even positions (2, 4, 6); I is at
 Solution: Odd one: **CAP** — the others end in -AT; CAP does not.\
 সমাধান: বেলেগটো: **CAP** — বাকীকেইটা -AT-ৰে শেষ হৈছে; CAP নহয়।\
 *B10-C02-0040 · Letter classification · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**41.** Choose the odd one out:\
+বেলেগটো বাছি উলিওৱা:\
+(A) Rice / ধান\
+(B) Mustard / সৰিয়হ\
+(C) Wheat / ঘেঁহু\
+(D) Maize / মাকৈ\
+**Answer / উত্তৰ: (B) Mustard / সৰিয়হ**\
+Solution: Rice, wheat and maize are cereals; mustard is an oilseed.\
+সমাধান: ধান, ঘেঁহু আৰু মাকৈ খাদ্যশস্য; সৰিয়হ তৈলবীজ।\
+*B10-C02-0041 · Word classification · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**42.** Choose the odd one out:\
+বেলেগটো বাছি উলিওৱা:\
+(A) Kolkata / কলকাতা\
+(B) Jaipur / জয়পুৰ\
+(C) Chennai / চেন্নাই\
+(D) Mumbai / মুম্বাই\
+**Answer / উত্তৰ: (B) Jaipur / জয়পুৰ**\
+Solution: Kolkata, Chennai and Mumbai are port cities; Jaipur is inland.\
+সমাধান: কলকাতা, চেন্নাই আৰু মুম্বাই বন্দৰ নগৰ; জয়পুৰ দেশৰ ভিতৰুৱা অংশত।\
+*B10-C02-0042 · Word classification · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**43.** Choose the odd one out:\
+বেলেগটো বাছি উলিওৱা:\
+(A) Pen / কলম\
+(B) Pencil / পেঞ্চিল\
+(C) Marker / মাৰ্কাৰ\
+(D) Eraser / ৰবৰ\
+**Answer / উত্তৰ: (D) Eraser / ৰবৰ**\
+Solution: The others are used to write; an eraser removes writing.\
+সমাধান: আনবোৰ লিখিবলৈ ব্যৱহাৰ হয়; ৰবৰে লিখা মচে।\
+*B10-C02-0043 · Word classification · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**44.** Choose the odd one out:\
+বেলেগটো বাছি উলিওৱা:\
+(A) Rhinoceros / গঁড়\
+(B) Elephant / হাতী\
+(C) Tiger / বাঘ\
+(D) Crocodile / কুম্ভীৰ\
+**Answer / উত্তৰ: (D) Crocodile / কুম্ভীৰ**\
+Solution: The others are mammals; a crocodile is a reptile.\
+সমাধান: আনবোৰ স্তন্যপায়ী; কুম্ভীৰ সৰীসৃপ।\
+*B10-C02-0044 · Word classification · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**45.** Choose the odd one out:\
+বেলেগটো বাছি উলিওৱা:\
+(A) June / জুন\
+(B) January / জানুৱাৰী\
+(C) March / মাৰ্চ\
+(D) July / জুলাই\
+**Answer / উত্তৰ: (A) June / জুন**\
+Solution: January, March and July have 31 days; June has 30.\
+সমাধান: জানুৱাৰী, মাৰ্চ আৰু জুলাইত ৩১ দিন; জুনত ৩০ দিন।\
+*B10-C02-0045 · Word classification · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**46.** Choose the odd one out:\
+বেলেগটো বাছি উলিওৱা:\
+(A) Sun / সূৰ্য\
+(B) Mercury / বুধ\
+(C) Venus / শুক্ৰ\
+(D) Earth / পৃথিৱী\
+**Answer / উত্তৰ: (A) Sun / সূৰ্য**\
+Solution: The others are planets; the Sun is a star.\
+সমাধান: আনবোৰ গ্ৰহ; সূৰ্য এটা তৰা।\
+*B10-C02-0046 · Word classification · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**47.** Choose the odd one out:\
+বেলেগটো বাছি উলিওৱা:\
+(A) Square / বৰ্গ\
+(B) Rectangle / আয়ত\
+(C) Triangle / ত্ৰিভুজ\
+(D) Rhombus / ৰম্বছ\
+**Answer / উত্তৰ: (C) Triangle / ত্ৰিভুজ**\
+Solution: The others have four sides; a triangle has three.\
+সমাধান: আনবোৰৰ চাৰিটা বাহু; ত্ৰিভুজৰ তিনিটা।\
+*B10-C02-0047 · Word classification · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**48.** Choose the odd one out:\
+বেলেগটো বাছি উলিওৱা:\
+(A) Lawyer / উকীল\
+(B) Doctor / চিকিৎসক\
+(C) Nurse / নাৰ্চ\
+(D) Pharmacist / ফাৰ্মাচিষ্ট\
+**Answer / উত্তৰ: (A) Lawyer / উকীল**\
+Solution: The others work in health care; a lawyer works in law.\
+সমাধান: আনবোৰে স্বাস্থ্যসেৱাত কাম কৰে; উকীলে আইনৰ ক্ষেত্ৰত কাম কৰে।\
+*B10-C02-0048 · Word classification · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**49.** Choose the odd number (or pair) out:\
+বেলেগ সংখ্যাটো (বা যোৰটো) বাছি উলিওৱা:\
+(A) 13 / ১৩\
+(B) 17 / ১৭\
+(C) 19 / ১৯\
+(D) 21 / ২১\
+**Answer / উত্তৰ: (D) 21 / ২১**\
+Solution: 13, 17 and 19 are prime; 21 = 3 × 7 is not.\
+সমাধান: ১৩, ১৭ আৰু ১৯ মৌলিক; ২১ = ৩ × ৭ মৌলিক নহয়।\
+*B10-C02-0049 · Number classification · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**50.** Choose the odd number (or pair) out:\
+বেলেগ সংখ্যাটো (বা যোৰটো) বাছি উলিওৱা:\
+(A) 36 / ৩৬\
+(B) 72 / ৭২\
+(C) 49 / ৪৯\
+(D) 64 / ৬৪\
+**Answer / উত্তৰ: (B) 72 / ৭২**\
+Solution: 36, 49 and 64 are perfect squares; 72 is not.\
+সমাধান: ৩৬, ৪৯ আৰু ৬৪ পূৰ্ণবৰ্গ; ৭২ নহয়।\
+*B10-C02-0050 · Number classification · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**51.** Choose the odd number (or pair) out:\
+বেলেগ সংখ্যাটো (বা যোৰটো) বাছি উলিওৱা:\
+(A) 27 / ২৭\
+(B) 64 / ৬৪\
+(C) 150 / ১৫০\
+(D) 125 / ১২৫\
+**Answer / উত্তৰ: (C) 150 / ১৫০**\
+Solution: 27, 64 and 125 are perfect cubes; 150 is not.\
+সমাধান: ২৭, ৬৪ আৰু ১২৫ পূৰ্ণঘন; ১৫০ নহয়।\
+*B10-C02-0051 · Number classification · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**52.** Choose the odd number (or pair) out:\
+বেলেগ সংখ্যাটো (বা যোৰটো) বাছি উলিওৱা:\
+(A) 14 / ১৪\
+(B) 50 / ৫০\
+(C) 28 / ২৮\
+(D) 42 / ৪২\
+**Answer / উত্তৰ: (B) 50 / ৫০**\
+Solution: 14, 28 and 42 are multiples of 7; 50 is not.\
+সমাধান: ১৪, ২৮ আৰু ৪২ ৭ৰ গুণিতক; ৫০ নহয়।\
+*B10-C02-0052 · Number classification · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**53.** Choose the odd number (or pair) out:\
+বেলেগ সংখ্যাটো (বা যোৰটো) বাছি উলিওৱা:\
+(A) 4 – 20 / ৪ – ২০\
+(B) 5 – 25 / ৫ – ২৫\
+(C) 6 – 30 / ৬ – ৩০\
+(D) 7 – 42 / ৭ – ৪২\
+**Answer / উত্তৰ: (D) 7 – 42 / ৭ – ৪২**\
+Solution: In the others the second number is 5 times the first; 7 × 5 = 35, not 42.\
+সমাধান: আনবোৰত দ্বিতীয় সংখ্যাটো প্ৰথমটোৰ ৫ গুণ; ৭ × ৫ = ৩৫, ৪২ নহয়।\
+*B10-C02-0053 · Number classification · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**54.** Choose the odd letter group out:\
+বেলেগ আখৰৰ গোটটো বাছি উলিওৱা:\
+(A) PQS\
+(B) CEG\
+(C) FHJ\
+(D) KMO\
+**Answer / উত্তৰ: (A) PQS**\
+Solution: In the others the letters skip one letter each time (+2, +2); PQS is +1, +2.\
+সমাধান: আনবোৰত প্ৰতিবাৰ এটা আখৰ এৰি যায় (+২, +২); PQS-ত +১, +২।\
+*B10-C02-0054 · Letter classification · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**55.** Choose the odd letter group out:\
+বেলেগ আখৰৰ গোটটো বাছি উলিওৱা:\
+(A) BD\
+(B) FH\
+(C) NQ\
+(D) JL\
+**Answer / উত্তৰ: (C) NQ**\
+Solution: In the others the second letter is two steps after the first; N → Q is three steps.\
+সমাধান: আনবোৰত দ্বিতীয় আখৰটো প্ৰথমটোৰ দুখোজ পিছত; N → Q তিনিখোজ।\
+*B10-C02-0055 · Letter classification · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
 ## 2.3 References and verification status / উৎস আৰু সত্যাপন
 

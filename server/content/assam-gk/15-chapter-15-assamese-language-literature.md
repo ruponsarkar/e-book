@@ -18,8 +18,8 @@
 
 ## 15.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 12 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১২টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 27 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (২৭টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Early and Vaishnava literature / প্ৰাচীন আৰু বৈষ্ণৱ সাহিত্য
 
@@ -157,11 +157,180 @@ Explanation: Earlier Assamese winners were Birendra Kumar Bhattacharya (1979) an
 ব্যাখ্যা: আগৰ অসমীয়া বিজয়ী বীৰেন্দ্ৰকুমাৰ ভট্টাচাৰ্য (১৯৭৯) আৰু মামণি ৰয়ছম গোস্বামী (২০০০)।\
 *B1-C15-0012 · Awards · Easy · ADRE-III, ADRE-IV, APC, APSI*
 
+<!-- supplement-2026-12 -->
+### C. B. More practice / অধিক অনুশীলন
+
+**13.** Assamese is an Indo-Aryan language that developed from the:\
+অসমীয়া এটা ইণ্ডো-আৰ্য ভাষা; ই কিহৰ পৰা বিকশিত হৈছে?\
+(A) Dravidian languages / দ্ৰাবিড় ভাষাসমূহ\
+(B) Persian / ফাৰ্চী\
+(C) Magadhi Prakrit (through its eastern Apabhramsa) / মাগধী প্ৰাকৃত (ইয়াৰ পূবৰ অপভ্ৰংশৰ জৰিয়তে)\
+(D) Tibeto-Burman languages / তিব্বত-বৰ্মী ভাষাসমূহ\
+**Answer / উত্তৰ: (C) Magadhi Prakrit (through its eastern Apabhramsa) / মাগধী প্ৰাকৃত (ইয়াৰ পূবৰ অপভ্ৰংশৰ জৰিয়তে)**\
+Explanation: Like Bengali and Odia, Assamese grew out of the eastern Magadhi Prakrit, with words borrowed from Tibeto-Burman and Tai. [X1]\
+ব্যাখ্যা: বাংলা আৰু ওড়িয়াৰ দৰে অসমীয়াও পূবৰ মাগধী প্ৰাকৃতৰ পৰা গঢ় লৈছে; ইয়াত তিব্বত-বৰ্মী আৰু টাই শব্দও আহিছে।\
+*B1-C15-0013 · Language · Moderate · ADRE-III, APC, APSI*
+
+**14.** Which letters mark the Assamese script off from the Bengali script?\
+কোনকেইটা আখৰে অসমীয়া লিপিক বাংলা লিপিৰ পৰা পৃথক কৰে?\
+(A) ক and খ / ক আৰু খ\
+(B) অ and আ / অ আৰু আ\
+(C) ম and ন / ম আৰু ন\
+(D) ৰ and ৱ / ৰ আৰু ৱ\
+**Answer / উত্তৰ: (D) ৰ and ৱ / ৰ আৰু ৱ**\
+Explanation: Assamese uses ৰ (ro) and ৱ (wo), which Bengali does not. [X1]\
+ব্যাখ্যা: অসমীয়াত ৰ আৰু ৱ ব্যৱহাৰ হয়, বাংলাত নহয়।\
+*B1-C15-0014 · Language · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**15.** The Goalpariya dialect of Assamese is spoken mainly in:\
+অসমীয়াৰ গোৱালপৰীয়া উপভাষা মূলতঃ ক'ত কোৱা হয়?\
+(A) Upper Assam (Sivasagar and Dibrugarh) / উজনি অসম (শিৱসাগৰ আৰু ডিব্ৰুগড়)\
+(B) Western Assam (Goalpara and Dhubri) / পশ্চিম অসম (গোৱালপাৰা আৰু ধুবুৰী)\
+(C) Barak valley / বৰাক উপত্যকা\
+(D) Majuli / মাজুলী\
+**Answer / উত্তৰ: (B) Western Assam (Goalpara and Dhubri) / পশ্চিম অসম (গোৱালপাৰা আৰু ধুবুৰী)**\
+Explanation: Goalpariya and Kamrupi are the main western dialects; standard Assamese grew from the eastern dialect. [X1]\
+ব্যাখ্যা: গোৱালপৰীয়া আৰু কামৰূপী মুখ্য পশ্চিমীয়া উপভাষা; মান্য অসমীয়া পূবৰ উপভাষাৰ পৰা গঢ় লৈছে।\
+*B1-C15-0015 · Language · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**16.** The Assamese poet who translated parts of the Mahabharata under Koch king Naranarayan was:\
+কোচ ৰজা নৰনাৰায়ণৰ পৃষ্ঠপোষকতাত মহাভাৰতৰ অংশ অনুবাদ কৰা অসমীয়া কবিজন কোন?\
+(A) Madhav Kandali / মাধৱ কন্দলি\
+(B) Rama Saraswati / ৰাম সৰস্বতী\
+(C) Hema Saraswati / হেম সৰস্বতী\
+(D) Ananta Kandali / অনন্ত কন্দলি\
+**Answer / উত্তৰ: (B) Rama Saraswati / ৰাম সৰস্বতী**\
+Explanation: Rama Saraswati rendered much of the Mahabharata into Assamese verse, including the *vadh kavya*s. [X1]\
+ব্যাখ্যা: ৰাম সৰস্বতীয়ে *বধ কাব্য*কে ধৰি মহাভাৰতৰ বহুখিনি অসমীয়া পদলৈ অনুবাদ কৰে।\
+*B1-C15-0016 · Early literature · Moderate · ADRE-III, APC, APSI*
+
+**17.** *Naam Ghosha*, a major Vaishnavite text, was composed by:\
+বৈষ্ণৱ ধৰ্মৰ এখন প্ৰধান গ্ৰন্থ *নামঘোষা* কোনে ৰচনা কৰিছিল?\
+(A) Sankaradeva / শংকৰদেৱ\
+(B) Bhattadeva / ভট্টদেৱ\
+(C) Damodardeva / দামোদৰদেৱ\
+(D) Madhavdeva / মাধৱদেৱ\
+**Answer / উত্তৰ: (D) Madhavdeva / মাধৱদেৱ**\
+Explanation: Madhavdeva's *Naam Ghosha* (also called *Hajari Ghosha*) is read with Sankaradeva's *Kirtan Ghosha* in namghars. [X1]\
+ব্যাখ্যা: মাধৱদেৱৰ *নামঘোষা* (*হাজাৰী ঘোষা*) শংকৰদেৱৰ *কীৰ্তন ঘোষা*ৰ সৈতে নামঘৰত পাঠ কৰা হয়।\
+*B1-C15-0017 · Vaishnava literature · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**18.** The New Testament in Assamese, the first printed Assamese book, was published from Serampore in:\
+প্ৰথম মুদ্ৰিত অসমীয়া গ্ৰন্থ, অসমীয়া নতুন নিয়ম, শ্ৰীৰামপুৰৰ পৰা কেতিয়া প্ৰকাশ পায়?\
+(A) 1813 / ১৮১৩\
+(B) 1846 / ১৮৪৬\
+(C) 1889 / ১৮৮৯\
+(D) 1917 / ১৯১৭\
+**Answer / উত্তৰ: (A) 1813 / ১৮১৩**\
+Explanation: It was translated by Atmaram Sarma and printed at the Serampore Mission Press in 1813. [X1]\
+ব্যাখ্যা: আত্মাৰাম শৰ্মাই ইয়াক অনুবাদ কৰে আৰু ১৮১৩ চনত শ্ৰীৰামপুৰ মিছন প্ৰেছত মুদ্ৰণ কৰা হয়।\
+*B1-C15-0018 · Missionary period · Hard · ADRE-III, APSI*
+
+**19.** The first Assamese grammar, *Grammatical Notices of the Assamese Language* (1848), was written by:\
+প্ৰথম অসমীয়া ব্যাকৰণ *গ্ৰামেটিকেল নোটিচেছ অৱ দ্য আছামিজ লেংগুৱেজ* (১৮৪৮) কোনে লিখিছিল?\
+(A) Miles Bronson / মাইলছ ব্ৰনচন\
+(B) Hemchandra Barua / হেমচন্দ্ৰ বৰুৱা\
+(C) Anandaram Dhekial Phukan / আনন্দৰাম ঢেকিয়াল ফুকন\
+(D) Nathan Brown / নাথান ব্ৰাউন\
+**Answer / উত্তৰ: (D) Nathan Brown / নাথান ব্ৰাউন**\
+Explanation: Nathan Brown, an American Baptist missionary, wrote it; Miles Bronson compiled the first Assamese–English dictionary (1867). [X1]\
+ব্যাখ্যা: আমেৰিকান বেপ্তিষ্ট মিছনেৰী নাথান ব্ৰাউনে ইয়াক লিখে; মাইলছ ব্ৰনচনে প্ৰথম অসমীয়া-ইংৰাজী অভিধান (১৮৬৭) প্ৰস্তুত কৰে।\
+*B1-C15-0019 · Missionary period · Hard · ADRE-III, APSI*
+
+**20.** *Ram Navami* (1857), regarded as the first modern Assamese play, was written by:\
+প্ৰথম আধুনিক অসমীয়া নাটক হিচাপে গণ্য *ৰামনৱমী* (১৮৫৭) কোনে লিখিছিল?\
+(A) Lakshminath Bezbaroa / লক্ষ্মীনাথ বেজবৰুৱা\
+(B) Gunabhiram Barua / গুণাভিৰাম বৰুৱা\
+(C) Padmanath Gohainbaruah / পদ্মনাথ গোহাঞিবৰুৱা\
+(D) Jyoti Prasad Agarwala / জ্যোতিপ্ৰসাদ আগৰৱালা\
+**Answer / উত্তৰ: (B) Gunabhiram Barua / গুণাভিৰাম বৰুৱা**\
+Explanation: Gunabhiram Barua's *Ram Navami* is a social play that supported widow remarriage. [X1]\
+ব্যাখ্যা: গুণাভিৰাম বৰুৱাৰ *ৰামনৱমী* বিধৱা বিবাহ সমৰ্থন কৰা এখন সামাজিক নাটক।\
+*B1-C15-0020 · Modern literature · Moderate · ADRE-III, APC, APSI*
+
+**21.** *Bhanumati* (1891), often called the first Assamese novel, was written by:\
+প্ৰথম অসমীয়া উপন্যাস বুলি প্ৰায়ে কোৱা *ভানুমতী* (১৮৯১) কোনে লিখিছিল?\
+(A) Rajanikanta Bordoloi / ৰজনীকান্ত বৰদলৈ\
+(B) Lakshminath Bezbaroa / লক্ষ্মীনাথ বেজবৰুৱা\
+(C) Padmanath Gohainbaruah / পদ্মনাথ গোহাঞিবৰুৱা\
+(D) Hemchandra Barua / হেমচন্দ্ৰ বৰুৱা\
+**Answer / উত্তৰ: (C) Padmanath Gohainbaruah / পদ্মনাথ গোহাঞিবৰুৱা**\
+Explanation: Padmanath Gohainbaruah wrote *Bhanumati*; Rajanikanta Bordoloi later became the leading historical novelist. [X1]\
+ব্যাখ্যা: পদ্মনাথ গোহাঞিবৰুৱাই *ভানুমতী* লিখে; পিছত ৰজনীকান্ত বৰদলৈ মুখ্য ঐতিহাসিক ঔপন্যাসিক হয়।\
+*B1-C15-0021 · Modern literature · Moderate · ADRE-III, APC, APSI*
+
+**22.** The first President of the Asam Sahitya Sabha (1917) was:\
+অসম সাহিত্য সভাৰ (১৯১৭) প্ৰথম সভাপতি কোন আছিল?\
+(A) Padmanath Gohainbaruah / পদ্মনাথ গোহাঞিবৰুৱা\
+(B) Lakshminath Bezbaroa / লক্ষ্মীনাথ বেজবৰুৱা\
+(C) Chandra Kumar Agarwala / চন্দ্ৰকুমাৰ আগৰৱালা\
+(D) Hem Chandra Goswami / হেমচন্দ্ৰ গোস্বামী\
+**Answer / উত্তৰ: (A) Padmanath Gohainbaruah / পদ্মনাথ গোহাঞিবৰুৱা**\
+Explanation: He presided over the first session at Sivasagar in 1917. [X1]\
+ব্যাখ্যা: ১৯১৭ চনত শিৱসাগৰত অনুষ্ঠিত প্ৰথম অধিৱেশনত তেওঁ সভাপতিত্ব কৰে।\
+*B1-C15-0022 · Modern literature · Moderate · ADRE-III, APC, APSI*
+
+**23.** Lakshminath Bezbaroa's famous humorous character, who comments on society, is:\
+লক্ষ্মীনাথ বেজবৰুৱাৰ বিখ্যাত হাস্যৰসাত্মক চৰিত্ৰ, যিয়ে সমাজৰ ওপৰত মন্তব্য কৰে, কোন?\
+(A) Kripabar Barbaruah / কৃপাবৰ বৰবৰুৱা\
+(B) Burhi Aai / বুঢ়ী আই\
+(C) Teton Tamuli / তেতন তামুলী\
+(D) Jalkuwari / জলকোঁৱৰী\
+**Answer / উত্তৰ: (A) Kripabar Barbaruah / কৃপাবৰ বৰবৰুৱা**\
+Explanation: Bezbaroa wrote satirical pieces under the name Kripabar Barbaruah. [X1]\
+ব্যাখ্যা: বেজবৰুৱাই কৃপাবৰ বৰবৰুৱা নামেৰে ব্যংগাত্মক ৰচনা লিখিছিল।\
+*B1-C15-0023 · Modern literature · Moderate · ADRE-III, APC, APSI*
+
+**24.** The first Assamese writer to receive the Jnanpith Award was:\
+জ্ঞানপীঠ বঁটা লাভ কৰা প্ৰথম অসমীয়া সাহিত্যিক কোন?\
+(A) Mamoni Raisom Goswami / মামণি ৰয়ছম গোস্বামী\
+(B) Nilmani Phookan / নীলমণি ফুকন\
+(C) Homen Borgohain / হোমেন বৰগোহাঞি\
+(D) Birendra Kumar Bhattacharya / বীৰেন্দ্ৰ কুমাৰ ভট্টাচাৰ্য\
+**Answer / উত্তৰ: (D) Birendra Kumar Bhattacharya / বীৰেন্দ্ৰ কুমাৰ ভট্টাচাৰ্য**\
+Explanation: He received the Jnanpith for 1979 for his novel *Mrityunjay*, set in the 1942 movement. [X1]\
+ব্যাখ্যা: ১৯৪২ৰ আন্দোলনৰ পটভূমিত লিখা উপন্যাস *মৃত্যুঞ্জয়*ৰ বাবে তেওঁ ১৯৭৯ চনৰ জ্ঞানপীঠ লাভ কৰে।\
+*B1-C15-0024 · Awards · Easy · ADRE-III, ADRE-IV, APC, APSI*
+
+**25.** Mamoni Raisom Goswami, who received the Jnanpith Award for 2000, wrote under this pen name. Her real name was:\
+২০০০ চনৰ জ্ঞানপীঠ লাভ কৰা মামণি ৰয়ছম গোস্বামীয়ে এই ছদ্মনামেৰে লিখিছিল। তেওঁৰ প্ৰকৃত নাম কি আছিল?\
+(A) Indira Goswami / ইন্দিৰা গোস্বামী\
+(B) Nirupama Borgohain / নিৰুপমা বৰগোহাঞি\
+(C) Nalini Bala Devi / নলিনীবালা দেৱী\
+(D) Chandraprabha Saikiani / চন্দ্ৰপ্ৰভা শইকীয়ানী\
+**Answer / উত্তৰ: (A) Indira Goswami / ইন্দিৰা গোস্বামী**\
+Explanation: Indira Goswami (Mamoni Raisom Goswami) also mediated early peace efforts with ULFA. [X1]\
+ব্যাখ্যা: ইন্দিৰা গোস্বামীয়ে (মামণি ৰয়ছম গোস্বামী) উলফাৰ সৈতে আৰম্ভণিৰ শান্তি প্ৰচেষ্টাত মধ্যস্থতাও কৰিছিল।\
+*B1-C15-0025 · Awards · Moderate · ADRE-III, APC, APSI*
+
+**26.** The first Sahitya Akademi Award for Assamese (1955) went to Jatindranath Duwara for:\
+অসমীয়াৰ বাবে প্ৰথম সাহিত্য অকাদেমি বঁটা (১৯৫৫) যতীন্দ্ৰনাথ দুৱৰাই কোনখন গ্ৰন্থৰ বাবে লাভ কৰে?\
+(A) *Mrityunjay* / *মৃত্যুঞ্জয়*\
+(B) *Banaphul* / *বনফুল*\
+(C) *Kokadeuta Aru Natilora* / *ককাদেউতা আৰু নাতি-লৰা*\
+(D) *Jonaki* / *জোনাকী*\
+**Answer / উত্তৰ: (B) *Banaphul* / *বনফুল***\
+Explanation: Duwara's poetry collection *Banaphul* won the first Assamese Sahitya Akademi Award in 1955. [X1]\
+ব্যাখ্যা: দুৱৰাৰ কবিতা সংকলন *বনফুল*য়ে ১৯৫৫ চনত প্ৰথম অসমীয়া সাহিত্য অকাদেমি বঁটা লাভ কৰে।\
+*B1-C15-0026 · Awards · Hard · ADRE-III, APSI*
+
+**27.** The headquarters of the Asam Sahitya Sabha (Sahitya Sabha Bhawan) is at:\
+অসম সাহিত্য সভাৰ মুখ্য কাৰ্যালয় (সাহিত্য সভা ভৱন) ক'ত?\
+(A) Sivasagar / শিৱসাগৰ\
+(B) Guwahati / গুৱাহাটী\
+(C) Jorhat / যোৰহাট\
+(D) Tezpur / তেজপুৰ\
+**Answer / উত্তৰ: (C) Jorhat / যোৰহাট**\
+Explanation: The Sabha was founded at Sivasagar in 1917, but its permanent office is in Jorhat. [X1]\
+ব্যাখ্যা: সভাখন ১৯১৭ চনত শিৱসাগৰত প্ৰতিষ্ঠা হৈছিল, কিন্তু ইয়াৰ স্থায়ী কাৰ্যালয় যোৰহাটত।\
+*B1-C15-0027 · Institutions · Moderate · ADRE-III, APC, APSI*
+
 ## 15.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
 | --- | --- | --- |
 | A1 | Birinchi Kumar Barua, *History of Assamese Literature* (Sahitya Akademi); Asam Sahitya Sabha; Bharatiya Jnanpith; PIB release on classical languages (3 Oct 2024) | Standard reference facts; page check before print |
 
-All 12 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | B.K. Barua, *History of Assamese Literature*; Sahitya Akademi (Assamese award list); Bharatiya Jnanpith (award list); Asam Sahitya Sabha | Standard reference facts |
+All 27 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

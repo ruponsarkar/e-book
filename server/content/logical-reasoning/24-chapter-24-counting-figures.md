@@ -19,8 +19,8 @@ Count in a fixed order: single small parts first, then pairs, then larger groups
 
 ## 24.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a step-by-step solution follow each question. All 19 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু ধাপে ধাপে সমাধান দিয়া হৈছে। আটাইকেইটা (১৯টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a step-by-step solution follow each question. All 34 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু ধাপে ধাপে সমাধান দিয়া হৈছে। আটাইকেইটা (৩৪টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** In a triangle, 1 straight line is drawn from the top vertex to the base, dividing it into 2 small triangles. How many triangles are there in all?\
 এটা ত্ৰিভুজৰ শীৰ্ষবিন্দুৰ পৰা ভূমিলৈ ১ডাল সৰল ৰেখা টনা হ'ল, যাৰ ফলত ই ২টা সৰু ত্ৰিভুজত ভাগ হ'ল। মুঠ কিমানটা ত্ৰিভুজ আছে?\
@@ -230,6 +230,174 @@ Solution: Diagonals = n(n − 3)/2 = 6 × 3/2 = **9**.\
 Solution: Diagonals = n(n − 3)/2 = 8 × 5/2 = **20**.\
 সমাধান: কৰ্ণ = n(n − ৩)/২ = ৮ × ৫/২ = **২০**।\
 *B10-C24-0019 · Diagonals · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**20.** In a triangle, 5 straight lines are drawn from the top vertex to the base. How many triangles are there in all?\
+এটা ত্ৰিভুজৰ ওপৰৰ শীৰ্ষবিন্দুৰ পৰা ভূমিলৈ ৫ডাল সৰল ৰেখা টনা হ'ল। মুঠ কেইটা ত্ৰিভুজ আছে?\
+(A) 21 / ২১\
+(B) 15 / ১৫\
+(C) 6 / ৬\
+(D) 28 / ২৮\
+**Answer / উত্তৰ: (A) 21 / ২১**\
+Solution: Lines from the vertex: 7 lines in all meet the base, and any 2 make a triangle: C(7, 2) = 21.\
+সমাধান: শীৰ্ষৰ পৰা মুঠ ৭ডাল ৰেখা ভূমিত পৰে, আৰু যিকোনো ২ডালে এটা ত্ৰিভুজ গঠন কৰে: C(৭, ২) = ২১।\
+*B10-C24-0020 · Triangles · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**21.** How many squares are there in a 5 × 5 grid of equal small squares?\
+সমান সৰু বৰ্গৰ এখন ৫ × ৫ গ্ৰিডত মুঠ কেইটা বৰ্গ আছে?\
+(A) 25 / ২৫\
+(B) 50 / ৫০\
+(C) 60 / ৬০\
+(D) 55 / ৫৫\
+**Answer / উত্তৰ: (D) 55 / ৫৫**\
+Solution: 1² + 2² + … + 5² = 55.\
+সমাধান: ১² + ২² + … + ৫² = ৫৫।\
+*B10-C24-0021 · Squares · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**22.** How many squares are there in a 6 × 6 grid of equal small squares?\
+সমান সৰু বৰ্গৰ এখন ৬ × ৬ গ্ৰিডত মুঠ কেইটা বৰ্গ আছে?\
+(A) 91 / ৯১\
+(B) 36 / ৩৬\
+(C) 85 / ৮৫\
+(D) 97 / ৯৭\
+**Answer / উত্তৰ: (A) 91 / ৯১**\
+Solution: 1² + 2² + … + 6² = 91.\
+সমাধান: ১² + ২² + … + ৬² = ৯১।\
+*B10-C24-0022 · Squares · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**23.** How many rectangles (including squares) are there in a grid of 3 rows and 4 columns of equal squares?\
+সমান বৰ্গৰ ৩টা শাৰী আৰু ৪টা স্তম্ভৰ এখন গ্ৰিডত (বৰ্গসহ) মুঠ কেইটা আয়ত আছে?\
+(A) 12 / ১২\
+(B) 20 / ২০\
+(C) 48 / ৪৮\
+(D) 60 / ৬০\
+**Answer / উত্তৰ: (D) 60 / ৬০**\
+Solution: Choose 2 of the 4 horizontal lines and 2 of the 5 vertical lines: 6 × 10 = 60.\
+সমাধান: ৪ডাল আনুভূমিক ৰেখাৰ ২ডাল আৰু ৫ডাল উলম্ব ৰেখাৰ ২ডাল বাছক: ৬ × ১০ = ৬০।\
+*B10-C24-0023 · Rectangles · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**24.** How many rectangles (including squares) are there in a 2 × 2 grid of equal squares?\
+সমান বৰ্গৰ ২ × ২ গ্ৰিডত (বৰ্গসহ) মুঠ কেইটা আয়ত আছে?\
+(A) 4 / ৪\
+(B) 9 / ৯\
+(C) 5 / ৫\
+(D) 8 / ৮\
+**Answer / উত্তৰ: (B) 9 / ৯**\
+Solution: C(3, 2) × C(3, 2) = 3 × 3 = 9.\
+সমাধান: C(৩, ২) × C(৩, ২) = ৩ × ৩ = ৯।\
+*B10-C24-0024 · Rectangles · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** A strip is divided into 5 equal squares in a single row. How many rectangles (including squares) are there?\
+এটা পটীক এটা শাৰীত ৫টা সমান বৰ্গত ভগোৱা হৈছে। (বৰ্গসহ) মুঠ কেইটা আয়ত আছে?\
+(A) 5 / ৫\
+(B) 15 / ১৫\
+(C) 10 / ১০\
+(D) 25 / ২৫\
+**Answer / উত্তৰ: (B) 15 / ১৫**\
+Solution: Choose 2 of the 6 vertical lines: C(6, 2) = 15.\
+সমাধান: ৬ডাল উলম্ব ৰেখাৰ ২ডাল বাছক: C(৬, ২) = ১৫।\
+*B10-C24-0025 · Rectangles · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**26.** A large equilateral triangle is divided into small equal triangles with 5 small triangles along each side. How many triangles are there in all?\
+এটা ডাঙৰ সমবাহু ত্ৰিভুজক প্ৰতিটো বাহুত ৫টাকৈ সৰু সমান ত্ৰিভুজত ভগোৱা হৈছে। মুঠ কেইটা ত্ৰিভুজ আছে?\
+(A) 25 / ২৫\
+(B) 35 / ৩৫\
+(C) 48 / ৪৮\
+(D) 45 / ৪৫\
+**Answer / উত্তৰ: (C) 48 / ৪৮**\
+Solution: Total = n(n + 2)(2n + 1)/8, rounded down: 5 × 7 × 11/8 = 48.\
+সমাধান: মুঠ = n(n + ২)(২n + ১)/৮, তললৈ পূৰ্ণাংক কৰি: ৫ × ৭ × ১১/৮ = ৪৮।\
+*B10-C24-0026 · Triangles · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**27.** How many triangles can be formed using 7 points on a circle as vertices?\
+এটা বৃত্তৰ ওপৰৰ ৭টা বিন্দুক শীৰ্ষবিন্দু হিচাপে লৈ কেইটা ত্ৰিভুজ গঠন কৰিব পাৰি?\
+(A) 35 / ৩৫\
+(B) 21 / ২১\
+(C) 42 / ৪২\
+(D) 210 / ২১০\
+**Answer / উত্তৰ: (A) 35 / ৩৫**\
+Solution: No three points on a circle are collinear: C(7, 3) = 35.\
+সমাধান: বৃত্তৰ ওপৰৰ কোনো তিনিটা বিন্দু একৰেখীয় নহয়: C(৭, ৩) = ৩৫।\
+*B10-C24-0027 · Triangles · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** There are 10 points on a straight line. How many line segments can be formed using these points as end points?\
+এডাল সৰল ৰেখাৰ ওপৰত ১০টা বিন্দু আছে। এই বিন্দুবোৰক প্ৰান্তবিন্দু হিচাপে লৈ কেইটা ৰেখাখণ্ড গঠন কৰিব পাৰি?\
+(A) 9 / ৯\
+(B) 10 / ১০\
+(C) 90 / ৯০\
+(D) 45 / ৪৫\
+**Answer / উত্তৰ: (D) 45 / ৪৫**\
+Solution: C(10, 2) = 45.\
+সমাধান: C(১০, ২) = ৪৫।\
+*B10-C24-0028 · Line segments · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**29.** How many diagonals does a polygon with 10 sides have?\
+১০টা বাহু থকা বহুভুজৰ কেইডাল কৰ্ণ আছে?\
+(A) 45 / ৪৫\
+(B) 40 / ৪০\
+(C) 35 / ৩৫\
+(D) 20 / ২০\
+**Answer / উত্তৰ: (C) 35 / ৩৫**\
+Solution: n(n − 3)/2 = 10 × 7/2 = 35.\
+সমাধান: n(n − ৩)/২ = ১০ × ৭/২ = ৩৫।\
+*B10-C24-0029 · Diagonals · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**30.** How many straight lines can be drawn through 6 points, no three of which are collinear?\
+৬টা বিন্দুৰ কোনো তিনিটা একৰেখীয় নহ'লে সিহঁতৰ মাজেৰে কেইডাল সৰল ৰেখা টানিব পাৰি?\
+(A) 15 / ১৫\
+(B) 6 / ৬\
+(C) 12 / ১২\
+(D) 30 / ৩০\
+**Answer / উত্তৰ: (A) 15 / ১৫**\
+Solution: C(6, 2) = 15.\
+সমাধান: C(৬, ২) = ১৫।\
+*B10-C24-0030 · Lines · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**31.** How many squares are there in a grid of 3 rows and 4 columns of equal squares?\
+সমান বৰ্গৰ ৩টা শাৰী আৰু ৪টা স্তম্ভৰ এখন গ্ৰিডত মুঠ কেইটা বৰ্গ আছে?\
+(A) 12 / ১২\
+(B) 14 / ১৪\
+(C) 30 / ৩০\
+(D) 20 / ২০\
+**Answer / উত্তৰ: (D) 20 / ২০**\
+Solution: 1 × 1: 12, 2 × 2: 6, 3 × 3: 2; total 20.\
+সমাধান: ১ × ১: ১২, ২ × ২: ৬, ৩ × ৩: ২; মুঠ ২০।\
+*B10-C24-0031 · Squares · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**32.** Twelve points lie in a plane, and exactly 5 of them are on one straight line (no other three are collinear). How many triangles can be formed?\
+এখন সমতলত ১২টা বিন্দু আছে, আৰু ইয়াৰে ঠিক ৫টা এডাল সৰল ৰেখাত আছে (আন কোনো তিনিটা একৰেখীয় নহয়)। কেইটা ত্ৰিভুজ গঠন কৰিব পাৰি?\
+(A) 220 / ২২০\
+(B) 210 / ২১০\
+(C) 200 / ২০০\
+(D) 215 / ২১৫\
+**Answer / উত্তৰ: (B) 210 / ২১০**\
+Solution: C(12, 3) − C(5, 3) = 220 − 10 = 210.\
+সমাধান: C(১২, ৩) − C(৫, ৩) = ২২০ − ১০ = ২১০।\
+*B10-C24-0032 · Triangles · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**33.** How many edges does a triangular prism have?\
+এটা ত্ৰিভুজাকাৰ প্ৰিজমৰ কেইডাল কাষ আছে?\
+(A) 6 / ৬\
+(B) 8 / ৮\
+(C) 9 / ৯\
+(D) 12 / ১২\
+**Answer / উত্তৰ: (C) 9 / ৯**\
+Solution: Two triangles give 6 edges, and 3 more join them: 9.\
+সমাধান: দুটা ত্ৰিভুজৰ ৬ডাল কাষ, আৰু সিহঁতক সংযোগ কৰা আৰু ৩ডাল: ৯।\
+*B10-C24-0033 · Solids · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**34.** How many diagonals does a pentagon have?\
+এটা পঞ্চভুজৰ কেইডাল কৰ্ণ আছে?\
+(A) 10 / ১০\
+(B) 4 / ৪\
+(C) 5 / ৫\
+(D) 6 / ৬\
+**Answer / উত্তৰ: (C) 5 / ৫**\
+Solution: n(n − 3)/2 = 5 × 2/2 = 5.\
+সমাধান: n(n − ৩)/২ = ৫ × ২/২ = ৫।\
+*B10-C24-0034 · Diagonals · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
 
 ## 24.3 References and verification status / উৎস আৰু সত্যাপন
 

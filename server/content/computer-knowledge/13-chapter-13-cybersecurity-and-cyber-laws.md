@@ -27,8 +27,8 @@ DPDP আইন ২০২৩; ইয়াৰ নিয়মাৱলী নৱ�
 
 ## 13.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 15 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (১৫টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 30 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৩০টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** A program that spreads by attaching itself to files is a:\
 ফাইলৰ সৈতে লাগি বিয়পি পৰা প্ৰগ্ৰামক কি বোলে?\
@@ -195,6 +195,174 @@ Explanation: Keyloggers are a type of spyware used to steal passwords. [C1]\
 ব্যাখ্যা: কী-লগাৰ এবিধ স্পাইৱেৰ; পাছৱৰ্ড চুৰি কৰিবলৈ ব্যৱহাৰ হয়।\
 *B7-C13-0015 · Malware · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
 
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**16.** Section 66A of the IT Act, which punished "offensive" online messages, was struck down by the Supreme Court in 2015 in the case of:\
+অনলাইনত "আপত্তিজনক" বাৰ্তাৰ বাবে শাস্তি দিয়া আই.টি. আইনৰ ধাৰা ৬৬ক কোন গোচৰত উচ্চতম ন্যায়ালয়ে ২০১৫ চনত বাতিল কৰিছিল?\
+(A) Kesavananda Bharati v. State of Kerala / কেশৱানন্দ ভাৰতী বনাম কেৰেলা ৰাজ্য\
+(B) K.S. Puttaswamy v. Union of India / কে.এছ. পুট্টস্বামী বনাম ভাৰত চৰকাৰ\
+(C) Maneka Gandhi v. Union of India / মেনকা গান্ধী বনাম ভাৰত চৰকাৰ\
+(D) Shreya Singhal v. Union of India / শ্ৰেয়া সিংঘল বনাম ভাৰত চৰকাৰ\
+**Answer / উত্তৰ: (D) Shreya Singhal v. Union of India / শ্ৰেয়া সিংঘল বনাম ভাৰত চৰকাৰ**\
+Explanation: The court held that it violated freedom of speech. [X1]\
+ব্যাখ্যা: ন্যায়ালয়ে ই বাক্-স্বাধীনতা উলংঘা কৰে বুলি ৰায় দিয়ে।\
+*B7-C13-0016 · Cyber law · Hard · ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**17.** Under the IT Act, identity theft (fraudulently using someone's password or electronic signature) is punishable under Section:\
+আই.টি. আইনৰ অধীনত পৰিচয় চুৰি (প্ৰতাৰণাৰে আনৰ পাছৱৰ্ড বা ইলেক্ট্ৰনিক স্বাক্ষৰ ব্যৱহাৰ) কোন ধাৰাত দণ্ডনীয়?\
+(A) 66C / ৬৬গ\
+(B) 43 / ৪৩\
+(C) 67 / ৬৭\
+(D) 72 / ৭২\
+**Answer / উত্তৰ: (A) 66C / ৬৬গ**\
+Explanation: Section 66D deals with cheating by impersonation using computers. [X1]\
+ব্যাখ্যা: ধাৰা ৬৬ঘই কম্পিউটাৰ ব্যৱহাৰ কৰি ছদ্মবেশেৰে প্ৰতাৰণাৰ কথা কয়।\
+*B7-C13-0017 · Cyber law · Hard · ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**18.** Software that shows unwanted advertisements on your device is called:\
+আপোনাৰ ডিভাইচত অবাঞ্ছিত বিজ্ঞাপন দেখুওৱা ছফ্টৱেৰক কি বোলা হয়?\
+(A) Firmware / ফাৰ্মৱেৰ\
+(B) Adware / এডৱেৰ\
+(C) Freeware / ফ্ৰীৱেৰ\
+(D) Middleware / মিডলৱেৰ\
+**Answer / উত্তৰ: (B) Adware / এডৱেৰ**\
+Explanation: Adware often comes bundled with free programs. [X1]\
+ব্যাখ্যা: এডৱেৰ প্ৰায়ে বিনামূলীয়া প্ৰ'গ্ৰামৰ লগত আহে।\
+*B7-C13-0018 · Malware · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**19.** A network of infected computers secretly controlled by an attacker is a:\
+আক্ৰমণকাৰীয়ে গোপনে নিয়ন্ত্ৰণ কৰা সংক্ৰমিত কম্পিউটাৰৰ নেটৱৰ্কক কি বোলা হয়?\
+(A) Intranet / ইণ্ট্ৰানেট\
+(B) Firewall / ফায়াৰৱাল\
+(C) Proxy / প্ৰক্সি\
+(D) Botnet / বটনেট\
+**Answer / উত্তৰ: (D) Botnet / বটনেট**\
+Explanation: Botnets are often used to send spam or flood websites. [X1]\
+ব্যাখ্যা: বটনেট প্ৰায়ে স্পাম পঠাবলৈ বা ৱেবছাইট উপচাই দিবলৈ ব্যৱহাৰ হয়।\
+*B7-C13-0019 · Attacks · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**20.** An attack that floods a website with traffic from many computers so that it stops working is a:\
+বহুতো কম্পিউটাৰৰ পৰা ট্ৰেফিকেৰে ৱেবছাইট উপচাই বন্ধ কৰি দিয়া আক্ৰমণক কি বোলা হয়?\
+(A) Phishing attack / ফিচিং আক্ৰমণ\
+(B) DDoS attack / ডি.ডি.অ'.এছ. আক্ৰমণ\
+(C) Keylogging / কীলগিং\
+(D) Encryption / এনক্ৰিপচন\
+**Answer / উত্তৰ: (B) DDoS attack / ডি.ডি.অ'.এছ. আক্ৰমণ**\
+Explanation: DDoS stands for Distributed Denial of Service. [X1]\
+ব্যাখ্যা: ডি.ডি.অ'.এছ.ৰ সম্পূৰ্ণ ৰূপ ডিষ্ট্ৰিবিউটেড ডিনাইয়েল অৱ চাৰ্ভিচ।\
+*B7-C13-0020 · Attacks · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**21.** A security expert who hacks systems with permission to find and fix weaknesses is called a:\
+দুৰ্বলতা বিচাৰি উলিয়াই ঠিক কৰিবলৈ অনুমতি লৈ ব্যৱস্থা হেক কৰা সুৰক্ষা বিশেষজ্ঞক কি বোলা হয়?\
+(A) White-hat (ethical) hacker / হোৱাইট-হেট (নৈতিক) হেকাৰ\
+(B) Black-hat hacker / ব্লেক-হেট হেকাৰ\
+(C) Script kiddie / স্ক্ৰিপ্ট কিডি\
+(D) Spammer / স্পেমাৰ\
+**Answer / উত্তৰ: (A) White-hat (ethical) hacker / হোৱাইট-হেট (নৈতিক) হেকাৰ**\
+Explanation: Black-hat hackers break in illegally for harm or gain. [X1]\
+ব্যাখ্যা: ব্লেক-হেট হেকাৰে ক্ষতি বা লাভৰ বাবে অবৈধভাৱে প্ৰৱেশ কৰে।\
+*B7-C13-0021 · Security · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**22.** A test such as typing distorted letters, used by websites to tell humans from bots, is a:\
+মানুহ আৰু বটৰ মাজত পাৰ্থক্য কৰিবলৈ ৱেবছাইটে ব্যৱহাৰ কৰা বিকৃত আখৰ টাইপ কৰাৰ দৰে পৰীক্ষাক কি বোলা হয়?\
+(A) Cookie / কুকি\
+(B) Firewall / ফায়াৰৱাল\
+(C) CAPTCHA / কেপচা\
+(D) Cache / কেশ্ব\
+**Answer / উত্তৰ: (C) CAPTCHA / কেপচা**\
+Explanation: It helps block automated spam sign-ups. [X1]\
+ব্যাখ্যা: ই স্বয়ংক্ৰিয় স্পাম পঞ্জীয়ন বন্ধ কৰাত সহায় কৰে।\
+*B7-C13-0022 · Security · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**23.** Under the IT Act, a digital signature is used to:\
+আই.টি. আইনৰ অধীনত ডিজিটেল স্বাক্ষৰ কিহৰ বাবে ব্যৱহাৰ কৰা হয়?\
+(A) Decorate an email / ইমেইল সজাবলৈ\
+(B) Authenticate an electronic document and its signer / ইলেক্ট্ৰনিক নথি আৰু স্বাক্ষৰকাৰীৰ সত্যতা প্ৰমাণ কৰিবলৈ\
+(C) Speed up the internet / ইণ্টাৰনেটৰ গতি বঢ়াবলৈ\
+(D) Delete viruses / ভাইৰাছ মচিবলৈ\
+**Answer / উত্তৰ: (B) Authenticate an electronic document and its signer / ইলেক্ট্ৰনিক নথি আৰু স্বাক্ষৰকাৰীৰ সত্যতা প্ৰমাণ কৰিবলৈ**\
+Explanation: Certificates for them are issued by licensed Certifying Authorities. [X1]\
+ব্যাখ্যা: অনুজ্ঞাপ্ৰাপ্ত প্ৰমাণপত্ৰ প্ৰদানকাৰী কৰ্তৃপক্ষই ইয়াৰ প্ৰমাণপত্ৰ দিয়ে।\
+*B7-C13-0023 · Cyber law · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**24.** The government portal used to block a lost or stolen mobile phone and check connections in your name is:\
+হেৰোৱা বা চুৰি হোৱা ম'বাইল ফোন বন্ধ কৰিবলৈ আৰু আপোনাৰ নামত থকা সংযোগ পৰীক্ষা কৰিবলৈ ব্যৱহৃত চৰকাৰী পৰ্টেলটো কি?\
+(A) DigiLocker / ডিজিলকাৰ\
+(B) UMANG / উমাং\
+(C) e-Sanjeevani / ই-সঞ্জীৱনী\
+(D) Sanchar Saathi / সঞ্চাৰ সাথী\
+**Answer / উত্তৰ: (D) Sanchar Saathi / সঞ্চাৰ সাথী**\
+Explanation: It is run by the Department of Telecommunications. [X1]\
+ব্যাখ্যা: দূৰসঞ্চাৰ বিভাগে ইয়াক পৰিচালনা কৰে।\
+*B7-C13-0024 · Cyber safety · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**25.** Tricking people into giving away confidential information by playing on trust or fear is called:\
+বিশ্বাস বা ভয়ক কামত লগাই মানুহক গোপন তথ্য দিবলৈ প্ৰলোভিত কৰাক কি বোলা হয়?\
+(A) Encryption / এনক্ৰিপচন\
+(B) Debugging / ডিবাগিং\
+(C) Social engineering / ছ'চিয়েল ইঞ্জিনিয়াৰিং\
+(D) Defragmentation / ডিফ্ৰেগমেণ্টেচন\
+**Answer / উত্তৰ: (C) Social engineering / ছ'চিয়েল ইঞ্জিনিয়াৰিং**\
+Explanation: Fake "bank officer" calls are a common example. [X1]\
+ব্যাখ্যা: ভুৱা "বেংক বিষয়া"ৰ ফোন কল ইয়াৰ সাধাৰণ উদাহৰণ।\
+*B7-C13-0025 · Attacks · Moderate · ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**26.** Cyber crimes in India can be reported online at:\
+ভাৰতত চাইবাৰ অপৰাধ অনলাইনত ক'ত গোচৰ কৰিব পাৰি?\
+(A) india.gov.in only / কেৱল india.gov.in\
+(B) rbi.org.in\
+(C) cybercrime.gov.in\
+(D) incometax.gov.in\
+**Answer / উত্তৰ: (C) cybercrime.gov.in**\
+Explanation: It is the National Cyber Crime Reporting Portal. [X1]\
+ব্যাখ্যা: ই ৰাষ্ট্ৰীয় চাইবাৰ অপৰাধ গোচৰ পৰ্টেল।\
+*B7-C13-0026 · Cyber safety · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**27.** A software flaw that attackers exploit before the maker has released a fix is called a:\
+নিৰ্মাতাই সমাধান উলিওৱাৰ আগতেই আক্ৰমণকাৰীয়ে ব্যৱহাৰ কৰা ছফ্টৱেৰৰ ত্ৰুটিক কি বোলা হয়?\
+(A) Zero-day vulnerability / জিৰো-ডে দুৰ্বলতা\
+(B) Patch / পেচ\
+(C) Firewall rule / ফায়াৰৱাল নিয়ম\
+(D) Backup / বেকআপ\
+**Answer / উত্তৰ: (A) Zero-day vulnerability / জিৰো-ডে দুৰ্বলতা**\
+Explanation: Installing updates quickly reduces such risks. [X1]\
+ব্যাখ্যা: দ্ৰুতভাৱে আপডেট ইনষ্টল কৰিলে এনে বিপদ কমে।\
+*B7-C13-0027 · Security · Hard · ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**28.** Repeatedly following or harassing a person online is called:\
+অনলাইনত এজন ব্যক্তিক বাৰে বাৰে অনুসৰণ বা হাৰাশাস্তি কৰাক কি বোলা হয়?\
+(A) Cyberstalking / চাইবাৰ ষ্টকিং\
+(B) Phishing / ফিচিং\
+(C) Spoofing / স্পুফিং\
+(D) Caching / কেশ্বিং\
+**Answer / উত্তৰ: (A) Cyberstalking / চাইবাৰ ষ্টকিং**\
+Explanation: It can be reported to the police and on the cyber-crime portal. [X1]\
+ব্যাখ্যা: ইয়াক আৰক্ষী আৰু চাইবাৰ অপৰাধ পৰ্টেলত গোচৰ কৰিব পাৰি।\
+*B7-C13-0028 · Cyber crime · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**29.** Redirecting users from a genuine website to a fake one, often by tampering with DNS, is called:\
+প্ৰায়ে ডি.এন.এছ.ত হস্তক্ষেপ কৰি ব্যৱহাৰকাৰীক প্ৰকৃত ৱেবছাইটৰ পৰা ভুৱা ৱেবছাইটলৈ লৈ যোৱাক কি বোলা হয়?\
+(A) Pharming / ফাৰ্মিং\
+(B) Smishing / স্মিচিং\
+(C) Spamming / স্পামিং\
+(D) Mirroring / মিৰৰিং\
+**Answer / উত্তৰ: (A) Pharming / ফাৰ্মিং**\
+Explanation: Unlike phishing, it can work even if you type the correct address. [X1]\
+ব্যাখ্যা: ফিচিঙৰ বিপৰীতে শুদ্ধ ঠিকনা টাইপ কৰিলেও ই কাম কৰিব পাৰে।\
+*B7-C13-0029 · Attacks · Hard · ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
+**30.** A software update released to fix a security hole is called a:\
+সুৰক্ষাৰ ফুটা বন্ধ কৰিবলৈ মুকলি কৰা ছফ্টৱেৰ আপডেটক কি বোলা হয়?\
+(A) Worm / ৱৰ্ম\
+(B) Cookie / কুকি\
+(C) Bot / বট\
+(D) Patch / পেচ\
+**Answer / উত্তৰ: (D) Patch / পেচ**\
+Explanation: Turning on automatic updates keeps patches current. [X1]\
+ব্যাখ্যা: স্বয়ংক্ৰিয় আপডেট অন কৰিলে পেচবোৰ সময়মতে পোৱা যায়।\
+*B7-C13-0030 · Security · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P4, SSC-CGL-T2, SSC-CHSL-T2*
+
 ## 13.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -203,5 +371,6 @@ Explanation: Keyloggers are a type of spyware used to steal passwords. [C1]\
 | C2 | Vendor documentation (Microsoft Support for Office and Windows) and standards bodies (IETF, W3C) | **Page check pending** |
 | C3 | Government sources: MeitY, CERT-In, NPCI, UIDAI, Digital India and Sewa Setu portals | Checked online 19 November 2026 where marked |
 
-All 15 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | Information Technology Act, 2000 (as amended); Supreme Court, *Shreya Singhal v. Union of India* (2015); National Cyber Crime Reporting Portal; Department of Telecommunications (Sanchar Saathi); CERT-In advisories | Checked December 2026 |
+All 30 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

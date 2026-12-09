@@ -18,8 +18,8 @@ Make a table with one row per position (floor, day, seat) and one column per att
 
 ## 17.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a step-by-step solution follow each question. All 18 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু ধাপে ধাপে সমাধান দিয়া হৈছে। আটাইকেইটা (১৮টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a step-by-step solution follow each question. All 33 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু ধাপে ধাপে সমাধান দিয়া হৈছে। আটাইকেইটা (৩৩টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** Five people P, Q, R, S and T live on the five floors of a building (floor 1 is the lowest), one on each floor, and each likes a different fruit — mango, apple, banana, orange or guava. R lives on the top floor and likes mango. P lives immediately below T. T does not live on floor 1 but lives on an odd floor. S lives immediately below R. The person on floor 1 likes banana. P likes orange. S does not like apple. Who lives on floor 1?\
 পাঁচজন মানুহ P, Q, R, S আৰু T এটা অট্টালিকাৰ পাঁচটা মহলাত থাকে (১ মহলা আটাইতকৈ তলত), প্ৰতি মহলাত এজনকৈ, আৰু প্ৰত্যেকে বেলেগ বেলেগ ফল ভাল পায় — আম, আপেল, কল, কমলা বা মধুৰিআম। R সৰ্বোচ্চ মহলাত থাকে আৰু আম ভাল পায়। P, Tৰ ঠিক তলৰ মহলাত থাকে। T, ১ মহলাত নাথাকে কিন্তু অযুগ্ম মহলাত থাকে। S, Rৰ ঠিক তলৰ মহলাত থাকে। ১ মহলাত থকাজনে কল ভাল পায়। Pয়ে কমলা ভাল পায়। Sয়ে আপেল ভাল নাপায়। ১ মহলাত কোন থাকে?\
@@ -218,6 +218,174 @@ Solution: Only one order fits every clue — floor 1: Q, floor 2: T, floor 3: P,
 Solution: Only one order fits every clue — floor 1: Q, floor 2: T, floor 3: P, floor 4: R, floor 5: S. Answer: **T**.\
 সমাধান: সকলো সূত্ৰ মিলা একমাত্ৰ ক্ৰম — ১ মহলা: Q, ২ মহলা: T, ৩ মহলা: P, ৪ মহলা: R, ৫ মহলা: S। উত্তৰ: **T**।\
 *B10-C17-0018 · Order puzzle · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**19.** Five people A, B, C, D and E live on floors 1 to 5 of a building, one on each floor (floor 1 is the lowest). C lives on floor 3. A lives immediately above C. E lives somewhere above A. B lives on an even-numbered floor. Who lives on the ground floor (floor 1)?\
+৫জন মানুহ A, B, C, D আৰু E এটা অট্টালিকাৰ ১ৰ পৰা ৫ নম্বৰ মহলাত থাকে, প্ৰতি মহলাত এজন (১ নম্বৰ আটাইতকৈ তলৰ)। C ৩ নম্বৰ মহলাত থাকে। A, Cৰ ঠিক ওপৰৰ মহলাত থাকে। E, Aৰ ওপৰৰ কোনো মহলাত থাকে। B যুগ্ম নম্বৰৰ মহলাত থাকে। 1 নম্বৰ মহলাত কোন থাকে?\
+(A) B\
+(B) D\
+(C) C\
+(D) A\
+**Answer / উত্তৰ: (B) D**\
+Solution: The only arrangement is (floor: person) 1: D, 2: B, 3: C, 4: A, 5: E.\
+সমাধান: একমাত্ৰ বিন্যাস (মহলা: ব্যক্তি) ১: D, ২: B, ৩: C, ৪: A, ৫: E।\
+*B10-C17-0019 · Floor puzzles · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**20.** Five people A, B, C, D and E live on floors 1 to 5 of a building, one on each floor (floor 1 is the lowest). C lives on floor 3. A lives immediately above C. E lives somewhere above A. B lives on an even-numbered floor. Who lives on the top floor?\
+৫জন মানুহ A, B, C, D আৰু E এটা অট্টালিকাৰ ১ৰ পৰা ৫ নম্বৰ মহলাত থাকে, প্ৰতি মহলাত এজন (১ নম্বৰ আটাইতকৈ তলৰ)। C ৩ নম্বৰ মহলাত থাকে। A, Cৰ ঠিক ওপৰৰ মহলাত থাকে। E, Aৰ ওপৰৰ কোনো মহলাত থাকে। B যুগ্ম নম্বৰৰ মহলাত থাকে। একেবাৰে ওপৰৰ মহলাত কোন থাকে?\
+(A) D\
+(B) E\
+(C) B\
+(D) C\
+**Answer / উত্তৰ: (B) E**\
+Solution: The only arrangement is (floor: person) 1: D, 2: B, 3: C, 4: A, 5: E.\
+সমাধান: একমাত্ৰ বিন্যাস (মহলা: ব্যক্তি) ১: D, ২: B, ৩: C, ৪: A, ৫: E।\
+*B10-C17-0020 · Floor puzzles · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**21.** Five people A, B, C, D and E live on floors 1 to 5 of a building, one on each floor (floor 1 is the lowest). C lives on floor 3. A lives immediately above C. E lives somewhere above A. B lives on an even-numbered floor. Who lives immediately below C?\
+৫জন মানুহ A, B, C, D আৰু E এটা অট্টালিকাৰ ১ৰ পৰা ৫ নম্বৰ মহলাত থাকে, প্ৰতি মহলাত এজন (১ নম্বৰ আটাইতকৈ তলৰ)। C ৩ নম্বৰ মহলাত থাকে। A, Cৰ ঠিক ওপৰৰ মহলাত থাকে। E, Aৰ ওপৰৰ কোনো মহলাত থাকে। B যুগ্ম নম্বৰৰ মহলাত থাকে। Cৰ ঠিক তলৰ মহলাত কোন থাকে?\
+(A) D\
+(B) C\
+(C) A\
+(D) B\
+**Answer / উত্তৰ: (D) B**\
+Solution: The only arrangement is (floor: person) 1: D, 2: B, 3: C, 4: A, 5: E.\
+সমাধান: একমাত্ৰ বিন্যাস (মহলা: ব্যক্তি) ১: D, ২: B, ৩: C, ৪: A, ৫: E।\
+*B10-C17-0021 · Floor puzzles · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**22.** Six people P, Q, R, S, T and U live on floors 1 to 6 of a building, one on each floor (floor 1 is the lowest). T lives on floor 1. Exactly 2 people live between T and Q. U lives immediately above Q. S lives somewhere above U. R lives on an odd-numbered floor. On which floor does R live?\
+৬জন মানুহ P, Q, R, S, T আৰু U এটা অট্টালিকাৰ ১ৰ পৰা ৬ নম্বৰ মহলাত থাকে, প্ৰতি মহলাত এজন (১ নম্বৰ আটাইতকৈ তলৰ)। T ১ নম্বৰ মহলাত থাকে। T আৰু Qৰ মাজত ঠিক ২জন থাকে। U, Qৰ ঠিক ওপৰৰ মহলাত থাকে। S, Uৰ ওপৰৰ কোনো মহলাত থাকে। R অযুগ্ম নম্বৰৰ মহলাত থাকে। R কেইনম্বৰ মহলাত থাকে?\
+(A) 2 / ২\
+(B) 4 / ৪\
+(C) 3 / ৩\
+(D) 5 / ৫\
+**Answer / উত্তৰ: (C) 3 / ৩**\
+Solution: The only arrangement is (floor: person) 1: T, 2: P, 3: R, 4: Q, 5: U, 6: S.\
+সমাধান: একমাত্ৰ বিন্যাস (মহলা: ব্যক্তি) ১: T, ২: P, ৩: R, ৪: Q, ৫: U, ৬: S।\
+*B10-C17-0022 · Floor puzzles · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**23.** Six people P, Q, R, S, T and U live on floors 1 to 6 of a building, one on each floor (floor 1 is the lowest). T lives on floor 1. Exactly 2 people live between T and Q. U lives immediately above Q. S lives somewhere above U. R lives on an odd-numbered floor. Who lives immediately above R?\
+৬জন মানুহ P, Q, R, S, T আৰু U এটা অট্টালিকাৰ ১ৰ পৰা ৬ নম্বৰ মহলাত থাকে, প্ৰতি মহলাত এজন (১ নম্বৰ আটাইতকৈ তলৰ)। T ১ নম্বৰ মহলাত থাকে। T আৰু Qৰ মাজত ঠিক ২জন থাকে। U, Qৰ ঠিক ওপৰৰ মহলাত থাকে। S, Uৰ ওপৰৰ কোনো মহলাত থাকে। R অযুগ্ম নম্বৰৰ মহলাত থাকে। Rৰ ঠিক ওপৰৰ মহলাত কোন থাকে?\
+(A) T\
+(B) P\
+(C) Q\
+(D) R\
+**Answer / উত্তৰ: (C) Q**\
+Solution: The only arrangement is (floor: person) 1: T, 2: P, 3: R, 4: Q, 5: U, 6: S.\
+সমাধান: একমাত্ৰ বিন্যাস (মহলা: ব্যক্তি) ১: T, ২: P, ৩: R, ৪: Q, ৫: U, ৬: S।\
+*B10-C17-0023 · Floor puzzles · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**24.** Six people P, Q, R, S, T and U live on floors 1 to 6 of a building, one on each floor (floor 1 is the lowest). T lives on floor 1. Exactly 2 people live between T and Q. U lives immediately above Q. S lives somewhere above U. R lives on an odd-numbered floor. How many people live between T and S?\
+৬জন মানুহ P, Q, R, S, T আৰু U এটা অট্টালিকাৰ ১ৰ পৰা ৬ নম্বৰ মহলাত থাকে, প্ৰতি মহলাত এজন (১ নম্বৰ আটাইতকৈ তলৰ)। T ১ নম্বৰ মহলাত থাকে। T আৰু Qৰ মাজত ঠিক ২জন থাকে। U, Qৰ ঠিক ওপৰৰ মহলাত থাকে। S, Uৰ ওপৰৰ কোনো মহলাত থাকে। R অযুগ্ম নম্বৰৰ মহলাত থাকে। T আৰু Sৰ মাজত কিমানজন থাকে?\
+(A) 4 / ৪\
+(B) 3 / ৩\
+(C) 5 / ৫\
+(D) 2 / ২\
+**Answer / উত্তৰ: (A) 4 / ৪**\
+Solution: The only arrangement is (floor: person) 1: T, 2: P, 3: R, 4: Q, 5: U, 6: S.\
+সমাধান: একমাত্ৰ বিন্যাস (মহলা: ব্যক্তি) ১: T, ২: P, ৩: R, ৪: Q, ৫: U, ৬: S।\
+*B10-C17-0024 · Floor puzzles · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**25.** Five people J, K, L, M and N live on floors 1 to 5 of a building, one on each floor (floor 1 is the lowest). L lives on an odd-numbered floor. L does not live on the top floor. M lives immediately above L. Exactly 1 person lives between M and J. K lives somewhere above J. N lives on floor 1. Who lives on floor 2?\
+৫জন মানুহ J, K, L, M আৰু N এটা অট্টালিকাৰ ১ৰ পৰা ৫ নম্বৰ মহলাত থাকে, প্ৰতি মহলাত এজন (১ নম্বৰ আটাইতকৈ তলৰ)। L অযুগ্ম নম্বৰৰ মহলাত থাকে। L একেবাৰে ওপৰৰ মহলাত নাথাকে। M, Lৰ ঠিক ওপৰৰ মহলাত থাকে। M আৰু Jৰ মাজত ঠিক ১জন থাকে। K, Jৰ ওপৰৰ কোনো মহলাত থাকে। N ১ নম্বৰ মহলাত থাকে। 2 নম্বৰ মহলাত কোন থাকে?\
+(A) N\
+(B) L\
+(C) J\
+(D) M\
+**Answer / উত্তৰ: (C) J**\
+Solution: The only arrangement is (floor: person) 1: N, 2: J, 3: L, 4: M, 5: K.\
+সমাধান: একমাত্ৰ বিন্যাস (মহলা: ব্যক্তি) ১: N, ২: J, ৩: L, ৪: M, ৫: K।\
+*B10-C17-0025 · Floor puzzles · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**26.** Five people J, K, L, M and N live on floors 1 to 5 of a building, one on each floor (floor 1 is the lowest). L lives on an odd-numbered floor. L does not live on the top floor. M lives immediately above L. Exactly 1 person lives between M and J. K lives somewhere above J. N lives on floor 1. Who lives on the top floor?\
+৫জন মানুহ J, K, L, M আৰু N এটা অট্টালিকাৰ ১ৰ পৰা ৫ নম্বৰ মহলাত থাকে, প্ৰতি মহলাত এজন (১ নম্বৰ আটাইতকৈ তলৰ)। L অযুগ্ম নম্বৰৰ মহলাত থাকে। L একেবাৰে ওপৰৰ মহলাত নাথাকে। M, Lৰ ঠিক ওপৰৰ মহলাত থাকে। M আৰু Jৰ মাজত ঠিক ১জন থাকে। K, Jৰ ওপৰৰ কোনো মহলাত থাকে। N ১ নম্বৰ মহলাত থাকে। একেবাৰে ওপৰৰ মহলাত কোন থাকে?\
+(A) K\
+(B) N\
+(C) J\
+(D) L\
+**Answer / উত্তৰ: (A) K**\
+Solution: The only arrangement is (floor: person) 1: N, 2: J, 3: L, 4: M, 5: K.\
+সমাধান: একমাত্ৰ বিন্যাস (মহলা: ব্যক্তি) ১: N, ২: J, ৩: L, ৪: M, ৫: K।\
+*B10-C17-0026 · Floor puzzles · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**27.** Five people J, K, L, M and N live on floors 1 to 5 of a building, one on each floor (floor 1 is the lowest). L lives on an odd-numbered floor. L does not live on the top floor. M lives immediately above L. Exactly 1 person lives between M and J. K lives somewhere above J. N lives on floor 1. Who lives immediately above M?\
+৫জন মানুহ J, K, L, M আৰু N এটা অট্টালিকাৰ ১ৰ পৰা ৫ নম্বৰ মহলাত থাকে, প্ৰতি মহলাত এজন (১ নম্বৰ আটাইতকৈ তলৰ)। L অযুগ্ম নম্বৰৰ মহলাত থাকে। L একেবাৰে ওপৰৰ মহলাত নাথাকে। M, Lৰ ঠিক ওপৰৰ মহলাত থাকে। M আৰু Jৰ মাজত ঠিক ১জন থাকে। K, Jৰ ওপৰৰ কোনো মহলাত থাকে। N ১ নম্বৰ মহলাত থাকে। Mৰ ঠিক ওপৰৰ মহলাত কোন থাকে?\
+(A) N\
+(B) K\
+(C) J\
+(D) L\
+**Answer / উত্তৰ: (B) K**\
+Solution: The only arrangement is (floor: person) 1: N, 2: J, 3: L, 4: M, 5: K.\
+সমাধান: একমাত্ৰ বিন্যাস (মহলা: ব্যক্তি) ১: N, ২: J, ৩: L, ৪: M, ৫: K।\
+*B10-C17-0027 · Floor puzzles · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**28.** Five lectures by A, B, C, D and E are held on 5 consecutive days from Monday, one each day. C's lecture is on Wednesday. D's lecture is on the day just after C's. A's lecture is some time after D's. B's lecture is not on Monday. Whose lecture is on Monday?\
+A, B, C, D আৰু Eৰ ৫টা বক্তৃতা সোমবাৰৰ পৰা একেৰাহে ৫ দিনত, দিনে এটাকৈ অনুষ্ঠিত হয়। Cৰ বক্তৃতা বুধবাৰে। Dৰ বক্তৃতা Cৰ ঠিক পিছদিনা। Aৰ বক্তৃতা Dৰ পিছৰ কোনো দিনত। Bৰ বক্তৃতা সোমবাৰে নহয়। সোমবাৰে কাৰ বক্তৃতা?\
+(A) B\
+(B) C\
+(C) D\
+(D) E\
+**Answer / উত্তৰ: (D) E**\
+Solution: The only order is Monday: E, Tuesday: B, Wednesday: C, Thursday: D, Friday: A.\
+সমাধান: একমাত্ৰ ক্ৰম সোমবাৰ: E, মঙলবাৰ: B, বুধবাৰ: C, বৃহস্পতিবাৰ: D, শুকুৰবাৰ: A।\
+*B10-C17-0028 · Scheduling puzzles · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** Five lectures by A, B, C, D and E are held on 5 consecutive days from Monday, one each day. C's lecture is on Wednesday. D's lecture is on the day just after C's. A's lecture is some time after D's. B's lecture is not on Monday. Whose lecture is on Friday?\
+A, B, C, D আৰু Eৰ ৫টা বক্তৃতা সোমবাৰৰ পৰা একেৰাহে ৫ দিনত, দিনে এটাকৈ অনুষ্ঠিত হয়। Cৰ বক্তৃতা বুধবাৰে। Dৰ বক্তৃতা Cৰ ঠিক পিছদিনা। Aৰ বক্তৃতা Dৰ পিছৰ কোনো দিনত। Bৰ বক্তৃতা সোমবাৰে নহয়। শুকুৰবাৰে কাৰ বক্তৃতা?\
+(A) E\
+(B) A\
+(C) B\
+(D) C\
+**Answer / উত্তৰ: (B) A**\
+Solution: The only order is Monday: E, Tuesday: B, Wednesday: C, Thursday: D, Friday: A.\
+সমাধান: একমাত্ৰ ক্ৰম সোমবাৰ: E, মঙলবাৰ: B, বুধবাৰ: C, বৃহস্পতিবাৰ: D, শুকুৰবাৰ: A।\
+*B10-C17-0029 · Scheduling puzzles · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**30.** Five lectures by A, B, C, D and E are held on 5 consecutive days from Monday, one each day. C's lecture is on Wednesday. D's lecture is on the day just after C's. A's lecture is some time after D's. B's lecture is not on Monday. On which day is B's lecture?\
+A, B, C, D আৰু Eৰ ৫টা বক্তৃতা সোমবাৰৰ পৰা একেৰাহে ৫ দিনত, দিনে এটাকৈ অনুষ্ঠিত হয়। Cৰ বক্তৃতা বুধবাৰে। Dৰ বক্তৃতা Cৰ ঠিক পিছদিনা। Aৰ বক্তৃতা Dৰ পিছৰ কোনো দিনত। Bৰ বক্তৃতা সোমবাৰে নহয়। Bৰ বক্তৃতা কোনদিনা?\
+(A) Monday / সোমবাৰ\
+(B) Wednesday / বুধবাৰ\
+(C) Tuesday / মঙলবাৰ\
+(D) Thursday / বৃহস্পতিবাৰ\
+**Answer / উত্তৰ: (C) Tuesday / মঙলবাৰ**\
+Solution: The only order is Monday: E, Tuesday: B, Wednesday: C, Thursday: D, Friday: A.\
+সমাধান: একমাত্ৰ ক্ৰম সোমবাৰ: E, মঙলবাৰ: B, বুধবাৰ: C, বৃহস্পতিবাৰ: D, শুকুৰবাৰ: A।\
+*B10-C17-0030 · Scheduling puzzles · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**31.** Six lectures by F, G, H, I, J and K are held on 6 consecutive days from Monday, one each day. K's lecture is on Saturday. H's lecture is on the day just after G's. G's lecture is some time after J's. I's lecture is on Monday. J's lecture is not on Tuesday. Whose lecture is on Wednesday?\
+F, G, H, I, J আৰু Kৰ ৬টা বক্তৃতা সোমবাৰৰ পৰা একেৰাহে ৬ দিনত, দিনে এটাকৈ অনুষ্ঠিত হয়। Kৰ বক্তৃতা শনিবাৰে। Hৰ বক্তৃতা Gৰ ঠিক পিছদিনা। Gৰ বক্তৃতা Jৰ পিছৰ কোনো দিনত। Iৰ বক্তৃতা সোমবাৰে। Jৰ বক্তৃতা মঙলবাৰে নহয়। বুধবাৰে কাৰ বক্তৃতা?\
+(A) J\
+(B) I\
+(C) F\
+(D) G\
+**Answer / উত্তৰ: (A) J**\
+Solution: The only order is Monday: I, Tuesday: F, Wednesday: J, Thursday: G, Friday: H, Saturday: K.\
+সমাধান: একমাত্ৰ ক্ৰম সোমবাৰ: I, মঙলবাৰ: F, বুধবাৰ: J, বৃহস্পতিবাৰ: G, শুকুৰবাৰ: H, শনিবাৰ: K।\
+*B10-C17-0031 · Scheduling puzzles · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**32.** Six lectures by F, G, H, I, J and K are held on 6 consecutive days from Monday, one each day. K's lecture is on Saturday. H's lecture is on the day just after G's. G's lecture is some time after J's. I's lecture is on Monday. J's lecture is not on Tuesday. Whose lecture is on the day just before K's?\
+F, G, H, I, J আৰু Kৰ ৬টা বক্তৃতা সোমবাৰৰ পৰা একেৰাহে ৬ দিনত, দিনে এটাকৈ অনুষ্ঠিত হয়। Kৰ বক্তৃতা শনিবাৰে। Hৰ বক্তৃতা Gৰ ঠিক পিছদিনা। Gৰ বক্তৃতা Jৰ পিছৰ কোনো দিনত। Iৰ বক্তৃতা সোমবাৰে। Jৰ বক্তৃতা মঙলবাৰে নহয়। Kৰ ঠিক আগদিনা কাৰ বক্তৃতা?\
+(A) H\
+(B) I\
+(C) F\
+(D) J\
+**Answer / উত্তৰ: (A) H**\
+Solution: The only order is Monday: I, Tuesday: F, Wednesday: J, Thursday: G, Friday: H, Saturday: K.\
+সমাধান: একমাত্ৰ ক্ৰম সোমবাৰ: I, মঙলবাৰ: F, বুধবাৰ: J, বৃহস্পতিবাৰ: G, শুকুৰবাৰ: H, শনিবাৰ: K।\
+*B10-C17-0032 · Scheduling puzzles · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**33.** Six lectures by F, G, H, I, J and K are held on 6 consecutive days from Monday, one each day. K's lecture is on Saturday. H's lecture is on the day just after G's. G's lecture is some time after J's. I's lecture is on Monday. J's lecture is not on Tuesday. How many lectures are held between I's and H's?\
+F, G, H, I, J আৰু Kৰ ৬টা বক্তৃতা সোমবাৰৰ পৰা একেৰাহে ৬ দিনত, দিনে এটাকৈ অনুষ্ঠিত হয়। Kৰ বক্তৃতা শনিবাৰে। Hৰ বক্তৃতা Gৰ ঠিক পিছদিনা। Gৰ বক্তৃতা Jৰ পিছৰ কোনো দিনত। Iৰ বক্তৃতা সোমবাৰে। Jৰ বক্তৃতা মঙলবাৰে নহয়। I আৰু Hৰ বক্তৃতাৰ মাজত কেইটা বক্তৃতা হয়?\
+(A) 2 / ২\
+(B) 4 / ৪\
+(C) 5 / ৫\
+(D) 3 / ৩\
+**Answer / উত্তৰ: (D) 3 / ৩**\
+Solution: The only order is Monday: I, Tuesday: F, Wednesday: J, Thursday: G, Friday: H, Saturday: K.\
+সমাধান: একমাত্ৰ ক্ৰম সোমবাৰ: I, মঙলবাৰ: F, বুধবাৰ: J, বৃহস্পতিবাৰ: G, শুকুৰবাৰ: H, শনিবাৰ: K।\
+*B10-C17-0033 · Scheduling puzzles · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
 
 ## 17.3 References and verification status / উৎস আৰু সত্যাপন
 

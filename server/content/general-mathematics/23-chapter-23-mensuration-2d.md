@@ -21,8 +21,8 @@
 
 ## 23.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 17 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (১৭টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 32 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (৩২টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** A rectangle is 24 cm long and 10 cm wide. What is the length of its diagonal?\
 এটা আয়তক্ষেত্ৰৰ দৈৰ্ঘ্য ২৪ চে.মি. আৰু প্ৰস্থ ১০ চে.মি.। ইয়াৰ কৰ্ণৰ দৈৰ্ঘ্য কিমান?\
@@ -210,6 +210,174 @@ Solution: ½ × 14 × 9 = 63 cm².\
 Solution: ½ × 20 × 13 = 130 cm².\
 সমাধান: ½ × ২০ × ১৩ = ১৩০ বৰ্গ চে.মি.।\
 *B12-C23-0017 · Triangle · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**18.** A rectangle is 15 cm long and 8 cm wide. What is the length of its diagonal?\
+এটা আয়তৰ দৈৰ্ঘ্য ১৫ ছে.মি. আৰু প্ৰস্থ ৮ ছে.মি.। ইয়াৰ কৰ্ণৰ দৈৰ্ঘ্য কিমান?\
+(A) 23 cm / ২৩ cm\
+(B) 13 cm / ১৩ cm\
+(C) 19 cm / ১৯ cm\
+(D) 17 cm / ১৭ cm\
+**Answer / উত্তৰ: (D) 17 cm / ১৭ cm**\
+Solution: √(225 + 64) = √289 = 17 cm.\
+সমাধান: √(২২৫ + ৬৪) = √২৮৯ = ১৭ ছে.মি.।\
+*B12-C23-0018 · Rectangles · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**19.** The diagonal of a square is 10√2 cm. What is its area?\
+এটা বৰ্গৰ কৰ্ণ ১০√২ ছে.মি.। ইয়াৰ কালি কিমান?\
+(A) 100 cm² / ১০০ cm²\
+(B) 200 cm² / ২০০ cm²\
+(C) 50 cm² / ৫০ cm²\
+(D) 141 cm² / ১৪১ cm²\
+**Answer / উত্তৰ: (A) 100 cm² / ১০০ cm²**\
+Solution: Side = 10 cm, so area = 100 cm² (or d²/2 = 200/2).\
+সমাধান: বাহু = ১০ ছে.মি., গতিকে কালি = ১০০ ছে.মি.² (বা d²/২ = ২০০/২)।\
+*B12-C23-0019 · Squares · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**20.** Find the area of a circle of radius 28 cm (π = 22/7).\
+২৮ ছে.মি. ব্যাসাৰ্ধৰ বৃত্তৰ কালি উলিওৱা (π = ২২/৭)।\
+(A) 2464 cm² / ২৪৬৪ cm²\
+(B) 1232 cm² / ১২৩২ cm²\
+(C) 176 cm² / ১৭৬ cm²\
+(D) 2484 cm² / ২৪৮৪ cm²\
+**Answer / উত্তৰ: (A) 2464 cm² / ২৪৬৪ cm²**\
+Solution: 22/7 × 28 × 28 = 2464 cm².\
+সমাধান: ২২/৭ × ২৮ × ২৮ = ২৪৬৪ ছে.মি.²।\
+*B12-C23-0020 · Circles · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**21.** Find the circumference of a circle of radius 21 cm (π = 22/7).\
+২১ ছে.মি. ব্যাসাৰ্ধৰ বৃত্তৰ পৰিধি উলিওৱা (π = ২২/৭)।\
+(A) 66 cm / ৬৬ cm\
+(B) 1386 cm / ১৩৮৬ cm\
+(C) 132 cm / ১৩২ cm\
+(D) 126 cm / ১২৬ cm\
+**Answer / উত্তৰ: (C) 132 cm / ১৩২ cm**\
+Solution: 2 × 22/7 × 21 = 132 cm.\
+সমাধান: ২ × ২২/৭ × ২১ = ১৩২ ছে.মি.।\
+*B12-C23-0021 · Circles · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**22.** Find the area of a triangle with sides 5 cm, 12 cm and 13 cm.\
+৫ ছে.মি., ১২ ছে.মি. আৰু ১৩ ছে.মি. বাহু থকা ত্ৰিভুজৰ কালি উলিওৱা।\
+(A) 60 cm² / ৬০ cm²\
+(B) 32.5 cm² / ৩২.৫ cm²\
+(C) 30 cm² / ৩০ cm²\
+(D) 65 cm² / ৬৫ cm²\
+**Answer / উত্তৰ: (C) 30 cm² / ৩০ cm²**\
+Solution: 5² + 12² = 13², so it is right-angled: area = ½ × 5 × 12 = 30 cm².\
+সমাধান: ৫² + ১২² = ১৩², গতিকে ই সমকোণী: কালি = ½ × ৫ × ১২ = ৩০ ছে.মি.²।\
+*B12-C23-0022 · Triangles · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**23.** Find the area of an equilateral triangle of side 8 cm.\
+৮ ছে.মি. বাহুৰ সমবাহু ত্ৰিভুজৰ কালি উলিওৱা।\
+(A) 32√3 cm² / ৩২√৩ cm²\
+(B) 8√3 cm² / ৮√৩ cm²\
+(C) 12√3 cm² / ১২√৩ cm²\
+(D) 16√3 cm² / ১৬√৩ cm²\
+**Answer / উত্তৰ: (D) 16√3 cm² / ১৬√৩ cm²**\
+Solution: (√3/4) × 64 = 16√3 cm².\
+সমাধান: (√৩/৪) × ৬৪ = ১৬√৩ ছে.মি.²।\
+*B12-C23-0023 · Triangles · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**24.** The diagonals of a rhombus are 24 cm and 10 cm. What is the length of each side?\
+এটা ৰম্বছৰ কৰ্ণ দুডাল ২৪ ছে.মি. আৰু ১০ ছে.মি.। প্ৰতিটো বাহুৰ দৈৰ্ঘ্য কিমান?\
+(A) 17 cm / ১৭ cm\
+(B) 13 cm / ১৩ cm\
+(C) 12 cm / ১২ cm\
+(D) 26 cm / ২৬ cm\
+**Answer / উত্তৰ: (B) 13 cm / ১৩ cm**\
+Solution: The diagonals bisect at right angles: side = √(12² + 5²) = 13 cm.\
+সমাধান: কৰ্ণ দুডালে সমকোণত সমদ্বিখণ্ডিত কৰে: বাহু = √(১২² + ৫²) = ১৩ ছে.মি.।\
+*B12-C23-0024 · Rhombus · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** A trapezium has parallel sides 12 cm and 18 cm and height 8 cm. What is its area?\
+এটা ট্ৰেপিজিয়ামৰ সমান্তৰাল বাহু ১২ ছে.মি. আৰু ১৮ ছে.মি. আৰু উচ্চতা ৮ ছে.মি.। ইয়াৰ কালি কিমান?\
+(A) 240 cm² / ২৪০ cm²\
+(B) 108 cm² / ১০৮ cm²\
+(C) 144 cm² / ১৪৪ cm²\
+(D) 120 cm² / ১২০ cm²\
+**Answer / উত্তৰ: (D) 120 cm² / ১২০ cm²**\
+Solution: ½ × (12 + 18) × 8 = 120 cm².\
+সমাধান: ½ × (১২ + ১৮) × ৮ = ১২০ ছে.মি.²।\
+*B12-C23-0025 · Trapezium · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**26.** A rectangular field 50 m by 30 m has a path 2 m wide running all round it on the inside. What is the area of the path?\
+৫০ মি. × ৩০ মি.ৰ এখন আয়তাকাৰ পথাৰৰ ভিতৰফালে চাৰিওকাষে ২ মি. বহল এটা পথ আছে। পথটোৰ কালি কিমান?\
+(A) 304 m² / ৩০৪ m²\
+(B) 320 m² / ৩২০ m²\
+(C) 336 m² / ৩৩৬ m²\
+(D) 296 m² / ২৯৬ m²\
+**Answer / উত্তৰ: (A) 304 m² / ৩০৪ m²**\
+Solution: Inner rectangle = 46 × 26 = 1196; path = 1500 − 1196 = 304 m².\
+সমাধান: ভিতৰৰ আয়ত = ৪৬ × ২৬ = ১১৯৬; পথ = ১৫০০ − ১১৯৬ = ৩০৪ মি.²।\
+*B12-C23-0026 · Paths · Hard · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**27.** A wheel of diameter 70 cm rolls 2.2 km. How many revolutions does it make? (π = 22/7)\
+৭০ ছে.মি. ব্যাসৰ এটা চকা ২.২ কি.মি. ঘূৰি যায়। ই কিমান পাক ঘূৰে? (π = ২২/৭)\
+(A) 500 / ৫০০\
+(B) 1000 / ১০০০\
+(C) 2000 / ২০০০\
+(D) 100 / ১০০\
+**Answer / উত্তৰ: (B) 1000 / ১০০০**\
+Solution: Circumference = 22/7 × 70 = 220 cm = 2.2 m; 2200 ÷ 2.2 = 1000.\
+সমাধান: পৰিধি = ২২/৭ × ৭০ = ২২০ ছে.মি. = ২.২ মি.; ২২০০ ÷ ২.২ = ১০০০।\
+*B12-C23-0027 · Wheels · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** Find the area of a quadrant (90° sector) of a circle of radius 14 cm (π = 22/7).\
+১৪ ছে.মি. ব্যাসাৰ্ধৰ বৃত্তৰ এটা চতুৰ্থাংশৰ (৯০° খণ্ড) কালি উলিওৱা (π = ২২/৭)।\
+(A) 616 cm² / ৬১৬ cm²\
+(B) 22 cm² / ২২ cm²\
+(C) 77 cm² / ৭৭ cm²\
+(D) 154 cm² / ১৫৪ cm²\
+**Answer / উত্তৰ: (D) 154 cm² / ১৫৪ cm²**\
+Solution: ¼ × 22/7 × 14 × 14 = 154 cm².\
+সমাধান: ¼ × ২২/৭ × ১৪ × ১৪ = ১৫৪ ছে.মি.²।\
+*B12-C23-0028 · Sectors · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** The length of a rectangle is increased by 20% and its breadth decreased by 20%. What is the change in area?\
+এটা আয়তৰ দৈৰ্ঘ্য ২০% বঢ়োৱা হ'ল আৰু প্ৰস্থ ২০% কমোৱা হ'ল। কালিৰ পৰিৱৰ্তন কিমান?\
+(A) No change / কোনো পৰিৱৰ্তন নাই\
+(B) 4% decrease / ৪% হ্ৰাস\
+(C) 4% increase / ৪% বৃদ্ধি\
+(D) 2% decrease / ২% হ্ৰাস\
+**Answer / উত্তৰ: (B) 4% decrease / ৪% হ্ৰাস**\
+Solution: 1.2 × 0.8 = 0.96, a 4% decrease.\
+সমাধান: ১.২ × ০.৮ = ০.৯৬, অৰ্থাৎ ৪% হ্ৰাস।\
+*B12-C23-0029 · Percentage change · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**30.** What is the perimeter of a semicircle of radius 7 cm (π = 22/7)?\
+৭ ছে.মি. ব্যাসাৰ্ধৰ অৰ্ধবৃত্তৰ পৰিসীমা কিমান (π = ২২/৭)?\
+(A) 22 cm / ২২ cm\
+(B) 36 cm / ৩৬ cm\
+(C) 44 cm / ৪৪ cm\
+(D) 29 cm / ২৯ cm\
+**Answer / উত্তৰ: (B) 36 cm / ৩৬ cm**\
+Solution: Curved part πr = 22 cm plus diameter 14 cm = 36 cm.\
+সমাধান: বক্ৰ অংশ πr = ২২ ছে.মি. আৰু ব্যাস ১৪ ছে.মি. = ৩৬ ছে.মি.।\
+*B12-C23-0030 · Circles · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**31.** The circumference of a circle is 88 cm. What is its area (π = 22/7)?\
+এটা বৃত্তৰ পৰিধি ৮৮ ছে.মি.। ইয়াৰ কালি কিমান (π = ২২/৭)?\
+(A) 616 cm² / ৬১৬ cm²\
+(B) 154 cm² / ১৫৪ cm²\
+(C) 308 cm² / ৩০৮ cm²\
+(D) 1232 cm² / ১২৩২ cm²\
+**Answer / উত্তৰ: (A) 616 cm² / ৬১৬ cm²**\
+Solution: 2πr = 88 gives r = 14; area = 22/7 × 196 = 616 cm².\
+সমাধান: ২πr = ৮৮ ৰ পৰা r = ১৪; কালি = ২২/৭ × ১৯৬ = ৬১৬ ছে.মি.²।\
+*B12-C23-0031 · Circles · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**32.** A square has the same perimeter as a rectangle 18 cm by 12 cm. What is the area of the square?\
+এটা বৰ্গৰ পৰিসীমা ১৮ ছে.মি. × ১২ ছে.মি.ৰ আয়তৰ পৰিসীমাৰ সমান। বৰ্গটোৰ কালি কিমান?\
+(A) 216 cm² / ২১৬ cm²\
+(B) 196 cm² / ১৯৬ cm²\
+(C) 225 cm² / ২২৫ cm²\
+(D) 240 cm² / ২৪০ cm²\
+**Answer / উত্তৰ: (C) 225 cm² / ২২৫ cm²**\
+Solution: Perimeter = 60 cm, so side = 15 cm and area = 225 cm².\
+সমাধান: পৰিসীমা = ৬০ ছে.মি., গতিকে বাহু = ১৫ ছে.মি. আৰু কালি = ২২৫ ছে.মি.²।\
+*B12-C23-0032 · Squares · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
 ## 23.3 References and verification status / উৎস আৰু সত্যাপন
 

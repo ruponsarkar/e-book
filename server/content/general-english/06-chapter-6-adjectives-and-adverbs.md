@@ -32,8 +32,8 @@
 
 ## 6.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and the rule it tests follow each question. All 15 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সংশ্লিষ্ট নিয়ম দিয়া হৈছে। আটাইকেইটা (১৫টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন। প্ৰশ্ন আৰু বিকল্প পৰীক্ষাৰ দৰে ইংৰাজীত ৰখা হৈছে।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and the rule it tests follow each question. All 30 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সংশ্লিষ্ট নিয়ম দিয়া হৈছে। আটাইকেইটা (৩০টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন। প্ৰশ্ন আৰু বিকল্প পৰীক্ষাৰ দৰে ইংৰাজীত ৰখা হৈছে।
 
 ### A. Comparison / তুলনা
 
@@ -204,6 +204,174 @@ Explanation: Rule: Adverbs of frequency (always, often, never) come before the m
 ব্যাখ্যা: নিয়ম: পুনৰাবৃত্তি বুজোৱা ক্ৰিয়া-বিশেষণ (always, often, never) মূল ক্ৰিয়াৰ আগত বহে।\
 *B11-C06-0015 · Position of adverbs · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### C. More practice / অধিক অনুশীলন
+
+**16.** Choose the correct option to fill in the blank: **Of the two sisters, Mina is the ___.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) cleverest\
+(B) cleverer\
+(C) more clever\
+(D) most cleverest\
+**Answer / উত্তৰ: (B) cleverer**\
+Explanation: Rule: When comparing two, use 'the + comparative'.\
+ব্যাখ্যা: নিয়ম: দুজনৰ মাজত তুলনা কৰিলে 'the + তুলনাবাচক' বহে।\
+*B11-C06-0016 · Degrees of comparison · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**17.** Choose the correct option to fill in the blank: **This is the ___ news about the flood.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) last\
+(B) latest\
+(C) latter\
+(D) later\
+**Answer / উত্তৰ: (B) latest**\
+Explanation: Rule: 'Latest' means most recent; 'last' means final.\
+ব্যাখ্যা: নিয়ম: 'Latest' মানে শেহতীয়া; 'last' মানে শেষৰ।\
+*B11-C06-0017 · Adjectives · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**18.** Choose the correct option to fill in the blank: **He is two years ___ than me.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) elder\
+(B) eldest\
+(C) oldest\
+(D) older\
+**Answer / উত্তৰ: (D) older**\
+Explanation: Rule: 'Older' is used with 'than'; 'elder' is used only before a noun for family members and is not followed by 'than'.\
+ব্যাখ্যা: নিয়ম: 'than'ৰ সৈতে 'older' বহে; 'elder' কেৱল পৰিয়ালৰ সদস্যৰ বিশেষ্যৰ আগত বহে আৰু ইয়াৰ পিছত 'than' নবহে।\
+*B11-C06-0018 · Adjectives · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**19.** Choose the correct option to fill in the blank: **She is the ___ member of the family.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) elder\
+(B) older\
+(C) eldest\
+(D) oldest than\
+**Answer / উত্তৰ: (C) eldest**\
+Explanation: Rule: For the oldest person in a family, 'eldest' is used.\
+ব্যাখ্যা: নিয়ম: পৰিয়ালৰ আটাইতকৈ বয়সীয়াজনৰ বাবে 'eldest' বহে।\
+*B11-C06-0019 · Adjectives · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**20.** Choose the correct option to fill in the blank: **She is the ___ intelligent student in the class.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) more\
+(B) much\
+(C) very\
+(D) most\
+**Answer / উত্তৰ: (D) most**\
+Explanation: Rule: Longer adjectives form the superlative with 'most'.\
+ব্যাখ্যা: নিয়ম: দীঘল বিশেষণৰ অতিশয়াৰ্থক ৰূপ 'most'ৰে গঠন হয়।\
+*B11-C06-0020 · Degrees of comparison · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**21.** Choose the correct option to fill in the blank: **Today is ___ hotter than yesterday.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) much\
+(B) very\
+(C) more\
+(D) most\
+**Answer / উত্তৰ: (A) much**\
+Explanation: Rule: 'Much' (not 'very') is used to strengthen a comparative.\
+ব্যাখ্যা: নিয়ম: তুলনাবাচক ৰূপক জোৰ দিবলৈ 'very' নহয়, 'much' বহে।\
+*B11-C06-0021 · Adverbs · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**22.** Choose the correct option to fill in the blank: **She sings ___.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) good\
+(B) better than\
+(C) best\
+(D) well\
+**Answer / উত্তৰ: (D) well**\
+Explanation: Rule: 'Well' is the adverb; 'good' is an adjective.\
+ব্যাখ্যা: নিয়ম: 'Well' ক্ৰিয়া-বিশেষণ; 'good' বিশেষণ।\
+*B11-C06-0022 · Adverbs · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**23.** Choose the correct option to fill in the blank: **He looked ___ at the stranger.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) angry\
+(B) anger\
+(C) angrily\
+(D) angriest\
+**Answer / উত্তৰ: (C) angrily**\
+Explanation: Rule: 'Looked at' here is an action, so it is modified by an adverb.\
+ব্যাখ্যা: নিয়ম: ইয়াত 'looked at' এটা কাম, গতিকে ইয়াক ক্ৰিয়া-বিশেষণে বিশেষিত কৰে।\
+*B11-C06-0023 · Adverbs · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**24.** Choose the correct option to fill in the blank: **I have ___ seen such a beautiful place.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) ever\
+(B) yet\
+(C) never\
+(D) already\
+**Answer / উত্তৰ: (C) never**\
+Explanation: Rule: 'Never' gives the negative meaning needed here; 'ever' is used in questions.\
+ব্যাখ্যা: নিয়ম: ইয়াত প্ৰয়োজনীয় নেতিবাচক অৰ্থ 'never'-এ দিয়ে; 'ever' প্ৰশ্নত বহে।\
+*B11-C06-0024 · Adverbs · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**25.** Choose the correct option to fill in the blank: **Have you finished your work ___?**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) yet\
+(B) already\
+(C) still\
+(D) since\
+**Answer / উত্তৰ: (A) yet**\
+Explanation: Rule: 'Yet' is used at the end of questions and negatives about something expected.\
+ব্যাখ্যা: নিয়ম: প্ৰত্যাশিত কামৰ বিষয়ে প্ৰশ্ন বা নেতিবাচক বাক্যৰ শেষত 'yet' বহে।\
+*B11-C06-0025 · Adverbs · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**26.** Choose the correct option to fill in the blank: **She is ___ to travel alone.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) old enough\
+(B) enough old\
+(C) enough older\
+(D) old too\
+**Answer / উত্তৰ: (A) old enough**\
+Explanation: Rule: As an adverb, 'enough' comes after the adjective it modifies.\
+ব্যাখ্যা: নিয়ম: ক্ৰিয়া-বিশেষণ হিচাপে 'enough' বিশেষণৰ পিছত বহে।\
+*B11-C06-0026 · Adverbs · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**27.** Choose the grammatically correct sentence:\
+ব্যাকৰণগতভাৱে শুদ্ধ বাক্যটো বাছি উলিওৱা:\
+(A) Rina is as tall than her brother.\
+(B) Rina is so tall as her brother.\
+(C) Rina is as tall as her brother.\
+(D) Rina is as taller as her brother.\
+**Answer / উত্তৰ: (C) Rina is as tall as her brother.**\
+Explanation: Rule: Equal comparison uses 'as + positive adjective + as'.\
+ব্যাখ্যা: নিয়ম: সমান তুলনাত 'as + মূল বিশেষণ + as' বহে।\
+*B11-C06-0027 · Degrees of comparison · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**28.** Choose the positive degree of: **worse**\
+বিশেষণটোৰ মূল ৰূপটো বাছি উলিওৱা:\
+(A) badly\
+(B) worst\
+(C) poor\
+(D) bad\
+**Answer / উত্তৰ: (D) bad**\
+Explanation: Rule: bad – worse – worst.\
+ব্যাখ্যা: নিয়ম: bad – worse – worst।\
+*B11-C06-0028 · Degrees of comparison · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** Choose the comparative degree of: **little**\
+বিশেষণটোৰ তুলনাবাচক ৰূপটো বাছি উলিওৱা:\
+(A) littler\
+(B) less\
+(C) least\
+(D) lesser than\
+**Answer / উত্তৰ: (B) less**\
+Explanation: Rule: little – less – least.\
+ব্যাখ্যা: নিয়ম: little – less – least।\
+*B11-C06-0029 · Degrees of comparison · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**30.** Which of these adjectives is not normally compared (has no comparative degree)?\
+তলৰ কোনটো বিশেষণৰ সাধাৰণতে তুলনাবাচক ৰূপ নহয়?\
+(A) tall\
+(B) happy\
+(C) good\
+(D) unique\
+**Answer / উত্তৰ: (D) unique**\
+Explanation: Rule: Absolute adjectives such as 'unique', 'perfect' and 'complete' are not normally compared.\
+ব্যাখ্যা: নিয়ম: 'unique', 'perfect', 'complete' আদি পৰম বিশেষণৰ সাধাৰণতে তুলনা নহয়।\
+*B11-C06-0030 · Degrees of comparison · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
 ## 6.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -212,5 +380,5 @@ Explanation: Rule: Adverbs of frequency (always, often, never) come before the m
 | E2 | NCERT/SEBA English grammar textbooks (Classes VI–X) | **Book check pending** |
 | E3 | Cambridge / Oxford learner's dictionaries (meanings, spellings, usage) | **Check pending** |
 
-All 15 questions are **\[Practice\]** questions written for this book; none is a previous-year question. They stay at status Fact-checked (not Verified) until the checks above are done.\
-আটাইকেইটা (১৫টা) প্ৰশ্ন এই কিতাপৰ বাবে লিখা **\[অনুশীলনী\]** প্ৰশ্ন; কোনোটোৱেই পূৰ্বৰ বছৰৰ প্ৰশ্ন নহয়। ওপৰৰ পৰীক্ষাসমূহ নোহোৱালৈকে এইবোৰ "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।
+All 30 questions are **\[Practice\]** questions written for this book; none is a previous-year question. They stay at status Fact-checked (not Verified) until the checks above are done.\
+আটাইকেইটা (৩০টা) প্ৰশ্ন এই কিতাপৰ বাবে লিখা **\[অনুশীলনী\]** প্ৰশ্ন; কোনোটোৱেই পূৰ্বৰ বছৰৰ প্ৰশ্ন নহয়। ওপৰৰ পৰীক্ষাসমূহ নোহোৱালৈকে এইবোৰ "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

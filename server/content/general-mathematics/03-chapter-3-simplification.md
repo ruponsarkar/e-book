@@ -24,8 +24,8 @@
 
 ## 3.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 40 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (৪০টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 55 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (৫৫টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** Simplify: **18 + 6 ÷ 3 × 2 − 4**\
 সৰল কৰা: **১৮ + ৬ ÷ ৩ × ২ − ৪**\
@@ -466,6 +466,174 @@ a = ৭ আৰু b = ৩ হ'লে **(a² − b²) ÷ (a − b)** সৰল �
 Solution: (a² − b²) ÷ (a − b) = a + b = 7 + 3 = 10.\
 সমাধান: (a² − b²) ÷ (a − b) = a + b = ৭ + ৩ = ১০।\
 *B12-C03-0040 · Algebraic simplification · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**41.** Simplify: **36 ÷ 4 × 3 + 2² − 5**\
+সৰল কৰা:\
+(A) 22 / ২২\
+(B) 28 / ২৮\
+(C) 30 / ৩০\
+(D) 26 / ২৬\
+**Answer / উত্তৰ: (D) 26 / ২৬**\
+Solution: BODMAS: 36 ÷ 4 = 9; 9 × 3 = 27; 27 + 4 − 5 = 26.\
+সমাধান: BODMAS: ৩৬ ÷ ৪ = ৯; ৯ × ৩ = ২৭; ২৭ + ৪ − ৫ = ২৬।\
+*B12-C03-0041 · BODMAS · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**42.** Simplify: **150 − [40 + {30 − (12 − 4)}]**\
+সৰল কৰা:\
+(A) 92 / ৯২\
+(B) 72 / ৭২\
+(C) 84 / ৮৪\
+(D) 88 / ৮৮\
+**Answer / উত্তৰ: (D) 88 / ৮৮**\
+Solution: 12 − 4 = 8; 30 − 8 = 22; 40 + 22 = 62; 150 − 62 = 88.\
+সমাধান: ১২ − ৪ = ৮; ৩০ − ৮ = ২২; ৪০ + ২২ = ৬২; ১৫০ − ৬২ = ৮৮।\
+*B12-C03-0042 · Brackets · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**43.** Simplify: **2/5 + 3/10 − 1/4**\
+সৰল কৰা:\
+(A) 9/20 / ৯/২০\
+(B) 1/2 / ১/২\
+(C) 11/20 / ১১/২০\
+(D) 7/20 / ৭/২০\
+**Answer / উত্তৰ: (A) 9/20 / ৯/২০**\
+Solution: LCD 20: 8/20 + 6/20 − 5/20 = 9/20.\
+সমাধান: উমৈহতীয়া হৰ ২০: ৮/২০ + ৬/২০ − ৫/২০ = ৯/২০।\
+*B12-C03-0043 · Fractions · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**44.** Simplify: **(5/6) ÷ (10/9) × (4/3)**\
+সৰল কৰা:\
+(A) 2/3 / ২/৩\
+(B) 1 / ১\
+(C) 5/4 / ৫/৪\
+(D) 4/9 / ৪/৯\
+**Answer / উত্তৰ: (B) 1 / ১**\
+Solution: (5/6) × (9/10) = 3/4; (3/4) × (4/3) = 1.\
+সমাধান: (৫/৬) × (৯/১০) = ৩/৪; (৩/৪) × (৪/৩) = ১।\
+*B12-C03-0044 · Fractions · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**45.** Simplify: **0.25 × 0.4**\
+সৰল কৰা:\
+(A) 0.1 / ০.১\
+(B) 0.01 / ০.০১\
+(C) 1 / ১\
+(D) 0.001 / ০.০০১\
+**Answer / উত্তৰ: (A) 0.1 / ০.১**\
+Solution: 25 × 4 = 100, with three decimal places: 0.100 = 0.1.\
+সমাধান: ২৫ × ৪ = ১০০, তিনিটা দশমিক স্থানসহ: ০.১০০ = ০.১।\
+*B12-C03-0045 · Decimals · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**46.** Simplify: **7.2 ÷ 0.08**\
+সৰল কৰা:\
+(A) 9 / ৯\
+(B) 90 / ৯০\
+(C) 900 / ৯০০\
+(D) 0.9 / ০.৯\
+**Answer / উত্তৰ: (B) 90 / ৯০**\
+Solution: 7.2 ÷ 0.08 = 720 ÷ 8 = 90.\
+সমাধান: ৭.২ ÷ ০.০৮ = ৭২০ ÷ ৮ = ৯০।\
+*B12-C03-0046 · Decimals · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**47.** Simplify: **3 1/3 × 2 1/4**\
+সৰল কৰা:\
+(A) 6 1/12 / ৬ ১/১২\
+(B) 7 1/4 / ৭ ১/৪\
+(C) 7 1/2 / ৭ ১/২\
+(D) 5 3/4 / ৫ ৩/৪\
+**Answer / উত্তৰ: (C) 7 1/2 / ৭ ১/২**\
+Solution: (10/3) × (9/4) = 90/12 = 15/2 = 7 1/2.\
+সমাধান: (১০/৩) × (৯/৪) = ৯০/১২ = ১৫/২ = ৭ ১/২।\
+*B12-C03-0047 · Mixed fractions · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**48.** Simplify: **15% of 360 + 20% of 150**\
+সৰল কৰা:\
+(A) 74 / ৭৪\
+(B) 90 / ৯০\
+(C) 84 / ৮৪\
+(D) 64 / ৬৪\
+**Answer / উত্তৰ: (C) 84 / ৮৪**\
+Solution: 15% of 360 = 54 and 20% of 150 = 30; total 84.\
+সমাধান: ৩৬০ৰ ১৫% = ৫৪ আৰু ১৫০ৰ ২০% = ৩০; মুঠ ৮৪।\
+*B12-C03-0048 · Percentages · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**49.** Simplify: **√2304**\
+সৰল কৰা:\
+(A) 42 / ৪২\
+(B) 48 / ৪৮\
+(C) 46 / ৪৬\
+(D) 52 / ৫২\
+**Answer / উত্তৰ: (B) 48 / ৪৮**\
+Solution: 48 × 48 = 2304.\
+সমাধান: ৪৮ × ৪৮ = ২৩০৪।\
+*B12-C03-0049 · Square roots · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**50.** Simplify: **102²**\
+সৰল কৰা:\
+(A) 10204 / ১০২০৪\
+(B) 10402 / ১০৪০২\
+(C) 10424 / ১০৪২৪\
+(D) 10404 / ১০৪০৪\
+**Answer / উত্তৰ: (D) 10404 / ১০৪০৪**\
+Solution: (100 + 2)² = 10000 + 400 + 4 = 10404.\
+সমাধান: (১০০ + ২)² = ১০০০০ + ৪০০ + ৪ = ১০৪০৪।\
+*B12-C03-0050 · Squares · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**51.** Simplify: **205 × 195**\
+সৰল কৰা:\
+(A) 39925 / ৩৯৯২৫\
+(B) 40025 / ৪০০২৫\
+(C) 39975 / ৩৯৯৭৫\
+(D) 39995 / ৩৯৯৯৫\
+**Answer / উত্তৰ: (C) 39975 / ৩৯৯৭৫**\
+Solution: (200 + 5)(200 − 5) = 40000 − 25 = 39975.\
+সমাধান: (২০০ + ৫)(২০০ − ৫) = ৪০০০০ − ২৫ = ৩৯৯৭৫।\
+*B12-C03-0051 · Identities · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**52.** Simplify: **(0.6)³**\
+সৰল কৰা:\
+(A) 0.018 / ০.০১৮\
+(B) 2.16 / ২.১৬\
+(C) 0.216 / ০.২১৬\
+(D) 0.36 / ০.৩৬\
+**Answer / উত্তৰ: (C) 0.216 / ০.২১৬**\
+Solution: 6³ = 216, with three decimal places: 0.216.\
+সমাধান: ৬³ = ২১৬, তিনিটা দশমিক স্থানসহ: ০.২১৬।\
+*B12-C03-0052 · Decimals · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**53.** Find the missing number: **? ÷ 6 × 4 = 56**\
+নোহোৱা সংখ্যাটো উলিওৱা:\
+(A) 84 / ৮৪\
+(B) 72 / ৭২\
+(C) 96 / ৯৬\
+(D) 64 / ৬৪\
+**Answer / উত্তৰ: (A) 84 / ৮৪**\
+Solution: ? ÷ 6 = 56 ÷ 4 = 14, so ? = 14 × 6 = 84.\
+সমাধান: ? ÷ ৬ = ৫৬ ÷ ৪ = ১৪, গতিকে ? = ১৪ × ৬ = ৮৪।\
+*B12-C03-0053 · Missing number · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**54.** Find the missing number: **35% of ? = 140**\
+নোহোৱা সংখ্যাটো উলিওৱা:\
+(A) 350 / ৩৫০\
+(B) 490 / ৪৯০\
+(C) 420 / ৪২০\
+(D) 400 / ৪০০\
+**Answer / উত্তৰ: (D) 400 / ৪০০**\
+Solution: ? = 140 × 100 / 35 = 400.\
+সমাধান: ? = ১৪০ × ১০০ / ৩৫ = ৪০০।\
+*B12-C03-0054 · Missing number · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**55.** Simplify: **(1 + 1/2)(1 + 1/3)(1 + 1/4) … (1 + 1/9)**\
+সৰল কৰা:\
+(A) 9/2 / ৯/২\
+(B) 10 / ১০\
+(C) 11/2 / ১১/২\
+(D) 5 / ৫\
+**Answer / উত্তৰ: (D) 5 / ৫**\
+Solution: The product is (3/2)(4/3)(5/4) … (10/9); everything cancels except 10/2 = 5.\
+সমাধান: পূৰণফল (৩/২)(৪/৩)(৫/৪) … (১০/৯); ১০/২ = ৫ৰ বাহিৰে সকলো কাটি যায়।\
+*B12-C03-0055 · Patterns · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
 
 ## 3.3 References and verification status / উৎস আৰু সত্যাপন
 

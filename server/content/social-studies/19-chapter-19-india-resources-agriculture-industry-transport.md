@@ -26,8 +26,8 @@
 
 ## 19.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 32 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৩২টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a short explanation follow each question. All 47 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু চমু ব্যাখ্যা দিয়া হৈছে। আটাইকেইটা (৪৭টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 ### A. Agriculture / কৃষি
 
@@ -422,6 +422,174 @@ Explanation: The arch stands about 359 m above the river bed on the Udhampur–S
 ব্যাখ্যা: আৰ্চটো উধমপুৰ–শ্ৰীনগৰ–বাৰামুল্লা ৰেল সংযোগত নদীৰ তলিৰ পৰা প্ৰায় ৩৫৯ মিটাৰ ওপৰত আছে।\
 *B8-C19-0032 · Railways · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
 
+<!-- supplement-2026-12 -->
+### F. More practice / অধিক অনুশীলন
+
+**33.** The leading jute-producing state of India is:\
+ভাৰতৰ আটাইতকৈ বেছি মৰাপাট উৎপাদনকাৰী ৰাজ্য কোনখন?\
+(A) Punjab / পঞ্জাব\
+(B) West Bengal / পশ্চিমবংগ\
+(C) Gujarat / গুজৰাট\
+(D) Kerala / কেৰেলা\
+**Answer / উত্তৰ: (B) West Bengal / পশ্চিমবংগ**\
+Explanation: Jute is called the "golden fibre". [X1]\
+ব্যাখ্যা: মৰাপাটক "সোণালী আঁহ" বোলা হয়।\
+*B8-C19-0033 · Agriculture · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**34.** The leading sugarcane-producing state of India is:\
+ভাৰতৰ আটাইতকৈ বেছি কুঁহিয়াৰ উৎপাদনকাৰী ৰাজ্য কোনখন?\
+(A) Rajasthan / ৰাজস্থান\
+(B) Assam / অসম\
+(C) Uttar Pradesh / উত্তৰ প্ৰদেশ\
+(D) West Bengal / পশ্চিমবংগ\
+**Answer / উত্তৰ: (C) Uttar Pradesh / উত্তৰ প্ৰদেশ**\
+Explanation: Maharashtra is the other major producer. [X1]\
+ব্যাখ্যা: মহাৰাষ্ট্ৰ আন এখন প্ৰধান উৎপাদক।\
+*B8-C19-0034 · Agriculture · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**35.** The leading natural rubber-producing state of India is:\
+ভাৰতৰ আটাইতকৈ বেছি প্ৰাকৃতিক ৰবৰ উৎপাদনকাৰী ৰাজ্য কোনখন?\
+(A) Kerala / কেৰেলা\
+(B) Punjab / পঞ্জাব\
+(C) Rajasthan / ৰাজস্থান\
+(D) Haryana / হাৰিয়ানা\
+**Answer / উত্তৰ: (A) Kerala / কেৰেলা**\
+Explanation: Tripura is the second-largest producer. [X1]\
+ব্যাখ্যা: ত্ৰিপুৰা দ্বিতীয় বৃহত্তম উৎপাদক।\
+*B8-C19-0035 · Agriculture · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**36.** India's leading producer of mulberry silk is:\
+ভাৰতৰ আটাইতকৈ বেছি তুঁত ৰেচম উৎপাদনকাৰী ৰাজ্য কোনখন?\
+(A) Karnataka / কৰ্ণাটক\
+(B) Assam / অসম\
+(C) Punjab / পঞ্জাব\
+(D) Rajasthan / ৰাজস্থান\
+**Answer / উত্তৰ: (A) Karnataka / কৰ্ণাটক**\
+Explanation: Most of India's mulberry silk comes from the southern states. [X1]\
+ব্যাখ্যা: ভাৰতৰ বেছিভাগ তুঁত ৰেচম দক্ষিণৰ ৰাজ্যসমূহৰ পৰা আহে।\
+*B8-C19-0036 · Agriculture · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**37.** The Jharia coalfield, one of India's most important, is in:\
+ভাৰতৰ অন্যতম গুৰুত্বপূৰ্ণ ঝৰিয়া কয়লা ক্ষেত্ৰ ক'ত?\
+(A) Assam / অসম\
+(B) Odisha / ওড়িশা\
+(C) Jharkhand / ঝাৰখণ্ড\
+(D) Chhattisgarh / ছত্তীছগড়\
+**Answer / উত্তৰ: (C) Jharkhand / ঝাৰখণ্ড**\
+Explanation: It is the main source of coking coal for steel plants. [X1]\
+ব্যাখ্যা: ই তীখা উদ্যোগৰ বাবে ক'কিং কয়লাৰ প্ৰধান উৎস।\
+*B8-C19-0037 · Minerals · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**38.** Ankleshwar is an important onshore oil field in:\
+আংক্লেশ্বৰ ক'ত থকা এটা গুৰুত্বপূৰ্ণ স্থলভাগৰ তেলক্ষেত্ৰ?\
+(A) Assam / অসম\
+(B) Rajasthan / ৰাজস্থান\
+(C) Tamil Nadu / তামিলনাডু\
+(D) Gujarat / গুজৰাট\
+**Answer / উত্তৰ: (D) Gujarat / গুজৰাট**\
+Explanation: Oil was found there in 1960. [X1]\
+ব্যাখ্যা: ১৯৬০ চনত তাত তেল পোৱা গৈছিল।\
+*B8-C19-0038 · Energy · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**39.** The Kudankulam nuclear power plant is in:\
+কুডানকুলাম পাৰমাণৱিক বিদ্যুৎ কেন্দ্ৰ ক'ত?\
+(A) Maharashtra / মহাৰাষ্ট্ৰ\
+(B) Rajasthan / ৰাজস্থান\
+(C) Karnataka / কৰ্ণাটক\
+(D) Tamil Nadu / তামিলনাডু\
+**Answer / উত্তৰ: (D) Tamil Nadu / তামিলনাডু**\
+Explanation: It was built with Russian cooperation. [X1]\
+ব্যাখ্যা: ৰাছিয়াৰ সহযোগত ইয়াক নিৰ্মাণ কৰা হৈছে।\
+*B8-C19-0039 · Energy · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**40.** The Bhadla Solar Park, among the largest in the world, is in:\
+পৃথিৱীৰ বৃহত্তম সৌৰ উদ্যানসমূহৰ অন্যতম ভাদলা চ'লাৰ পাৰ্ক ক'ত?\
+(A) Gujarat / গুজৰাট\
+(B) Tamil Nadu / তামিলনাডু\
+(C) Rajasthan / ৰাজস্থান\
+(D) Madhya Pradesh / মধ্যপ্ৰদেশ\
+**Answer / উত্তৰ: (C) Rajasthan / ৰাজস্থান**\
+Explanation: It is in Jodhpur district, an area with strong sunshine. [X1]\
+ব্যাখ্যা: ই প্ৰখৰ ৰ'দ থকা যোধপুৰ জিলাত অৱস্থিত।\
+*B8-C19-0040 · Energy · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**41.** Odisha is India's leading producer of:\
+ওড়িশা ভাৰতত কিহৰ আটাইতকৈ বেছি উৎপাদক?\
+(A) Iron ore / লোহা আকৰ\
+(B) Tea / চাহ\
+(C) Coffee / কফি\
+(D) Rubber / ৰবৰ\
+**Answer / উত্তৰ: (A) Iron ore / লোহা আকৰ**\
+Explanation: Its mines are mainly in Keonjhar and Sundargarh districts. [X1]\
+ব্যাখ্যা: ইয়াৰ খনিবোৰ মূলতঃ কেওঞ্ঝৰ আৰু সুন্দৰগড় জিলাত।\
+*B8-C19-0041 · Minerals · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**42.** Ahmedabad is often called the:\
+আহমেদাবাদক প্ৰায়ে কি বোলা হয়?\
+(A) Silicon Valley of India / ভাৰতৰ চিলিকন ভেলী\
+(B) Pittsburgh of India / ভাৰতৰ পিটছবাৰ্গ\
+(C) Detroit of India / ভাৰতৰ ডেট্ৰইট\
+(D) Manchester of India / ভাৰতৰ মেনচেষ্টাৰ\
+**Answer / উত্তৰ: (D) Manchester of India / ভাৰতৰ মেনচেষ্টাৰ**\
+Explanation: The nickname comes from its many cotton textile mills. [X1]\
+ব্যাখ্যা: বহুতো কপাহী বস্ত্ৰ কলৰ বাবে এই উপনাম।\
+*B8-C19-0042 · Industry · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**43.** The Konkan Railway runs along the west coast through Maharashtra, Goa and:\
+কোংকণ ৰেলৱে মহাৰাষ্ট্ৰ, গোৱা আৰু কোন ৰাজ্যৰ মাজেৰে পশ্চিম উপকূলেৰে গৈছে?\
+(A) Gujarat / গুজৰাট\
+(B) Karnataka / কৰ্ণাটক\
+(C) Tamil Nadu / তামিলনাডু\
+(D) Andhra Pradesh / অন্ধ্ৰপ্ৰদেশ\
+**Answer / উত্তৰ: (B) Karnataka / কৰ্ণাটক**\
+Explanation: Completed in 1998, it crosses many rivers and tunnels through the Western Ghats. [X1]\
+ব্যাখ্যা: ১৯৯৮ চনত সম্পূৰ্ণ হোৱা এই ৰেলপথে বহু নদী পাৰ হয় আৰু পশ্চিমঘাটৰ মাজেৰে সুৰংগেৰে যায়।\
+*B8-C19-0043 · Transport · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**44.** India's longest national highway, NH 44, runs from:\
+ভাৰতৰ আটাইতকৈ দীঘল ৰাষ্ট্ৰীয় ঘাইপথ NH 44 ক'ৰ পৰা ক'লৈ গৈছে?\
+(A) Delhi to Kolkata / দিল্লীৰ পৰা কলকাতালৈ\
+(B) Mumbai to Chennai / মুম্বাইৰ পৰা চেন্নাইলৈ\
+(C) Srinagar to Kanyakumari / শ্ৰীনগৰৰ পৰা কন্যাকুমাৰীলৈ\
+(D) Porbandar to Silchar / পোৰবন্দৰৰ পৰা শিলচৰলৈ\
+**Answer / উত্তৰ: (C) Srinagar to Kanyakumari / শ্ৰীনগৰৰ পৰা কন্যাকুমাৰীলৈ**\
+Explanation: It is about 4,000 km long. [X1]\
+ব্যাখ্যা: ই প্ৰায় ৪,০০০ কি.মি. দীঘল।\
+*B8-C19-0044 · Transport · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**45.** Paradip, a major port on the east coast, is in:\
+পূব উপকূলৰ প্ৰধান বন্দৰ পাৰাদ্বীপ ক'ত?\
+(A) Andhra Pradesh / অন্ধ্ৰপ্ৰদেশ\
+(B) West Bengal / পশ্চিমবংগ\
+(C) Tamil Nadu / তামিলনাডু\
+(D) Odisha / ওড়িশা\
+**Answer / উত্তৰ: (D) Odisha / ওড়িশা**\
+Explanation: It handles large volumes of iron ore and coal. [X1]\
+ব্যাখ্যা: ই বৃহৎ পৰিমাণৰ লোহা আকৰ আৰু কয়লা নিয়ন্ত্ৰণ কৰে।\
+*B8-C19-0045 · Transport · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**46.** Jawaharlal Nehru Port (Nhava Sheva), India's busiest container port, serves:\
+ভাৰতৰ আটাইতকৈ ব্যস্ত কণ্টেইনাৰ বন্দৰ জৱাহৰলাল নেহৰু বন্দৰ (নৱা শ্বেৱা)ই ক'ৰ সেৱা আগবঢ়ায়?\
+(A) Mumbai / মুম্বাই\
+(B) Chennai / চেন্নাই\
+(C) Kolkata / কলকাতা\
+(D) Kochi / কোচি\
+**Answer / উত্তৰ: (A) Mumbai / মুম্বাই**\
+Explanation: It was built in the 1980s to relieve pressure on Mumbai Port. [X1]\
+ব্যাখ্যা: মুম্বাই বন্দৰৰ ওপৰৰ হেঁচা কমাবলৈ ১৯৮০ৰ দশকত ইয়াক নিৰ্মাণ কৰা হৈছিল।\
+*B8-C19-0046 · Transport · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
+**47.** India's first electric train ran in 1925 in:\
+১৯২৫ চনত ভাৰতৰ প্ৰথম বৈদ্যুতিক ৰেল ক'ত চলিছিল?\
+(A) Calcutta / কলিকতা\
+(B) Bombay (Mumbai) / বম্বে (মুম্বাই)\
+(C) Madras / মাদ্ৰাজ\
+(D) Delhi / দিল্লী\
+**Answer / উত্তৰ: (B) Bombay (Mumbai) / বম্বে (মুম্বাই)**\
+Explanation: It ran between Bombay VT and Kurla on 3 February 1925. [X1]\
+ব্যাখ্যা: ১৯২৫ চনৰ ৩ ফেব্ৰুৱাৰীত ই বম্বে ভি.টি. আৰু কুৰ্লাৰ মাজত চলিছিল।\
+*B8-C19-0047 · Transport · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, APC, APSI, SSC*
+
 ## 19.3 References and verification status / উৎস আৰু সত্যাপন
 
 | Code | Source | Status |
@@ -435,5 +603,6 @@ Explanation: The arch stands about 359 m above the river bed on the Udhampur–S
 | T2 | PIB — Dhola–Sadiya bridge (May 2017) and Bogibeel bridge (December 2018) | Widely reported official facts; link to be added before print |
 | T3 | PIB / Ministry of Railways — Chenab bridge, inaugurated June 2025 | Widely reported official fact; link to be added before print |
 
-All 32 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
+| X1 | NCERT *Contemporary India* II (Class 10) and *India: People and Economy* (Class 12); Ministry of Agriculture (state-wise production); Indian Railways; Ministry of Ports, Shipping and Waterways; NHAI | Checked December 2026 |
+All 47 questions are **\[Practice\]**. Questions whose source is marked *check pending* stay at status Fact-checked (not Verified) until that check is done.\
 আটাইকেইটা প্ৰশ্ন **\[অনুশীলনী\]**। উৎস *পৰীক্ষা বাকী* বুলি চিহ্নিত প্ৰশ্নবোৰ সেই পৰীক্ষা নোহোৱালৈকে "তথ্য-পৰীক্ষিত" (সত্যাপিত নহয়) হৈ থাকিব।

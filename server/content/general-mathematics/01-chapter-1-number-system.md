@@ -26,8 +26,8 @@
 
 ## 1.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 48 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (৪৮টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a worked solution follow each question. All 63 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু সমাধান দিয়া হৈছে। আটাইকেইটা (৬৩টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** What is the smallest prime number?\
 আটাইতকৈ সৰু মৌলিক সংখ্যাটো কি?\
@@ -556,6 +556,174 @@ Solution: 3 and 5 are co-prime, so the number is divisible by 3 × 5 = 15.\
 Solution: Remainder on division by 9 = remainder of the digit sum: 1 + 7 + 8 + 9 + 3 = 28 → 2 + 8 = 10 → 1.\
 সমাধান: ৯-ৰে হৰণৰ ভাগশেষ = অংকৰ যোগফলৰ ভাগশেষ: ১ + ৭ + ৮ + ৯ + ৩ = ২৮ → ২ + ৮ = ১০ → ১।\
 *B12-C01-0048 · Remainders · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**49.** How many prime numbers are there between 50 and 100?\
+৫০ আৰু ১০০ৰ মাজত কেইটা মৌলিক সংখ্যা আছে?\
+(A) 10 / ১০\
+(B) 8 / ৮\
+(C) 9 / ৯\
+(D) 11 / ১১\
+**Answer / উত্তৰ: (A) 10 / ১০**\
+Solution: They are 53, 59, 61, 67, 71, 73, 79, 83, 89 and 97: 10 primes.\
+সমাধান: সেইবোৰ হ'ল ৫৩, ৫৯, ৬১, ৬৭, ৭১, ৭৩, ৭৯, ৮৩, ৮৯ আৰু ৯৭: ১০টা মৌলিক সংখ্যা।\
+*B12-C01-0049 · Prime numbers · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**50.** What is the unit digit of 8^47?\
+৮^৪৭ৰ একক অংকটো কি?\
+(A) 4 / ৪\
+(B) 6 / ৬\
+(C) 2 / ২\
+(D) 8 / ৮\
+**Answer / উত্তৰ: (C) 2 / ২**\
+Solution: Unit digits of powers of 8 repeat in the cycle 8, 4, 2, 6. 47 ÷ 4 leaves remainder 3, so the unit digit is 2.\
+সমাধান: ৮-ৰ ঘাতৰ একক অংক ৮, ৪, ২, ৬ চক্ৰত পুনৰাবৃত্তি হয়। ৪৭ ÷ ৪ ৰ ভাগশেষ ৩, গতিকে একক অংক ২।\
+*B12-C01-0050 · Unit digit · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**51.** What is the unit digit of 13^42?\
+১৩^৪২ৰ একক অংকটো কি?\
+(A) 3 / ৩\
+(B) 1 / ১\
+(C) 9 / ৯\
+(D) 7 / ৭\
+**Answer / উত্তৰ: (C) 9 / ৯**\
+Solution: Only the unit digit 3 matters; its powers cycle 3, 9, 7, 1. 42 ÷ 4 leaves remainder 2, so the unit digit is 9.\
+সমাধান: কেৱল একক অংক ৩ গুৰুত্বপূৰ্ণ; ইয়াৰ ঘাত ৩, ৯, ৭, ১ চক্ৰত চলে। ৪২ ÷ ৪ ৰ ভাগশেষ ২, গতিকে একক অংক ৯।\
+*B12-C01-0051 · Unit digit · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**52.** How many zeros are there at the end of 75! (factorial 75)?\
+৭৫! (৭৫ৰ ফেক্টৰিয়েল)-ৰ শেষত কেইটা শূন্য আছে?\
+(A) 15 / ১৫\
+(B) 17 / ১৭\
+(C) 19 / ১৯\
+(D) 18 / ১৮\
+**Answer / উত্তৰ: (D) 18 / ১৮**\
+Solution: Zeros = [75/5] + [75/25] = 15 + 3 = 18.\
+সমাধান: শূন্যৰ সংখ্যা = [৭৫/৫] + [৭৫/২৫] = ১৫ + ৩ = ১৮।\
+*B12-C01-0052 · Trailing zeros · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**53.** How many factors does 120 have?\
+১২০ৰ কেইটা উৎপাদক আছে?\
+(A) 12 / ১২\
+(B) 16 / ১৬\
+(C) 14 / ১৪\
+(D) 18 / ১৮\
+**Answer / উত্তৰ: (B) 16 / ১৬**\
+Solution: 120 = 2³ × 3 × 5, so the number of factors = (3+1)(1+1)(1+1) = 16.\
+সমাধান: ১২০ = ২³ × ৩ × ৫, গতিকে উৎপাদকৰ সংখ্যা = (৩+১)(১+১)(১+১) = ১৬।\
+*B12-C01-0053 · Factors · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**54.** What is the largest four-digit number divisible by 19?\
+১৯ৰে বিভাজ্য আটাইতকৈ ডাঙৰ চাৰি অংকৰ সংখ্যাটো কি?\
+(A) 9975 / ৯৯৭৫\
+(B) 9990 / ৯৯৯০\
+(C) 9994 / ৯৯৯৪\
+(D) 9996 / ৯৯৯৬\
+**Answer / উত্তৰ: (C) 9994 / ৯৯৯৪**\
+Solution: 9999 ÷ 19 leaves remainder 5, so 9999 − 5 = 9994.\
+সমাধান: ৯৯৯৯ ÷ ১৯ ৰ ভাগশেষ ৫, গতিকে ৯৯৯৯ − ৫ = ৯৯৯৪।\
+*B12-C01-0054 · Divisibility · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**55.** What is the remainder when 3^20 is divided by 8?\
+৩^২০ক ৮ৰে হৰণ কৰিলে ভাগশেষ কিমান হ'ব?\
+(A) 3 / ৩\
+(B) 5 / ৫\
+(C) 7 / ৭\
+(D) 1 / ১\
+**Answer / উত্তৰ: (D) 1 / ১**\
+Solution: 3² = 9 leaves remainder 1 on division by 8, so 3^20 = (3²)^10 also leaves remainder 1.\
+সমাধান: ৩² = ৯ক ৮ৰে হৰণ কৰিলে ভাগশেষ ১, গতিকে ৩^২০ = (৩²)^১০-ৰো ভাগশেষ ১।\
+*B12-C01-0055 · Remainders · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**56.** What is the sum of the first 25 natural numbers?\
+প্ৰথম ২৫টা স্বাভাৱিক সংখ্যাৰ যোগফল কিমান?\
+(A) 300 / ৩০০\
+(B) 350 / ৩৫০\
+(C) 625 / ৬২৫\
+(D) 325 / ৩২৫\
+**Answer / উত্তৰ: (D) 325 / ৩২৫**\
+Solution: Sum = n(n+1)/2 = 25 × 26 / 2 = 325.\
+সমাধান: যোগফল = n(n+১)/২ = ২৫ × ২৬ / ২ = ৩২৫।\
+*B12-C01-0056 · Series · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**57.** What is the smallest number that must be added to 2500 to make it exactly divisible by 17?\
+২৫০০ক ১৭ৰে সম্পূৰ্ণ বিভাজ্য কৰিবলৈ ইয়াৰ লগত আটাইতকৈ সৰু কোন সংখ্যা যোগ কৰিব লাগিব?\
+(A) 16 / ১৬\
+(B) 1 / ১\
+(C) 15 / ১৫\
+(D) 14 / ১৪\
+**Answer / উত্তৰ: (A) 16 / ১৬**\
+Solution: 2500 ÷ 17 leaves remainder 1, so add 17 − 1 = 16.\
+সমাধান: ২৫০০ ÷ ১৭ ৰ ভাগশেষ ১, গতিকে ১৭ − ১ = ১৬ যোগ কৰিব লাগিব।\
+*B12-C01-0057 · Divisibility · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**58.** Which of these numbers is divisible by 8?\
+তলৰ কোনটো সংখ্যা ৮ৰে বিভাজ্য?\
+(A) 34516 / ৩৪৫১৬\
+(B) 34512 / ৩৪৫১২\
+(C) 34522 / ৩৪৫২২\
+(D) 34530 / ৩৪৫৩০\
+**Answer / উত্তৰ: (B) 34512 / ৩৪৫১২**\
+Solution: A number is divisible by 8 if its last three digits are; 512 = 8 × 64.\
+সমাধান: শেষৰ তিনিটা অংকৰে গঠিত সংখ্যা ৮ৰে বিভাজ্য হ'লে গোটেই সংখ্যাটো ৮ৰে বিভাজ্য; ৫১২ = ৮ × ৬৪।\
+*B12-C01-0058 · Divisibility · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**59.** The recurring decimal 0.2727… (27 recurring) as a fraction is:\
+পৌনঃপুনিক দশমিক ০.২৭২৭… (২৭ পুনৰাবৃত্ত)ক ভগ্নাংশ হিচাপে লিখিলে হয়:\
+(A) 27/100 / ২৭/১০০\
+(B) 3/10 / ৩/১০\
+(C) 2/7 / ২/৭\
+(D) 3/11 / ৩/১১\
+**Answer / উত্তৰ: (D) 3/11 / ৩/১১**\
+Solution: 0.2727… = 27/99 = 3/11.\
+সমাধান: ০.২৭২৭… = ২৭/৯৯ = ৩/১১।\
+*B12-C01-0059 · Recurring decimals · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**60.** How many numbers from 1 to 200 are divisible by both 4 and 6?\
+১ৰ পৰা ২০০লৈ কেইটা সংখ্যা ৪ আৰু ৬ দুয়োটাৰে বিভাজ্য?\
+(A) 12 / ১২\
+(B) 18 / ১৮\
+(C) 16 / ১৬\
+(D) 33 / ৩৩\
+**Answer / উত্তৰ: (C) 16 / ১৬**\
+Solution: Divisible by both 4 and 6 means divisible by their LCM 12; 200 ÷ 12 = 16 (remainder 8).\
+সমাধান: ৪ আৰু ৬ দুয়োটাৰে বিভাজ্য মানে ল.সা.গু. ১২ৰে বিভাজ্য; ২০০ ÷ ১২ = ১৬ (ভাগশেষ ৮)।\
+*B12-C01-0060 · Divisibility · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**61.** What is the sum of all even numbers from 2 to 50?\
+২ৰ পৰা ৫০লৈ সকলো যুগ্ম সংখ্যাৰ যোগফল কিমান?\
+(A) 625 / ৬২৫\
+(B) 650 / ৬৫০\
+(C) 600 / ৬০০\
+(D) 676 / ৬৭৬\
+**Answer / উত্তৰ: (B) 650 / ৬৫০**\
+Solution: 2 + 4 + … + 50 = 2(1 + 2 + … + 25) = 2 × 325 = 650.\
+সমাধান: ২ + ৪ + … + ৫০ = ২(১ + ২ + … + ২৫) = ২ × ৩২৫ = ৬৫০।\
+*B12-C01-0061 · Series · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**62.** The sum of two numbers is 28 and their product is 192. What is the larger number?\
+দুটা সংখ্যাৰ যোগফল ২৮ আৰু পূৰণফল ১৯২। ডাঙৰ সংখ্যাটো কি?\
+(A) 12 / ১২\
+(B) 16 / ১৬\
+(C) 18 / ১৮\
+(D) 24 / ২৪\
+**Answer / উত্তৰ: (B) 16 / ১৬**\
+Solution: The numbers are roots of t² − 28t + 192 = 0, i.e. 16 and 12.\
+সমাধান: সংখ্যা দুটা t² − ২৮t + ১৯২ = ০ৰ মূল, অৰ্থাৎ ১৬ আৰু ১২।\
+*B12-C01-0062 · Number problems · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**63.** A number leaves remainder 4 when divided by 7. What remainder does twice the number leave when divided by 7?\
+এটা সংখ্যাক ৭ৰে হৰণ কৰিলে ভাগশেষ ৪ থাকে। সংখ্যাটোৰ দুগুণক ৭ৰে হৰণ কৰিলে ভাগশেষ কিমান হ'ব?\
+(A) 1 / ১\
+(B) 4 / ৪\
+(C) 2 / ২\
+(D) 6 / ৬\
+**Answer / উত্তৰ: (A) 1 / ১**\
+Solution: Twice the remainder is 8, and 8 ÷ 7 leaves remainder 1.\
+সমাধান: ভাগশেষৰ দুগুণ ৮, আৰু ৮ ÷ ৭ ৰ ভাগশেষ ১।\
+*B12-C01-0063 · Remainders · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
 
 ## 1.3 References and verification status / উৎস আৰু সত্যাপন
 

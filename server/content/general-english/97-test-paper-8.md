@@ -1,213 +1,185 @@
 # Test Paper 8 / আৰ্হি প্ৰশ্নকাকত ৮
 
-**Coverage:** Part B Error Detection and Sentence Skills — Chapters 12–15 · **Time:** 30 minutes · **Total marks:** 25\
-**পাঠ্যক্ৰম:** খণ্ড B ভুল চিনাক্তকৰণ আৰু বাক্য গঠন — অধ্যায় ১২–১৫ · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
+**Coverage:** Part A Grammar I — Chapters 4–7 (agreement, articles, adjectives and adverbs, prepositions) · **Time:** 30 minutes · **Total marks:** 25\
+**পাঠ্যক্ৰম:** খণ্ড A ব্যাকৰণ ১ — অধ্যায় ৪–৭ · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
 
 **Instructions:** Each question carries 1 mark. Choose the one correct option. For ADRE-style practice, deduct 0.25 mark for each wrong answer. The answer key is at the end.\
 **নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ মূল্য ১ নম্বৰ। এটা শুদ্ধ বিকল্প বাছি উলিওৱা। ADRE ধৰণৰ অনুশীলনৰ বাবে প্ৰতিটো ভুল উত্তৰৰ বাবে ০.২৫ নম্বৰ কাটি লওক। উত্তৰমালা শেষত দিয়া আছে।
 
-**1.** The sentence is divided into parts. Choose the part that has an error. If there is no error, choose 'No error':\
-বাক্যটো কেইটামান অংশত ভগোৱা হৈছে। যিটো অংশত ভুল আছে সেইটো বাছি উলিওৱা। ভুল নাথাকিলে 'No error' বাছি লোৱা:\
-(A) He did not\
-(B) went to school\
-(C) because he was ill.\
-(D) No error
-
-**2.** Choose the option that best replaces the part in italics. If no change is needed, choose 'No improvement': **Please *let me know* your decision soon.**\
-হেলনীয়া আখৰৰ অংশটোৰ ঠাইত আটাইতকৈ উপযুক্ত বিকল্পটো বাছি উলিওৱা। সলনি কৰাৰ প্ৰয়োজন নহ'লে 'No improvement' বাছি লোৱা:\
-(A) let me to know\
-(B) make me know\
-(C) let me knowing\
-(D) No improvement
-
-**3.** Choose the correct option to fill in the blank: **The doctor advised him to ___ smoking.**\
+**1.** Choose the correct option to fill in the blank: **The news ___ very encouraging.**\
 খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) give in\
-(B) give up\
-(C) give away\
-(D) give out
+(A) are\
+(B) were\
+(C) is\
+(D) have been
 
-**4.** Choose the correct option to fill in the blank: **Please ___ attention to the instructions.**\
+**2.** Choose the correct option to fill in the blank: **The scissors ___ blunt.**\
 খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) give up\
-(B) make\
-(C) pay\
-(D) take off
+(A) are\
+(B) is\
+(C) was\
+(D) has
 
-**5.** Choose the correct option to fill in the blank: **She has been waiting for you ___ morning.**\
+**3.** Choose the correct option to fill in the blank: **I waited for ___ hour.**\
 খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) since\
-(B) for\
-(C) from\
-(D) by
+(A) a\
+(B) the\
+(C) an\
+(D) no article
 
-**6.** Arrange the parts P, Q, R and S to form a meaningful sentence:\
-P, Q, R আৰু S অংশকেইটা সজাই এটা অৰ্থপূৰ্ণ বাক্য গঠন কৰা:\
-P: was declared a World Heritage Site\
-Q: Kaziranga National Park\
-R: in 1985\
-S: by UNESCO\
-(A) PQRS\
-(B) QRSP\
-(C) QPSR\
-(D) SQPR
-
-**7.** The sentence is divided into parts. Choose the part that has an error. If there is no error, choose 'No error':\
-বাক্যটো কেইটামান অংশত ভগোৱা হৈছে। যিটো অংশত ভুল আছে সেইটো বাছি উলিওৱা। ভুল নাথাকিলে 'No error' বাছি লোৱা:\
-(A) I have seen\
-(B) the film\
-(C) yesterday.\
-(D) No error
-
-**8.** The sentence is divided into parts. Choose the part that has an error. If there is no error, choose 'No error':\
-বাক্যটো কেইটামান অংশত ভগোৱা হৈছে। যিটো অংশত ভুল আছে সেইটো বাছি উলিওৱা। ভুল নাথাকিলে 'No error' বাছি লোৱা:\
-(A) Do not tell anyone;\
-(B) this matter must remain\
-(C) between you and I.\
-(D) No error
-
-**9.** The sentence is divided into parts. Choose the part that has an error. If there is no error, choose 'No error':\
-বাক্যটো কেইটামান অংশত ভগোৱা হৈছে। যিটো অংশত ভুল আছে সেইটো বাছি উলিওৱা। ভুল নাথাকিলে 'No error' বাছি লোৱা:\
-(A) He returned back\
-(B) from Delhi\
-(C) last week.\
-(D) No error
-
-**10.** The sentence is divided into parts. Choose the part that has an error. If there is no error, choose 'No error':\
-বাক্যটো কেইটামান অংশত ভগোৱা হৈছে। যিটো অংশত ভুল আছে সেইটো বাছি উলিওৱা। ভুল নাথাকিলে 'No error' বাছি লোৱা:\
-(A) The scenery\
-(B) of Shillong\
-(C) is very beautiful.\
-(D) No error
-
-**11.** Choose the option that best replaces the part in italics. If no change is needed, choose 'No improvement': **It is high time we *go* home.**\
-হেলনীয়া আখৰৰ অংশটোৰ ঠাইত আটাইতকৈ উপযুক্ত বিকল্পটো বাছি উলিওৱা। সলনি কৰাৰ প্ৰয়োজন নহ'লে 'No improvement' বাছি লোৱা:\
-(A) went\
-(B) going\
-(C) had gone\
-(D) No improvement
-
-**12.** Choose the option that best replaces the part in italics. If no change is needed, choose 'No improvement': **Scarcely had he entered the room *than* the lights went out.**\
-হেলনীয়া আখৰৰ অংশটোৰ ঠাইত আটাইতকৈ উপযুক্ত বিকল্পটো বাছি উলিওৱা। সলনি কৰাৰ প্ৰয়োজন নহ'লে 'No improvement' বাছি লোৱা:\
-(A) when\
-(B) then\
-(C) while\
-(D) No improvement
-
-**13.** Choose the option that best replaces the part in italics. If no change is needed, choose 'No improvement': **He has been working here *since five years*.**\
-হেলনীয়া আখৰৰ অংশটোৰ ঠাইত আটাইতকৈ উপযুক্ত বিকল্পটো বাছি উলিওৱা। সলনি কৰাৰ প্ৰয়োজন নহ'লে 'No improvement' বাছি লোৱা:\
-(A) from five years\
-(B) for five years\
-(C) before five years\
-(D) No improvement
-
-**14.** Choose the option that best replaces the part in italics. If no change is needed, choose 'No improvement': **The *cattles are* grazing in the field.**\
-হেলনীয়া আখৰৰ অংশটোৰ ঠাইত আটাইতকৈ উপযুক্ত বিকল্পটো বাছি উলিওৱা। সলনি কৰাৰ প্ৰয়োজন নহ'লে 'No improvement' বাছি লোৱা:\
-(A) cattle is\
-(B) cattle are\
-(C) cattles is\
-(D) No improvement
-
-**15.** Choose the correct option to fill in the blank: **The floods caused ___ damage to crops in Lakhimpur.**\
+**4.** Choose the correct option to fill in the blank: **She sings ___.**\
 খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) extended\
-(B) expensive\
-(C) extending\
-(D) extensive
+(A) good\
+(B) better than\
+(C) best\
+(D) well
 
-**16.** Choose the correct option to fill in the blank: **This is the village ___ my grandfather was born.**\
+**5.** Choose the correct option to fill in the blank: **The prize money was shared ___ the five winners.**\
 খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) which\
-(B) where\
-(C) who\
-(D) whom
+(A) between\
+(B) with\
+(C) along\
+(D) among
 
-**17.** Arrange the parts P, Q, R and S to form a meaningful sentence:\
-P, Q, R আৰু S অংশকেইটা সজাই এটা অৰ্থপূৰ্ণ বাক্য গঠন কৰা:\
-P: but also\
-Q: not only intelligent\
-R: hard-working\
-S: she is\
-(A) QSPR\
-(B) SPQR\
-(C) QPSR\
-(D) SQPR
+**6.** Choose the correct option to fill in the blank: **He walked ___ the road to reach the other side.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) across\
+(B) along\
+(C) through\
+(D) over to
 
-**18.** Arrange the parts P, Q, R and S to form a meaningful sentence:\
-P, Q, R আৰু S অংশকেইটা সজাই এটা অৰ্থপূৰ্ণ বাক্য গঠন কৰা:\
-P: the old man\
-Q: walking with a stick\
-R: slowly crossed\
-S: the busy road\
-(A) PQRS\
-(B) SPQR\
-(C) QPRS\
-(D) RSPQ
-
-**19.** The first (1) and last (6) sentences are given. Arrange P, Q, R and S in the correct order:\
-প্ৰথম (১) আৰু শেষ (৬) বাক্য দিয়া আছে। P, Q, R আৰু S শুদ্ধ ক্ৰমত সজোৱা:\
-1. Ramesh wanted to become a police officer.\
-P: So he began to study and exercise every day.\
-Q: He knew that the test needed both knowledge and fitness.\
-R: After a year of hard work, he sat for the examination.\
-S: He passed it in his first attempt.\
-6. His parents were very proud of him.\
-(A) PQRS\
-(B) QRPS\
-(C) QPRS\
-(D) RQPS
-
-**20.** The first (1) and last (6) sentences are given. Arrange P, Q, R and S in the correct order:\
-প্ৰথম (১) আৰু শেষ (৬) বাক্য দিয়া আছে। P, Q, R আৰু S শুদ্ধ ক্ৰমত সজোৱা:\
-1. Water is essential for life.\
-P: Yet in many places people do not get clean water.\
-Q: Plants, animals and human beings all need it.\
-R: We must therefore use water carefully.\
-S: Dirty water causes many diseases.\
-6. Saving water today will protect our future.\
-(A) PQSR\
-(B) RQPS\
-(C) QPSR\
-(D) SPQR
-
-**21.** The sentence is divided into parts. Choose the part that has an error. If there is no error, choose 'No error':\
-বাক্যটো কেইটামান অংশত ভগোৱা হৈছে। যিটো অংশত ভুল আছে সেইটো বাছি উলিওৱা। ভুল নাথাকিলে 'No error' বাছি লোৱা:\
-(A) Everyone must\
-(B) bring their\
-(C) own lunch.\
-(D) No error
-
-**22.** The sentence is divided into parts. Choose the part that has an error. If there is no error, choose 'No error':\
-বাক্যটো কেইটামান অংশত ভগোৱা হৈছে। যিটো অংশত ভুল আছে সেইটো বাছি উলিওৱা। ভুল নাথাকিলে 'No error' বাছি লোৱা:\
-(A) Walk carefully\
-(B) lest you should not\
-(C) slip on the wet floor.\
-(D) No error
-
-**23.** Choose the option that best replaces the part in italics. If no change is needed, choose 'No improvement': **He is used to *work* late at night.**\
-হেলনীয়া আখৰৰ অংশটোৰ ঠাইত আটাইতকৈ উপযুক্ত বিকল্পটো বাছি উলিওৱা। সলনি কৰাৰ প্ৰয়োজন নহ'লে 'No improvement' বাছি লোৱা:\
-(A) working\
-(B) worked\
-(C) have worked\
-(D) No improvement
-
-**24.** Choose the correct option to fill in the blank: **Neither the books nor the pen ___ mine.**\
+**7.** Choose the correct option to fill in the blank: **The pair of shoes ___ new.**\
 খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
 (A) is\
 (B) are\
 (C) were\
 (D) have been
 
-**25.** Arrange the parts P, Q, R and S to form a meaningful sentence:\
-P, Q, R আৰু S অংশকেইটা সজাই এটা অৰ্থপূৰ্ণ বাক্য গঠন কৰা:\
-P: than the train left\
-Q: no sooner had\
-R: the station\
-S: we reached\
-(A) SRQP\
-(B) QRSP\
-(C) PQSR\
-(D) QSRP
+**8.** Choose the correct option to fill in the blank: **Slow and steady ___ the race.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) win\
+(B) wins\
+(C) are winning\
+(D) have won
+
+**9.** Choose the correct option to fill in the blank: **Mount Everest is higher than any other peak; ___ Himalayas are young mountains.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) the\
+(B) a\
+(C) an\
+(D) no article
+
+**10.** Choose the correct option to fill in the blank: **He plays ___ cricket every evening.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) no article\
+(B) a\
+(C) an\
+(D) the
+
+**11.** Choose the correct option to fill in the blank: **Very ___ people came, so the hall looked empty.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) a few\
+(B) few\
+(C) little\
+(D) much
+
+**12.** Choose the correct option to fill in the blank: **___ of the three boys got a prize.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) Either\
+(B) Neither\
+(C) Both\
+(D) Each
+
+**13.** Choose the grammatically correct sentence:\
+ব্যাকৰণগতভাৱে শুদ্ধ বাক্যটো বাছি উলিওৱা:\
+(A) He is tallest boy in the class.\
+(B) He is a tallest boy in the class.\
+(C) He is the tallest boy in the class.\
+(D) He is an tallest boy in the class.
+
+**14.** Choose the correct option to fill in the blank: **The flowers smell ___.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) sweetly\
+(B) sweet\
+(C) sweetness\
+(D) sweeter than
+
+**15.** Choose the grammatically correct sentence:\
+ব্যাকৰণগতভাৱে শুদ্ধ বাক্যটো বাছি উলিওৱা:\
+(A) He comes always on time.\
+(B) Always he comes on time.\
+(C) He always comes on time.\
+(D) He comes on time always on.
+
+**16.** Choose the correct option to fill in the blank: **He is two years ___ than me.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) elder\
+(B) eldest\
+(C) oldest\
+(D) older
+
+**17.** Choose the positive degree of: **worse**\
+বিশেষণটোৰ মূল ৰূপটো বাছি উলিওৱা:\
+(A) badly\
+(B) worst\
+(C) poor\
+(D) bad
+
+**18.** Choose the correct option to fill in the blank: **The boy jumped ___ the river.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) in\
+(B) on\
+(C) at\
+(D) into
+
+**19.** Choose the correct option to fill in the blank: **I congratulate you ___ your success.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) for\
+(B) at\
+(C) with\
+(D) on
+
+**20.** Choose the correct option to fill in the blank: **This pen is different ___ that one.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) than\
+(B) to\
+(C) with\
+(D) from
+
+**21.** Choose the correct option to fill in the blank: **The book is worthy ___ praise.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) for\
+(B) to\
+(C) of\
+(D) in
+
+**22.** Choose the correct option to fill in the blank: **More than one boy ___ absent yesterday.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) were\
+(B) was\
+(C) are\
+(D) have been
+
+**23.** Choose the correct option to fill in the blank: **The jury ___ divided in their opinions.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) was\
+(B) were\
+(C) is\
+(D) has
+
+**24.** Choose the correct option to fill in the blank: **There were ___ people at the meeting than last year.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) fewer\
+(B) less\
+(C) little\
+(D) much
+
+**25.** Choose the correct option to fill in the blank: **Of the two sisters, Mina is the ___.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) cleverest\
+(B) cleverer\
+(C) more clever\
+(D) most cleverest
 
 ---
 
@@ -215,19 +187,19 @@ S: we reached\
 
 | Q | Answer / উত্তৰ | Question ID | Q | Answer / উত্তৰ | Question ID |
 | --- | --- | --- | --- | --- | --- |
-| 1 | B | B11-C12-0003 | 14 | B | B11-C13-0014 |
-| 2 | D | B11-C13-0012 | 15 | D | B11-C14-0003 |
-| 3 | B | B11-C14-0001 | 16 | B | B11-C14-0015 |
-| 4 | C | B11-C14-0005 | 17 | D | B11-C15-0004 |
-| 5 | A | B11-C14-0013 | 18 | A | B11-C15-0005 |
-| 6 | C | B11-C15-0002 | 19 | C | B11-C15-0010 |
-| 7 | A | B11-C12-0002 | 20 | C | B11-C15-0012 |
-| 8 | C | B11-C12-0009 | 21 | B | B11-C12-0012 |
-| 9 | A | B11-C12-0016 | 22 | B | B11-C12-0019 |
-| 10 | D | B11-C12-0017 | 23 | A | B11-C13-0004 |
-| 11 | A | B11-C13-0001 | 24 | A | B11-C14-0014 |
-| 12 | A | B11-C13-0011 | 25 | D | B11-C15-0006 |
-| 13 | B | B11-C13-0013 |  |  |  |
+| 1 | C | B11-C04-0005 | 14 | B | B11-C06-0010 |
+| 2 | A | B11-C04-0021 | 15 | C | B11-C06-0015 |
+| 3 | C | B11-C05-0004 | 16 | D | B11-C06-0018 |
+| 4 | D | B11-C06-0022 | 17 | D | B11-C06-0028 |
+| 5 | D | B11-C07-0007 | 18 | D | B11-C07-0008 |
+| 6 | A | B11-C07-0031 | 19 | D | B11-C07-0015 |
+| 7 | A | B11-C04-0032 | 20 | D | B11-C07-0017 |
+| 8 | B | B11-C04-0034 | 21 | C | B11-C07-0030 |
+| 9 | A | B11-C05-0009 | 22 | B | B11-C04-0017 |
+| 10 | A | B11-C05-0021 | 23 | B | B11-C04-0023 |
+| 11 | B | B11-C05-0025 | 24 | A | B11-C05-0015 |
+| 12 | D | B11-C05-0030 | 25 | B | B11-C06-0016 |
+| 13 | C | B11-C05-0031 |  |  |  |
 
 Every question in this paper is from the chapter question banks; its explanation is under the same ID there.\
 এই প্ৰশ্নকাকতৰ প্ৰতিটো প্ৰশ্ন অধ্যায়ৰ প্ৰশ্নৰ ভঁৰালৰ পৰা লোৱা হৈছে; ইয়াৰ ব্যাখ্যা তাত একে ID ৰ তলত পোৱা যাব।

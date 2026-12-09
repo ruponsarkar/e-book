@@ -3,6 +3,7 @@ const express = require('express');
 const mongoose = require('mongoose');
 const { Team, TeamRequest } = require('../models/Team');
 const Challenge = require('../models/Challenge');
+const { PaperAttempt } = require('../models/Paper');
 const User = require('../models/User');
 const { requireAuth } = require('../middleware/auth');
 const premium = require('../lib/premium');
@@ -95,12 +96,15 @@ router.get('/leaderboard', wrap(async (req, res) => {
   res.json({ teams: await Promise.all(rows.map((t, i) => teams.card(t, { me: req.user._id }).then((c) => ({ ...c, rank: i + 1 })))) });
 }));
 
-// Students by name, to invite. Names and pictures only.
+// Students by name or Student ID, to invite. Names, pictures and Student IDs only.
 router.get('/people', wrap(async (req, res) => {
   const q = clip(req.query.q, 40);
   if (q.length < 2) return res.json({ people: [] });
   const re = new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i');
-  const users = await User.find({ name: re, disabled: false, role: 'student', _id: { $ne: req.user._id } }).select('_id').limit(25).lean();
+  const code = User.normalizeCode(q);
+  const match = code.length === 6 ? { $or: [{ name: re }, { code }] } : { name: re };
+  const users = await User.find({ ...match, disabled: false, role: 'student', _id: { $ne: req.user._id } }).select('_id code').limit(25).lean();
+  users.sort((a, b) => (b.code === code) - (a.code === code)); // an exact ID match first
   const people = await teams.people(users.map((u) => u._id));
   let status = new Map();
   if (mongoose.isValidObjectId(req.query.team)) {
@@ -110,6 +114,40 @@ router.get('/people', wrap(async (req, res) => {
     if (team) for (const m of team.members) status.set(String(m.user), 'member');
   }
   res.json({ people: users.map((u) => ({ ...people.get(String(u._id)), status: status.get(String(u._id)) || '' })) });
+}));
+
+// A student's public profile: what others need to recognise them, nothing private (no email,
+// phone or marks). `team` (optional): one of my teams, to show whether they can be invited to it.
+router.get('/people/:id', wrap(async (req, res) => {
+  if (!mongoose.isValidObjectId(req.params.id)) return bad(res, 'Student not found.', 404, 'NOT_FOUND');
+  const u = await User.findOne({ _id: req.params.id, disabled: false }).select('name avatar role premiumUntil code exam createdAt lastSeenAt').lean();
+  if (!u) return bad(res, 'Student not found.', 404, 'NOT_FOUND');
+  const [card] = [...(await teams.people([u._id])).values()];
+  const [rows, tests] = await Promise.all([
+    Team.find({ 'members.user': u._id, disbanded: false }).sort({ 'stats.points': -1 }).limit(10).lean(),
+    PaperAttempt.countDocuments({ user: u._id, status: 'submitted', n: 1 }),
+  ]);
+  let status = '';
+  if (mongoose.isValidObjectId(req.query.team)) {
+    const team = await Team.findById(req.query.team).lean();
+    if (team?.members.some((m) => String(m.user) === String(u._id))) status = 'member';
+    else {
+      const r = await TeamRequest.findOne({ team: req.query.team, user: u._id, status: 'pending' }).lean();
+      if (r) status = r.kind === 'invite' ? 'invited' : 'asked';
+    }
+  }
+  res.json({
+    person: {
+      ...card,
+      me: String(u._id) === String(req.user._id),
+      role: u.role,
+      exam: exams.byKey(u.exam)?.name || '',
+      memberSince: u.createdAt,
+      tests,
+      teams: rows.map((t) => ({ id: String(t._id), name: t.name, color: t.color, size: t.members.length, captain: teams.isCaptain(t, u._id) })),
+      status,
+    },
+  });
 }));
 
 // ---- create / edit / disband ------------------------------------------------------------------

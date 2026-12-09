@@ -39,11 +39,37 @@ const userSchema = new mongoose.Schema(
     // Premium: active while premiumUntil is in the future (see lib/premium.js).
     premiumUntil: { type: Date, default: null },
     premiumPlan: { type: String, default: '' },
+    // Student ID shown on profiles (e.g. "K7P2QX"): unique, never changes, and safe to share,
+    // so students can tell people with the same name apart without seeing emails or phones.
+    code: { type: String, default: undefined },
   },
   { timestamps: true }
 );
 
 userSchema.index({ name: 1 });
 userSchema.index({ premiumUntil: 1 });
+userSchema.index({ code: 1 }, { unique: true, sparse: true });
+
+// No 0/O, 1/I/L: easy to read out and type. 31^6 ≈ 887 million IDs.
+const CODE_CHARS = '23456789ABCDEFGHJKMNPQRSTUVWXYZ';
+const randomCode = () => Array.from(require('crypto').randomBytes(6), (b) => CODE_CHARS[b % CODE_CHARS.length]).join('');
+async function freshCode(Model) {
+  for (;;) {
+    const code = randomCode();
+    if (!(await Model.exists({ code }))) return code;
+  }
+}
+
+userSchema.pre('save', async function giveCode() {
+  if (!this.code) this.code = await freshCode(this.constructor);
+});
+
+// Gives a Student ID to accounts made before IDs existed (run at startup).
+userSchema.statics.backfillCodes = async function backfillCodes() {
+  const missing = await this.find({ code: { $in: [null, ''] } }).select('_id').lean();
+  for (const u of missing) await this.updateOne({ _id: u._id, code: { $in: [null, ''] } }, { $set: { code: await freshCode(this) } });
+  return missing.length;
+};
+userSchema.statics.normalizeCode = (s) => String(s || '').toUpperCase().replace(/[^0-9A-Z]/g, '');
 
 module.exports = mongoose.model('User', userSchema);

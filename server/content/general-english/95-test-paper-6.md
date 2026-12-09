@@ -1,185 +1,184 @@
 # Test Paper 6 / আৰ্হি প্ৰশ্নকাকত ৬
 
-**Coverage:** Part A Grammar I — Chapters 4–7 (agreement, articles, adjectives and adverbs, prepositions) · **Time:** 30 minutes · **Total marks:** 25\
-**পাঠ্যক্ৰম:** খণ্ড A ব্যাকৰণ ১ — অধ্যায় ৪–৭ · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
+**Coverage:** Chapters 1–3 (Parts of Speech, Nouns and Pronouns, Verbs and Tenses) · **Time:** 30 minutes · **Total marks:** 25\
+**পাঠ্যক্ৰম:** অধ্যায় ১–৩ (শব্দৰ শ্ৰেণী, বিশেষ্য আৰু সৰ্বনাম, ক্ৰিয়া আৰু কাল) · **সময়:** ৩০ মিনিট · **মুঠ নম্বৰ:** ২৫
 
 **Instructions:** Each question carries 1 mark. Choose the one correct option. For ADRE-style practice, deduct 0.25 mark for each wrong answer. The answer key is at the end.\
 **নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ মূল্য ১ নম্বৰ। এটা শুদ্ধ বিকল্প বাছি উলিওৱা। ADRE ধৰণৰ অনুশীলনৰ বাবে প্ৰতিটো ভুল উত্তৰৰ বাবে ০.২৫ নম্বৰ কাটি লওক। উত্তৰমালা শেষত দিয়া আছে।
 
-**1.** Choose the correct option to fill in the blank: **The box of apples ___ on the table.**\
+**1.** Choose the correct option to fill in the blank: **She ___ to school every day.**\
 খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) is\
-(B) are\
-(C) were\
-(D) have been
+(A) go\
+(B) goes\
+(C) is going\
+(D) gone
 
-**2.** Choose the correct option to fill in the blank: **Each of the students ___ a library card.**\
+**2.** Choose the correct option to fill in the blank: **He ___ Guwahati yesterday.**\
 খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) have\
-(B) are having\
+(A) has visited\
+(B) visits\
+(C) had visited\
+(D) visited
+
+**3.** Choose the correct option to fill in the blank: **I ___ you tomorrow.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) will call\
+(B) called\
+(C) call\
+(D) have called
+
+**4.** Choose the correct option to fill in the blank: **You ___ respect your elders.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) may\
+(B) might\
+(C) should\
+(D) could
+
+**5.** Choose the correct verb form: **Past tense of 'go':**\
+ক্ৰিয়াৰ শুদ্ধ ৰূপটো বাছি উলিওৱা:\
+(A) goed\
+(B) gone\
+(C) going\
+(D) went
+
+**6.** Choose the correct verb form: **Past participle of 'write':**\
+ক্ৰিয়াৰ শুদ্ধ ৰূপটো বাছি উলিওৱা:\
+(A) written\
+(B) wrote\
+(C) writed\
+(D) writen
+
+**7.** Choose the grammatically correct sentence:\
+ব্যাকৰণগতভাৱে শুদ্ধ বাক্যটো বাছি উলিওৱা:\
+(A) She has came back from Delhi.\
+(B) She have come back from Delhi.\
+(C) She has come back from Delhi.\
+(D) She has coming back from Delhi.
+
+**8.** Choose the correct verb form: **Past participle of 'freeze':**\
+ক্ৰিয়াৰ শুদ্ধ ৰূপটো বাছি উলিওৱা:\
+(A) froze\
+(B) freezed\
+(C) frozed\
+(D) frozen
+
+**9.** Choose the correct option to fill in the blank: **I ___ my homework already.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) finished\
+(B) have finished\
+(C) finish\
+(D) am finishing
+
+**10.** Choose the correct option to fill in the blank: **She ___ here since 2020.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) lives\
+(B) lived\
+(C) is living\
+(D) has lived
+
+**11.** Choose the correct option to fill in the blank: **When I arrived, they ___ dinner.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) are having\
+(B) have had\
 (C) were having\
 (D) has
 
-**3.** Choose the grammatically correct sentence:\
+**12.** Choose the correct option to fill in the blank: **I ___ the answer now.**\
+খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
+(A) am knowing\
+(B) knowing\
+(C) know\
+(D) have been knowing
+
+**13.** Choose the correct verb form: **Past tense of 'begin':**\
+ক্ৰিয়াৰ শুদ্ধ ৰূপটো বাছি উলিওৱা:\
+(A) begun\
+(B) begined\
+(C) beginned\
+(D) began
+
+**14.** Identify the tense of the sentence: **They will have finished the work by noon.**\
+বাক্যটোৰ কাল চিনাক্ত কৰা:\
+(A) Future continuous\
+(B) Future perfect\
+(C) Simple future\
+(D) Present perfect
+
+**15.** Choose the grammatically correct sentence:\
 ব্যাকৰণগতভাৱে শুদ্ধ বাক্যটো বাছি উলিওৱা:\
-(A) Everyone in the class have finished the test.\
-(B) Everyone in the class has finished the test.\
-(C) Everyone in the class are finished the test.\
-(D) Everyone in the class were finished the test.
+(A) I have seen him yesterday.\
+(B) I had seen him yesterday.\
+(C) I saw him yesterday.\
+(D) I have saw him yesterday.
 
-**4.** Choose the correct option to fill in the blank: **I waited for ___ hour.**\
-খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) a\
-(B) the\
-(C) an\
-(D) no article
+**16.** In the sentence 'The baby sleeps', the verb is:\
+(A) Transitive\
+(B) Intransitive\
+(C) Auxiliary\
+(D) Modal
 
-**5.** Choose the correct option to fill in the blank: **This is ___ best book on Assamese history.**\
-খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) the\
-(B) a\
-(C) an\
-(D) no article
+**17.** Choose the correct verb form: **Past tense of 'lay' (meaning 'to put down'):**\
+ক্ৰিয়াৰ শুদ্ধ ৰূপটো বাছি উলিওৱা:\
+(A) lay\
+(B) laid\
+(C) lain\
+(D) layed
 
-**6.** Choose the correct option to fill in the blank: **The Brahmaputra is one of the ___ rivers in the world.**\
-খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) larger\
-(B) large\
-(C) most large\
-(D) largest
+**18.** Choose the correct verb form: **Past tense of 'bind':**\
+ক্ৰিয়াৰ শুদ্ধ ৰূপটো বাছি উলিওৱা:\
+(A) binded\
+(B) bound\
+(C) bond\
+(D) bounded
 
-**7.** Choose the correct option to fill in the blank: **This mango is ___ than that one.**\
-খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) more better\
-(B) best\
-(C) better\
-(D) gooder
+**19.** Identify the tense of the sentence: **She had been working there for years.**\
+বাক্যটোৰ কাল চিনাক্ত কৰা:\
+(A) Past perfect\
+(B) Past perfect continuous\
+(C) Present perfect continuous\
+(D) Past continuous
 
-**8.** Choose the correct option to fill in the blank: **The train will leave ___ 6 o'clock.**\
-খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) on\
-(B) at\
-(C) in\
-(D) by
-
-**9.** Choose the correct option to fill in the blank: **She has lived here ___ ten years.**\
-খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) since\
-(B) for\
-(C) from\
-(D) by
-
-**10.** Choose the correct option to fill in the blank: **Bread and butter ___ my usual breakfast.**\
-খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) are\
-(B) is\
-(C) were\
-(D) have been
-
-**11.** Choose the correct option to fill in the blank: **The captain, as well as the players, ___ happy with the result.**\
-খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) is\
-(B) are\
-(C) were\
-(D) have been
-
-**12.** Choose the correct option to fill in the blank: **Ten kilometres ___ a long distance to walk.**\
-খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) are\
-(B) were\
-(C) is\
-(D) have been
-
-**13.** Choose the correct option to fill in the blank: **There is ___ milk in the bottle; we must buy more.**\
-খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) few\
-(B) little\
-(C) many\
-(D) a few
-
-**14.** Choose the correct option to fill in the blank: **I have ___ friends in Silchar, so I am not lonely there.**\
-খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) few\
-(B) a little\
-(C) little\
-(D) a few
-
-**15.** Choose the correct option to fill in the blank: **My ___ brother works in Delhi.**\
-খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) elder\
-(B) older\
-(C) oldest\
-(D) more old
-
-**16.** Choose the correct option to fill in the blank: **I could ___ hear him because of the noise.**\
-খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) hardly\
-(B) hard\
-(C) hardest\
-(D) harder
-
-**17.** Choose the grammatically correct sentence:\
+**20.** Choose the grammatically correct sentence:\
 ব্যাকৰণগতভাৱে শুদ্ধ বাক্যটো বাছি উলিওৱা:\
-(A) He comes always on time.\
-(B) Always he comes on time.\
-(C) He always comes on time.\
-(D) He comes on time always on.
+(A) He has been working here since 2019.\
+(B) He is working here since 2019.\
+(C) He works here since 2019.\
+(D) He was working here since 2019.
 
-**18.** Choose the correct option to fill in the blank: **___ English, he knows Hindi and Bengali.**\
-খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) Beside\
-(B) Besides\
-(C) Except\
-(D) Without
+**21.** In the sentence 'She wrote a letter', the verb 'wrote' is:\
+'She wrote a letter' বাক্যত 'wrote' ক্ৰিয়াটো কি?\
+(A) Intransitive\
+(B) Auxiliary\
+(C) Transitive\
+(D) Modal
 
-**19.** Choose the correct option to fill in the blank: **He died ___ malaria.**\
+**22.** Choose the correct option to fill in the blank: **No sooner had he left ___ the phone rang.**\
 খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) from\
-(B) of\
-(C) by\
-(D) with
+(A) when\
+(B) then\
+(C) than\
+(D) but
 
-**20.** Choose the correct option to fill in the blank: **He is married ___ a doctor.**\
-খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) with\
-(B) by\
-(C) to\
-(D) from
+**23.** Choose the correct verb form: **Past tense of 'lie' (meaning 'to rest lying down'):**\
+ক্ৰিয়াৰ শুদ্ধ ৰূপটো বাছি উলিওৱা:\
+(A) lied\
+(B) lay\
+(C) laid\
+(D) lain
 
-**21.** Choose the correct option to fill in the blank: **This pen is different ___ that one.**\
+**24.** Choose the correct option to fill in the blank: **Next month, we ___ in this office for ten years.**\
 খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) than\
-(B) to\
-(C) with\
-(D) from
+(A) are working\
+(B) had been working\
+(C) worked\
+(D) will have been working
 
-**22.** Choose the correct option to fill in the blank: **More than one boy ___ absent yesterday.**\
-খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) were\
-(B) was\
-(C) are\
-(D) have been
-
-**23.** Choose the correct option to fill in the blank: **The children go to ___ bed at nine o'clock.**\
-খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) the\
-(B) a\
-(C) no article\
-(D) an
-
-**24.** Choose the correct option to fill in the blank: **There were ___ people at the meeting than last year.**\
-খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) fewer\
-(B) less\
-(C) little\
-(D) much
-
-**25.** Choose the correct option to fill in the blank: **Of the two proposals, the ___ is better.**\
-খালী ঠাইত বহুৱাবলৈ শুদ্ধ বিকল্পটো বাছি উলিওৱা:\
-(A) later\
-(B) latest\
-(C) last\
-(D) latter
+**25.** Identify the tense of the sentence: **The bus leaves at 6 p.m. tomorrow.**\
+বাক্যটোৰ কাল চিনাক্ত কৰা:\
+(A) Simple future\
+(B) Simple present\
+(C) Present continuous\
+(D) Future continuous
 
 ---
 
@@ -187,19 +186,19 @@
 
 | Q | Answer / উত্তৰ | Question ID | Q | Answer / উত্তৰ | Question ID |
 | --- | --- | --- | --- | --- | --- |
-| 1 | A | B11-C04-0002 | 14 | D | B11-C05-0013 |
-| 2 | D | B11-C04-0003 | 15 | A | B11-C06-0006 |
-| 3 | B | B11-C04-0018 | 16 | A | B11-C06-0013 |
-| 4 | C | B11-C05-0004 | 17 | C | B11-C06-0015 |
-| 5 | A | B11-C05-0007 | 18 | B | B11-C07-0009 |
-| 6 | D | B11-C06-0002 | 19 | B | B11-C07-0011 |
-| 7 | C | B11-C06-0003 | 20 | C | B11-C07-0013 |
-| 8 | B | B11-C07-0001 | 21 | D | B11-C07-0017 |
-| 9 | B | B11-C07-0005 | 22 | B | B11-C04-0017 |
-| 10 | B | B11-C04-0004 | 23 | C | B11-C05-0010 |
-| 11 | A | B11-C04-0011 | 24 | A | B11-C05-0015 |
-| 12 | C | B11-C04-0015 | 25 | D | B11-C06-0008 |
-| 13 | B | B11-C05-0012 |  |  |  |
+| 1 | B | B11-C03-0001 | 14 | B | B11-C03-0030 |
+| 2 | D | B11-C03-0004 | 15 | C | B11-C03-0037 |
+| 3 | A | B11-C03-0007 | 16 | B | B11-C03-0039 |
+| 4 | C | B11-C03-0020 | 17 | B | B11-C03-0047 |
+| 5 | D | B11-C03-0021 | 18 | B | B11-C03-0049 |
+| 6 | A | B11-C03-0022 | 19 | B | B11-C03-0052 |
+| 7 | C | B11-C03-0036 | 20 | A | B11-C03-0054 |
+| 8 | D | B11-C03-0048 | 21 | C | B11-C03-0055 |
+| 9 | B | B11-C03-0003 | 22 | C | B11-C03-0016 |
+| 10 | D | B11-C03-0005 | 23 | B | B11-C03-0025 |
+| 11 | C | B11-C03-0009 | 24 | D | B11-C03-0045 |
+| 12 | C | B11-C03-0013 | 25 | B | B11-C03-0051 |
+| 13 | D | B11-C03-0023 |  |  |  |
 
 Every question in this paper is from the chapter question banks; its explanation is under the same ID there.\
 এই প্ৰশ্নকাকতৰ প্ৰতিটো প্ৰশ্ন অধ্যায়ৰ প্ৰশ্নৰ ভঁৰালৰ পৰা লোৱা হৈছে; ইয়াৰ ব্যাখ্যা তাত একে ID ৰ তলত পোৱা যাব।

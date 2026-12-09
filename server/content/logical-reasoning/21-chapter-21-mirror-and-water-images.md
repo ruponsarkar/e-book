@@ -17,8 +17,8 @@
 
 ## 21.2 Question bank / প্ৰশ্নৰ ভঁৰাল
 
-**Instructions:** Each question has four options; choose the one correct answer. The answer and a step-by-step solution follow each question. All 15 questions are **\[Practice\]** questions.\
-**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু ধাপে ধাপে সমাধান দিয়া হৈছে। আটাইকেইটা (১৫টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
+**Instructions:** Each question has four options; choose the one correct answer. The answer and a step-by-step solution follow each question. All 30 questions are **\[Practice\]** questions.\
+**নিৰ্দেশনা:** প্ৰতিটো প্ৰশ্নৰ চাৰিটা বিকল্প আছে; শুদ্ধ উত্তৰটো বাছি উলিওৱা। প্ৰতিটো প্ৰশ্নৰ পিছত উত্তৰ আৰু ধাপে ধাপে সমাধান দিয়া হৈছে। আটাইকেইটা (৩০টা) প্ৰশ্ন **\[অনুশীলনী\]** প্ৰশ্ন।
 
 **1.** A clock shows 3:40. What time does its image in a vertical mirror show?\
 এটা ঘড়ীয়ে ৩:৪০ দেখুৱাইছে। থিয় দাপোণত ইয়াৰ প্ৰতিবিম্বই কিমান বজা দেখুৱাব?\
@@ -184,6 +184,174 @@ Solution: In a vertical mirror the order of letters is reversed and each letter 
 Solution: A water image flips letters upside down but keeps their order. Every letter of **HIDE** is symmetric about a horizontal line (B C D E H I K O X).\
 সমাধান: পানীৰ প্ৰতিবিম্বত বৰ্ণবোৰ ওলোটা হয় কিন্তু ক্ৰম একে থাকে। **HIDE**ৰ প্ৰতিটো বৰ্ণ পথালি ৰেখাত সমমিত (B C D E H I K O X)।\
 *B10-C21-0015 · Water images of letters · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+<!-- supplement-2026-12 -->
+### A. More practice / অধিক অনুশীলন
+
+**16.** A clock shows 1:50. What time does its image in a vertical mirror show?\
+এটা ঘড়ীয়ে ১:৫০ দেখুৱাইছে। থিয় দাপোণত ইয়াৰ প্ৰতিবিম্বই কিমান বজা দেখুৱাব?\
+(A) 1:50 / ১:৫০\
+(B) 4:40 / ৪:৪০\
+(C) 10:05 / ১০:০৫\
+(D) 10:10 / ১০:১০\
+**Answer / উত্তৰ: (D) 10:10 / ১০:১০**\
+Solution: Mirror time = 11:60 − actual time = 11:60 − 1:50 = 10:10.\
+সমাধান: দাপোণৰ সময় = ১১:৬০ − প্ৰকৃত সময় = ১১:৬০ − ১:৫০ = ১০:১০।\
+*B10-C21-0016 · Mirror image of a clock · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**17.** A clock shows 6:35. What time does its image in a vertical mirror show?\
+এটা ঘড়ীয়ে ৬:৩৫ দেখুৱাইছে। থিয় দাপোণত ইয়াৰ প্ৰতিবিম্বই কিমান বজা দেখুৱাব?\
+(A) 6:35 / ৬:৩৫\
+(B) 5:25 / ৫:২৫\
+(C) 11:55 / ১১:৫৫\
+(D) 5:20 / ৫:২০\
+**Answer / উত্তৰ: (B) 5:25 / ৫:২৫**\
+Solution: Mirror time = 11:60 − actual time = 11:60 − 6:35 = 5:25.\
+সমাধান: দাপোণৰ সময় = ১১:৬০ − প্ৰকৃত সময় = ১১:৬০ − ৬:৩৫ = ৫:২৫।\
+*B10-C21-0017 · Mirror image of a clock · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**18.** A clock shows 9:05. What time does its image in a vertical mirror show?\
+এটা ঘড়ীয়ে ৯:০৫ দেখুৱাইছে। থিয় দাপোণত ইয়াৰ প্ৰতিবিম্বই কিমান বজা দেখুৱাব?\
+(A) 2:55 / ২:৫৫\
+(B) 9:05 / ৯:০৫\
+(C) 9:25 / ৯:২৫\
+(D) 2:50 / ২:৫০\
+**Answer / উত্তৰ: (A) 2:55 / ২:৫৫**\
+Solution: Mirror time = 11:60 − actual time = 11:60 − 9:05 = 2:55.\
+সমাধান: দাপোণৰ সময় = ১১:৬০ − প্ৰকৃত সময় = ১১:৬০ − ৯:০৫ = ২:৫৫।\
+*B10-C21-0018 · Mirror image of a clock · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**19.** A clock shows 12:20. What time does its image in a vertical mirror show?\
+এটা ঘড়ীয়ে ১২:২০ দেখুৱাইছে। থিয় দাপোণত ইয়াৰ প্ৰতিবিম্বই কিমান বজা দেখুৱাব?\
+(A) 12:20 / ১২:২০\
+(B) 6:10 / ৬:১০\
+(C) 11:35 / ১১:৩৫\
+(D) 11:40 / ১১:৪০\
+**Answer / উত্তৰ: (D) 11:40 / ১১:৪০**\
+Solution: Mirror time = 11:60 − actual time = 11:60 − 12:20 = 11:40.\
+সমাধান: দাপোণৰ সময় = ১১:৬০ − প্ৰকৃত সময় = ১১:৬০ − ১২:২০ = ১১:৪০।\
+*B10-C21-0019 · Mirror image of a clock · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**20.** A clock shows 8:45. What time does its image in a vertical mirror show?\
+এটা ঘড়ীয়ে ৮:৪৫ দেখুৱাইছে। থিয় দাপোণত ইয়াৰ প্ৰতিবিম্বই কিমান বজা দেখুৱাব?\
+(A) 8:45 / ৮:৪৫\
+(B) 9:45 / ৯:৪৫\
+(C) 3:15 / ৩:১৫\
+(D) 3:10 / ৩:১০\
+**Answer / উত্তৰ: (C) 3:15 / ৩:১৫**\
+Solution: Mirror time = 11:60 − actual time = 11:60 − 8:45 = 3:15.\
+সমাধান: দাপোণৰ সময় = ১১:৬০ − প্ৰকৃত সময় = ১১:৬০ − ৮:৪৫ = ৩:১৫।\
+*B10-C21-0020 · Mirror image of a clock · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**21.** A clock shows 2:00. What time does its reflection in still water (water image) show?\
+এটা ঘড়ীয়ে ২:০০ দেখুৱাইছে। স্থিৰ পানীত ইয়াৰ প্ৰতিবিম্বই (পানীৰ প্ৰতিবিম্ব) কিমান বজা দেখুৱাব?\
+(A) 2:00 / ২:০০\
+(B) 4:30 / ৪:৩০\
+(C) 10:00 / ১০:০০\
+(D) 4:25 / ৪:২৫\
+**Answer / উত্তৰ: (B) 4:30 / ৪:৩০**\
+Solution: Water-image time = 18:30 − actual time (taking away 12 hours if needed): 4:30.\
+সমাধান: পানীৰ প্ৰতিবিম্বৰ সময় = ১৮:৩০ − প্ৰকৃত সময় (প্ৰয়োজন হ'লে ১২ ঘণ্টা বাদ দি): ৪:৩০।\
+*B10-C21-0021 · Water image of a clock · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**22.** A clock shows 5:15. What time does its reflection in still water (water image) show?\
+এটা ঘড়ীয়ে ৫:১৫ দেখুৱাইছে। স্থিৰ পানীত ইয়াৰ প্ৰতিবিম্বই (পানীৰ প্ৰতিবিম্ব) কিমান বজা দেখুৱাব?\
+(A) 5:15 / ৫:১৫\
+(B) 6:45 / ৬:৪৫\
+(C) 1:10 / ১:১০\
+(D) 1:15 / ১:১৫\
+**Answer / উত্তৰ: (D) 1:15 / ১:১৫**\
+Solution: Water-image time = 18:30 − actual time (taking away 12 hours if needed): 1:15.\
+সমাধান: পানীৰ প্ৰতিবিম্বৰ সময় = ১৮:৩০ − প্ৰকৃত সময় (প্ৰয়োজন হ'লে ১২ ঘণ্টা বাদ দি): ১:১৫।\
+*B10-C21-0022 · Water image of a clock · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**23.** A clock shows 9:50. What time does its reflection in still water (water image) show?\
+এটা ঘড়ীয়ে ৯:৫০ দেখুৱাইছে। স্থিৰ পানীত ইয়াৰ প্ৰতিবিম্বই (পানীৰ প্ৰতিবিম্ব) কিমান বজা দেখুৱাব?\
+(A) 9:50 / ৯:৫০\
+(B) 8:40 / ৮:৪০\
+(C) 2:10 / ২:১০\
+(D) 8:35 / ৮:৩৫\
+**Answer / উত্তৰ: (B) 8:40 / ৮:৪০**\
+Solution: Water-image time = 18:30 − actual time (taking away 12 hours if needed): 8:40.\
+সমাধান: পানীৰ প্ৰতিবিম্বৰ সময় = ১৮:৩০ − প্ৰকৃত সময় (প্ৰয়োজন হ'লে ১২ ঘণ্টা বাদ দি): ৮:৪০।\
+*B10-C21-0023 · Water image of a clock · Hard · ADRE-III-P3, ADRE-III-P4, APSI, SSC*
+
+**24.** How many letters of the word **AMBITION** look exactly the same in a vertical mirror?\
+**AMBITION** শব্দটোৰ কেইটা বৰ্ণ থিয় দাপোণত একেই দেখা যায়?\
+(A) 6 / ৬\
+(B) 4 / ৪\
+(C) 5 / ৫\
+(D) 8 / ৮\
+**Answer / উত্তৰ: (A) 6 / ৬**\
+Solution: A, M, I, T, I and O are symmetric about a vertical line; B and N are not: 6.\
+সমাধান: A, M, I, T, I আৰু O থিয় ৰেখাৰ সাপেক্ষে সমমিত; B আৰু N নহয়: ৬।\
+*B10-C21-0024 · Mirror images of letters · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**25.** How many letters of the word **HOUSE** look exactly the same in a vertical mirror?\
+**HOUSE** শব্দটোৰ কেইটা বৰ্ণ থিয় দাপোণত একেই দেখা যায়?\
+(A) 3 / ৩\
+(B) 2 / ২\
+(C) 4 / ৪\
+(D) 5 / ৫\
+**Answer / উত্তৰ: (A) 3 / ৩**\
+Solution: H, O and U are symmetric about a vertical line; S and E are not: 3.\
+সমাধান: H, O আৰু U থিয় ৰেখাৰ সাপেক্ষে সমমিত; S আৰু E নহয়: ৩।\
+*B10-C21-0025 · Mirror images of letters · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
+
+**26.** Which word looks exactly the same in a vertical mirror?\
+কোনটো শব্দ থিয় দাপোণত হুবহু একেই দেখা যায়?\
+(A) BOOT\
+(B) SHOT\
+(C) TOOT\
+(D) CART\
+**Answer / উত্তৰ: (C) TOOT**\
+Solution: TOOT reads the same backwards and every letter is symmetric about a vertical line.\
+সমাধান: TOOT উলটাকৈও একে পঢ়ি আৰু প্ৰতিটো আখৰ থিয় ৰেখাৰ সাপেক্ষে সমমিত।\
+*B10-C21-0026 · Mirror images of words · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**27.** Which word looks exactly the same in its water image?\
+কোনটো শব্দ পানীৰ প্ৰতিবিম্বত হুবহু একেই দেখা যায়?\
+(A) DECODE\
+(B) MOTHER\
+(C) PLANT\
+(D) SUGAR\
+**Answer / উত্তৰ: (A) DECODE**\
+Solution: D, E, C and O are all symmetric about a horizontal line, so DECODE is unchanged.\
+সমাধান: D, E, C আৰু O সকলো আনুভূমিক ৰেখাৰ সাপেক্ষে সমমিত, গতিকে DECODE সলনি নহয়।\
+*B10-C21-0027 · Water images of words · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**28.** Which capital letter looks the same in both a vertical mirror and a water image?\
+কোনটো ডাঙৰ আখৰ থিয় দাপোণ আৰু পানীৰ প্ৰতিবিম্ব দুয়োটাতে একে দেখা যায়?\
+(A) A\
+(B) B\
+(C) E\
+(D) H\
+**Answer / উত্তৰ: (D) H**\
+Solution: H is symmetric about both a vertical and a horizontal line.\
+সমাধান: H থিয় আৰু আনুভূমিক দুয়োডাল ৰেখাৰ সাপেক্ষে সমমিত।\
+*B10-C21-0028 · Mirror and water images · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**29.** How many letters of the word **CHOICE** look exactly the same in a water image?\
+**CHOICE** শব্দটোৰ কেইটা বৰ্ণ পানীৰ প্ৰতিবিম্বত একেই দেখা যায়?\
+(A) 3 / ৩\
+(B) 4 / ৪\
+(C) 6 / ৬\
+(D) 5 / ৫\
+**Answer / উত্তৰ: (C) 6 / ৬**\
+Solution: C, H, O, I, C and E are all symmetric about a horizontal line: 6.\
+সমাধান: C, H, O, I, C আৰু E সকলো আনুভূমিক ৰেখাৰ সাপেক্ষে সমমিত: ৬।\
+*B10-C21-0029 · Water images of letters · Moderate · ADRE-IV-P2, ADRE-III-P3, ADRE-III-P4, ADRE-III-P5, APC, APSI, SSC*
+
+**30.** Which capital letter looks the same in a vertical mirror?\
+কোনটো ডাঙৰ আখৰ থিয় দাপোণত একে দেখা যায়?\
+(A) V\
+(B) F\
+(C) G\
+(D) J\
+**Answer / উত্তৰ: (A) V**\
+Solution: V is symmetric about a vertical line.\
+সমাধান: V থিয় ৰেখাৰ সাপেক্ষে সমমিত।\
+*B10-C21-0030 · Mirror images of letters · Easy · ADRE-IV-P1, ADRE-IV-P2, ADRE-III-P3, ADRE-III-P5, APC, SSC*
 
 ## 21.3 References and verification status / উৎস আৰু সত্যাপন
 
