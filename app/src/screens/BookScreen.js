@@ -23,7 +23,16 @@ const RED = '#b3402f';
 // "Chapter 3 — Number Series / অধ্যায় ৩ — সংখ্যা শৃংখলা"
 //   → { num: 3, label: 'Chapter 3', en: 'Number Series', as: 'সংখ্যা শৃংখলা', asLabel: 'অধ্যায় ৩' }
 function describe(section) {
-  const { en, as } = splitBilingual(section.title);
+  let { en, as } = splitBilingual(section.title);
+  // Test papers may carry an English subtitle instead of Assamese:
+  // "TEST PAPER 1 / JAN - JUNE, 2026" → label 'TEST PAPER 1', subtext 'JAN - JUNE, 2026'
+  if (!as && /^test paper\b/i.test(en)) {
+    const m = en.match(/^(.*?)\s+\/\s+(.+)$/);
+    if (m) {
+      en = m[1].trim();
+      as = m[2].trim();
+    }
+  }
   const dash = (s) => s.match(/^(.*?)\s+[—–]\s+(.*)$/);
   const e = dash(en);
   const a = as ? dash(as) : null;
