@@ -34,6 +34,9 @@ const userSchema = new mongoose.Schema(
     // Exam the student is preparing for (an exam key from the admin's exam list), used to
     // pick mock tests and auto-generated papers for them.
     exam: { type: String, default: '' },
+    // Exams chosen in the app's test filter (papers for them are listed first): exam keys,
+    // or ['all'] / ['others'] (no preference). Unset: just `exam`.
+    examFilter: { type: [String], default: undefined },
     // How the account was made: 'app' (signed up in the app), 'admin' or 'website'.
     source: { type: String, default: 'admin' },
     // Premium: active while premiumUntil is in the future (see lib/premium.js).

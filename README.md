@@ -290,3 +290,6 @@ location /socket.io/ {
 }
 client_max_body_size 8m;   # in the server block, for chat photo uploads
 ```
+
+
+mongod --config /opt/homebrew/etc/mongod.conf

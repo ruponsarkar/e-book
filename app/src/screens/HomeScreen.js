@@ -14,7 +14,7 @@ const PATH = '/papers/home';
 export default function HomeScreen({ navigation }) {
   const { user, updateUser } = useAuth();
   const [data, setData] = useState(null);
-  const [exam, setExam] = useState(null); // chosen chip (defaults to the student's exam)
+  const [filter, setFilter] = useState(null); // chosen chips: exam keys, or ['all'] / ['others']
   const [error, setError] = useState('');
   const [offline, setOffline] = useState(false);
   const [refreshing, setRefreshing] = useState(false);
@@ -53,18 +53,28 @@ export default function HomeScreen({ navigation }) {
     setRefreshing(false);
   };
 
-  const chooseExam = (key) => {
-    setExam(key);
-    setShowAll(false);
-    // Remembered as the student's exam (used for challenges and suggestions too).
-    if (key && key !== data?.myExam) {
-      api('/papers/exam', { method: 'PATCH', body: { exam: key } })
-        .then(() => {
-          setData((d) => (d ? { ...d, myExam: key } : d));
-          updateUser({ exam: key });
-        })
-        .catch(() => {});
+  // Several exams can be chosen. "All" and "Others" both mean no preference: every test, newest
+  // first. Nothing is ever hidden; tests for the chosen exams just move to the top.
+  const toggle = (key) => {
+    const current = filter ?? data?.filter ?? ['all'];
+    let next;
+    if (key === 'all' || key === 'others') next = [key];
+    else {
+      const exams = current.filter((k) => k !== 'all' && k !== 'others');
+      next = exams.includes(key) ? exams.filter((k) => k !== key) : [...exams, key];
+      if (!next.length) next = ['all'];
     }
+    setFilter(next);
+    setShowAll(false);
+    // Remembered for next time; the first chosen exam also becomes the student's exam (challenges).
+    // `exam` keeps the student's exam on servers that only know the single-exam version.
+    const first = next.find((k) => k !== 'all' && k !== 'others');
+    api('/papers/exam', { method: 'PATCH', body: { exams: next, exam: first || user?.exam || '' } })
+      .then((r) => {
+        setData((d) => (d ? { ...d, filter: r.filter, myExam: r.exam } : d));
+        if (r.exam !== user?.exam) updateUser({ exam: r.exam });
+      })
+      .catch(() => {});
   };
 
   if (!data) {
@@ -84,10 +94,18 @@ export default function HomeScreen({ navigation }) {
   }
 
   const premium = data.premium || user?.premium || {};
-  const selected = exam ?? (data.myExam || data.exams[0]?.key || '');
-  const mocks = data.mocks.filter((m) => !selected || m.exam === selected || !m.exam);
-  const shownMocks = showAll ? mocks : mocks.slice(0, 6);
-  const examName = data.exams.find((e) => e.key === selected)?.name;
+  const chosen = filter ?? data.filter ?? (data.myExam ? [data.myExam] : ['all']);
+  const picked = chosen.filter((k) => k !== 'all' && k !== 'others' && data.exams.some((e) => e.key === k));
+  const isFor = (p) => picked.length > 0 && (p.forAll || !p.exam || picked.includes(p.exam));
+  // Tests for the chosen exams first (in the order the exams were chosen), then all the rest.
+  const rank = (p) => (!isFor(p) ? picked.length + 1 : p.exam && picked.includes(p.exam) ? picked.indexOf(p.exam) : picked.length);
+  const order = (list) => list.map((p, i) => [p, i]).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).map(([p]) => p);
+  const mocks = order(data.mocks);
+  const live = order(data.live);
+  const matching = mocks.filter(isFor).length;
+  const shownMocks = showAll ? mocks : mocks.slice(0, Math.max(6, Math.min(matching, 12)));
+  const names = picked.map((k) => data.exams.find((e) => e.key === k)?.name).filter(Boolean);
+  const examName = names.length ? names.join(', ') : '';
   const first = (user?.name || '').split(' ')[0];
 
   return (
@@ -101,7 +119,7 @@ export default function HomeScreen({ navigation }) {
       <View style={styles.hello}>
         <View style={{ flex: 1 }}>
           <Text style={styles.helloText}>Hello{first ? `, ${first}` : ''} 👋</Text>
-          <Text style={styles.helloSub}>{examName ? `Preparing for ${examName}` : 'Choose your exam to see its tests'}</Text>
+          <Text style={styles.helloSub} numberOfLines={2}>{examName ? `Preparing for ${examName}` : 'Choose your exams to see their tests first'}</Text>
         </View>
         <Pressable onPress={() => navigation.navigate('Premium')}>
           {premium.active ? <Pill text={premium.via === 'promo' ? 'PREMIUM · FREE' : 'PREMIUM'} icon="star" color={C.goldInk} bg={C.goldSoft} /> : <Pill text="FREE PLAN" color={C.muted} />}
@@ -110,10 +128,18 @@ export default function HomeScreen({ navigation }) {
 
       {/* exam chips */}
       <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ marginTop: 14, marginHorizontal: -16 }} contentContainerStyle={{ paddingHorizontal: 16 }}>
-        {data.exams.map((e) => {
-          const on = e.key === selected;
+        {[{ key: 'all', name: 'All' }, ...data.exams, { key: 'others', name: 'Others' }].map((e) => {
+          const on = chosen.includes(e.key);
+          const multi = e.key !== 'all' && e.key !== 'others';
           return (
-            <Pressable key={e.key} onPress={() => chooseExam(e.key)} style={[styles.chip, on && styles.chipOn]}>
+            <Pressable
+              key={e.key}
+              onPress={() => toggle(e.key)}
+              style={[styles.chip, on && styles.chipOn]}
+              accessibilityRole={multi ? 'checkbox' : 'radio'}
+              accessibilityState={{ checked: on }}
+            >
+              {multi && on ? <Ionicons name="checkmark" size={14} color={C.gold} style={{ marginRight: 4 }} /> : null}
               <Text style={[styles.chipText, on && { color: '#fff' }]}>{e.name}</Text>
               {e.mocks ? <Text style={[styles.chipCount, on && { color: C.gold }]}>{e.mocks}</Text> : null}
             </Pressable>
@@ -138,10 +164,10 @@ export default function HomeScreen({ navigation }) {
       ) : null}
 
       {/* live tests */}
-      {data.live.length ? (
+      {live.length ? (
         <>
           <SectionTitle title="Live tests" sub="Everyone sits the same paper at the same time" />
-          {data.live.map((p) => (
+          {live.map((p) => (
             <LiveCard key={p.id} p={p} now={now} onPress={() => navigation.navigate('Paper', { id: p.id })} />
           ))}
         </>
@@ -149,8 +175,12 @@ export default function HomeScreen({ navigation }) {
 
       {/* mock tests */}
       <SectionTitle
-        title={examName ? `${examName} mock tests` : 'Mock tests'}
-        sub={mocks.length ? `${mocks.length} paper${mocks.length === 1 ? '' : 's'} · exam pattern, with ranks` : null}
+        title="Mock tests"
+        sub={
+          mocks.length
+            ? `${mocks.length} paper${mocks.length === 1 ? '' : 's'} · exam pattern, with ranks${picked.length ? ` · ${matching} for your exam${picked.length === 1 ? '' : 's'} first` : ''}`
+            : null
+        }
         action={mocks.length > 6 && !showAll ? 'See all' : null}
         onAction={() => setShowAll(true)}
       />
@@ -159,7 +189,13 @@ export default function HomeScreen({ navigation }) {
           <Empty icon="document-text-outline" title="No mock tests yet" text="New papers for this exam are added regularly. Pull down to refresh." />
         </Card>
       ) : (
-        shownMocks.map((p) => <MockCard key={p.id} p={p} onPress={() => navigation.navigate('Paper', { id: p.id })} />)
+        shownMocks.map((p, i) => (
+          <React.Fragment key={p.id}>
+            {/* Where the tests for the chosen exams end. */}
+            {picked.length > 0 && i > 0 && isFor(shownMocks[i - 1]) && !isFor(p) ? <Text style={styles.divider}>Tests for other exams</Text> : null}
+            <MockCard p={p} onPress={() => navigation.navigate('Paper', { id: p.id })} />
+          </React.Fragment>
+        ))
       )}
 
       {/* shortcuts */}
@@ -212,7 +248,7 @@ function MockCard({ p, onPress }) {
     <Card onPress={onPress} style={{ marginBottom: 10 }}>
       <View style={styles.cardTop}>
         {p.free ? <Pill text="FREE" color={C.green} /> : p.locked ? <LockPill /> : <Pill text="MOCK" color={C.navy} />}
-        <View style={{ flex: 1 }} />
+        <Text style={styles.cardExam} numberOfLines={1}>{p.examName ? (p.forAll ? `${p.examName} · all exams` : p.examName) : 'All exams'}</Text>
         <Text style={styles.cardMeta}>{p.count} Q · {p.minutes} min</Text>
       </View>
       <Text style={styles.cardTitle}>{p.title}</Text>
@@ -256,6 +292,8 @@ const styles = StyleSheet.create({
   promoText: { color: C.muted, marginTop: 4, lineHeight: 18 },
   cardTop: { flexDirection: 'row', alignItems: 'center' },
   cardMeta: { color: C.muted, fontSize: 12, fontWeight: '700' },
+  cardExam: { flex: 1, color: C.muted, fontSize: 12, fontWeight: '700', marginLeft: 8, marginRight: 8 },
+  divider: { color: C.muted, fontSize: 12, fontWeight: '800', letterSpacing: 0.8, textTransform: 'uppercase', marginTop: 8, marginBottom: 10 },
   cardTitle: { fontFamily: SERIF, fontSize: 17, fontWeight: '700', color: C.ink, marginTop: 10 },
   cardSub: { color: C.muted, marginTop: 3, fontSize: 13 },
   cardMine: { color: C.goldInk, fontWeight: '700', marginTop: 8, fontSize: 13 },
