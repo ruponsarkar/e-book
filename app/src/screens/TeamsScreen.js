@@ -8,6 +8,7 @@ import KeyboardScreen, { useSheetBottom } from '../components/KeyboardScreen';
 import { api } from '../api';
 import { useChatEvents } from '../chat/ChatContext';
 import Avatar from '../components/Avatar';
+import { useProfileSheet } from '../chat/Sheets';
 import { Bell, Button, C, Card, Empty, Pill, SERIF, SectionTitle, UpgradeBanner, askUpgrade, premiumAware, until } from '../ui/kit';
 
 const TABS = [
@@ -24,6 +25,7 @@ export default function TeamsScreen({ navigation, route }) {
   const [error, setError] = useState('');
   const [refreshing, setRefreshing] = useState(false);
   const [creating, setCreating] = useState(false);
+  const [openProfile, profileSheet] = useProfileSheet(navigation);
 
   useLayoutEffect(() => {
     navigation.setOptions({ headerRight: () => <View style={{ marginRight: 16 }}><Bell navigation={navigation} /></View> });
@@ -107,7 +109,7 @@ export default function TeamsScreen({ navigation, route }) {
 
               {data.toApprove.length ? <SectionTitle title="Asking to join your team" /> : null}
               {data.toApprove.map((r) => (
-                <RequestCard key={r.id} r={r} person={r.user} who={`${r.user?.name || 'A student'} wants to join ${r.team?.name}`} onAccept={() => answer(r, 'accept')} onDecline={() => answer(r, 'decline')} />
+                <RequestCard key={r.id} r={r} person={r.user} onPerson={() => openProfile(r.user?.id, r.team)} who={`${r.user?.name || 'A student'} wants to join ${r.team?.name}`} onAccept={() => answer(r, 'accept')} onDecline={() => answer(r, 'decline')} />
               ))}
 
               <SectionTitle
@@ -148,6 +150,7 @@ export default function TeamsScreen({ navigation, route }) {
         </ScrollView>
       )}
 
+      {profileSheet}
       <CreateTeam
         visible={creating}
         colors={data.colors}
@@ -193,16 +196,17 @@ function TeamCard({ t, onPress, onChat }) {
   );
 }
 
-function RequestCard({ r, who, person, onAccept, onDecline }) {
+function RequestCard({ r, who, person, onPerson, onAccept, onDecline }) {
   return (
     <Card style={{ marginBottom: 10 }} accent={r.team?.color}>
-      <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+      <Pressable onPress={onPerson} disabled={!onPerson} style={{ flexDirection: 'row', alignItems: 'center' }}>
         {person ? <Avatar name={person.name} uri={person.avatar} size={40} /> : <TeamBadge color={r.team?.color} name={r.team?.name} size={40} />}
         <View style={{ flex: 1, marginLeft: 12 }}>
           <Text style={styles.reqTitle}>{who}</Text>
+          {person?.code ? <Text style={styles.small}>ID {person.code} · tap to see profile</Text> : null}
           {r.team ? <Text style={styles.small}>{r.team.name} · {r.team.size} member{r.team.size === 1 ? '' : 's'}{r.team.motto ? ` · ${r.team.motto}` : ''}</Text> : null}
         </View>
-      </View>
+      </Pressable>
       {r.message ? <Text style={styles.reqMsg}>“{r.message}”</Text> : null}
       <View style={{ flexDirection: 'row', marginTop: 12 }}>
         <Button title="Accept" small icon="checkmark" onPress={onAccept} style={{ flex: 1, marginRight: 8 }} />

@@ -443,6 +443,7 @@ function ChatView({ navigation, chat, team }) {
       <ProfileSheet
         userId={profileId}
         me={chat.me}
+        navigation={navigation}
         onClose={() => setProfileId(null)}
         onOpenMessage={(id) => {
           setProfileId(null);

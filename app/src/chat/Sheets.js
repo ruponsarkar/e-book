@@ -1,11 +1,14 @@
-// Bottom sheets for the community chat: a student's public profile, and who reacted to a message.
+// Bottom sheets: a student's public profile (used all over the app), and who reacted to a message.
 import React, { useEffect, useState } from 'react';
-import { ActivityIndicator, Modal, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { ActivityIndicator, Keyboard, Modal, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { api } from '../api';
 import { GOLD, SERIF } from '../components/BookCover';
 import Avatar from '../components/Avatar';
+import StudentId from '../components/StudentId';
+import { useAuth } from '../auth/AuthContext';
+import { Button, premiumAware } from '../ui/kit';
 
 export { Avatar };
 
@@ -18,7 +21,7 @@ const DOUBT = '#b4532a';
 function Sheet({ visible, onClose, children }) {
   const insets = useSafeAreaInsets();
   return (
-    <Modal visible={visible} transparent animationType="slide" onRequestClose={onClose}>
+    <Modal statusBarTranslucent navigationBarTranslucent visible={visible} transparent animationType="slide" onRequestClose={onClose}>
       <Pressable style={styles.scrim} onPress={onClose} />
       <View style={[styles.sheet, { paddingBottom: 16 + insets.bottom }]}>
         <View style={styles.grabber} />
@@ -32,22 +35,69 @@ const since = (d) => new Date(d).toLocaleDateString('en-IN', { month: 'long', ye
 const shortDate = (d) => new Date(d).toLocaleDateString('en-IN', { day: 'numeric', month: 'short' });
 
 /* ---------- Public profile ---------- */
-export function ProfileSheet({ userId, me, onClose, onOpenMessage }) {
+
+// Lets any screen open someone's profile sheet:
+//   const [openProfile, profileSheet] = useProfileSheet(navigation);
+// `openProfile(id, team)`; with one of my teams ({ id, name }) it also offers an invite.
+// Render `profileSheet` in the screen. `onLeave` runs when the sheet opens another screen (a
+// screen's own modal uses it to close itself), `onInvited(userId)` after an invite.
+export function useProfileSheet(navigation, { onLeave, onInvited } = {}) {
+  const { user } = useAuth();
+  const [open, setOpen] = useState(null);
+  const openProfile = (id, team = null) => {
+    if (!id) return;
+    Keyboard.dismiss();
+    setOpen({ id: String(id), team });
+  };
+  const sheet = (
+    <ProfileSheet
+      userId={open?.id || null}
+      team={open?.team}
+      me={String(user?.id || '')}
+      navigation={navigation}
+      onClose={() => setOpen(null)}
+      onLeave={onLeave}
+      onInvited={onInvited}
+    />
+  );
+  return [openProfile, sheet];
+}
+
+export function ProfileSheet({ userId, team: inviteTeam, me, navigation, onClose, onOpenMessage, onLeave, onInvited }) {
   const [profile, setProfile] = useState(null);
   const [error, setError] = useState(null);
+  const [busy, setBusy] = useState(false);
 
   useEffect(() => {
     if (!userId) return undefined;
     let live = true;
     setProfile(null);
     setError(null);
-    api(`/chat/users/${userId}`)
+    api(`/chat/users/${userId}${inviteTeam?.id ? `?team=${inviteTeam.id}` : ''}`)
       .then((d) => live && setProfile(d.profile))
       .catch((e) => live && setError(e.message));
     return () => {
       live = false;
     };
-  }, [userId]);
+  }, [userId, inviteTeam?.id]);
+
+  // Opening another screen: this sheet (and the one under it, if any) closes first.
+  const go = (...to) => {
+    onClose();
+    onLeave?.();
+    navigation.navigate(...to);
+  };
+  const invite = () =>
+    premiumAware({ navigate: go }, async () => {
+      setBusy(true);
+      try {
+        await api(`/teams/${inviteTeam.id}/invite`, { method: 'POST', body: { user: userId } });
+        setProfile((p) => p && { ...p, teamStatus: 'invited' });
+        onInvited?.(userId);
+      } finally {
+        setBusy(false);
+      }
+    });
 
   const team = profile?.role === 'admin';
   return (
@@ -72,6 +122,13 @@ export function ProfileSheet({ userId, me, onClose, onOpenMessage }) {
               {userId === me ? 'This is you · ' : ''}
               {team ? 'ExamBook team' : 'Student'} · joined {since(profile.joined)}
             </Text>
+            {profile.exam ? <Text style={styles.sub}>Preparing for {profile.exam}</Text> : null}
+            {profile.code && !team ? (
+              <>
+                <StudentId code={profile.code} style={{ marginTop: 10 }} />
+                <Text style={styles.idHint}>Tap to copy, then search it to find {userId === me ? 'your' : 'this'} profile</Text>
+              </>
+            ) : null}
             {profile.online ? (
               <View style={styles.onlinePill}>
                 <View style={styles.onlineDot} />
@@ -81,12 +138,52 @@ export function ProfileSheet({ userId, me, onClose, onOpenMessage }) {
             {!profile.active ? <Text style={[styles.sub, { color: DOUBT }]}>This account is no longer active</Text> : null}
           </View>
 
+          {inviteTeam && userId !== me && profile.teamStatus ? (
+            <View style={{ marginBottom: 14 }}>
+              {profile.teamStatus === 'member' ? (
+                <Text style={styles.sub}>In {inviteTeam.name}</Text>
+              ) : profile.teamStatus === 'invited' ? (
+                <Text style={styles.sub}>Invited to {inviteTeam.name} · waiting for them to accept</Text>
+              ) : profile.teamStatus === 'asked' ? (
+                <Text style={styles.sub}>Asked to join {inviteTeam.name}</Text>
+              ) : (
+                <Button title={`Invite to ${inviteTeam.name}`} icon="person-add" busy={busy} onPress={invite} />
+              )}
+            </View>
+          ) : null}
+
           <View style={styles.stats}>
+            <Stat value={profile.tests} label="Tests taken" />
             <Stat value={profile.stats.messages} label="Messages" />
             <Stat value={profile.stats.doubts} label="Doubts asked" />
             <Stat value={profile.stats.answers} label="Doubts answered" />
             <Stat value={profile.stats.reactions} label="Reactions" />
           </View>
+
+          {profile.teams?.length ? (
+            <>
+              <Text style={styles.label}>TEAMS</Text>
+              {profile.teams.map((t) => (
+                <Pressable
+                  key={t.id}
+                  onPress={() => go('Team', { id: t.id })}
+                  disabled={!navigation}
+                  style={({ pressed }) => [styles.teamRow, pressed && { backgroundColor: '#f3ecdc' }]}
+                >
+                  <View style={[styles.teamMark, { backgroundColor: t.color || NAVY }]}>
+                    <Text style={styles.teamLetter}>{(t.name || '?').trim()[0]?.toUpperCase()}</Text>
+                  </View>
+                  <View style={{ flex: 1, marginLeft: 10 }}>
+                    <Text style={styles.personName} numberOfLines={1}>{t.name}</Text>
+                    <Text style={styles.personHint}>
+                      {t.size} member{t.size === 1 ? '' : 's'}{t.captain ? ' · captain' : ''}
+                    </Text>
+                  </View>
+                  <Ionicons name="chevron-forward" size={16} color={MUTED} />
+                </Pressable>
+              ))}
+            </>
+          ) : null}
 
           {profile.recentDoubts.length ? (
             <>
@@ -94,7 +191,8 @@ export function ProfileSheet({ userId, me, onClose, onOpenMessage }) {
               {profile.recentDoubts.map((d) => (
                 <Pressable
                   key={d.id}
-                  onPress={() => onOpenMessage(d.id)}
+                  onPress={() => onOpenMessage?.(d.id)}
+                  disabled={!onOpenMessage}
                   style={({ pressed }) => [styles.doubtRow, pressed && { backgroundColor: '#f3ecdc' }]}
                 >
                   <Text style={styles.doubtText} numberOfLines={2}>
@@ -211,6 +309,10 @@ const styles = StyleSheet.create({
   teamBadge: { backgroundColor: DOUBT, borderRadius: 4, paddingHorizontal: 6, paddingVertical: 1, marginLeft: 8 },
   teamText: { color: '#fff', fontSize: 10, fontWeight: '800', letterSpacing: 0.8 },
   sub: { color: MUTED, marginTop: 4, fontSize: 13, textAlign: 'center' },
+  idHint: { color: MUTED, marginTop: 6, fontSize: 11.5, textAlign: 'center' },
+  teamRow: { flexDirection: 'row', alignItems: 'center', borderWidth: 1, borderColor: LINE, borderRadius: 12, padding: 10, marginBottom: 8 },
+  teamMark: { width: 32, height: 32, borderRadius: 10, alignItems: 'center', justifyContent: 'center' },
+  teamLetter: { color: '#fff', fontWeight: '800' },
   onlinePill: { flexDirection: 'row', alignItems: 'center', backgroundColor: '#e3f3e8', borderRadius: 999, paddingHorizontal: 10, paddingVertical: 3, marginTop: 8 },
   onlineDot: { width: 7, height: 7, borderRadius: 4, backgroundColor: '#3f8f5a', marginRight: 6 },
   onlineText: { color: '#2f6f45', fontSize: 12, fontWeight: '700' },

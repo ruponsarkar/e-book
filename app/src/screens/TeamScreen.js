@@ -9,6 +9,7 @@ import { api } from '../api';
 import { useAuth } from '../auth/AuthContext';
 import { useChatEvents } from '../chat/ChatContext';
 import Avatar from '../components/Avatar';
+import { useProfileSheet } from '../chat/Sheets';
 import { Button, C, Card, Empty, Pill, SERIF, SectionTitle, askUpgrade, premiumAware, usePremium } from '../ui/kit';
 import { ChallengeCard, CreateTeam, TeamBadge } from './TeamsScreen';
 
@@ -20,6 +21,7 @@ export default function TeamScreen({ route, navigation }) {
   const [error, setError] = useState('');
   const [refreshing, setRefreshing] = useState(false);
   const [inviting, setInviting] = useState(false);
+  const [openProfile, profileSheet] = useProfileSheet(navigation, { onInvited: () => load() });
   const [editing, setEditing] = useState(false);
   const [colors, setColors] = useState([]);
 
@@ -71,11 +73,9 @@ export default function TeamScreen({ route, navigation }) {
     navigation.navigate('NewChallenge', { to: { kind: 'team', id: team.id, name: team.name, color: team.color } });
   };
 
-  const openPerson = (person) => navigation.navigate('Person', { id: person.id, team: captain ? { id, name: team.name } : undefined });
+  const openPerson = (person) => openProfile(person.id, captain ? { id: team.id, name: team.name } : null);
   const memberMenu = (m) => {
-    if (!captain || m.id === me) return openPerson(m);
     Alert.alert(m.name, m.code ? `Student ID ${m.code}` : 'Team member', [
-      { text: 'View profile', onPress: () => openPerson(m) },
       { text: 'Make captain', onPress: () => Alert.alert('Make captain?', `${m.name} will run the team. You stay as a member.`, [{ text: 'Cancel', style: 'cancel' }, { text: 'Make captain', onPress: () => act(() => api(`/teams/${id}/members/${m.id}/captain`, { method: 'POST', body: {} })) }]) },
       { text: 'Remove from team', style: 'destructive', onPress: () => Alert.alert('Remove?', `Remove ${m.name} from ${team.name}?`, [{ text: 'Cancel', style: 'cancel' }, { text: 'Remove', style: 'destructive', onPress: () => act(() => api(`/teams/${id}/members/${m.id}/remove`, { method: 'POST', body: {} })) }]) },
       { text: 'Close', style: 'cancel' },
@@ -203,10 +203,10 @@ export default function TeamScreen({ route, navigation }) {
           </>
         ) : null}
 
-        <SectionTitle title="Members" sub={captain ? 'Tap a member to see their profile, make them captain or remove them' : 'Tap a member to see their profile'} />
+        <SectionTitle title="Members" sub={captain ? 'Tap a member to see their profile, or ⋯ to make them captain or remove them' : 'Tap a member to see their profile'} />
         <Card style={{ paddingVertical: 4 }}>
           {team.members.map((m, i) => (
-            <Pressable key={m.id} onPress={() => memberMenu(m)} style={[styles.member, i > 0 && styles.memberBorder]}>
+            <Pressable key={m.id} onPress={() => openPerson(m)} style={[styles.member, i > 0 && styles.memberBorder]}>
               <View>
                 <Avatar name={m.name} uri={m.avatar} size={38} />
                 {m.online ? <View style={styles.online} /> : null}
@@ -216,6 +216,11 @@ export default function TeamScreen({ route, navigation }) {
                 <Text style={styles.small}>{m.online ? 'Online' : `Joined ${new Date(m.joinedAt).toLocaleDateString('en-IN', { day: 'numeric', month: 'short' })}`}</Text>
               </View>
               {m.role === 'captain' ? <Pill text="CAPTAIN" color={C.goldInk} bg={C.goldSoft} /> : null}
+              {captain && m.id !== me ? (
+                <Pressable onPress={() => memberMenu(m)} hitSlop={10} style={{ padding: 6, marginLeft: 6 }} accessibilityLabel={`Manage ${m.name}`}>
+                  <Ionicons name="ellipsis-horizontal" size={20} color={C.muted} />
+                </Pressable>
+              ) : null}
             </Pressable>
           ))}
         </Card>
@@ -233,6 +238,7 @@ export default function TeamScreen({ route, navigation }) {
         ) : null}
       </View>
 
+      {profileSheet}
       <InviteSheet visible={inviting} team={team} onClose={() => setInviting(false)} navigation={navigation} />
       <CreateTeam
         visible={editing}
@@ -269,6 +275,11 @@ const Action = ({ icon, label, onPress, color = C.navy }) => (
 function InviteSheet({ visible, team, onClose, navigation }) {
   const insets = useSafeAreaInsets();
   const sheetBottom = useSheetBottom(18);
+  // Opens on top of this sheet, so the search results are still there when it closes.
+  const [openProfile, profileSheet] = useProfileSheet(navigation, {
+    onLeave: onClose,
+    onInvited: (uid) => setPeople((list) => list.map((x) => (x.id === uid ? { ...x, status: 'invited' } : x))),
+  });
   const [q, setQ] = useState('');
   const [people, setPeople] = useState([]);
   const [loading, setLoading] = useState(false);
@@ -315,10 +326,7 @@ function InviteSheet({ visible, team, onClose, navigation }) {
             <View key={p.id} style={styles.personRow}>
               {/* Tap the person to see their profile (Student ID, exam, teams) before inviting. */}
               <Pressable
-                onPress={() => {
-                  onClose();
-                  navigation.navigate('Person', { id: p.id, team: { id: team.id, name: team.name } });
-                }}
+                onPress={() => openProfile(p.id, { id: team.id, name: team.name })}
                 style={({ pressed }) => [{ flex: 1, flexDirection: 'row', alignItems: 'center' }, pressed && { opacity: 0.6 }]}
                 accessibilityLabel={`Open ${p.name}'s profile`}
               >
@@ -340,6 +348,7 @@ function InviteSheet({ visible, team, onClose, navigation }) {
         <Button title="Done" kind="ghost" onPress={onClose} style={{ marginTop: 12 }} />
       </View>
       </KeyboardScreen>
+      {profileSheet}
     </Modal>
   );
 }

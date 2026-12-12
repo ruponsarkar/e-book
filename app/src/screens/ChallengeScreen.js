@@ -6,6 +6,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { api } from '../api';
 import { useChatEvents } from '../chat/ChatContext';
 import Avatar from '../components/Avatar';
+import { useProfileSheet } from '../chat/Sheets';
 import { Button, C, Card, Empty, Pill, SERIF, clock, mins, premiumAware, until, useNow, when } from '../ui/kit';
 import { TeamBadge } from './TeamsScreen';
 
@@ -24,6 +25,7 @@ export default function ChallengeScreen({ route, navigation }) {
   const [c, setC] = useState(null);
   const [error, setError] = useState('');
   const [busy, setBusy] = useState('');
+  const [openProfile, profileSheet] = useProfileSheet(navigation);
   const [refreshing, setRefreshing] = useState(false);
   const now = useNow(1000);
 
@@ -91,12 +93,12 @@ export default function ChallengeScreen({ route, navigation }) {
       refreshControl={<RefreshControl refreshing={refreshing} onRefresh={async () => (setRefreshing(true), await load(), setRefreshing(false))} />}
     >
       <View style={styles.versus}>
-        <Side s={c.from} won={winnerSide === 'from'} done={c.status === 'completed'} onPress={() => navigation.navigate('Team', { id: c.from.id })} />
+        <Side s={c.from} won={winnerSide === 'from'} done={c.status === 'completed'} onPress={c.from.kind === 'team' ? () => navigation.navigate('Team', { id: c.from.id }) : () => openProfile(c.from.id)} />
         <View style={{ alignItems: 'center' }}>
           <Text style={styles.vs}>VS</Text>
           {c.status === 'completed' ? <Text style={styles.result}>{c.result === 'won' ? 'You won! 🏆' : c.result === 'lost' ? 'You lost' : c.result === 'draw' ? 'Draw' : ''}</Text> : null}
         </View>
-        <Side s={c.to} won={winnerSide === 'to'} done={c.status === 'completed'} onPress={c.to.kind === 'team' ? () => navigation.navigate('Team', { id: c.to.id }) : null} />
+        <Side s={c.to} won={winnerSide === 'to'} done={c.status === 'completed'} onPress={c.to.kind === 'team' ? () => navigation.navigate('Team', { id: c.to.id }) : () => openProfile(c.to.id)} />
       </View>
 
       <Card style={{ marginTop: 14 }}>
@@ -147,16 +149,17 @@ export default function ChallengeScreen({ route, navigation }) {
               {players
                 .filter((p) => p.side === side)
                 .map((p) => (
-                  <View key={p.id} style={styles.player}>
+                  <Pressable key={p.id} onPress={() => openProfile(p.id)} style={styles.player} accessibilityLabel={`Open ${p.name}'s profile`}>
                     <Avatar name={p.name} uri={p.avatar} size={30} />
                     <Text style={styles.playerName} numberOfLines={1}>{p.name}</Text>
                     {p.marks != null ? <Text style={styles.marks}>{p.marks}{p.seconds ? ` · ${mins(p.seconds)}` : ''}</Text> : <Text style={[styles.small, { color: PLAYER[p.status]?.[1] }]}>{PLAYER[p.status]?.[0]}</Text>}
-                  </View>
+                  </Pressable>
                 ))}
             </Card>
           ))}
         </>
       ) : null}
+      {profileSheet}
     </ScrollView>
   );
 }

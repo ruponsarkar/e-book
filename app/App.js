@@ -21,7 +21,6 @@ import QueryScreen from './src/screens/QueryScreen';
 import ChatScreen from './src/screens/ChatScreen';
 import HomeScreen from './src/screens/HomeScreen';
 import PaperScreen from './src/screens/PaperScreen';
-import PersonScreen from './src/screens/PersonScreen';
 import LeaderboardScreen from './src/screens/LeaderboardScreen';
 import HistoryScreen from './src/screens/HistoryScreen';
 import PremiumScreen from './src/screens/PremiumScreen';
@@ -136,7 +135,6 @@ function Root() {
           <Stack.Screen name="Leaderboard" component={LeaderboardScreen} options={{ title: 'Leaderboard', ...PAPER_HEADER }} />
           <Stack.Screen name="History" component={HistoryScreen} options={{ title: 'My results', ...PAPER_HEADER }} />
           <Stack.Screen name="Premium" component={PremiumScreen} options={{ title: 'Premium', ...PAPER_HEADER }} />
-          <Stack.Screen name="Person" component={PersonScreen} options={{ title: 'Profile', ...PAPER_HEADER }} />
           <Stack.Screen name="Team" component={TeamScreen} options={{ title: 'Team', ...PAPER_HEADER }} />
           <Stack.Screen name="TeamChat" component={ChatScreen} options={{ title: 'Team chat', ...PAPER_HEADER }} />
           <Stack.Screen name="Challenge" component={ChallengeScreen} options={{ title: 'Challenge', ...PAPER_HEADER }} />
