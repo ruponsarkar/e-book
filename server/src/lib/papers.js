@@ -48,7 +48,7 @@ async function card(paper, user, mine = null) {
     description: paper.description,
     exam: paper.exam,
     examName: exam?.name || '',
-    forAll: Boolean(paper.forAll) || !exam,
+    audience: exam ? paper.audience || 'exam' : 'all',
     count: paper.questions.length,
     minutes: paper.minutes,
     negative: paper.negative,

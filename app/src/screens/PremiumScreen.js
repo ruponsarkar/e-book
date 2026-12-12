@@ -6,9 +6,11 @@ import { Ionicons } from '@expo/vector-icons';
 import { api } from '../api';
 import { useAuth } from '../auth/AuthContext';
 import { Button, C, Card, Empty, Pill, SERIF, day } from '../ui/kit';
+import ExamPicker from '../components/ExamPicker';
 
 export default function PremiumScreen({ navigation }) {
-  const { refreshAccount } = useAuth();
+  const { user, refreshAccount } = useAuth();
+  const [askExam, setAskExam] = useState(false); // buying needs at least one exam chosen
   const [data, setData] = useState(null);
   const [error, setError] = useState('');
   const [plan, setPlan] = useState(null);
@@ -67,15 +69,18 @@ export default function PremiumScreen({ navigation }) {
     return () => sub.remove();
   }, [check]);
 
-  const buy = async () => {
+  const buy = async ({ examChosen = false } = {}) => {
     if (!plan) return;
+    // An exam must be chosen before paying (the server checks this too).
+    if (!examChosen && data && 'exam' in data && !data.exam && !user?.exam) return setAskExam(true);
     setBusy(true);
     try {
       const r = await api('/premium/order', { method: 'POST', body: { plan } });
       pending.current = r.id;
       await Linking.openURL(r.url);
     } catch (e) {
-      Alert.alert('Can’t start the payment', e.message);
+      if (e.code === 'NEED_EXAM') setAskExam(true);
+      else Alert.alert('Can’t start the payment', e.message);
     } finally {
       setBusy(false);
     }
@@ -172,7 +177,7 @@ export default function PremiumScreen({ navigation }) {
           })}
           {data.paymentsReady ? (
             <>
-              <Button title={chosen ? `${own ? 'Extend' : 'Get Premium'} · ₹${chosen.price}` : 'Choose a plan'} kind="gold" icon="lock-closed" onPress={buy} busy={busy} disabled={!chosen} style={{ marginTop: 8 }} />
+              <Button title={chosen ? `${own ? 'Extend' : 'Get Premium'} · ₹${chosen.price}` : 'Choose a plan'} kind="gold" icon="lock-closed" onPress={() => buy()} busy={busy} disabled={!chosen} style={{ marginTop: 8 }} />
               <Text style={styles.note}>
                 You pay on our secure page (UPI, cards, net banking) via Razorpay. Come back to the app afterwards; Premium starts at once. One-time payment — no auto-renewal.
               </Text>
@@ -204,6 +209,19 @@ export default function PremiumScreen({ navigation }) {
           ))}
         </>
       ) : null}
+      <ExamPicker
+        visible={askExam}
+        exams={data?.exams}
+        title="Choose your exam first"
+        text="Pick at least one exam you are preparing for. Its mock and live tests come first in your Tests tab, and it is used for challenges. You can change it any time."
+        action="Continue to payment"
+        onClose={() => setAskExam(false)}
+        onSaved={(exam) => {
+          setAskExam(false);
+          setData((d) => (d ? { ...d, exam } : d));
+          buy({ examChosen: true });
+        }}
+      />
     </ScrollView>
   );
 }

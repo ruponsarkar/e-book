@@ -21,7 +21,7 @@ async function summary(p, stats) {
     description: p.description,
     exam: p.exam,
     examName: exam?.name || '',
-    forAll: Boolean(p.forAll),
+    audience: exam ? p.audience || 'exam' : 'all',
     count: p.questions.length,
     minutes: p.minutes,
     negative: p.negative,
@@ -82,7 +82,8 @@ function meta(p, b) {
   }
   if ('free' in b) p.free = Boolean(b.free);
   if ('exam' in b) p.exam = exams.byKey(b.exam) ? b.exam : '';
-  if ('forAll' in b) p.forAll = Boolean(b.forAll);
+  if ('audience' in b) p.audience = ['exam', 'all', 'only'].includes(b.audience) ? b.audience : 'exam';
+  if (!p.exam) p.audience = 'all';
   if (p.kind === 'live') {
     if ('startsAt' in b) p.startsAt = b.startsAt ? new Date(b.startsAt) : null;
     if ('endsAt' in b) p.endsAt = b.endsAt ? new Date(b.endsAt) : null;

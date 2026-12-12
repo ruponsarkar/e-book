@@ -98,7 +98,7 @@ function TestList() {
                   </td>
                   <td className="small">
                     {p.examName || <span className="muted">Any</span>}
-                    {p.examName && p.forAll ? <div className="muted">for all students</div> : null}
+                    {p.examName && p.audience && p.audience !== 'exam' ? <div className="muted">{audienceLabel(p)}</div> : null}
                   </td>
                   <td>
                     <Badge kind={STATE_BADGE[p.status][0]}>{STATE_BADGE[p.status][1]}</Badge>
@@ -118,14 +118,25 @@ function TestList() {
   );
 }
 
-// Every student sees every test; the app lists the tests for the exams they picked first.
+// Where a test shows in the app's test list. Students pick exams in a filter there.
+const AUDIENCE = {
+  exam: ['First for {exam}', 'Everyone can see it; students who picked {exam} get it at the top.'],
+  all: ['First for everyone', 'Everyone can see it; it comes near the top for every student.'],
+  only: ['Only for {exam}', 'Shown only while a student has {exam} ticked in the filter. Hidden under All and Others.'],
+};
+const audienceLabel = (p) => (p.examName ? AUDIENCE[p.audience || 'exam'][0].replace('{exam}', p.examName) : 'Everyone (any exam)');
+
 function AudienceField({ exam, examName, value, onChange }) {
   if (!exam) return <p className="muted small">Made from questions of every exam, so it is listed for all students.</p>;
+  const name = examName || 'this exam';
   return (
-    <Field label="Who is it for?" hint="Nothing is hidden: every student can see and take every test. This decides whose list it comes first in.">
+    <Field label="Who is it for?" hint={AUDIENCE[value || 'exam'][1].replaceAll('{exam}', name)}>
       <div className="seg">
-        <button type="button" className={!value ? 'on' : ''} onClick={() => onChange(false)}>{examName || 'This exam'} students</button>
-        <button type="button" className={value ? 'on' : ''} onClick={() => onChange(true)}>All students</button>
+        {Object.entries(AUDIENCE).map(([k, [label]]) => (
+          <button key={k} type="button" className={(value || 'exam') === k ? 'on' : ''} onClick={() => onChange(k)}>
+            {label.replace('{exam}', name)}
+          </button>
+        ))}
       </div>
     </Field>
   );
@@ -154,7 +165,7 @@ function SubjectPicker({ exam, value, onChange }) {
 
 function CreatePaper({ kind, onClose, onDone }) {
   const exams = useLoad('/admin/exams');
-  const [f, setF] = useState({ title: '', exam: '', forAll: false, mode: 'auto', count: 50, minutes: 60, negative: 0.25, subjects: [], levels: [], startsAt: '', free: false });
+  const [f, setF] = useState({ title: '', exam: '', audience: 'exam', mode: 'auto', count: 50, minutes: 60, negative: 0.25, subjects: [], levels: [], startsAt: '', free: false });
   const [run, busy] = useAction();
   const set = (k) => (e) => setF((x) => ({ ...x, [k]: e?.target ? (e.target.type === 'checkbox' ? e.target.checked : e.target.value) : e }));
   const list = exams.data?.exams.filter((e) => e.active !== false) || [];
@@ -197,7 +208,7 @@ function CreatePaper({ kind, onClose, onDone }) {
           </Field>
           <Field label="Title"><input value={f.title} onChange={set('title')} required maxLength={120} /></Field>
         </div>
-        <AudienceField exam={f.exam} examName={list.find((e) => e.key === f.exam)?.name} value={f.forAll} onChange={set('forAll')} />
+        <AudienceField exam={f.exam} examName={list.find((e) => e.key === f.exam)?.name} value={f.audience} onChange={set('audience')} />
         <Field label="Questions">
           <div className="seg">
             <button type="button" className={f.mode === 'auto' ? 'on' : ''} onClick={() => set('mode')('auto')}>Auto: balanced across subjects</button>
@@ -251,7 +262,7 @@ function PaperPage({ id }) {
       title={p.title}
       sub={
         <>
-          {p.kind === 'live' ? 'Live test' : 'Mock test'} · {p.examName ? `${p.examName}${p.forAll ? ' (listed for all students)' : ''}` : 'any exam'} · {p.count} questions · {p.minutes} min · −{p.negative} per wrong{' '}
+          {p.kind === 'live' ? 'Live test' : 'Mock test'} · {p.examName ? `${p.examName} · ${audienceLabel(p)}` : 'any exam'} · {p.count} questions · {p.minutes} min · −{p.negative} per wrong{' '}
           <Badge kind={STATE_BADGE[p.status][0]}>{STATE_BADGE[p.status][1]}</Badge>
           {p.kind === 'live' && p.status === 'published' ? <Badge kind={LIVE_BADGE[p.state][0]}>{LIVE_BADGE[p.state][1]}</Badge> : null}
           {p.free ? <Badge kind="gold">Free sample</Badge> : null}
@@ -349,7 +360,7 @@ function PaperPage({ id }) {
 
 function EditPaper({ paper, onClose, onSaved }) {
   const exams = useLoad('/admin/exams');
-  const [f, setF] = useState({ title: paper.title, description: paper.description, exam: paper.exam, forAll: Boolean(paper.forAll), minutes: paper.minutes, negative: paper.negative, free: paper.free, startsAt: toLocalInput(paper.startsAt), endsAt: toLocalInput(paper.endsAt) });
+  const [f, setF] = useState({ title: paper.title, description: paper.description, exam: paper.exam, audience: paper.audience || 'exam', minutes: paper.minutes, negative: paper.negative, free: paper.free, startsAt: toLocalInput(paper.startsAt), endsAt: toLocalInput(paper.endsAt) });
   const [run, busy] = useAction();
   const set = (k) => (e) => setF((x) => ({ ...x, [k]: e.target.type === 'checkbox' ? e.target.checked : e.target.value }));
   const submit = (e) => {
@@ -375,7 +386,7 @@ function EditPaper({ paper, onClose, onSaved }) {
             {(exams.data?.exams || []).map((e) => <option key={e.key} value={e.key}>{e.name}</option>)}
           </select>
         </Field>
-        <AudienceField exam={f.exam} examName={(exams.data?.exams || []).find((e) => e.key === f.exam)?.name} value={f.forAll} onChange={(v) => setF((x) => ({ ...x, forAll: v }))} />
+        <AudienceField exam={f.exam} examName={(exams.data?.exams || []).find((e) => e.key === f.exam)?.name} value={f.audience} onChange={(v) => setF((x) => ({ ...x, audience: v }))} />
         <div className="settings-grid">
           <Field label="Minutes"><input type="number" value={f.minutes} onChange={set('minutes')} /></Field>
           <Field label="Negative marking"><input type="number" step="0.05" value={f.negative} onChange={set('negative')} /></Field>
