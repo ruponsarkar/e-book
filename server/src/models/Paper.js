@@ -16,10 +16,12 @@ const paperSchema = new mongoose.Schema(
     title: { type: String, required: true },
     description: { type: String, default: '' },
     exam: { type: String, default: '' }, // exam key (lib/exams.js): its tagged questions are used
-    // Who the paper is for. Every student sees every paper; the app lists the papers for the
-    // exams they picked first. false: for students of `exam`. true: for every exam.
-    // A paper with no exam ("Any exam") is for every exam either way.
-    forAll: { type: Boolean, default: false },
+    // Who the paper is for, in the app's test list (students pick exams in a filter):
+    //   exam: listed for everyone; first for students who picked `exam`
+    //   all:  listed for everyone; first for every student who picked any exam
+    //   only: listed only while `exam` is picked in the filter (not under All / Others)
+    // A paper with no exam ("Any exam") is always 'all'. A direct link opens any published paper.
+    audience: { type: String, enum: ['exam', 'all', 'only'], default: 'exam' },
     questions: { type: [paperQuestionSchema], default: [] },
     minutes: { type: Number, default: 30 },
     negative: { type: Number, default: 0.25 }, // marks taken off per wrong answer

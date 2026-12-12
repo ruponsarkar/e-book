@@ -96,10 +96,14 @@ export default function HomeScreen({ navigation }) {
   const premium = data.premium || user?.premium || {};
   const chosen = filter ?? data.filter ?? (data.myExam ? [data.myExam] : ['all']);
   const picked = chosen.filter((k) => k !== 'all' && k !== 'others' && data.exams.some((e) => e.key === k));
-  const isFor = (p) => picked.length > 0 && (p.forAll || !p.exam || picked.includes(p.exam));
+  // Who each test is for (set in the admin panel): 'exam' | 'all' | 'only' (see models/Paper.js).
+  const audience = (p) => p.audience || (p.exam ? 'exam' : 'all');
+  const isFor = (p) => picked.length > 0 && (audience(p) === 'all' || picked.includes(p.exam));
+  // "Only for <exam>" tests appear only while that exam is ticked; everything else always shows.
+  const visible = (p) => audience(p) !== 'only' || picked.includes(p.exam);
   // Tests for the chosen exams first (in the order the exams were chosen), then all the rest.
   const rank = (p) => (!isFor(p) ? picked.length + 1 : p.exam && picked.includes(p.exam) ? picked.indexOf(p.exam) : picked.length);
-  const order = (list) => list.map((p, i) => [p, i]).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).map(([p]) => p);
+  const order = (list) => list.filter(visible).map((p, i) => [p, i]).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).map(([p]) => p);
   const mocks = order(data.mocks);
   const live = order(data.live);
   const matching = mocks.filter(isFor).length;
@@ -248,7 +252,7 @@ function MockCard({ p, onPress }) {
     <Card onPress={onPress} style={{ marginBottom: 10 }}>
       <View style={styles.cardTop}>
         {p.free ? <Pill text="FREE" color={C.green} /> : p.locked ? <LockPill /> : <Pill text="MOCK" color={C.navy} />}
-        <Text style={styles.cardExam} numberOfLines={1}>{p.examName ? (p.forAll ? `${p.examName} · all exams` : p.examName) : 'All exams'}</Text>
+        <Text style={styles.cardExam} numberOfLines={1}>{!p.examName ? 'All exams' : p.audience === 'all' ? `${p.examName} · all exams` : p.audience === 'only' ? `${p.examName} only` : p.examName}</Text>
         <Text style={styles.cardMeta}>{p.count} Q · {p.minutes} min</Text>
       </View>
       <Text style={styles.cardTitle}>{p.title}</Text>

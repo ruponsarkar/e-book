@@ -6,6 +6,7 @@ const config = require('../config');
 const Subscription = require('../models/Subscription');
 const { requireAuth } = require('../middleware/auth');
 const premium = require('../lib/premium');
+const exams = require('../lib/exams');
 const razorpay = require('../lib/razorpay');
 const { row } = require('../lib/subscriptions');
 
@@ -35,6 +36,9 @@ router.get('/', wrap(async (req, res) => {
     plans: premium.activePlans().map((p) => ({ id: p.id, name: p.name, days: p.days, price: p.price, badge: p.badge || '', perMonth: Math.round((p.price / p.days) * 30) })),
     perks: PERKS.filter((p) => s.features[p.feature]),
     paymentsReady: razorpay.ready(),
+    // Buying needs at least one exam chosen (it decides which tests come first, and challenges).
+    exam: exams.byKey(req.user.exam) ? req.user.exam : '',
+    exams: exams.active().map((e) => ({ key: e.key, name: e.name })),
     history: history.map(row),
     contact: { email: config.site.contactEmail, phone: config.site.contactPhone },
   });
@@ -44,6 +48,9 @@ router.get('/', wrap(async (req, res) => {
 router.post('/order', wrap(async (req, res) => {
   const plan = premium.activePlans().find((p) => p.id === String(req.body?.plan || ''));
   if (!plan) return res.status(400).json({ code: 'BAD_REQUEST', message: 'Choose a plan.' });
+  if (!exams.byKey(req.user.exam)) {
+    return res.status(409).json({ code: 'NEED_EXAM', message: 'Choose the exam you are preparing for before buying Premium.' });
+  }
   if (!razorpay.ready()) return res.status(503).json({ code: 'PAYMENTS_OFF', message: 'Online payment is not available yet. Please contact us.' });
   // One open payment page per student: close earlier unfinished ones.
   await Subscription.updateMany({ user: req.user._id, status: 'pending', via: 'razorpay' }, { $set: { status: 'failed', note: 'Replaced by a newer payment page' } });
