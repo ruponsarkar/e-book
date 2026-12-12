@@ -96,7 +96,10 @@ function TestList() {
                       {p.kind === 'live' ? `Live · ${dateTime(p.startsAt)}` : 'Mock test'} · {p.minutes} min · −{p.negative} per wrong
                     </div>
                   </td>
-                  <td className="small">{p.examName || <span className="muted">Any</span>}</td>
+                  <td className="small">
+                    {p.examName || <span className="muted">Any</span>}
+                    {p.examName && p.forAll ? <div className="muted">for all students</div> : null}
+                  </td>
                   <td>
                     <Badge kind={STATE_BADGE[p.status][0]}>{STATE_BADGE[p.status][1]}</Badge>
                     {p.kind === 'live' && p.status === 'published' ? <Badge kind={LIVE_BADGE[p.state][0]}>{LIVE_BADGE[p.state][1]}</Badge> : null}
@@ -112,6 +115,19 @@ function TestList() {
       )}
       {creating ? <CreatePaper kind={creating} onClose={() => setCreating(null)} onDone={(p) => go('tests', p.id)} /> : null}
     </Page>
+  );
+}
+
+// Every student sees every test; the app lists the tests for the exams they picked first.
+function AudienceField({ exam, examName, value, onChange }) {
+  if (!exam) return <p className="muted small">Made from questions of every exam, so it is listed for all students.</p>;
+  return (
+    <Field label="Who is it for?" hint="Nothing is hidden: every student can see and take every test. This decides whose list it comes first in.">
+      <div className="seg">
+        <button type="button" className={!value ? 'on' : ''} onClick={() => onChange(false)}>{examName || 'This exam'} students</button>
+        <button type="button" className={value ? 'on' : ''} onClick={() => onChange(true)}>All students</button>
+      </div>
+    </Field>
   );
 }
 
@@ -138,7 +154,7 @@ function SubjectPicker({ exam, value, onChange }) {
 
 function CreatePaper({ kind, onClose, onDone }) {
   const exams = useLoad('/admin/exams');
-  const [f, setF] = useState({ title: '', exam: '', mode: 'auto', count: 50, minutes: 60, negative: 0.25, subjects: [], levels: [], startsAt: '', free: false });
+  const [f, setF] = useState({ title: '', exam: '', forAll: false, mode: 'auto', count: 50, minutes: 60, negative: 0.25, subjects: [], levels: [], startsAt: '', free: false });
   const [run, busy] = useAction();
   const set = (k) => (e) => setF((x) => ({ ...x, [k]: e?.target ? (e.target.type === 'checkbox' ? e.target.checked : e.target.value) : e }));
   const list = exams.data?.exams.filter((e) => e.active !== false) || [];
@@ -181,6 +197,7 @@ function CreatePaper({ kind, onClose, onDone }) {
           </Field>
           <Field label="Title"><input value={f.title} onChange={set('title')} required maxLength={120} /></Field>
         </div>
+        <AudienceField exam={f.exam} examName={list.find((e) => e.key === f.exam)?.name} value={f.forAll} onChange={set('forAll')} />
         <Field label="Questions">
           <div className="seg">
             <button type="button" className={f.mode === 'auto' ? 'on' : ''} onClick={() => set('mode')('auto')}>Auto: balanced across subjects</button>
@@ -234,7 +251,7 @@ function PaperPage({ id }) {
       title={p.title}
       sub={
         <>
-          {p.kind === 'live' ? 'Live test' : 'Mock test'} · {p.examName || 'any exam'} · {p.count} questions · {p.minutes} min · −{p.negative} per wrong{' '}
+          {p.kind === 'live' ? 'Live test' : 'Mock test'} · {p.examName ? `${p.examName}${p.forAll ? ' (listed for all students)' : ''}` : 'any exam'} · {p.count} questions · {p.minutes} min · −{p.negative} per wrong{' '}
           <Badge kind={STATE_BADGE[p.status][0]}>{STATE_BADGE[p.status][1]}</Badge>
           {p.kind === 'live' && p.status === 'published' ? <Badge kind={LIVE_BADGE[p.state][0]}>{LIVE_BADGE[p.state][1]}</Badge> : null}
           {p.free ? <Badge kind="gold">Free sample</Badge> : null}
@@ -332,7 +349,7 @@ function PaperPage({ id }) {
 
 function EditPaper({ paper, onClose, onSaved }) {
   const exams = useLoad('/admin/exams');
-  const [f, setF] = useState({ title: paper.title, description: paper.description, exam: paper.exam, minutes: paper.minutes, negative: paper.negative, free: paper.free, startsAt: toLocalInput(paper.startsAt), endsAt: toLocalInput(paper.endsAt) });
+  const [f, setF] = useState({ title: paper.title, description: paper.description, exam: paper.exam, forAll: Boolean(paper.forAll), minutes: paper.minutes, negative: paper.negative, free: paper.free, startsAt: toLocalInput(paper.startsAt), endsAt: toLocalInput(paper.endsAt) });
   const [run, busy] = useAction();
   const set = (k) => (e) => setF((x) => ({ ...x, [k]: e.target.type === 'checkbox' ? e.target.checked : e.target.value }));
   const submit = (e) => {
@@ -358,6 +375,7 @@ function EditPaper({ paper, onClose, onSaved }) {
             {(exams.data?.exams || []).map((e) => <option key={e.key} value={e.key}>{e.name}</option>)}
           </select>
         </Field>
+        <AudienceField exam={f.exam} examName={(exams.data?.exams || []).find((e) => e.key === f.exam)?.name} value={f.forAll} onChange={(v) => setF((x) => ({ ...x, forAll: v }))} />
         <div className="settings-grid">
           <Field label="Minutes"><input type="number" value={f.minutes} onChange={set('minutes')} /></Field>
           <Field label="Negative marking"><input type="number" step="0.05" value={f.negative} onChange={set('negative')} /></Field>
@@ -435,12 +453,34 @@ function Exams() {
   const bank = useLoad('/admin/bank');
   const [list, setList] = useState(null);
   const [run, busy] = useAction();
-  useEffect(() => data && setList(data.exams.map((e) => ({ ...e, tags: e.tags.join(', ') }))), [data]);
+  // (Braces matter: an effect must return nothing or a cleanup function. Returning `null` while
+  // loading made React call null() later and blanked the page.)
+  useEffect(() => {
+    if (data) setList(data.exams.map((e) => ({ ...e, tags: e.tags.join(', ') })));
+  }, [data]);
   const set = (i, k, v) => setList((l) => l.map((e, j) => (j === i ? { ...e, [k]: v } : e)));
+  const move = (i, d) =>
+    setList((l) => {
+      const j = i + d;
+      if (j < 0 || j >= l.length) return l;
+      const next = [...l];
+      [next[i], next[j]] = [next[j], next[i]];
+      return next;
+    });
+  const remove = (i) => {
+    const e = list[i];
+    const used = [e.students ? `${e.students} student${e.students === 1 ? ' has' : 's have'} chosen it` : '', e.papers ? `${e.papers} test${e.papers === 1 ? ' is' : 's are'} made for it` : '']
+      .filter(Boolean)
+      .join(' and ');
+    const effects = [e.students ? 'those students will have no exam chosen' : '', e.papers ? 'those tests will count as "Any exam"' : ''].filter(Boolean).join(', and ');
+    const warn = used ? `\n\n${used}. If you remove it, ${effects}. To hide it from students instead, untick "On".` : '';
+    if (list.length === 1) return window.alert('Keep at least one exam.');
+    if (window.confirm(`Remove "${e.name}"?${warn}\n\nNothing changes until you press Save exams.`)) setList((l) => l.filter((_, j) => j !== i));
+  };
   const save = () => run(() => api('/admin/exams', { method: 'PUT', body: { exams: list } }), 'Exams saved').then((r) => r && reload());
 
   return (
-    <Page title="Exams & question bank" sub="Students pick their exam when they sign up; mock tests and challenge papers use the questions tagged for it.">
+    <Page title="Exams & question bank" sub="Students pick their exams in the app (at sign-up and in the Tests filter). Each exam's tests use the questions tagged for it. The order here is the order of the exam filter in the app.">
       <div className="toolbar"><Tabs on="exams" /></div>
       {bank.data ? (
         <div className="stats">
@@ -464,7 +504,10 @@ function Exams() {
                 <th style={{ width: 90 }}>Questions</th>
                 <th style={{ width: 90 }}>Minutes</th>
                 <th style={{ width: 60 }}>On</th>
-                <th style={{ width: 90 }} className="num">Available</th>
+                <th style={{ width: 90 }} className="num">Questions in bank</th>
+                <th style={{ width: 80 }} className="num">Students</th>
+                <th style={{ width: 70 }} className="num">Tests</th>
+                <th style={{ width: 120 }} />
               </tr>
             </thead>
             <tbody>
@@ -476,6 +519,13 @@ function Exams() {
                   <td><input type="number" value={e.minutes} onChange={(x) => set(i, 'minutes', x.target.value)} /></td>
                   <td><input type="checkbox" checked={e.active !== false} onChange={(x) => set(i, 'active', x.target.checked)} /></td>
                   <td className="num">{e.available ?? '—'}</td>
+                  <td className="num">{e.students ?? '—'}</td>
+                  <td className="num">{e.papers ?? '—'}</td>
+                  <td className="num nowrap">
+                    <button type="button" className="btn small" title="Move up" disabled={i === 0} onClick={() => move(i, -1)}>↑</button>
+                    <button type="button" className="btn small" style={{ marginLeft: 4 }} title="Move down" disabled={i === list.length - 1} onClick={() => move(i, 1)}>↓</button>
+                    <button type="button" className="btn small danger" style={{ marginLeft: 4 }} title="Remove" onClick={() => remove(i)}>✕</button>
+                  </td>
                 </tr>
               ))}
             </tbody>
@@ -483,6 +533,7 @@ function Exams() {
           <p className="muted small mt">
             Tags found in the books: {data.tags.map((t) => `${t.tag} (${t.count})`).join(' · ')}
           </p>
+          <p className="muted small">Untick “On” to hide an exam from students without losing it. New questions need one of the exam's tags to be used in its tests.</p>
           <button className="btn primary" disabled={busy} onClick={save}>Save exams</button>
         </section>
       )}

@@ -61,6 +61,7 @@ router.get('/home', wrap(async (req, res) => {
   res.json({
     exams: examList.map((e) => ({ key: e.key, name: e.name, mocks: counts[e.key] || 0 })),
     myExam: user.exam || '',
+    filter: examFilter(user),
     // live now first, then upcoming, then recently finished (to see results)
     live: (await cards(live)).sort((a, b) => ['open', 'upcoming', 'closed'].indexOf(a.state) - ['open', 'upcoming', 'closed'].indexOf(b.state)),
     mocks: await cards(mocks),
@@ -68,12 +69,35 @@ router.get('/home', wrap(async (req, res) => {
   });
 }));
 
+// The exams chosen in the app's test filter: exam keys, or ['all'] / ['others'].
+const NO_PREFERENCE = ['all', 'others'];
+function examFilter(user) {
+  const saved = (user.examFilter || []).filter((k) => NO_PREFERENCE.includes(k) || exams.byKey(k));
+  if (saved.length) return saved;
+  return user.exam && exams.byKey(user.exam) ? [user.exam] : ['all'];
+}
+
+// { exams: [...] } sets the test filter (several exams, or 'all' / 'others'); the student's own
+// exam follows it (used for challenges), staying the same while it is still chosen.
+// { exam: key } (Profile → My exam, and older app versions) sets the student's exam.
 router.patch('/exam', wrap(async (req, res) => {
+  const bad = () => res.status(400).json({ code: 'BAD_REQUEST', message: 'Unknown exam.' });
+  if (Array.isArray(req.body?.exams)) {
+    const keys = [...new Set(req.body.exams.map(String))].slice(0, 20);
+    if (keys.some((k) => !NO_PREFERENCE.includes(k) && !exams.byKey(k))) return bad();
+    const picked = keys.filter((k) => !NO_PREFERENCE.includes(k));
+    const filter = picked.length ? picked : [keys.includes('others') ? 'others' : 'all'];
+    req.user.examFilter = filter;
+    if (picked.length && !picked.includes(req.user.exam)) req.user.exam = picked[0];
+    await req.user.save();
+    return res.json({ ok: true, exam: req.user.exam || '', filter });
+  }
   const key = String(req.body?.exam || '');
-  if (key && !exams.byKey(key)) return res.status(400).json({ code: 'BAD_REQUEST', message: 'Unknown exam.' });
+  if (key && !exams.byKey(key)) return bad();
   req.user.exam = key;
+  req.user.examFilter = key ? [key] : ['all'];
   await req.user.save();
-  res.json({ ok: true, exam: key });
+  res.json({ ok: true, exam: key, filter: req.user.examFilter });
 }));
 
 // The user's own history of mock/live/challenge sittings.

@@ -15,7 +15,11 @@ const paperSchema = new mongoose.Schema(
     kind: { type: String, enum: ['mock', 'live', 'challenge'], required: true, index: true },
     title: { type: String, required: true },
     description: { type: String, default: '' },
-    exam: { type: String, default: '' }, // exam key (lib/exams.js)
+    exam: { type: String, default: '' }, // exam key (lib/exams.js): its tagged questions are used
+    // Who the paper is for. Every student sees every paper; the app lists the papers for the
+    // exams they picked first. false: for students of `exam`. true: for every exam.
+    // A paper with no exam ("Any exam") is for every exam either way.
+    forAll: { type: Boolean, default: false },
     questions: { type: [paperQuestionSchema], default: [] },
     minutes: { type: Number, default: 30 },
     negative: { type: Number, default: 0.25 }, // marks taken off per wrong answer

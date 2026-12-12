@@ -21,6 +21,7 @@ async function summary(p, stats) {
     description: p.description,
     exam: p.exam,
     examName: exam?.name || '',
+    forAll: Boolean(p.forAll),
     count: p.questions.length,
     minutes: p.minutes,
     negative: p.negative,
@@ -81,6 +82,7 @@ function meta(p, b) {
   }
   if ('free' in b) p.free = Boolean(b.free);
   if ('exam' in b) p.exam = exams.byKey(b.exam) ? b.exam : '';
+  if ('forAll' in b) p.forAll = Boolean(b.forAll);
   if (p.kind === 'live') {
     if ('startsAt' in b) p.startsAt = b.startsAt ? new Date(b.startsAt) : null;
     if ('endsAt' in b) p.endsAt = b.endsAt ? new Date(b.endsAt) : null;
@@ -109,7 +111,19 @@ module.exports = (router) => {
     const { questions } = await bank.get();
     const tagCounts = {};
     for (const q of questions) for (const t of q.exams) tagCounts[t] = (tagCounts[t] || 0) + 1;
-    const list = exams.all().map((e) => ({ ...e, available: questions.filter((q) => q.exams.some((t) => e.tags.includes(t))).length }));
+    // How much depends on each exam (shown before removing one).
+    const [students, made] = await Promise.all([
+      User.aggregate([{ $match: { role: 'student', exam: { $ne: '' } } }, { $group: { _id: '$exam', n: { $sum: 1 } } }]),
+      Paper.aggregate([{ $match: { kind: { $in: ['mock', 'live'] }, exam: { $ne: '' } } }, { $group: { _id: '$exam', n: { $sum: 1 } } }]),
+    ]);
+    const count = (rows) => new Map(rows.map((r) => [r._id, r.n]));
+    const [byStudents, byPapers] = [count(students), count(made)];
+    const list = exams.all().map((e) => ({
+      ...e,
+      available: questions.filter((q) => q.exams.some((t) => e.tags.includes(t))).length,
+      students: byStudents.get(e.key) || 0,
+      papers: byPapers.get(e.key) || 0,
+    }));
     res.json({ exams: list, tags: Object.entries(tagCounts).sort((a, b) => b[1] - a[1]).map(([tag, count]) => ({ tag, count })) });
   });
 
