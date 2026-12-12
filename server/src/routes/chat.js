@@ -7,6 +7,11 @@ const path = require('path');
 const mongoose = require('mongoose');
 const ChatMessage = require('../models/ChatMessage');
 const User = require('../models/User');
+const { Team, TeamRequest } = require('../models/Team');
+const { PaperAttempt } = require('../models/Paper');
+const teams = require('../lib/teams');
+const exams = require('../lib/exams');
+const premium = require('../lib/premium');
 const { requireAuth } = require('../middleware/auth');
 const { serialize, displayName, onlineUserIds, canUseRoom, ROOM, UPLOAD_DIR, FILE_RE } = require('../lib/chat');
 
@@ -67,11 +72,13 @@ router.get('/messages/:id/reactions', wrap(async (req, res) => {
   });
 }));
 
-// A student's public chat profile: name, when they joined, whether they're online now, and
-// their chat activity. Nothing private (no email, phone, books, scores or last-seen time).
+// A student's public profile (the sheet that opens when someone is tapped anywhere in the app):
+// name, Student ID, exam, teams, when they joined, whether they're online now, and their chat
+// activity. Nothing private (no email, phone, books, scores or last-seen time).
+//   ?team=<id>  one of my teams: also says whether they are in it, invited, or asked to join
 router.get('/users/:id', wrap(async (req, res) => {
   if (!mongoose.isValidObjectId(req.params.id)) return res.status(404).json({ code: 'NOT_FOUND', message: 'Profile not found.' });
-  const user = await User.findById(req.params.id).select('name role createdAt disabled avatar').lean();
+  const user = await User.findById(req.params.id).select('name role createdAt disabled avatar code exam premiumUntil').lean();
   if (!user) return res.status(404).json({ code: 'NOT_FOUND', message: 'This account no longer exists.' });
   const uid = user._id;
   const live = { user: uid, deleted: false, room: ROOM };
@@ -84,6 +91,20 @@ router.get('/users/:id', wrap(async (req, res) => {
   ]);
   // Doubts this student answered: replies to someone else's doubt.
   const answers = repliedTo.length ? await ChatMessage.countDocuments({ _id: { $in: repliedTo }, doubt: true, user: { $ne: uid } }) : 0;
+  // Invite-only teams are hidden from search, so they show only to their own members.
+  const [theirTeams, tests] = await Promise.all([
+    Team.find({ 'members.user': uid, disbanded: false, $or: [{ open: true }, { 'members.user': req.user._id }] }).sort({ 'stats.points': -1 }).limit(10).lean(),
+    PaperAttempt.countDocuments({ user: uid, status: 'submitted', n: 1 }),
+  ]);
+  let teamStatus = '';
+  const team = mongoose.isValidObjectId(req.query.team) ? await Team.findOne({ _id: req.query.team, disbanded: false }).lean() : null;
+  if (team && teams.isMember(team, req.user._id)) {
+    if (teams.isMember(team, uid)) teamStatus = 'member';
+    else {
+      const r = await TeamRequest.findOne({ team: team._id, user: uid, status: 'pending' }).select('kind').lean();
+      teamStatus = !r ? 'none' : r.kind === 'invite' ? 'invited' : 'asked';
+    }
+  }
   res.set('Cache-Control', 'no-store, private');
   res.json({
     profile: {
@@ -91,6 +112,12 @@ router.get('/users/:id', wrap(async (req, res) => {
       name: displayName(user),
       role: user.role,
       avatar: user.avatar ? `/avatars/${user.avatar}` : null,
+      code: user.code || '',
+      exam: exams.byKey(user.exam)?.name || '',
+      premium: premium.ownPremium(user),
+      tests,
+      teams: theirTeams.map((t) => ({ id: String(t._id), name: t.name, color: t.color, size: t.members.length, captain: teams.isCaptain(t, uid) })),
+      teamStatus,
       joined: user.createdAt,
       online: onlineUserIds().has(String(uid)),
       active: !user.disabled,

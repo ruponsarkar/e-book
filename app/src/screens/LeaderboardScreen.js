@@ -1,16 +1,18 @@
 // Ranks for a mock or live test (first sittings only, so retakes can't climb the table).
 import React, { useEffect, useState } from 'react';
-import { ActivityIndicator, FlatList, StyleSheet, Text, View } from 'react-native';
+import { ActivityIndicator, FlatList, Pressable, StyleSheet, Text, View } from 'react-native';
 import { api } from '../api';
 import { useAuth } from '../auth/AuthContext';
 import Avatar from '../components/Avatar';
+import { useProfileSheet } from '../chat/Sheets';
 import { C, Card, Empty, SERIF, mins } from '../ui/kit';
 
 const MEDALS = ['🥇', '🥈', '🥉'];
 
-export default function LeaderboardScreen({ route }) {
+export default function LeaderboardScreen({ route, navigation }) {
   const { id, title } = route.params;
   const { user } = useAuth();
+  const [openProfile, profileSheet] = useProfileSheet(navigation);
   const [data, setData] = useState(null);
   const [error, setError] = useState('');
 
@@ -25,6 +27,7 @@ export default function LeaderboardScreen({ route }) {
   }
   const me = String(user?.id || '');
   return (
+    <>
     <FlatList
       style={{ flex: 1, backgroundColor: C.paper }}
       contentContainerStyle={{ padding: 16, paddingBottom: 40 }}
@@ -47,7 +50,7 @@ export default function LeaderboardScreen({ route }) {
       }
       ListEmptyComponent={<Empty icon="podium-outline" title={data.hidden ? 'Ranks come later' : 'No one yet'} text={data.hidden ? data.message : 'Be the first to take this test.'} />}
       renderItem={({ item: r }) => (
-        <View style={[styles.row, r.user === me && { backgroundColor: C.goldSoft }]}>
+        <Pressable onPress={() => openProfile(r.user)} accessibilityLabel={`Open ${r.name}'s profile`} style={[styles.row, r.user === me && { backgroundColor: C.goldSoft }]}>
           <Text style={styles.rank}>{MEDALS[r.rank - 1] || r.rank}</Text>
           <Avatar name={r.name} uri={r.avatar} size={32} />
           <View style={{ flex: 1, marginLeft: 10 }}>
@@ -55,9 +58,11 @@ export default function LeaderboardScreen({ route }) {
             <Text style={styles.small}>{r.correct} right · {r.wrong} wrong · {mins(r.seconds)}</Text>
           </View>
           <Text style={styles.marks}>{r.marks}</Text>
-        </View>
+        </Pressable>
       )}
     />
+    {profileSheet}
+    </>
   );
 }
 

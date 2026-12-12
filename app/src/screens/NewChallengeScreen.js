@@ -5,6 +5,7 @@ import { ActivityIndicator, Pressable, ScrollView, StyleSheet, Text, TextInput, 
 import { Ionicons } from '@expo/vector-icons';
 import { api } from '../api';
 import Avatar from '../components/Avatar';
+import { useProfileSheet } from '../chat/Sheets';
 import { KeyboardScrollView } from '../components/KeyboardScreen';
 import { Button, C, Card, Empty, SERIF, premiumAware } from '../ui/kit';
 import { TeamBadge } from './TeamsScreen';
@@ -26,6 +27,7 @@ export default function NewChallengeScreen({ route, navigation }) {
   const [picked, setPicked] = useState({}); // book → count
   const [message, setMessage] = useState('');
   const [busy, setBusy] = useState(false);
+  const [openProfile, profileSheet] = useProfileSheet(navigation);
 
   useEffect(() => {
     api('/teams')
@@ -114,7 +116,11 @@ export default function NewChallengeScreen({ route, navigation }) {
       <Step n={2} title="Challenge" />
       {to ? (
         <Card style={styles.picked}>
-          {to.kind === 'team' ? <TeamBadge color={to.color} name={to.name} size={36} /> : <Avatar name={to.name} uri={to.avatar} size={36} />}
+          {to.kind === 'team' ? <TeamBadge color={to.color} name={to.name} size={36} /> : (
+            <Pressable onPress={() => openProfile(to.id)} hitSlop={8} accessibilityLabel={`Open ${to.name}'s profile`}>
+              <Avatar name={to.name} uri={to.avatar} size={36} />
+            </Pressable>
+          )}
           <View style={{ flex: 1, marginLeft: 12 }}>
             <Text style={styles.pickedName}>{to.name}</Text>
             <Text style={styles.small}>{to.kind === 'team' ? 'Team' : 'Student'}</Text>
@@ -137,7 +143,7 @@ export default function NewChallengeScreen({ route, navigation }) {
           </View>
           <View style={styles.search}>
             <Ionicons name="search" size={18} color={C.muted} />
-            <TextInput value={q} onChangeText={setQ} placeholder={kind === 'team' ? 'Search teams by name' : 'Search students by name'} placeholderTextColor="#a99b80" style={styles.searchInput} />
+            <TextInput value={q} onChangeText={setQ} placeholder={kind === 'team' ? 'Search teams by name' : 'Name or Student ID'} placeholderTextColor="#a99b80" style={styles.searchInput} />
             {searching ? <ActivityIndicator color={C.gold} /> : null}
           </View>
           {found.map((x) => (
@@ -146,9 +152,14 @@ export default function NewChallengeScreen({ route, navigation }) {
               onPress={() => setTo({ kind, id: x.id, name: x.name, color: x.color, avatar: x.avatar })}
               style={({ pressed }) => [styles.result, pressed && { backgroundColor: '#f3ecdc' }]}
             >
-              {kind === 'team' ? <TeamBadge color={x.color} name={x.name} size={32} /> : <Avatar name={x.name} uri={x.avatar} size={32} />}
+              {kind === 'team' ? <TeamBadge color={x.color} name={x.name} size={32} /> : (
+                // The picture opens their profile; the rest of the row picks them.
+                <Pressable onPress={() => openProfile(x.id)} hitSlop={8} accessibilityLabel={`Open ${x.name}'s profile`}>
+                  <Avatar name={x.name} uri={x.avatar} size={32} />
+                </Pressable>
+              )}
               <Text style={styles.resultName} numberOfLines={1}>{x.name}</Text>
-              <Text style={styles.small}>{kind === 'team' ? `${x.size} members` : x.premium ? '⭐' : ''}</Text>
+              <Text style={styles.small}>{kind === 'team' ? `${x.size} members` : `${x.code ? `ID ${x.code}` : ''}${x.premium ? ' ⭐' : ''}`}</Text>
             </Pressable>
           ))}
           {kind === 'team' ? <Text style={styles.hint}>Only open teams appear here. To challenge an invite-only team, open its page from the ranking.</Text> : null}
@@ -225,6 +236,7 @@ export default function NewChallengeScreen({ route, navigation }) {
       <TextInput value={message} onChangeText={setMessage} placeholder="Think you can beat us? 😄" placeholderTextColor="#a99b80" maxLength={200} style={styles.input} />
 
       <Button title="Send challenge" icon="flash" kind="live" onPress={send} busy={busy} disabled={!ready} style={{ marginTop: 20 }} />
+      {profileSheet}
     </KeyboardScrollView>
   );
 }
